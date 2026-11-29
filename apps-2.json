@@ -344,10 +344,10 @@
       "versions": [
         {
           "version": "1.6",
-          "date": "2026-11-28T17:17:08Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
-          "size": 57771555,
-          "localizedDescription": "### 更新内容\n\n- **全新「听歌 / 音乐」模块（双端 100% 直连上游，零代理服务器）**：\n  - 支持网易云音乐、QQ 音乐、酷狗音乐、汽水音乐四源聚合搜索、榜单、无损/高品音质切换、歌词同步（含逐字 KRC 解析与 HTML 实体解码）、私人 FM、每日推荐与个性化推荐歌单。\n  - 支持四平台账号登录（含修复汽水音乐扫码 404 问题，改为直连 `scan_login` 码并多跳采集登录 Cookie）与云端歌单自动同步。\n  - 顶部主推升级为 5 张可左右滑动轮播卡片，并严格按「音源开关」过滤首页推荐、私人 FM、榜单与搜索。\n  - 全面优化播放页封面/歌词切换流畅度与瞬时定位，隔离 60fps 旋转动画避免高频重绘卡顿。\n- **修复小说目录直接跳转指定章节白屏卡死（双端）**：\n  - iOS 上下滚动及图文章节改用滑动章节窗口（$O(1)$ 瞬时切章，避免全书 `LazyVStack` 遍历排版与并发书源线程风暴）；翻页模式（仿真/滑动/覆盖/无动画）复用 `UIPageViewController` 并包裹无动画事务，修复动画冲突与覆盖拖拽状态残留；优化大章节网络书缓存迁移至 $O(1)$。\n  - Android 切章立即取消前序慢加载，防止空正文卸载阅读器，并修复滚动模式跳转后 `scrollTarget` 卡死与失败重试问题。\n- **Lega",
+          "date": "2026-11-29T15:15:12Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b49/STV-1.6b49-unsigned.ipa",
+          "size": 58139607,
+          "localizedDescription": "i短剧 iOS 1.6b49 (v1.6b49)\n\n包内版本为 1.6 build 49。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：a547138f2815b8c1ebdca0f8e52f23f213a07090\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46275081419",
           "minOSVersion": "17.0"
         }
       ]
@@ -570,6 +570,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.0.50",
+          "date": "2026-11-29T10:12:39Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
+          "size": 29162122,
+          "localizedDescription": "**弹幕**\n\n- 修复弹幕闪烁：画面尺寸、弹幕样式或规则变化时，屏上的弹幕原地换到新位置，不再整屏清掉重来；切清晰度、换线路时等新画面出来再继续。\n- 暂停、缓冲、拖动进度后，弹幕不再来回抽动。\n- 弹幕提前加载下一段，失败会自动重试。\n- 被撤回、被屏蔽的弹幕立即消失。\n- 切换账号后，离线视频的弹幕会重新读取。\n\n**输入**\n\n- 修复微信输入法语音转文字说一个字就被打断的问题（评论、动态、私信、弹幕和直播间）。\n- 修复直播间用拼音输入时，没选完的字被改写的问题。\n- 输入栏贴键盘更紧，不再躲到键盘后面。\n\n**直播间**\n\n- 点一条留言，操作改成贴着那一行弹出的菜单：回复、复制、主页、屏蔽、举报，不再弹出整页。点飞行中的弹幕只停住那一条。\n- 写弹幕时聊天跟着输入栏一起上移，不再闪到旧消息，聊天较长时也不再往回滚。\n\n**视频页**\n\n- 按官方调整评论排版：时间和属地移到名字下面，赞、踩、分享、回复排成一行，正文行距加大；评论数字小一号，标签栏收矮。\n- 「赞助」等标签与标题放在同一行。\n- iPad 和 iPhone Duo：点作者时，面板从右栏滑入，播放器下的简介不再消失，左上角「返回视频」可以关掉；列表里有日期、播放和弹幕数。\n- 修复评论滚动时，点赞、点踩图标偶尔从上方掉下来的问题。\n- 竖屏视频发弹幕、看评论时，画面缩放跟着输入栏走，不再缩过头又弹回，弹幕",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.49",
           "date": "2026-11-29T06:00:22Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.49/LiLite-1.0.49-unsigned.ipa",
@@ -583,14 +591,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.48/LiLite-1.0.48-unsigned.ipa",
           "size": 28925740,
           "localizedDescription": "**下拉刷新**\n\n- 全部页面的下拉刷新换成新动画：圆环随手指一点点画满，触发后变成带渐变尾巴的旋转弧，刷新完成画出对勾再收回。开启「减弱动态效果」时不旋转。\n- 调整首页「再点一次标签刷新」的判断，应对切到后台再回来时首页自动回顶、刷新的问题。\n\n**一键三连**\n\n- 长按点赞的三连特效重做：点赞、投币、收藏外同时画出渐变进度环，震动逐级加强；三连成功时光点迸发，中途松手圆环回缩。\n- 修复一键三连提示「账号异常,操作失败」而不成功的问题。\n- 三连成功改用轻提示，不再弹框。\n- 未登录时视频页也显示收藏按钮。\n\n**播放列表**\n\n- 稍后再看、收藏夹、UP 主「播放全部」、排行榜的播放列表改为普通页面，可用系统手势返回。\n- 底部的播放列表栏改用系统底部工具栏；展开的列表用系统动画弹出，标题、排序、收藏和分享放在导航栏。\n\n**动态**\n\n- 修复带按钮的附加卡片（如游戏卡的「进入」）多出一张空卡片的问题，按钮移到卡片右侧。\n\n**iPhone Duo**\n\n- 修复从稍后再看等播放列表进入视频时，状态栏跳到屏幕顶部的问题。\n- 各种弹出面板统一为横排栏，内容不再有的被侧边裁掉、有的不裁。\n- 直播间背景不再铺到侧边状态栏后面；开启「播放画面延伸到屏幕边缘」时，内容不再钻到侧边栏下面。\n- 动态页分类栏按标题宽度收缩并居中；展开横屏时，筛选、话题、发动态按钮移到侧边栏，顶",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.47",
-          "date": "2026-11-28T13:28:53Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.47/LiLite-1.0.47-unsigned.ipa",
-          "size": 28875149,
-          "localizedDescription": "**弹窗与动画**\n\n- 评论输入框和发弹幕输入栏改用系统键盘机制：输入框跟着键盘一起升起和收回，不再跳动、错位或留白；表情、更多、弹幕样式面板直接换到键盘的位置，切换时工具栏不动，点文字即可切回键盘。\n- 评论详情、对话列表、选集、更多内容、展开的播放列表改为系统面板：停在播放器下方，视频保持可见，可下拉关闭，进入下一级也有系统动画。\n- 直播间竖屏的高能用户、醒目留言、弹幕屏蔽等面板，以及动态页的 UP 主面板，改为系统面板。\n- 下拉刷新改为系统样式。\n- 图片查看器改用系统分页滑动；观看历史和云收藏的搜索改为系统搜索框；多选和保存操作栏改为系统底部工具栏。\n- 全屏发弹幕面板打开时，键盘与面板同时弹出。\n\n**更新提醒**\n\n- 修复 GitHub 版不再提醒新版本的问题：回到前台时也会检查（至多每 6 小时一次），提醒不再被其他弹层挡住，GitHub 接口访问失败时改从发布附件读取版本信息。\n\n**搜索**\n\n- 搜索结果各分类页加上左右留白，专栏、直播间、用户和视频结果不再贴边，各页风格统一。\n- 修复切换搜索分类和结果加载时的掉帧。\n\n**播放**\n\n- 修复视频暂停后接续播放时，横版封面一直盖在画面上的问题；竖屏视频不再用横版封面占位。\n\n**iPhone Duo 与大屏**\n\n- 动态页分类栏、视频详情左右分栏的标签栏、搜索结果分类栏、动态详情操作栏改为悬浮液态玻",
           "minOSVersion": "17.0"
         }
       ],
@@ -1166,11 +1166,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "0.3",
-          "date": "2026-11-28T11:43:42Z",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3/NusaNX.0.3.ipa",
-          "size": 11544337,
-          "localizedDescription": "## Fixes\r\n\r\n    - Fixed shader translation and runtime recompile\r\n    crashes on heavy open-world and legacy SDK0 titles.\r\n    - Fixed shader array-pool syntax rewriting and\r\n    added `early_fragment_tests` injection for\r\n    rendering accuracy.\r\n    - Separated packaged texture data from sparse\r\n    allocations to prevent corruption and memory\r\n    stalls.\r\n    - Fixed Base + Update + DLC bundling and merged\r\n    `.xci` + DLC extraction, including package metadata\r\n    classification and mismatch alerts.\r\n    - Improved the direct multi-select file picker so\r\n    base games, updates, and DLC",
+          "version": "0.3.1",
+          "date": "2026-11-29T11:54:38Z",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3.1/NusaNX-0.3.1.ipa",
+          "size": 11600073,
+          "localizedDescription": "### Fixes & Improvements\r\n    - **Unreal Engine Shader Scanning:** Added support for\r\n    unencrypted UE4 v9 FrozenIndex `.pak` files, raised scan limits\r\n    (512 MB per member / 4 GB total), split archive vs. inline scan\r\n    budgets, and improved IoStore TOC diagnostics.\r\n    - **NVN / OpenGL & Metal Runtime:** Clamped and vertically scaled\r\n    tall 2D/buffer textures to stay within Metal's 16,384 px texture\r\n    height limit, added non-black frame & GL shader/PSO diagnostics,\r\n    and removed false `[RED]` log warnings on missing optional\r\n    pipeline prewarm seed lists.\r\n    - **Service",
           "minOSVersion": "15.0"
         },
         {
@@ -1769,6 +1769,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.0.7",
+          "date": "2026-11-29T08:58:46Z",
+          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
+          "size": 4749498,
+          "localizedDescription": "## Reloc v1.0.7\r\n\r\n### 更新\r\n\r\n- **内部地图方向箭头跟随**：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\r\n- **手绘轨迹支持续画与分段撤销**：单指画完一节后支持保留绘图态，双指平移或缩放地图后可从蓝色终点磁吸续接下一节（靠近最初绿色起点松手自动闭合绕圈），退出绘图后也提供独立「续画」入口，撤销升级为最多 20 层分段撤销栈。\r\n- **轨迹模拟自由调节配速**：步行与跑步模式下支持按配速（步进 `5s/km`）直接滑动及 `-` / `+` 微调；点击配速或速度胶囊可在模拟前与模拟中途实时打开自由配速面板，支持精确到 1 秒的「分 / 秒」调节、常用配速一键切换及 `km/h` 直接输入。\r\n- **页面内一键切换预设路线**：轨迹卡片新增横向已保存预设快捷栏，一键切换已保存路线及对应配速、循环与停靠目标配置，标题栏右侧新增独立书签按钮快速保存当前路线。\r\n- **拟真卫星遥测与 EGM96 大地水准面**：在 `$GPGGA` / `$GPRMC` 报文中引入随时间自然缓慢波动的卫星数、HDOP、微漂移速度/航向与内置 EGM96 全球大地水准面起伏值，并新增 Stash 防回弹代",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.6",
           "date": "2026-11-28T17:54:27Z",
           "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
@@ -1782,14 +1790,6 @@
           "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.5/Reloc.ipa",
           "size": 3777311,
           "localizedDescription": "## Reloc v1.0.5\n\n### 更新\n- 新增**轨迹模拟**模式：支持地图选点/搜索沿真实道路规划轨迹（多途经点、步行/跑步/骑行/驾车预设、实时调速、拟真波动、往返/循环及收藏路线）。\n- 新增 **Apple 快捷指令**支持：提供「开始虚拟定位」（选收藏点 → 启动定位 → 跳转系统定位页清缓存）与「关闭虚拟定位」（停止并跳转系统定位页恢复真实 GPS）两项快捷动作。\n- 移除常驻静默音频保活，改用纯原生定位后台模式，降低功耗并避免音频冲突。\n- 优化轨迹锁定与防冻结检测，脱锁时自动原地暂停等待重新锁定。\n- 最低系统支持降至 **iOS / iPadOS 16.0**（真机实测正常），并修复 iOS 16.0 日志页闪退问题。\n- 提示：超过 15 km 的跨城 / 跨国轨迹模拟建议开启飞行模式；远距离定格刷新若未生效，请再次关闭系统「定位服务」并延长等待时间后再重新开启。\n\n---\n\n### What's New\n- **Trajectory Simulation**: Plan road-snapped routes with multiple waypoints, Walk/Run/Cycle/Drive presets, live speed control, natural motion, round-trip/loop modes, and save",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.4",
-          "date": "2026-11-27T11:22:31Z",
-          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.4/Reloc.ipa",
-          "size": 3475407,
-          "localizedDescription": "## Reloc v1.0.4\n\n### 更新\n- **正式支持 iPad**：移除原有的仅限 iPhone 限制，现已支持 iPad（iPadOS 17.0+）直接使用，真机实测正常。\n\n---\n\n### What's New\n- **iPad Support**: Removed the iPhone-only restriction — Reloc now supports iPad (iPadOS 17.0+) and has been verified on real iPad hardware.",
           "minOSVersion": "17.0"
         }
       ],

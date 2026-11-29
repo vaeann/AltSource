@@ -294,6 +294,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "2.7.1",
+          "date": "2026-11-29T12:08:42Z",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
+          "size": 29762308,
+          "localizedDescription": "## 更新内容\n\n## 2.7.1 更新\n\n## 新增\n\n- 播放页设置中新增播放器状态信息展示\n- 联网情况下播放下载的视频时也支持自动标记剧集观看状态 #135\n- 页面设置不在提供退回旧布局样式按钮\n- 播放页选择本地视频时只显示支持的视频文件\n\n## 优化\n\n- 全面优化下拉菜单动画效果\n- 优化番剧详情页头部信息布局\n- 调整详情页的吐槽按钮至吐槽列表位置\n- 优化收藏番剧状态的局部刷新范围避免整页刷新\n- 优化播放页推荐卡片内容布局溢出\n- 视频解析失败或播放错误会在播放器内显示，不在使用提示框展示\n- 优化用户收藏页面的整体布局\n- 改进字体库布局内容表现会更明确\n- 改进弹幕设置页面布局，更加清晰的分类效果\n- 改善设置页整体布局样式\n- 改进数据源弹窗的配色对比\n\n## 修复\n\n- 修复弹幕设置弹窗的密集模式按钮点击后ui未更新刷新问题\n- 修复mpv、mdk播放器内核切换数据源时没有立即清理播放画面问题\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.7.0",
           "date": "2026-11-22T04:50:04Z",
           "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.0/AnimeFlow-ios-2.7.0.ipa",
@@ -307,14 +315,6 @@
           "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.6.8/AnimeFlow-ios-2.6.8.ipa",
           "size": 29518672,
           "localizedDescription": "### 🔄 更新内容\n\n## 2.6.8 更新\n\n## 新增\n\n- 壁纸页面支持关键词筛选、支持收藏壁纸集合(登录后)、我的页面右上角打开收藏集合\n- 重构视频资源下载模块，下载功能完全和播放页解耦不在需要等待内容解析完成后才能看到下载菜单，可以在番剧详情剧集弹窗和播放页剧集区域进入下载页面\n- 排行榜页面加载动画替换成骨架屏\n- 壁纸页面加载动画替换成骨架屏\n- 播放页的番剧详情信息展示方式从原来的内嵌路由替换成抽屉方式展示\n-  Linux 支持 Nix 安装(详情在仓库README下载项查看) #128 (@yebei199)\n\n## 优化\n\n- 优化更新信息页面布局\n- 优化大屏设置侧边栏效果(开启磨砂玻璃ui)\n- 优化推荐、排行榜页面开始磨砂玻璃时的页面顶部状态效果\n- 离开社区页面10秒后取消实时数据更新订阅减小服务器压力\n- 优化animeflow服务器网络请求延迟(可能有用)\n\n## 修复\n\n- 修复部分数据源线路名称文字ui溢出问题\n- 修复宽屏设备打开壁纸详情页时切换tabview时的异常问题\n- 修复在切换视频播放源时没有自动保持播放进度问题\n- 修复 Linux 客户端窗口问题 #129 (@lyndon0na)\n\n---\n\n### 📦 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.ex",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.6.7",
-          "date": "2026-11-02T19:29:02Z",
-          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.6.7/AnimeFlow-ios-2.6.7.ipa",
-          "size": 29378160,
-          "localizedDescription": "### 🔄 更新内容\r\n\r\n## 2.6.7 更新\r\n\r\n## 新增\r\n\r\n- 播放页竖屏时播放器右上角添加更多功能按钮 #118\r\n- 页面标题栏和导航栏支持磨砂玻璃风格(可在页面设置中关闭恢复旧版风格)\r\n- 新增设备原生播放器内核(支持Android、ios、Macos)，可在视频设置中切换\r\n- 规则下载支持更多线路选择\r\n- 应用内版本更新支持镜像加速选择(下个版本生效)\r\n\r\n## 优化\r\n\r\n- 优化推荐、排行榜、用户收藏页面大屏时滚动卡顿问题\r\n- 播放器缓冲速度不在使用设备实时网速，改用真是的视频缓冲速度(仅支持mpv内核)\r\n\r\n## 修复\r\n\r\n- 修复封面下载失败问题 #121\r\n- 修复mdk内核每次快退视频进度时都需要重新缓冲问题\r\n- 标准化ios包名(需要手动删除旧应用) #117\r\n\r\n---\r\n\r\n### 📦 下载\r\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\r\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\r\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
           "minOSVersion": "15.0"
         }
       ],
@@ -486,11 +486,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "2.6.1-nightly.20261128.1811",
-          "date": "2026-11-28T18:40:59Z",
+          "version": "2.6.1-nightly.20261129.1658",
+          "date": "2026-11-29T17:28:06Z",
           "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261128/ARMSX2-nightly-20261128-c727c2d13c-iOS-arm64.ipa",
-          "size": 41401943,
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261129/ARMSX2-nightly-20261129-c727c2d13c-iOS-arm64.ipa",
+          "size": 41401946,
           "minOSVersion": "17.0"
         }
       ],
@@ -943,6 +943,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "0.1.4",
+          "date": "2026-11-29T19:36:07Z",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
+          "size": 8940737,
+          "localizedDescription": "### 新增\n\n- iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。\n- iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\n- 「设置 → 自定义音源」新增「检测延迟」：显示每个已启用音源从请求播放地址到收到音频数据的时间，检测失败时说明原因；也可在音源的右键或长按菜单中单独检测。\n- 「设置 → 关于」新增「交流群」入口，欢迎大家加入Coda的[Telegram 交流群](https://t.me/+pn4N_e-CBCZiMTc9)。\n\n### 修复\n\n- 修复 QQ 音乐歌曲无法播放或一直加载的问题：播放地址不再被改成未经验证的协议；弱网下个别节点拒绝时不再误判为整首不可播；登录凭证失效时自动续期并重试一次；播放失败后会重新获取地址而不是复用失效地址。\n- 修复自定义音源在其他应用可用、在 Coda 中无法播放的问题：目标音质不可用时逐档降级；加长脚本、搜索与取地址的等待时间；支持含中文与空格的地址；修复多首歌同时首次加载音源时误报未加载。\n- 修复 iOS 与 iPadOS 上音频服务器连不上时一直缓冲、不会切换到其他音源的问题；备用音源打不开时会继续尝试下一个，而不是直接跳过歌曲。\n",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.3",
           "date": "2026-11-27T06:37:17Z",
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.3/Coda-iOS-0.1.3.ipa",
@@ -956,14 +964,6 @@
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.2/Coda-iOS-0.1.2.ipa",
           "size": 8400541,
           "localizedDescription": "### 修复\r\n\r\n- 修复汽水音乐新账号扫码后需要安全验证时，中文系统下汽水安全验证组件因编码识别错误无法加载导致验证窗口显示 404、提示「汽水安全验证组件暂时不可用」而无法登录的问题，验证组件所需的 React 改为随应用内置，不再依赖外部 CDN。\r\n- 修复 QQ 音乐登录数天后过期需要重新扫码的问题：QQ 扫码登录的凭证此前无法续期，现在 QQ、微信、QQ 音乐 App 扫码登录都会在凭证到期前约 6 小时自动续期，应用运行期间也会持续续期，续期失败 5 分钟后重试。\r\n- 修复 iPadOS 16 上手指点不动搜索候选词与热搜词（只有 Apple Pencil 能点）的问题；横向滚动的歌单、专辑货架及设置中账号卡片的移除按钮也一并修复了靠近上下边缘时手指点击无效的问题。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.1",
-          "date": "2026-11-24T23:14:55Z",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.1/Coda-iOS-0.1.1.ipa",
-          "size": 8325923,
-          "localizedDescription": "### 新增\r\n\r\n- 新增「探索」页：搜索与精选合并，顶部为搜索框，下方按分类显示两行歌单，点分类标题可查看该分类全部歌单。\r\n- Mac 与 iPad 侧边栏加入交互动画（iOS 16–27 通用）：选中高亮滑动、按压回弹、悬停高亮、图标弹跳、设置齿轮旋转、账号切换过渡、状态点渐变、歌单增删动画。\r\n- 主内容区加入动画：加载骨架淡入为内容，我的收藏、搜索、听歌排行的分段切换淡入淡出。\r\n- Mac 播放详情页改为从底部播放栏放大展开，关闭时缩回播放栏。\r\n\r\n### 修复\r\n\r\n- 修复 iPadOS 16 切换应用后回到播放详情页，当前行歌词高亮不显示的问题。\r\n- 修复 iOS 16–17 旋转播放详情页时出现白边或黑块、内容消失和被裁切的问题。\r\n- 拖动进度、调整歌词偏移或切换歌词来源、切换音质后，歌词会重新对齐实际播放进度。\r\n- 修复 Toast 被播放详情页遮挡的问题，并移除 iPad 上重复的 Toast 层。\r\n- 修复 iPad 点击热搜候选词时搜索整行展示文字而不是实际关键词的问题。\r\n- 修复 iOS 16 底栏搜索按钮只有图标可点、圆形区域其他位置点击无效的问题。\r\n- 修复侧边栏账号状态圆点在校验被取消后一直闪烁「验证中」的问题。\r\n\r\n### 改进\r\n\r\n- iOS 16–17 播放详情页改为从迷你播放条放大打开，接近 iOS 18+ 原生 zo",
           "minOSVersion": "16.0"
         }
       ],
@@ -1262,27 +1262,27 @@
       "category": "other",
       "versions": [
         {
-          "version": "2.0.1",
-          "date": "2026-11-29T07:38:01Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.1/DouDuo-2.0.1-unsigned.ipa",
-          "size": 24646144,
-          "localizedDescription": "# DouDuo 2.0.1 · 登录与评论回到网页 · 沉浸模式 · 直播卡不再卡住\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 登录与评论：回到网页版方式\n- **验证码登录和扫码登录都改回抖音网页自己的登录**，跟 1.x 版本一样。2.0.0 的原生登录在部分账号上会出现「发评论要验证 → 验证完还要验证 → 掉登录」，这一版改回更稳的方式。\n- **发评论、点赞、收藏、关注改回网页发**。抖音偶尔会要求身份验证，照提示完成后会自动重发，不会再反复要求验证。\n- **刷视频、弹幕、评论列表、通知、私信照样用原生接口**，速度不受影响。\n- **打开单条视频、看作者主页改用网页读**：消息里点「回复」没反应、连续看第二个作者读不出资料，这两个问题都修好了。刚打开 App 的头几秒点得太快，可能要稍等一下才出内容。\n- 其他原生读取如果被抖音拦下，会自动改用网页再读一次。\n- 2.0.0 里用原生方式登录的账号，升级后建议退出重新登录一次。\n\n## 沉浸模式\n- 默认、简洁、极简三种界面的「更多」菜单里加了「沉浸模式」：只留一颗退出按钮在原来「更多」的位置，其余按钮全部隐藏。\n- 播放时退出按钮也是透明的，只有手动暂停时才显示，但随时都能点。\n- 只作用于首页推荐和关注里的视频；直播、点开的单条视频不受影响。\n\n## 直播\n- **推荐里刷到直播不再先闪一张封面*",
+          "version": "2.0.4",
+          "date": "2026-11-29T19:19:27Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.4/DouDuo-2.0.4-unsigned.ipa",
+          "size": 21959206,
+          "localizedDescription": "# DouDuo 2.0.4 · 长视频不再断续卡顿 · 清晰度可选 · 设置加回三个开关\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 播放\n- **长视频不再断断续续**：前后画面复杂程度差别大的长视频，之前没快进也会每隔几秒卡一下，现在会按实际剩余的缓冲继续下载。\n- **清晰度可选**：设置里新增「清晰度」，Wi-Fi 和蜂窝数据分开选，可选自动、1080p、720p、540p。默认自动，用这条视频最清晰的一档，蜂窝网络下不再自动降画质。选的档没有时，用比它低的最近一档。\n\n## 设置\n- **加回三个开关**：\n  - 应用内私信通知（默认开）\n  - 横屏时只放横屏内容（默认关）\n  - 竖屏时固定 70% 竖屏视频（默认关）\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证与仍需确认的边界\n- 长视频卡顿：模拟器上用前高后低码率的长视频、同一网速做前后对比：修复前前 70 秒卡 19 次，修复后不卡；作者真机上的长视频还在观察。\n- 清晰度：模拟器上逐档切换核对过选中的档位；真机只确认了默认自动档。\n- ",
           "minOSVersion": "26.0"
         },
         {
-          "version": "2.0.0",
-          "date": "2026-11-29T04:05:31Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.0/DouDuo-2.0.0-unsigned.ipa",
-          "size": 24707836,
-          "localizedDescription": "# DouDuo 2.0.0 · 原生内核 · 全新私信 · 直播与滑动重做 · 问题反馈\n\n包为**未签名 IPA**，需要自行签名安装。\n\n这是 DouDuo 到目前为止改动最大的一版：登录、私信、评论、搜索这些以前靠后台网页转一道的功能，大部分改成了 App 自己直接和抖音通信；推荐流滑动、直播、右侧栏也重新做了一遍。\n\n## 原生内核：更快，更少卡住\n- **登录只留原生方式**：扫码登录、手机号验证码登录都由 App 自己完成，不再经过网页。扫码后需要短信二次验证的账号，会在 App 里直接输验证码。二维码过期会自动换新码。\n- **评论、点赞、收藏、推荐、搜索、主页**等接口改为 App 直连，不用等后台网页加载好，打开更快；被抖音要求安全验证时，会弹出官方验证页，通过后自动继续。\n- **多账号切换更稳**：切换时整份换回该账号的登录状态，切来切去不会再被要求重新登录。退出账号会清掉本机记录。\n\n## 私信：全新原生界面\n- 会话列表直接读取，不用等网页、不用往下翻；好友和陌生人分得更准，列表 15 秒自动同步。\n- 聊天记录原生显示：文字、表情、图片、视频卡片、团购和地点卡片，带时间分隔，往上滑加载更早的消息，再次打开秒出。\n- 私信里的图片能正常显示了。\n\n## 推荐流：滑动重做\n- 改成三页分页，滑动时主线程更轻，跟手、不掉帧；页面停稳那一刻就出画面，声音无缝衔",
+          "version": "2.0.3",
+          "date": "2026-11-29T16:38:22Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.3/DouDuo-2.0.3-unsigned.ipa",
+          "size": 21945158,
+          "localizedDescription": "# DouDuo 2.0.3 · 转发不再掉登录 · 完整朋友名单与搜索 · 私信消息类型补齐\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 转发\n- **转发不再掉登录**：之前转发视频后会被抖音踢下线，现在不会了。\n- **点头像直接发送**：分享面板里点朋友头像就发出去，发完提示「已转发」。暂不支持附带留言。\n- **完整朋友名单**：转发时显示全部朋友，不再只有十来个最近联系人。\n- **搜索朋友**：分享面板加了搜索框，可以按名字在全部朋友里查找。\n\n## 私信\n- **消息类型补齐**：群通知、视频和图文分享卡片、转发的评论、新格式图片、直播分享、福袋等卡片通知，不再显示「暂不支持的消息类型」。\n- **消息横幅**：只给能识别出对方的单聊弹横幅。\n\n## 播放\n- **划走的视频不再占网络**：视频划走后，还没下完的资源请求会超时自动结束。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证与仍需确认的边界\n- 转发不掉登录、完整朋友名单、搜索朋友：作者 iPhone Duo 上试过。\n- 私信消息类型：用",
           "minOSVersion": "26.0"
         },
         {
-          "version": "1.7.5",
-          "date": "2026-11-26T20:01:46Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v1.7.5/DouDuo-1.7.5-unsigned.ipa",
-          "size": 23627752,
-          "localizedDescription": "# DouDuo 1.7.5 · 长视频开头、快进不卡 · 好友消息加载得出来\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 长视频：开头不卡、快进不卡\n- **刚划到长视频不再卡在开头**：以前有时缓冲已经有好几秒，画面还停在第一帧不动，要等十几二十秒。现在内容够了就直接开播。\n- **快进拖完马上接着播**：以前拖到远处，画面会停住不动，要再拖一下才走。现在松手 2 秒内就开始播。\n\n## 信息：好友消息加载得出来了\n- 粉丝私信多的账号，好友的会话以前被挤在后面，一直显示「加载更多会话」却加载不出来。现在点一下会一直往下翻，直到翻出好友会话；翻到底会显示「没有更多会话了」。好友会话太少时，进信息页会自动翻一次。\n- 顶部朋友头像排有时是空的，现在先用最近联系人补上。\n\n## 修复\n- 推荐里刷到直播时偶尔闪退（工单 B48）。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证与仍需确认的边界\n- 长视频开头卡、快进卡：根据作者 iPhone Duo 真机日志修的；快进在模拟器上限速复现过，修前修后对比过，作者真机",
+          "version": "2.0.2",
+          "date": "2026-11-29T11:04:07Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.2/DouDuo-2.0.2-unsigned.ipa",
+          "size": 21942303,
+          "localizedDescription": "# DouDuo 2.0.2 · 私信表情与发图 · 转发找得到群 · 多项修复\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 私信\n- **表情显示成表情图**：聊天气泡里的 `[微笑]` 这类表情代码，现在显示成表情图片。\n- **原生表情面板**：输入框旁点表情，弹出官方表情面板（和评论、直播间同一套）；直板 iPhone 上表情面板点不动的问题修好了。\n- **发图改原生**：相册选图和「发送给…」确认框都换成原生界面。\n- **群聊头像**：群聊里每个人显示自己的头像，不再全部显示成群头像。\n- **陌生人消息进错会话**：从「陌生人消息」点进聊天，不会再显示成上一个打开的会话（看起来像进了别的群）。\n- **展开屏输入框**：经典模式展开屏下，私信输入框不再被底部导航栏盖住。\n\n## 转发\n- **转发时找得到群**：私信里的群聊不再从转发列表里消失，选群聊也能直接发送。\n\n## 其他\n- **画中画**：关掉自动画中画后，清屏播放切到后台也不会再进画中画。\n- **弹幕**：顶部起始位置往下挪，不再被频道页签挡住。\n- **右侧胶囊菜单**：灵动岛有其他信息（外卖、导航等）时，信息页右侧胶囊不再往左挤，改为往下让开。\n- **问题上报**：「我的上报」里能看到每条问题的处理进度。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo]",
           "minOSVersion": "26.0"
         }
       ],
@@ -1301,6 +1301,14 @@
       "category": "developer",
       "versions": [
         {
+          "version": "1.5.0",
+          "date": "2026-11-29T19:30:15Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
+          "size": 134404222,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.5.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.5.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 ",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.4.1",
           "date": "2026-11-27T04:37:38Z",
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.1/dsh-go-1.4.1-ios-unsigned.ipa",
@@ -1314,14 +1322,6 @@
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ios-unsigned.ipa",
           "size": 129653636,
           "localizedDescription": "**下载 · Downloads**\n\n- [Android arm64 APK](https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-arm64.apk)\n- [iOS IPA](https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ios-unsigned.ipa) · 未签名 / Unsigned\n- [鸿蒙 HarmonyOS HAP](https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ohos-unsigned.hap) · 未签名旁加载包 / Unsigned sideload build\n\n### 中文\n\n#### 新功能\n\n- **伙伴小屋有了完整模式。** 伙伴可以在自己的 DSH 会话里工作，小屋里能直接看进度、打电话或打开她的主会话。也可以养多个伙伴，或在 Android 上把伙伴设为系统默认助理。\n- **Android 手机操控有了悬浮岛和手机技能。** 操作进度能显示在屏幕顶部或支持的系统灵动岛里。完成任务后，可以把做法保存成手机技能，下次直接调用。\n- **",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-11-20T20:04:40Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.3.0/dsh-go-1.3.0-ios-unsigned.ipa",
-          "size": 126020561,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.3.0/dsh-go-1.3.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.3.0/dsh-go-1.3.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n### 中文\n\n- **顶栏一键语音通话。** 首页右上角、新对话按钮旁边多了通话按钮，新对话里也能直接打。\n- **长按就能选",
           "minOSVersion": "15.0"
         }
       ]
@@ -1816,6 +1816,16 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.6.43",
+          "date": "2026-11-29T15:20:34Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.43-456/GhostRemote-1.6.43-456.ipa",
+          "size": 7328410,
+          "buildVersion": "456",
+          "buildNumber": "456",
+          "localizedDescription": "iGhostVT 1.6.43-456 moves the iPhone's bottom bar down to just above the Home indicator, so the terminal gets more of the screen; it connects to devices on any 1.6 release.\n\n- On an iPhone with a Home indicator, the bottom bar's tabs and buttons sat 26 pt above the indicator. They now end 8 pt above it, and the terminal above them gains the 17 pt.\n- Held sideways, the bar was closer to the terminal's text on the right than on the left. It now stays 16 pt from the screen's left edge and ends 16 pt short of where the terminal's text ends on the right.\n- An iPhone with a Home button, the iPad, th",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.6.42",
           "date": "2026-11-29T06:10:30Z",
           "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.42/GhostRemote-1.6.42.ipa",
@@ -1829,14 +1839,6 @@
           "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.41/GhostRemote-1.6.41.ipa",
           "size": 7304124,
           "localizedDescription": "iGhostVT 1.6.41 includes the MCP server helper in Mac self-update signature checks and in the Mac install and update scripts; it connects to devices on any 1.6 release.\n\n- Mac self-updates checked the Developer ID team signature of `ighostvtd`, `ighostvtd-io`, `ighostvtd-remote` and `ighostvt-cli`, but omitted `ighostvt-mcp`. The updater now verifies `ighostvt-mcp` on its own alongside the other bundled helpers before installing an update.\n- `Scripts/mac-update-from-github.sh` now re-signs and stops `ighostvt-mcp` when replacing an installed Mac bundle, and `Scripts/mac-install.sh` stops `igho",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.6.40",
-          "date": "2026-11-24T08:17:37Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.40/GhostRemote-1.6.40.ipa",
-          "size": 7304119,
-          "localizedDescription": "iGhostVT 1.6.40 updates its terminal library and changes nothing you use; it connects to devices on any 1.6 release.\n\n- The terminal library is now libghostty-spm 2.2.2026112401. Its changes apply only to the AppKit terminal view's touch-display scrolling on a Mac, and iGhostVT runs the UIKit view on every platform, so terminals look and behave as they did in 1.6.39.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.6.40-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `Gho",
           "minOSVersion": "15.0"
         }
       ],
@@ -1898,6 +1900,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.1.1",
+          "date": "2026-11-29T11:04:30Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.1/GuoDuo-1.1.1-unsigned.ipa",
+          "size": 5873716,
+          "localizedDescription": "# GuoDuo 1.1.1 · 播放更稳 · 收藏显示看到第几集 · 问题反馈看进度\n\n## 播放\n- **部分剧集放不了**：有些剧集的片源只有 iPhone 解不了的编码，现在会先换一条能放的片源再播，不再直接报错。\n- **「匿名播放设备注册失败」**：注册服务器连不上时自动换备用地址重试，不用再手动重进。\n\n## 收藏与点赞\n- 收藏页和点赞列表显示「看到第 N 集 · 共 M 集」，接着看更方便。\n\n## 剧集详情\n- 分集列表两个来源都读不到时，显示明确提示，不再是一片空白。\n\n## 问题反馈\n- 「我的反馈」里能看到每条问题的处理进度：待审查 → 调查中 → 待合并 → 已合并 → 已发布。\n\n## 验证与仍需确认的边界\n- 以上修复均按问题日志定位，编译通过；片源切换和备用注册地址依赖服务器当时的状态，未覆盖所有剧集。",
+          "minOSVersion": "18.4"
+        },
+        {
           "version": "1.1.0",
           "date": "2026-11-29T03:59:05Z",
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.0/GuoDuo-1.1.0-unsigned.ipa",
@@ -1911,14 +1921,6 @@
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.0.1/GuoDuo-1.0.1-unsigned.ipa",
           "size": 5439351,
           "localizedDescription": "# GuoDuo 1.0.1\n\n## 修复\n- 修复每部剧只显示前 3 集的问题：红果官网收紧了分集列表，现在改从红果 App 接口取完整分集，所有集数都能看到、都能播。\n\n## 播放\n- 边下边播：点开一集，文件头一到就开始播，不用等整集下完；往后拖到还没下到的地方也能接着播。\n- 上滑下一集更顺：下一集提前准备好，滑过去直接接上，不再闪黑、不再先铺满再缩回。\n- 滑动切集时不再闪出暂停键和标题（极简模式同样）。\n- 折叠屏外屏：横竖屏切换不再从头播放，竖屏转横屏不再黑一下。",
-          "minOSVersion": "18.4"
-        },
-        {
-          "version": "1.0.0",
-          "date": "2026-11-26T06:35:28Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.0.0/GuoDuo-1.0.0-unsigned.ipa",
-          "size": 5340141,
-          "localizedDescription": "# GuoDuo 1.0.0\n\n## 全新首页\n- 奈飞主题首页（默认）：大海报，整页底色跟着封面主色变；继续观看、我的追剧、今日热播 Top 10、各榜单一行一行横着滑。\n- 顶部分区：全部 / 真人剧 / 漫剧 / AI 剧 / 系列剧 / 西饭 / 河马，按屏幕宽度自动排，放不下的收进「类别」。\n- 往下滑分区栏收起，往上滑弹回。也可以在「设置 → 首页主题」切回红果主题（两列大卡）。\n\n## 搜索\n- 没输入时有「热门搜索」和「为你推荐」，推荐的剧点播放键直接开播。\n- 打字联想带封面和热度；搜索结果都有封面；粘贴红果分享链接直接打开。\n\n## 电视联动（GuoDuo TV）\n- 「我的 → 设置 → 安装到电视」：手机自动找到家里的安卓电视，把 GuoDuo TV 装上。\n- 「连接遥控器」：扫码或局域网自动发现电视，手机当遥控器用。\n- 手机扫电视登录页上的二维码，用手机的红果账号确认，电视直接登录。\n- 手机看到一半点「更多 → 投到电视」，电视从同一秒接着播；遥控器里点「接到手机继续看」再接回手机。\n- 「我的」右上角加了扫一扫；长按 App 图标也能直接扫一扫、连接遥控器。\n\n## 播放\n- 黑边环境光：画面两侧透出画面颜色的光，设置里可调强弱或关掉。\n- 「更多」面板改成液态玻璃；「铺满全屏」挪进「更多」里。\n- 推荐页右侧按钮栏和首页菜单一样宽，进出推荐时有过",
           "minOSVersion": "18.4"
         }
       ],
@@ -2076,14 +2078,30 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.2.1",
+          "date": "2026-11-29T15:39:47Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
+          "size": 5324985,
+          "localizedDescription": "# HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **OLED 防烧屏保护（#343）**：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 `±2px` 微像素位移（不移动 `<video>` 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. **全屏长按默认加速，可选保留左半屏慢放（#342）**：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 `2×` 加速并沿 `1.5×–6×` 无感调速，开启后恢复左半屏 `0.5×` 慢放与 `0.5×–6×` 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. **使用系统字体开关（#345）**：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（`system-ui`）并停用应用内置具名字体回退",
+          "minOSVersion": "15.0",
+          "buildVersion": "3.2.1",
+          "buildNumber": "3.2.1"
+        },
+        {
           "version": "3.2.0",
-          "buildVersion": "3.2.0",
-          "date": "2026-11-28",
-          "localizedDescription": "HGhubX v3.2.0\r\n\r\nHGhubX 3.2.0 正式版：新增 MacCMS v10 订阅源导入与端到端可用性探测、自定义跳过片头与 5 秒可取消跳过片尾倒计时、缓冲实时网速、全量诊断日志原生分享、源自定义排序标签、评论触底自动加载与按源分桶片库，同时修复切源后线路与个人页错乱、限区/超时源长时间无提示转圈、重复刷新叠提示卡片及全端交互细节；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\r\n新增与优化\r\n1. MacCMS v10 订阅清单导入与端到端测活（#309）：在「设置 → 视频源管理」与首启「导入视频源」支持导入 Base58 / Base64 / JSON（{ api_site }）及 TVBox type: 1 订阅清单，自动探测叶分类并隐藏空专题；新增「测试可用性」「停止测试」「一键选可用」「仅看可用」，端到端实测接口与直链片源连通性并实时反馈延迟与本地化失败原因；统一扫码与深链对订阅清单的识别，并对 TV / 局域网单源入口误传订阅清单提供明确引导；批量移除源新增内联二次确认并保持搜索筛选栏可见。\r\n2. 自定义跳过片头与 5 秒可取消跳过片尾（#309）：在「设置 → 播放设置」新增「跳过片头 / 跳过片尾」（0–600s、默认 0，支持快捷挡位与自定义秒数）；到达片尾跳过窗口时展示 5 秒可取消倒计时胶",
+          "date": "2026-11-28T14:12:09Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.0/HGhubX_3.2.0_ios.ipa",
           "size": 5320793,
-          "minOSVersion": "15.0",
-          "buildNumber": "3.2.0"
+          "localizedDescription": "# HGhubX v3.2.0\r\n\r\nHGhubX 3.2.0 正式版：新增 MacCMS v10 订阅源导入与端到端可用性探测、自定义跳过片头与 5 秒可取消跳过片尾倒计时、缓冲实时网速、全量诊断日志原生分享、源自定义排序标签、评论触底自动加载与按源分桶片库，同时修复切源后线路与个人页错乱、限区/超时源长时间无提示转圈、重复刷新叠提示卡片及全端交互细节；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\r\n\r\n## 新增与优化\r\n1. **MacCMS v10 订阅清单导入与端到端测活（#309）**：在「设置 → 视频源管理」与首启「导入视频源」支持导入 Base58 / Base64 / JSON（`{ api_site }`）及 TVBox `type: 1` 订阅清单，自动探测叶分类并隐藏空专题；新增「测试可用性」「停止测试」「一键选可用」「仅看可用」，端到端实测接口与直链片源连通性并实时反馈延迟与本地化失败原因；统一扫码与深链对订阅清单的识别，并对 TV / 局域网单源入口误传订阅清单提供明确引导；批量移除源新增内联二次确认并保持搜索筛选栏可见。\r\n2. **自定义跳过片头与 5 秒可取消跳过片尾（#309）**：在「设置 → 播放设置」新增「跳过片头 / 跳过片尾」（`0–600s`、默认 `0`，支持快捷挡位与自定义秒数）",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.1.2",
+          "date": "2026-11-27T19:01:14Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.1.2/HGhubX_3.1.2_ios.ipa",
+          "size": 5216729,
+          "localizedDescription": "# HGhubX v3.1.2\n\nHGhubX 3.1.2 正式版：正式纳入 HarmonyOS 鸿蒙未签名安装包（自签可用），新增视频加载 DNS 并发竞速与 Rust 媒体代理层 HLS 后台并发预取，统一全端网络、视频源与播放器错误代号层，并修复安卓端返回退出后重新打开闪退与切后台继续拉流问题；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **正式纳入 HarmonyOS 鸿蒙自签版（#283）**：同步标准版全部功能与界面，随本版同步提供 `HGhubX_3.1.2_ohos_arm64_unsigned.hap` 未签名安装包；前端自动识别 HarmonyOS 平台，内置更新检查支持优先匹配 `.hap` 产物。\n2. **视频加载与首播提速**：\n   - 底层客户端构建与域名解析引入同主机 single-flight 合并与 900ms 系统 DNS / 阿里 DoH 并发竞速（保留严格模式既有 IP 与重定向安全校验），降低冷启动并发排队与弱网 DNS 阻塞。\n   - Rust 媒体代理层新增 HLS 后台并发预取：解析播放列表后即并发预热加密 Key、初始化片段与前 2 个分片，播放期间按当前分片自动预取后续 `N+1` / `N+2` 分片（全局并发限流 3，切线、切集或清缓存即时取消",
+          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
