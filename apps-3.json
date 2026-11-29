@@ -65,6 +65,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.13.4",
+          "date": "2026-11-29T07:40:57Z",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
+          "size": 31995440,
+          "localizedDescription": "# Simple Live v1.13.4 更新速览\r\n\r\n更新日期：2026-11-29\r\n\r\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\r\n\r\n## IPTV 功能全面升级\r\n> [!IMPORTANT]\r\n> \r\n> 注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\r\n> 另外你可以自定义/自建你自己的IP源.\r\n\r\n- 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\r\n- 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\r\n- 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。\r\n- 修复横向选择条无法滑动问题，全平台支持手动滚动，选中项自动平滑居中，桌面端适配鼠标滚轮与拖动。\r\n- 完整保留源作者公告、赞助频道与官方提示，文档标注所有源作者、项目地址与版权声明；自动兼容系统代理。\r\n- 保留频道搜",
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "1.13.3",
           "date": "2026-11-08T13:17:59Z",
           "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.3/ios_no_sign.ipa",
@@ -78,14 +86,6 @@
           "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.2/ios_no_sign.ipa",
           "size": 35118814,
           "localizedDescription": "# Simple Live v1.13.2\r\n\r\n发布日期：2026-10-01（2026-10-20 重新构建，版本号不变）\r\n\r\n## 2026-10-22 追加改动\r\n\r\n### Windows 安装包 [Discussion #147](https://github.com/June6699/dart_simple_live/discussions/147)，[PR #148](https://github.com/June6699/dart_simple_live/pull/148)，感谢 @821869798 \r\n\r\n- Windows 端新增官方 Inno Setup 安装包 `SimpleLive-Windows-v1.13.2-Setup.exe`，与原有 zip 绿色版同时提供，按需选择。\r\n- 普通用户免管理员权限即可安装到当前用户目录；以管理员身份运行时安装到 Program Files。\r\n- 自动创建开始菜单快捷方式，桌面快捷方式为可选项；注册 App Paths，支持 `Win+R` 输入 `simplelive` 直接启动。\r\n- 在系统「已安装的应用」中可正常卸载，自动清理安装目录与注册表项。\r\n- 安装包采用 LZMA2 压缩（约 59.7 MB）；安装向导界面为英文。\r\n- 构建侧顺带修复两处问题，保证 Windows 包可持续构建：libmp",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.13.1",
-          "date": "2026-09-25T06:25:02Z",
-          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.1/ios_no_sign.ipa",
-          "size": 35004780,
-          "localizedDescription": "### 紧急修复\r\n\r\n- 局域网设备同步新增\"同步斗鱼账号\"入口：上一版只做了斗鱼 Cookie 的接收端，发送端缺失，导致该功能实际不可用；本版补齐发送方法与页面入口。\r\n- 修复手机作为接收端缺少 `/sync/account/kuaishou` 路由的问题：此前手机之间互传或反向同步时快手 Cookie 无法接收。\r\n- 远程房间同步（SignalR）新增斗鱼、抖音、快手账号的发送与接收，与哔哩哔哩账号同步并列；配套同步服务器已支持对应事件中继。\r\n- 远程同步服务器默认地址切换为 `wss://june6699.top/sync`：原默认服务器 `sync.furry.mo.cn` 因 TLS 证书问题长期不可用，已迁移并退役；\"自定义地址\"与 Cloudflare Worker 备用线路不受影响。\r\n\r\n\r\n### 0.1、前言\r\n\r\n提前发布，祝大家双节快乐，因为一想到可以给很多宅男宅女们，提供假期更好的直播体验（尤其是斗鱼用户），我就充满了干劲，极致抽空完成更新，应该是最快的斗鱼断流修复分支吧？\r\n\r\n但是由于我一直没出现过斗鱼的这个断流问题，所以加了cookie之后是否能规避，仍需你们自己实测，猜测是斗鱼对于匿名用户的最高画质的限制，普遍出现在十分钟左右。\r\n\r\n### 0.2、文件大小优化\r\n\r\n- 全设备平台的安装包大小优化\r\n\r\n### 1、直播播放与账号\r",
           "minOSVersion": "13.0"
         }
       ],
@@ -514,7 +514,7 @@
       "developerName": "venera-app",
       "subtitle": "Venera 次世代重写版",
       "localizedDescription": "原版 Venera 的重写版本，Flutter 与 Rust 构建。支持本地漫画与网络图源、用 JavaScript 编写自定义漫画源、收藏管理、下载、评论与标签查看，中文标签翻译来自 EhTagTranslation 项目。",
-      "iconURL": "https://raw.githubusercontent.com/venera-app/venera-prime/v2.8.1/assets/app_icon.png",
+      "iconURL": "https://raw.githubusercontent.com/venera-app/venera-prime/v2.8.2/assets/app_icon.png",
       "tintColor": "#84C52F",
       "category": "books",
       "versions": [
@@ -779,6 +779,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "0.6.1",
+          "date": "2026-11-29T05:25:27Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
+          "size": 1057835,
+          "localizedDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.6.0",
           "date": "2026-11-28T13:39:34Z",
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.0/WQManager-0.6.0-build6-unsigned.ipa",
@@ -792,14 +800,6 @@
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.5.1/WQManager-0.5.1-build5-unsigned.ipa",
           "size": 1013154,
           "localizedDescription": "0.5.1（构建 5）：共享容器总览、目录快照、扫描连续性。\n\n**新增**\n- 共享容器只读总览（应用工具 →「共享容器」）：按容器身份去重，按证据分四段（已验证 / 名称推断 / 归属未知 / 扩展），只读浏览 + 选择性导出，不写入任何共享容器。\n- 目录快照（存储详情 →「文件夹」）：记一份仅元数据的快照，对比最近两次定位目录增长，可跳空间透镜。\n- 首页索引扫描切页后继续，进度胶囊不跟到其他页面、不挡那边的备份/导出。\n\n**修复**\n- 结构化文件按文件头识别格式；取消工作副本真的会停；翻过末页提示最后一页。\n- 存储详情显示最新测量值，趋势在覆盖变化处断开，不再当成增长。\n\n**安装**：未签名，需自行重签；重签必须保留 App Group `group.mumu.wqmanager`。\n\n**验证**：单测 26 个程序、XCUITest 19 例全通过，Release 构建成功。\n\n产物：`WQManager-0.5.1-build5-unsigned.ipa`（1,013,154 字节，sha256 `63db60b9…a06dde`）、`WQManager-0.5.1-build5-dSYM.zip`。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.5",
-          "date": "2026-11-18T11:48:53Z",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.5.0/WQManager-0.5-build1-unsigned.ipa",
-          "size": 952702,
-          "localizedDescription": "显示版本 **0.5**，构建 **1**；内部发布修订 **0.5.0**。\n\n这个版本的主题是「找得到、看得懂、拿得走」：\n\n- **全局文件搜索**：跨 App 搜索用户文件，结果边扫边出；支持文件名 / 相对路径 / App 名、类型与最小大小筛选、路径 / 大小 / 最新排序。结果可原地预览或打开所在目录，扫描中可取消。\n- **空间变化**：按「较上次 / 近 7 天 / 近 30 天」比较，按增长排序并显示合计占用与净变化；新增全部 App 合计趋势图，单 App 详情保留当前大小、较上次、近 7 天与扫描历史。\n- **文件审计与导出**：大文件 / 重复文件按 App 分组，重复项经 SHA-256 确认；清理时每个 App 至少保留一份，删除进入空间透镜回收站。导出中心可分享或存储到「文件」，目标写入完成才记成功，取消 / 失败会清理临时目录。\n- **安全与一致性**：跨 App 的相同文件不再被当成可互相替代；重复清理不能选中某个 App 的最后一份；上次中断的导出在重开后显示「已中断」；清理 14 个无用本地化 key，中英文 813 个 key 对齐。\n- **界面**：修复空间变化页底部被悬浮 Tab Bar 遮挡；补充全局搜索、空间趋势、导出选择面板的中英文文案。\n\n验证：23 个本地测试程序、9 条模拟器 UI 流程、Debug 模拟器与 Rele",
           "minOSVersion": "26.0"
         }
       ],
