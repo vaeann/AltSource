@@ -747,6 +747,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "3.1.1",
+          "date": "2026-11-30T08:36:38Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa",
+          "size": 27814883,
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.1]\n\n### 功能更新\n\n- 书架文件夹支持显示封面，默认使用最新加入的漫画封面，也可手动从文件夹内挑选封面\n- 书架筛选新增「不显示文件夹」开关，开启后可直接平铺展示所有漫画\n- 搜索历史支持按当前输入内容实时模糊过滤（支持忽略大小写与简繁匹配）\n- 新增评论区屏蔽词功能，可在设置中添加关键词，自动过滤包含屏蔽词的评论与楼中楼回复\n- 完善云同步功能：\n  - 优化设置同步逻辑\n  - 支持自定义同步密钥，并在密钥不匹配时给出提示与手动覆盖确认\n  - 调整手上上传下载逻辑，调整为与自动同步逻辑一致\n  - 已读章节状态纳入云同步\n\n### 修复\n\n- 修复部分 32 位安卓设备无法正常使用的问题\n- 修复移动端滚动条无法直接拖动的问题\n- 修复进入书架子文件夹后返回上级目录时滚动位置重置的问题\n- 修复书架文件夹未将子文件夹内的漫画计入总数的问题\n- 修复部分情况下自动同步触发异常报错的问题\n\n### 优化\n\n- 优化性能\n- 优化首页与云收藏页切换漫画源的交互体验（窄屏支持右下角浮空胶囊滑动快切与自动隐藏，宽屏顶栏展示漫画源图标）\n- 优化搜索历史、弹出菜单、悬浮操作按钮与插件卡片的交互细节与多端适配\n\n### ui调整\n\n- 修改ui样式\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n|",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.1.0",
           "date": "2026-11-21T13:52:36Z",
           "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-iOS-v3.1.0.ipa",
@@ -760,14 +768,6 @@
           "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/Breeze-iOS-v3.0.38.ipa",
           "size": 27173399,
           "localizedDescription": "## 📝 更新日志\r\n## [v3.0.38]\r\n\r\n### 功能更新\r\n\r\n- 添加编辑已下载漫画的功能\r\n- 添加章节已读标记\r\n- 移动端阅读新增「横屏自动双页」功能\r\n- 新增「内网拦截」开关\r\n- 更新弹窗支持「一周内不再提醒」\r\n- 新增「显示搜索书签」开关\r\n- 追更与更新日志新增 NEW 提示\r\n- 插件筛选面板新增下拉框支持\r\n- 添加doh支持\r\n- 网络层支持域名前置（IP 直连 / SNI 绕过）与 ECH，改善部分图源的连通性 with [daiwenwen3](https://github.com/daiwenwen3)\r\n\r\n### 修复\r\n\r\n- 修复导入漫画时失败的问题\r\n\r\n### 优化\r\n\r\n- 优化部分性能\r\n- 调整部分文本与ui样式\r\n\r\n### 杂项\r\n\r\n- 重做Windows安装器\r\n\r\n---\r\n\r\n### 📦 推荐下载\r\n| 平台 | 下载链接 |\r\n| :--- | :--- |\r\n| **Windows** | [windows-installer-v3.0.38.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/windows-installer-v3.0.38.exe) |\r\n| **macOS** | [Breeze-",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.0.37",
-          "date": "2026-10-31T09:28:32Z",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/Breeze-iOS-v3.0.37.ipa",
-          "size": 26431983,
-          "localizedDescription": "## 📝 更新日志\r\n## [v3.0.37]\r\n\r\n### 功能更新\r\n\r\n- 添加关闭首页和云收藏页的功能\r\n- 漫画详情页长按收藏按钮现可选择收藏夹\r\n- 添加本地收藏后自动云收藏的开关\r\n- 添加滑动验证码支持\r\n- 移动平台阅读设置添加显示状态栏功能\r\n- 添加搜索书签 with [AdySnowflake](https://github.com/AdySnowflake)\r\n\r\n### 修复\r\n\r\n- 修复自定义插件顺序无效的问题\r\n\r\n### 优化\r\n\r\n- 首页添加常驻搜索按钮\r\n- 优化报错显示\r\n- 优化部分文本\r\n\r\n---\r\n\r\n### 📦 推荐下载\r\n| 平台 | 下载链接 |\r\n| :--- | :--- |\r\n| **Windows** | [windows-installer-v3.0.37.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/windows-installer-v3.0.37.exe) |\r\n| **macOS** | [Breeze-macOS-v3.0.37.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/Breeze-macO",
           "minOSVersion": "15.0"
         }
       ],
@@ -947,7 +947,7 @@
           "date": "2026-11-29T19:36:07Z",
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
           "size": 8940737,
-          "localizedDescription": "### 新增\n\n- iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。\n- iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\n- 「设置 → 自定义音源」新增「检测延迟」：显示每个已启用音源从请求播放地址到收到音频数据的时间，检测失败时说明原因；也可在音源的右键或长按菜单中单独检测。\n- 「设置 → 关于」新增「交流群」入口，欢迎大家加入Coda的[Telegram 交流群](https://t.me/+pn4N_e-CBCZiMTc9)。\n\n### 修复\n\n- 修复 QQ 音乐歌曲无法播放或一直加载的问题：播放地址不再被改成未经验证的协议；弱网下个别节点拒绝时不再误判为整首不可播；登录凭证失效时自动续期并重试一次；播放失败后会重新获取地址而不是复用失效地址。\n- 修复自定义音源在其他应用可用、在 Coda 中无法播放的问题：目标音质不可用时逐档降级；加长脚本、搜索与取地址的等待时间；支持含中文与空格的地址；修复多首歌同时首次加载音源时误报未加载。\n- 修复 iOS 与 iPadOS 上音频服务器连不上时一直缓冲、不会切换到其他音源的问题；备用音源打不开时会继续尝试下一个，而不是直接跳过歌曲。\n",
+          "localizedDescription": "### 新增\r\n\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\r\n- 「设置 → 自定义音源」新增「检测延迟」：显示每个已启用音源从请求播放地址到收到音频数据的时间，检测失败时说明原因；也可在音源的右键或长按菜单中单独检测。\r\n- 「设置 → 关于」新增「交流群」入口，欢迎大家加入Coda的[Telegram 交流群](https://t.me/+pn4N_e-CBCZiMTc9)。\r\n\r\n### 修复\r\n\r\n- 修复 QQ 音乐歌曲无法播放或一直加载的问题：播放地址不再被改成未经验证的协议；弱网下个别节点拒绝时不再误判为整首不可播；登录凭证失效时自动续期并重试一次；播放失败后会重新获取地址而不是复用失效地址。\r\n- 修复自定义音源在其他应用可用、在 Coda 中无法播放的问题：目标音质不可用时逐档降级；加长脚本、搜索与取地址的等待时间；支持含中文与空格的地址；修复多首歌同时首次加载音源时误报未加载。\r\n- 修复 iOS 与 iPadOS 上音频服务器连不上时一直缓冲、不会切换到其他音源的问题；备用音源打不开时会继续尝试下一个，",
           "minOSVersion": "16.0"
         },
         {
@@ -986,6 +986,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.49.0",
+          "date": "2026-11-30T04:33:25Z",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
+          "size": 8953801,
+          "localizedDescription": "# v1.49.0 更新日志\r\n\r\n比较范围：`v1.48.0 → v1.49.0`\r\n\r\n## 新增\r\n- 支持 HDR 图片显示，默认开启，可在内容偏好中关闭。\r\n- 支持用 `Ctrl+Shift+T` 恢复最近关闭的标签页。\r\n\r\n## 优化\r\n- 调整桌面图片查看器顶栏，看图时可以直接拖动和控制窗口。\r\n\r\n## 修复\r\n- 修复选中动态用户名时误跳转的问题，个人主页支持右键复制用户名。\r\n- 修复装备页保存或移除装备时提示「请求不合法」，以及 Android 装备缩略图破图的问题。",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.48.0",
           "date": "2026-11-24T03:05:28Z",
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.48.0/coolapk-v1.48.0-ios-arm64-unsigned.ipa",
@@ -999,14 +1007,6 @@
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.47.0/coolapk-v1.47.0-ios-arm64-unsigned.ipa",
           "size": 8935577,
           "localizedDescription": "# v1.47.0\r\n比较范围：v1.46.1 → v1.47.0\r\n\r\n## 新增\r\n- 新增“流体容器”和“官方原生”页面动效选项，支持卡片展开收起、页面切换和图片查看过渡。\r\n- 移动端新增屏幕边缘滑动返回手势。\r\n- 支持按 1 小时、8 小时、1 天或 3 天忽略点赞通知提醒。\r\n- 评论支持通过右键或长按菜单点赞。\r\n\r\n## 优化\r\n- 调整移动端栏目布局、滚动收起效果和评论排序栏的窄屏排列。\r\n- 增强动态详情吸顶区域的透明度梯度，去掉底部渐隐遮罩，并在操作栏收起后回收额外留白。\r\n- 调整页面切换、瀑布流排版、图片查看和更新下载弹窗的显示效果。\r\n- 移动端楼中楼点赞操作统一收进长按菜单。\r\n\r\n## 修复\r\n- 修复右侧评论栏表情面板显示空白的问题。\r\n- 修复通知回复正文包含小于号时被截断的问题。\r\n- 修复从动态详情、用户资料页返回首页时的滚动位置跳动。\r\n- 修复打开图片时画面跳动，以及窄屏下图片查看尺寸变化和等待状态清理问题。\r\n- 修复 Android 圆角屏、沉浸式详情和图片查看的布局问题。\r\n- 修复动态举报的会话校验与客户端指纹不匹配问题。\r\n- 修复通知菜单被右侧边界遮挡的问题。",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.46.1",
-          "date": "2026-11-16T02:30:19Z",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.46.1/coolapk-v1.46.1-ios-arm64-unsigned.ipa",
-          "size": 8903405,
-          "localizedDescription": "## v1.46.1 更新日志\r\n\r\n比较范围：v1.46.0 → v1.46.1\r\n\r\n### 新增\r\n\r\n- 关注和粉丝列表支持按昵称、UID 或简介搜索，并自动加载后续页面查找匹配用户。\r\n\r\n### 优化\r\n\r\n- 关闭桌面通知时，更新包下载完成后会在安装弹窗中提示，并提供通知设置入口。\r\n- 调整桌面网页版侧栏的头像和资料入口，为搜索按钮补充文字，并简化日间与夜间模式的切换文案。\r\n\r\n### 修复\r\n\r\n- 修复点击评论或楼中楼回复时，鼠标轻微移动产生的文字选区导致无法选中回复对象的问题。",
           "minOSVersion": "14.0"
         }
       ],
@@ -2079,29 +2079,13 @@
       "versions": [
         {
           "version": "3.2.1",
-          "date": "2026-11-29T15:39:47Z",
+          "buildVersion": "3.2.1",
+          "date": "2026-11-29",
+          "localizedDescription": "HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n新增与优化\n1. OLED 防烧屏保护（#343）：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 ±2px 微像素位移（不移动 <video> 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. 全屏长按默认加速，可选保留左半屏慢放（#342）：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 2× 加速并沿 1.5×–6× 无感调速，开启后恢复左半屏 0.5× 慢放与 0.5×–6× 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. 使用系统字体开关（#345）：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（system-ui）并停用应用内置具名字体回退链。\n修复\n1. 竖屏播放自动或手动切横屏跳成别的视频（#337",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
           "size": 5324985,
-          "localizedDescription": "# HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **OLED 防烧屏保护（#343）**：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 `±2px` 微像素位移（不移动 `<video>` 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. **全屏长按默认加速，可选保留左半屏慢放（#342）**：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 `2×` 加速并沿 `1.5×–6×` 无感调速，开启后恢复左半屏 `0.5×` 慢放与 `0.5×–6×` 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. **使用系统字体开关（#345）**：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（`system-ui`）并停用应用内置具名字体回退",
           "minOSVersion": "15.0",
-          "buildVersion": "3.2.1",
           "buildNumber": "3.2.1"
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-11-28T14:12:09Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.0/HGhubX_3.2.0_ios.ipa",
-          "size": 5320793,
-          "localizedDescription": "# HGhubX v3.2.0\r\n\r\nHGhubX 3.2.0 正式版：新增 MacCMS v10 订阅源导入与端到端可用性探测、自定义跳过片头与 5 秒可取消跳过片尾倒计时、缓冲实时网速、全量诊断日志原生分享、源自定义排序标签、评论触底自动加载与按源分桶片库，同时修复切源后线路与个人页错乱、限区/超时源长时间无提示转圈、重复刷新叠提示卡片及全端交互细节；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\r\n\r\n## 新增与优化\r\n1. **MacCMS v10 订阅清单导入与端到端测活（#309）**：在「设置 → 视频源管理」与首启「导入视频源」支持导入 Base58 / Base64 / JSON（`{ api_site }`）及 TVBox `type: 1` 订阅清单，自动探测叶分类并隐藏空专题；新增「测试可用性」「停止测试」「一键选可用」「仅看可用」，端到端实测接口与直链片源连通性并实时反馈延迟与本地化失败原因；统一扫码与深链对订阅清单的识别，并对 TV / 局域网单源入口误传订阅清单提供明确引导；批量移除源新增内联二次确认并保持搜索筛选栏可见。\r\n2. **自定义跳过片头与 5 秒可取消跳过片尾（#309）**：在「设置 → 播放设置」新增「跳过片头 / 跳过片尾」（`0–600s`、默认 `0`，支持快捷挡位与自定义秒数）",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.1.2",
-          "date": "2026-11-27T19:01:14Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.1.2/HGhubX_3.1.2_ios.ipa",
-          "size": 5216729,
-          "localizedDescription": "# HGhubX v3.1.2\n\nHGhubX 3.1.2 正式版：正式纳入 HarmonyOS 鸿蒙未签名安装包（自签可用），新增视频加载 DNS 并发竞速与 Rust 媒体代理层 HLS 后台并发预取，统一全端网络、视频源与播放器错误代号层，并修复安卓端返回退出后重新打开闪退与切后台继续拉流问题；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **正式纳入 HarmonyOS 鸿蒙自签版（#283）**：同步标准版全部功能与界面，随本版同步提供 `HGhubX_3.1.2_ohos_arm64_unsigned.hap` 未签名安装包；前端自动识别 HarmonyOS 平台，内置更新检查支持优先匹配 `.hap` 产物。\n2. **视频加载与首播提速**：\n   - 底层客户端构建与域名解析引入同主机 single-flight 合并与 900ms 系统 DNS / 阿里 DoH 并发竞速（保留严格模式既有 IP 与重定向安全校验），降低冷启动并发排队与弱网 DNS 阻塞。\n   - Rust 媒体代理层新增 HLS 后台并发预取：解析播放列表后即并发预热加密 Key、初始化片段与前 2 个分片，播放期间按当前分片自动预取后续 `N+1` / `N+2` 分片（全局并发限流 3，切线、切集或清缓存即时取消",
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -2433,18 +2417,26 @@
       "developerName": "my-name-is-alan",
       "subtitle": "多源短剧与视频聚合播放器",
       "localizedDescription": "i短剧 是一款免费开源的 iOS 聚合播放器，一个 App 里看短剧、视频、漫画，也能浏览 Telegram 频道内容。SwiftUI 编写，通过 QuickJS 插件沙箱接入各类内容源，播放内核为 AetherEngine（自带 FFmpeg、dav1d 等解码组件）。项目以 GPL-3.0 开源，作者明确禁止任何形式的付费分发与售卖。",
-      "iconURL": "https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "tintColor": "#8E2DB7",
-      "category": "entertainment",
+      "category": "other",
       "versions": [
         {
-          "version": "1.6",
-          "date": "2026-11-29T15:15:12Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b49/STV-1.6b49-unsigned.ipa",
-          "size": 58139607,
-          "localizedDescription": "i短剧 iOS 1.6b49 (v1.6b49)\n\n包内版本为 1.6 build 49。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：a547138f2815b8c1ebdca0f8e52f23f213a07090\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46275081419",
-          "minOSVersion": "17.0"
+          "version": "1.0.0",
+          "date": "2026-11-30T06:52:18Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.0-release/STV-1.0.0b1-unsigned.ipa",
+          "size": 58198343,
+          "localizedDescription": "### i短剧 v1.0.0 正式版\n\n全新 `1.0.0` 正式起点：应用本体为**纯净插件驱动空壳**（不内置任何第三方片源、漫画源、音乐源或 `.idjplugin` 预装包），所有内容能力均由用户自行导入插件、书源或自定义源驱动。\n\n#### 核心能力\n- **纯净空壳与多协议插件生态（双端）**\n  - 支持 `idj1` 插件格式（短剧 / 视频 / 漫画 / 音乐，支持文件导入、URL 安装、订阅列表一键安装、插件内登录态与受控 `cookieShare` 共享）。\n  - 音乐模块支持 `idj1` 音乐插件、**洛雪音乐（LX Music）音源脚本**（含高品质/无损/Hi-Res/Master 音质与多平台映射）以及 **MusicFree 插件协议**（支持单插件 JS 与 `plugins.json` 订阅源）。\n  - 小说模块完整兼容「阅读 Legado」书源（含发现好书、正文净化、JS 规则、目录瞬时跳转与多翻页模式）。\n- **TVBox & 苹果 CMS 可选配置与 Android JAR 安全隔离**\n  - 底部 TVBox 入口与苹果 CMS 源默认关闭，可在「我的 → 片源与模块管理」按需开启。\n  - Android 端默认关闭第三方 TVBox `.jar` 代码执行，开启后强制运行于 `SandboxedJarContext` 隔离笼",
+          "minOSVersion": "16.0"
         }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/01-home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/02-channels.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/04-detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/05-player.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/07-danmaku.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/08-plugins.webp"
       ]
     },
     {
@@ -2707,6 +2699,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.1.3",
+          "date": "2026-11-29T21:20:14Z",
+          "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
+          "size": 31815793,
+          "localizedDescription": "LinuxRunner brings ARM64 Linux applications and desktop environments to iPhone and iPad without a jailbreak. Version 1.1.3 puts Blender on the GPU, adds experimental Vulkan and OpenGL 4.6, and turns the iPhone into a 24/7 home server with Pi-hole and faster self-hosted services.\n\n## What's New\n\n- **Blender on the GPU:** every draw of the test scene now runs on Apple's GPU through the Mesa/Metal bridge. Measured on an iPhone 16 Pro (iOS 27.2): **about 20 FPS in Blender**. New on Metal: geometry-shader lines, integer outline textures, large uniform blocks, up to 256 instances, program point size",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.1.2",
           "date": "2026-11-15T18:03:39Z",
           "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.2/LinuxRunner-1.1.2-build910.ipa",
@@ -2720,14 +2720,6 @@
           "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.1/LinuxRunner-1.1.1-build905.ipa",
           "size": 26429748,
           "localizedDescription": "LinuxRunner 1.1.1 adds Fedora and Kali Linux, an experimental SteamOS ARM64 environment that installs from Valve's image, and a redesigned interface. It also reduces memory pressure on iPhone and iPad and fixes a long list of desktop problems.\n\n## What's New\n\n- **Redesigned interface:** a new Home screen with a live desktop preview, a Distributions tab with installed cards and each distribution's own logo, and Settings grouped into clear categories. Existing preferences are kept.\n- **Termux-like terminal on iPhone:** sharper text, true black background, a two-row key bar (ESC, TAB, CTRL, ALT, ",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-11-01T21:53:14Z",
-          "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.0/LinuxRunner-1.1.0-build900.ipa",
-          "size": 21513740,
-          "localizedDescription": "# LinuxRunner 1.1.0 — Build 900\r\n\r\nLinuxRunner brings ARM64 Linux applications and desktop environments to iPhone and iPad without a jailbreak. Version 1.1.0 adds external-display workflows, a Metal-backed virtual GPU, more desktops and substantial runtime improvements.\r\n\r\n## What's New\r\n\r\n- **DeX Mode:** use a compatible external display with keyboard/mouse input or the iPhone's relative touchpad. USB-C/compatible adapters and AirPlay use iOS display support; a separate external scene enables independent phone controls.\r\n- **Metal GPU acceleration:** compatible guest Mesa/virgl workloads use ",
           "minOSVersion": "15.0"
         }
       ],
@@ -3866,25 +3858,9 @@
         {
           "version": "1.0.7",
           "date": "2026-11-29T08:58:46Z",
+          "localizedDescription": "## Reloc v1.0.7\r\n\r\n### 更新\r\n\r\n- **内部地图方向箭头跟随**：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\r\n- **手绘轨迹支持续画与分段撤销**：单指画完一节后支持保留绘图态，双指平移或缩放地图后可从蓝色终点磁吸续接下一节（靠近最初绿色起点松手自动闭合绕圈），退出绘图后也提供独立「续画」入口，撤销升级为最多 20 层分段撤销栈。\r\n- **轨迹模拟自由调节配速**：步行与跑步模式下支持按配速（步进 `5s/km`）直接滑动及 `-` / `+` 微调；点击配速或速度胶囊可在模拟前与模拟中途实时打开自由配速面板，支持精确到 1 秒的「分 / 秒」调节、常用配速一键切换及 `km/h` 直接输入。\r\n- **页面内一键切换预设路线**：轨迹卡片新增横向已保存预设快捷栏，一键切换已保存路线及对应配速、循环与停靠目标配置，标题栏右侧新增独立书签按钮快速保存当前路线。\r\n- **拟真卫星遥测与 EGM96 大地水准面**：在 `$GPGGA` / `$GPRMC` 报文中引入随时间自然缓慢波动的卫星数、HDOP、微漂移速度/航向与内置 EGM96 全球大地水准面起伏值，并新增 Stash 防回弹代",
           "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
           "size": 4749498,
-          "localizedDescription": "## Reloc v1.0.7\r\n\r\n### 更新\r\n\r\n- **内部地图方向箭头跟随**：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\r\n- **手绘轨迹支持续画与分段撤销**：单指画完一节后支持保留绘图态，双指平移或缩放地图后可从蓝色终点磁吸续接下一节（靠近最初绿色起点松手自动闭合绕圈），退出绘图后也提供独立「续画」入口，撤销升级为最多 20 层分段撤销栈。\r\n- **轨迹模拟自由调节配速**：步行与跑步模式下支持按配速（步进 `5s/km`）直接滑动及 `-` / `+` 微调；点击配速或速度胶囊可在模拟前与模拟中途实时打开自由配速面板，支持精确到 1 秒的「分 / 秒」调节、常用配速一键切换及 `km/h` 直接输入。\r\n- **页面内一键切换预设路线**：轨迹卡片新增横向已保存预设快捷栏，一键切换已保存路线及对应配速、循环与停靠目标配置，标题栏右侧新增独立书签按钮快速保存当前路线。\r\n- **拟真卫星遥测与 EGM96 大地水准面**：在 `$GPGGA` / `$GPRMC` 报文中引入随时间自然缓慢波动的卫星数、HDOP、微漂移速度/航向与内置 EGM96 全球大地水准面起伏值，并新增 Stash 防回弹代",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.6",
-          "date": "2026-11-28T17:54:27Z",
-          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
-          "size": 4452977,
-          "localizedDescription": "## Reloc v1.0.6\n\n### 更新\n- 新增**手绘轨迹**模式：支持单指在地图上自由描画路径（靠近起点松手自动平滑闭合绕圈，双指可随时平移与缩放地图），适合操场跑步、公园环线等非道路场景。\n- 新增**虚拟摇杆**模式：独立 360° 悬浮摇杆自由漫游，支持实时推杆转向、4 档快捷速度与无级调速，并支持**锁定航向后台巡航**。\n- 新增 **GPX 导入 / 导出**与 **JSON 整库备份**：支持标准 GPX 1.0 / 1.1 轨迹、路线与航点导入导出，以及收藏与路线的 JSON 一键备份导出和去重合并导入。\n- 增强**轨迹模拟**能力：新增目标里程 / 目标圈数自动停止、步行与跑步 `min/km` 配速显示、模拟红绿灯 / 短暂停顿、中段起跑（0%–95%）以及贴路模式长按拖动途经点微调。\n- 全面升级**收藏与路线**管理：新增跨标签关键词搜索、彩色分组标签与数量筛选、备注及经纬度完整编辑、路线矢量缩略图预览与最近记录一键收藏。\n- 增强**远距离（>15 km）定位与防回弹**：选点前自动测距并预警、支持自定义刷新浮窗倒计时（自动 7s / 18s、7s、15s、30s），内置 Surge / Shadowrocket / Loon / Clash 安全防回弹代理规则（仅屏蔽 `gs-loc`，不影响 Apple 地图与搜索），并优化远距离及飞行模",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.5",
-          "date": "2026-11-28T04:36:14Z",
-          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.5/Reloc.ipa",
-          "size": 3777311,
-          "localizedDescription": "## Reloc v1.0.5\n\n### 更新\n- 新增**轨迹模拟**模式：支持地图选点/搜索沿真实道路规划轨迹（多途经点、步行/跑步/骑行/驾车预设、实时调速、拟真波动、往返/循环及收藏路线）。\n- 新增 **Apple 快捷指令**支持：提供「开始虚拟定位」（选收藏点 → 启动定位 → 跳转系统定位页清缓存）与「关闭虚拟定位」（停止并跳转系统定位页恢复真实 GPS）两项快捷动作。\n- 移除常驻静默音频保活，改用纯原生定位后台模式，降低功耗并避免音频冲突。\n- 优化轨迹锁定与防冻结检测，脱锁时自动原地暂停等待重新锁定。\n- 最低系统支持降至 **iOS / iPadOS 16.0**（真机实测正常），并修复 iOS 16.0 日志页闪退问题。\n- 提示：超过 15 km 的跨城 / 跨国轨迹模拟建议开启飞行模式；远距离定格刷新若未生效，请再次关闭系统「定位服务」并延长等待时间后再重新开启。\n\n---\n\n### What's New\n- **Trajectory Simulation**: Plan road-snapped routes with multiple waypoints, Walk/Run/Cycle/Drive presets, live speed control, natural motion, round-trip/loop modes, and save",
           "minOSVersion": "17.0"
         }
       ],

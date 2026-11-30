@@ -747,6 +747,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "3.1.1",
+          "date": "2026-11-30T08:36:38Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa",
+          "size": 27814883,
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.1]\n\n### 功能更新\n\n- 书架文件夹支持显示封面，默认使用最新加入的漫画封面，也可手动从文件夹内挑选封面\n- 书架筛选新增「不显示文件夹」开关，开启后可直接平铺展示所有漫画\n- 搜索历史支持按当前输入内容实时模糊过滤（支持忽略大小写与简繁匹配）\n- 新增评论区屏蔽词功能，可在设置中添加关键词，自动过滤包含屏蔽词的评论与楼中楼回复\n- 完善云同步功能：\n  - 优化设置同步逻辑\n  - 支持自定义同步密钥，并在密钥不匹配时给出提示与手动覆盖确认\n  - 调整手上上传下载逻辑，调整为与自动同步逻辑一致\n  - 已读章节状态纳入云同步\n\n### 修复\n\n- 修复部分 32 位安卓设备无法正常使用的问题\n- 修复移动端滚动条无法直接拖动的问题\n- 修复进入书架子文件夹后返回上级目录时滚动位置重置的问题\n- 修复书架文件夹未将子文件夹内的漫画计入总数的问题\n- 修复部分情况下自动同步触发异常报错的问题\n\n### 优化\n\n- 优化性能\n- 优化首页与云收藏页切换漫画源的交互体验（窄屏支持右下角浮空胶囊滑动快切与自动隐藏，宽屏顶栏展示漫画源图标）\n- 优化搜索历史、弹出菜单、悬浮操作按钮与插件卡片的交互细节与多端适配\n\n### ui调整\n\n- 修改ui样式\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n|",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.1.0",
           "date": "2026-11-21T13:52:36Z",
           "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-iOS-v3.1.0.ipa",
@@ -760,14 +768,6 @@
           "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/Breeze-iOS-v3.0.38.ipa",
           "size": 27173399,
           "localizedDescription": "## 📝 更新日志\r\n## [v3.0.38]\r\n\r\n### 功能更新\r\n\r\n- 添加编辑已下载漫画的功能\r\n- 添加章节已读标记\r\n- 移动端阅读新增「横屏自动双页」功能\r\n- 新增「内网拦截」开关\r\n- 更新弹窗支持「一周内不再提醒」\r\n- 新增「显示搜索书签」开关\r\n- 追更与更新日志新增 NEW 提示\r\n- 插件筛选面板新增下拉框支持\r\n- 添加doh支持\r\n- 网络层支持域名前置（IP 直连 / SNI 绕过）与 ECH，改善部分图源的连通性 with [daiwenwen3](https://github.com/daiwenwen3)\r\n\r\n### 修复\r\n\r\n- 修复导入漫画时失败的问题\r\n\r\n### 优化\r\n\r\n- 优化部分性能\r\n- 调整部分文本与ui样式\r\n\r\n### 杂项\r\n\r\n- 重做Windows安装器\r\n\r\n---\r\n\r\n### 📦 推荐下载\r\n| 平台 | 下载链接 |\r\n| :--- | :--- |\r\n| **Windows** | [windows-installer-v3.0.38.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/windows-installer-v3.0.38.exe) |\r\n| **macOS** | [Breeze-",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.0.37",
-          "date": "2026-10-31T09:28:32Z",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/Breeze-iOS-v3.0.37.ipa",
-          "size": 26431983,
-          "localizedDescription": "## 📝 更新日志\r\n## [v3.0.37]\r\n\r\n### 功能更新\r\n\r\n- 添加关闭首页和云收藏页的功能\r\n- 漫画详情页长按收藏按钮现可选择收藏夹\r\n- 添加本地收藏后自动云收藏的开关\r\n- 添加滑动验证码支持\r\n- 移动平台阅读设置添加显示状态栏功能\r\n- 添加搜索书签 with [AdySnowflake](https://github.com/AdySnowflake)\r\n\r\n### 修复\r\n\r\n- 修复自定义插件顺序无效的问题\r\n\r\n### 优化\r\n\r\n- 首页添加常驻搜索按钮\r\n- 优化报错显示\r\n- 优化部分文本\r\n\r\n---\r\n\r\n### 📦 推荐下载\r\n| 平台 | 下载链接 |\r\n| :--- | :--- |\r\n| **Windows** | [windows-installer-v3.0.37.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/windows-installer-v3.0.37.exe) |\r\n| **macOS** | [Breeze-macOS-v3.0.37.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/Breeze-macO",
           "minOSVersion": "15.0"
         }
       ],
@@ -947,7 +947,7 @@
           "date": "2026-11-29T19:36:07Z",
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
           "size": 8940737,
-          "localizedDescription": "### 新增\n\n- iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。\n- iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\n- 「设置 → 自定义音源」新增「检测延迟」：显示每个已启用音源从请求播放地址到收到音频数据的时间，检测失败时说明原因；也可在音源的右键或长按菜单中单独检测。\n- 「设置 → 关于」新增「交流群」入口，欢迎大家加入Coda的[Telegram 交流群](https://t.me/+pn4N_e-CBCZiMTc9)。\n\n### 修复\n\n- 修复 QQ 音乐歌曲无法播放或一直加载的问题：播放地址不再被改成未经验证的协议；弱网下个别节点拒绝时不再误判为整首不可播；登录凭证失效时自动续期并重试一次；播放失败后会重新获取地址而不是复用失效地址。\n- 修复自定义音源在其他应用可用、在 Coda 中无法播放的问题：目标音质不可用时逐档降级；加长脚本、搜索与取地址的等待时间；支持含中文与空格的地址；修复多首歌同时首次加载音源时误报未加载。\n- 修复 iOS 与 iPadOS 上音频服务器连不上时一直缓冲、不会切换到其他音源的问题；备用音源打不开时会继续尝试下一个，而不是直接跳过歌曲。\n",
+          "localizedDescription": "### 新增\r\n\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\r\n- 「设置 → 自定义音源」新增「检测延迟」：显示每个已启用音源从请求播放地址到收到音频数据的时间，检测失败时说明原因；也可在音源的右键或长按菜单中单独检测。\r\n- 「设置 → 关于」新增「交流群」入口，欢迎大家加入Coda的[Telegram 交流群](https://t.me/+pn4N_e-CBCZiMTc9)。\r\n\r\n### 修复\r\n\r\n- 修复 QQ 音乐歌曲无法播放或一直加载的问题：播放地址不再被改成未经验证的协议；弱网下个别节点拒绝时不再误判为整首不可播；登录凭证失效时自动续期并重试一次；播放失败后会重新获取地址而不是复用失效地址。\r\n- 修复自定义音源在其他应用可用、在 Coda 中无法播放的问题：目标音质不可用时逐档降级；加长脚本、搜索与取地址的等待时间；支持含中文与空格的地址；修复多首歌同时首次加载音源时误报未加载。\r\n- 修复 iOS 与 iPadOS 上音频服务器连不上时一直缓冲、不会切换到其他音源的问题；备用音源打不开时会继续尝试下一个，",
           "minOSVersion": "16.0"
         },
         {
@@ -986,6 +986,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.49.0",
+          "date": "2026-11-30T04:33:25Z",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
+          "size": 8953801,
+          "localizedDescription": "# v1.49.0 更新日志\r\n\r\n比较范围：`v1.48.0 → v1.49.0`\r\n\r\n## 新增\r\n- 支持 HDR 图片显示，默认开启，可在内容偏好中关闭。\r\n- 支持用 `Ctrl+Shift+T` 恢复最近关闭的标签页。\r\n\r\n## 优化\r\n- 调整桌面图片查看器顶栏，看图时可以直接拖动和控制窗口。\r\n\r\n## 修复\r\n- 修复选中动态用户名时误跳转的问题，个人主页支持右键复制用户名。\r\n- 修复装备页保存或移除装备时提示「请求不合法」，以及 Android 装备缩略图破图的问题。",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.48.0",
           "date": "2026-11-24T03:05:28Z",
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.48.0/coolapk-v1.48.0-ios-arm64-unsigned.ipa",
@@ -999,14 +1007,6 @@
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.47.0/coolapk-v1.47.0-ios-arm64-unsigned.ipa",
           "size": 8935577,
           "localizedDescription": "# v1.47.0\r\n比较范围：v1.46.1 → v1.47.0\r\n\r\n## 新增\r\n- 新增“流体容器”和“官方原生”页面动效选项，支持卡片展开收起、页面切换和图片查看过渡。\r\n- 移动端新增屏幕边缘滑动返回手势。\r\n- 支持按 1 小时、8 小时、1 天或 3 天忽略点赞通知提醒。\r\n- 评论支持通过右键或长按菜单点赞。\r\n\r\n## 优化\r\n- 调整移动端栏目布局、滚动收起效果和评论排序栏的窄屏排列。\r\n- 增强动态详情吸顶区域的透明度梯度，去掉底部渐隐遮罩，并在操作栏收起后回收额外留白。\r\n- 调整页面切换、瀑布流排版、图片查看和更新下载弹窗的显示效果。\r\n- 移动端楼中楼点赞操作统一收进长按菜单。\r\n\r\n## 修复\r\n- 修复右侧评论栏表情面板显示空白的问题。\r\n- 修复通知回复正文包含小于号时被截断的问题。\r\n- 修复从动态详情、用户资料页返回首页时的滚动位置跳动。\r\n- 修复打开图片时画面跳动，以及窄屏下图片查看尺寸变化和等待状态清理问题。\r\n- 修复 Android 圆角屏、沉浸式详情和图片查看的布局问题。\r\n- 修复动态举报的会话校验与客户端指纹不匹配问题。\r\n- 修复通知菜单被右侧边界遮挡的问题。",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.46.1",
-          "date": "2026-11-16T02:30:19Z",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.46.1/coolapk-v1.46.1-ios-arm64-unsigned.ipa",
-          "size": 8903405,
-          "localizedDescription": "## v1.46.1 更新日志\r\n\r\n比较范围：v1.46.0 → v1.46.1\r\n\r\n### 新增\r\n\r\n- 关注和粉丝列表支持按昵称、UID 或简介搜索，并自动加载后续页面查找匹配用户。\r\n\r\n### 优化\r\n\r\n- 关闭桌面通知时，更新包下载完成后会在安装弹窗中提示，并提供通知设置入口。\r\n- 调整桌面网页版侧栏的头像和资料入口，为搜索按钮补充文字，并简化日间与夜间模式的切换文案。\r\n\r\n### 修复\r\n\r\n- 修复点击评论或楼中楼回复时，鼠标轻微移动产生的文字选区导致无法选中回复对象的问题。",
           "minOSVersion": "14.0"
         }
       ],
@@ -2079,29 +2079,13 @@
       "versions": [
         {
           "version": "3.2.1",
-          "date": "2026-11-29T15:39:47Z",
+          "buildVersion": "3.2.1",
+          "date": "2026-11-29",
+          "localizedDescription": "HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n新增与优化\n1. OLED 防烧屏保护（#343）：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 ±2px 微像素位移（不移动 <video> 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. 全屏长按默认加速，可选保留左半屏慢放（#342）：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 2× 加速并沿 1.5×–6× 无感调速，开启后恢复左半屏 0.5× 慢放与 0.5×–6× 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. 使用系统字体开关（#345）：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（system-ui）并停用应用内置具名字体回退链。\n修复\n1. 竖屏播放自动或手动切横屏跳成别的视频（#337",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
           "size": 5324985,
-          "localizedDescription": "# HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **OLED 防烧屏保护（#343）**：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 `±2px` 微像素位移（不移动 `<video>` 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. **全屏长按默认加速，可选保留左半屏慢放（#342）**：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 `2×` 加速并沿 `1.5×–6×` 无感调速，开启后恢复左半屏 `0.5×` 慢放与 `0.5×–6×` 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. **使用系统字体开关（#345）**：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（`system-ui`）并停用应用内置具名字体回退",
           "minOSVersion": "15.0",
-          "buildVersion": "3.2.1",
           "buildNumber": "3.2.1"
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-11-28T14:12:09Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.0/HGhubX_3.2.0_ios.ipa",
-          "size": 5320793,
-          "localizedDescription": "# HGhubX v3.2.0\r\n\r\nHGhubX 3.2.0 正式版：新增 MacCMS v10 订阅源导入与端到端可用性探测、自定义跳过片头与 5 秒可取消跳过片尾倒计时、缓冲实时网速、全量诊断日志原生分享、源自定义排序标签、评论触底自动加载与按源分桶片库，同时修复切源后线路与个人页错乱、限区/超时源长时间无提示转圈、重复刷新叠提示卡片及全端交互细节；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\r\n\r\n## 新增与优化\r\n1. **MacCMS v10 订阅清单导入与端到端测活（#309）**：在「设置 → 视频源管理」与首启「导入视频源」支持导入 Base58 / Base64 / JSON（`{ api_site }`）及 TVBox `type: 1` 订阅清单，自动探测叶分类并隐藏空专题；新增「测试可用性」「停止测试」「一键选可用」「仅看可用」，端到端实测接口与直链片源连通性并实时反馈延迟与本地化失败原因；统一扫码与深链对订阅清单的识别，并对 TV / 局域网单源入口误传订阅清单提供明确引导；批量移除源新增内联二次确认并保持搜索筛选栏可见。\r\n2. **自定义跳过片头与 5 秒可取消跳过片尾（#309）**：在「设置 → 播放设置」新增「跳过片头 / 跳过片尾」（`0–600s`、默认 `0`，支持快捷挡位与自定义秒数）",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.1.2",
-          "date": "2026-11-27T19:01:14Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.1.2/HGhubX_3.1.2_ios.ipa",
-          "size": 5216729,
-          "localizedDescription": "# HGhubX v3.1.2\n\nHGhubX 3.1.2 正式版：正式纳入 HarmonyOS 鸿蒙未签名安装包（自签可用），新增视频加载 DNS 并发竞速与 Rust 媒体代理层 HLS 后台并发预取，统一全端网络、视频源与播放器错误代号层，并修复安卓端返回退出后重新打开闪退与切后台继续拉流问题；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **正式纳入 HarmonyOS 鸿蒙自签版（#283）**：同步标准版全部功能与界面，随本版同步提供 `HGhubX_3.1.2_ohos_arm64_unsigned.hap` 未签名安装包；前端自动识别 HarmonyOS 平台，内置更新检查支持优先匹配 `.hap` 产物。\n2. **视频加载与首播提速**：\n   - 底层客户端构建与域名解析引入同主机 single-flight 合并与 900ms 系统 DNS / 阿里 DoH 并发竞速（保留严格模式既有 IP 与重定向安全校验），降低冷启动并发排队与弱网 DNS 阻塞。\n   - Rust 媒体代理层新增 HLS 后台并发预取：解析播放列表后即并发预热加密 Key、初始化片段与前 2 个分片，播放期间按当前分片自动预取后续 `N+1` / `N+2` 分片（全局并发限流 3，切线、切集或清缓存即时取消",
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
