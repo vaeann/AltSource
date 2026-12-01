@@ -117,10 +117,20 @@
       "developerName": "Skitty",
       "subtitle": "开源漫画阅读器",
       "localizedDescription": "开源漫画阅读器，通过扩展机制添加在线漫画源，支持书架追踪、离线下载与本地文件阅读。GPL-3.0 开源，可在设置里安装社区扩展源。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/icon.webp",
+      "iconURL": "https://aidoku.app/images/apple-touch-icon.png",
       "tintColor": "#BFCB38",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-11-30T19:57:32Z",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "localizedDescription": "- Aidoku Year in Review 2026: check settings on December 1st!\r\n- More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\r\n- Improved source search: search installed sources by URL and alternate names.\r\n- Fixed webtoon reader incorrectly marking chapters as read.\r\n- Other small bug fixes and features: see [the website](https://aidoku.app/release-notes/) for a more complete list.",
+          "minOSVersion": "15.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
         {
           "version": "0.9",
           "date": "2026-10-16T22:25:27Z",
@@ -138,20 +148,40 @@
           "size": 10136987,
           "localizedDescription": "- Fixes for iOS 27: fixed settings pages freezing the app, along with other minor visual issues.\r\n- Improved backup restore time: restores should now take seconds instead of minutes. (@Amqx)\r\n- Failed download page retrying: less chance of missing pages in downloaded chapters from sources with aggressive rate limits. (@pxseu)\r\n- New chapter notifications (experimental): when Aidoku refreshes in the background, notification(s) of new chapters should be sent if enabled. (@Zareix)\r\n- Various other bug fixes and small features: see [the website](<https://aidoku.app/release-notes/>) for a more comp",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.8.3",
-          "date": "2026-05-18T19:02:38Z",
-          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.3/Aidoku.ipa",
-          "size": 9287296,
-          "localizedDescription": "- New migration flow: view series details and optionally copy data instead of completely migrating.\r\n- Kavita API key login: in addition to OIDC and basic auth, use an API key if it works better for you.\r\n- Continuous with gaps reading mode: like the Webtoon mode, but with gaps between pages.\r\n- Fixed tracker search bar: should show again on iOS 26.4+.\r\n- Improved double page reader: new page offset setting and double page handling fixes.\r\n- Various other bug fixes and small features: see [the website](<https://aidoku.app/release-notes/>) for a more complete list.",
-          "minOSVersion": "15.0"
         }
       ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.developer.user-fonts"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Aidoku needs FaceID permissions for user-defined settings",
+          "NSPhotoLibraryUsageDescription": "Aidoku needs permission to save pages in your photo library",
+          "NSLocalNetworkUsageDescription": "Aidoku needs permission to connect to local Komga servers"
+        }
+      },
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/images/library.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/images/source.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/images/reader.webp"
+        {
+          "imageURL": "https://aidoku.app/images/library.png",
+          "width": 450,
+          "height": 908
+        },
+        {
+          "imageURL": "https://aidoku.app/images/source.png",
+          "width": 450,
+          "height": 908
+        },
+        {
+          "imageURL": "https://aidoku.app/images/reader.png",
+          "width": 450,
+          "height": 908
+        }
       ]
     },
     {
@@ -615,19 +645,27 @@
       "developerName": "thebcd69",
       "subtitle": "Windows 游戏启动器",
       "localizedDescription": "面向手柄优化的快速启动器，在 iOS 与 iPadOS 上通过 Wine、FEX 与 Metal（DXMT）运行 Windows 游戏，内置 Steam 与 GOG 支持。",
-      "iconURL": "https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.721/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.724/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#30CEAC",
       "category": "games",
       "versions": [
+        {
+          "version": "0.1.724",
+          "date": "2026-11-30T09:42:15Z",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.724/BCD.ipa",
+          "size": 236294165,
+          "localizedDescription": "BCD can put the game on an external display while keeping the controls on your device. This release also fixes specific shutdown and startup failures in Reignbreaker, Slay the Spire 2, Unravel and Trine 2, and adds new Auto-Tune options based on the logs players sent.\n\n## TV and external displays\n\n- Connect through AirPlay or a cable and start a game. When iOS provides BCD with an external display, BCD puts the game picture on that screen and keeps the touch controls and session menus on your iPhone or iPad. The picture uses the external screen's bounds and your **Aspect & scaling** setting.\n-",
+          "minOSVersion": "18.0",
+          "buildVersion": "724",
+          "buildNumber": "724"
+        },
         {
           "version": "0.1.721",
           "date": "2026-11-25T12:47:58Z",
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.721/BCD.ipa",
           "size": 231480629,
           "localizedDescription": "**BCD is in alpha:** an early stage of development, before beta. Many games run, many do not yet, and things can break between builds. When a game fails, please send a log.\n\n> **Everything new in this release is experimental and has been tried on only a few devices so far.** It may work great on yours, or it may not work at all. Either way, a log helps a lot.\n\n> **Tried a game on an earlier build? Reset its settings first.** On the game's page: **Options › Recommended settings › Reset to Recommended**. The recommended list changed for 17 games in this release.\n\nThis build brings everything sin",
-          "minOSVersion": "18.0",
-          "buildVersion": "721",
-          "buildNumber": "721"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.1.712",
@@ -635,14 +673,6 @@
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.712/BCD.ipa",
           "size": 230491268,
           "localizedDescription": "**BCD is in alpha:** an early stage of development, before beta. Many games run, many do not yet, and things can break between builds. When a game fails, please send a log.\n\n> **Everything new in this release is experimental and has been tried on only a few devices so far.** It may work great on yours, or it may not work at all. Either way, a log helps a lot.\n\n> **Tried a game on an earlier build? Reset its settings first.** On the game's page: **Options › Recommended settings › Reset to Recommended**. The recommended list changed for 78 games in this release.\n\nThis build brings everything sin",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.686",
-          "date": "2026-11-20T18:32:54Z",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.686/BCD.ipa",
-          "size": 224574618,
-          "localizedDescription": "**BCD is in alpha:** an early stage of development, before beta. Many games run, many do not yet, and things can break between builds. When a game fails, please send a log.\n\n> **Everything new in this release is experimental and has been tried on only a few devices so far.** It may work great on yours, or it may not work at all. Either way, a log helps a lot.\n\n## Fixed: games crashed at start on iOS and iPadOS 26 and older\n\n- **0.1.682 crashed every game launch on iOS/iPadOS 26 and older.** It was the first release built with the iOS 27 SDK, and it used a system function that exists only from ",
           "minOSVersion": "18.0"
         }
       ],
@@ -742,17 +772,19 @@
       "developerName": "deretame",
       "subtitle": "插件式多源漫画阅读器",
       "localizedDescription": "Flutter 构建的漫画阅读器，通过插件机制接入图源，已支持哔咔、禁漫、E-Hentai、nhentai、拷贝漫画、包子漫画等多个来源。MPL-2.0 开源。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/breeze-project-org/Breeze/v3.1.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#CE2BBB",
-      "category": "other",
+      "category": "books",
       "versions": [
         {
           "version": "3.1.1",
-          "date": "2026-11-30T08:36:38Z",
+          "date": "2026-11-30T09:52:33Z",
           "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa",
-          "size": 27814883,
+          "size": 27816907,
           "localizedDescription": "## 📝 更新日志\n## [v3.1.1]\n\n### 功能更新\n\n- 书架文件夹支持显示封面，默认使用最新加入的漫画封面，也可手动从文件夹内挑选封面\n- 书架筛选新增「不显示文件夹」开关，开启后可直接平铺展示所有漫画\n- 搜索历史支持按当前输入内容实时模糊过滤（支持忽略大小写与简繁匹配）\n- 新增评论区屏蔽词功能，可在设置中添加关键词，自动过滤包含屏蔽词的评论与楼中楼回复\n- 完善云同步功能：\n  - 优化设置同步逻辑\n  - 支持自定义同步密钥，并在密钥不匹配时给出提示与手动覆盖确认\n  - 调整手上上传下载逻辑，调整为与自动同步逻辑一致\n  - 已读章节状态纳入云同步\n\n### 修复\n\n- 修复部分 32 位安卓设备无法正常使用的问题\n- 修复移动端滚动条无法直接拖动的问题\n- 修复进入书架子文件夹后返回上级目录时滚动位置重置的问题\n- 修复书架文件夹未将子文件夹内的漫画计入总数的问题\n- 修复部分情况下自动同步触发异常报错的问题\n\n### 优化\n\n- 优化性能\n- 优化首页与云收藏页切换漫画源的交互体验（窄屏支持右下角浮空胶囊滑动快切与自动隐藏，宽屏顶栏展示漫画源图标）\n- 优化搜索历史、弹出菜单、悬浮操作按钮与插件卡片的交互细节与多端适配\n\n### ui调整\n\n- 修改ui样式\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n|",
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "buildVersion": "2226",
+          "buildNumber": "2226"
         },
         {
           "version": "3.1.0",
@@ -771,10 +803,10 @@
           "minOSVersion": "15.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/images/plugin.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "Camlo",
@@ -862,6 +894,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "2.0.0",
+          "date": "2026-11-30T18:44:55Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
+          "size": 27322877,
+          "localizedDescription": "## v2.0.0 更新说明\n\n### 界面与 Apple HIG 体验升级\n- **首页重构**：卡片字号、圆角、间距与原生顶栏动效对齐 Apple HIG，支持自适应多列网格，优化卡片排版与封面角标精简展示。\n- **动态页优化**：默认采用「等高网格」布局，统一经典列表、等高网格与瀑布流在各尺寸屏幕下的标准左右边距（iPhone 16pt / 20pt，平板 24 / 28 / 32pt），规范空白/错误态与卡片视觉层次。\n- **「我的」页与设置分组重构**：新增显式「账号管理与分流」入口、独立页尾退出区与柔和低饱和度图标徽章；将设置按功能域重组为「外观与显示」「首页、动态与搜索」「详情与评论」「播放设置」「内容过滤」「隐私」「缓存空间与清理」「开发者与诊断」，并移除应用内版本号后的构建号显示。\n- **视频详情与评论区**：优化竖屏进度条交互热区与视频简介排版，新增无评论空状态友好提示，修复评论输入框时间点按钮图标。\n\n### 性能优化\n- **首页推荐流**：提升上传时间（`pubdate`）流式分批补全并发与优先级，首屏卡片更快显示发布时间。\n- **动态页**：合并 `ScrollView` 双重几何监听，隔离列表/网格状态订阅，改为尾部第 4 条哨兵预分页，新增瀑布流布局 $O(1)$ 缓存并缩短翻页图片预取延迟。\n- **「我的」页**：隔离全局状态订阅避免播放",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "1.1.8",
           "date": "2026-11-23T17:50:55Z",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v1.1.8/bili-release-unsigned.ipa",
@@ -875,14 +915,6 @@
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v1.1.7/bili-release-unsigned.ipa",
           "size": 25017751,
           "localizedDescription": "## v1.1.7 更新内容\n\n### ✨ 新增功能\n- **原生专栏阅读页**：动态页与搜索结果中的专栏（支持 `cv` 专栏与 `opus` 图文动态）支持原生打开，不再跳转外部网页。\n  - 动态中的专栏卡片点击整卡直接进入专栏详情页，无需先经由动态详情页中转。\n  - 支持封面、标题、分类/字数/发布时间、富文本排版（标题、粗斜体、删除线、引用、列表、代码块）、正文图片全屏缩放查看。\n  - 右上角提供独立的作者头像液态玻璃按钮（点击跳转 UP 主主页）；底部提供与动态详情页一致的**点赞、评论（「点击发送电波」发评及楼中楼回复）、分享**交互栏。\n- **视频三分手势控制**（可在「我的 → 播放设置 → 播放体验」中开启）：\n  - **左侧 1/3**：上下滑调节屏幕亮度。\n  - **中间 1/3**：横屏视频在竖屏下上滑转至横屏全屏、横屏下下滑退回竖屏；竖屏视频上滑进入竖屏全屏、全屏下下滑退出全屏。\n  - **右侧 1/3**：上下滑调节音量。\n\n### 🐛 修复与优化\n- **应用内画中画（小窗）稳定性与体验优化**：\n  - 修复退出视频页后无法自动进入应用内画中画小窗的问题。\n  - 修复小窗播放期间点击进入新视频时旧小窗卡住无法播放的问题，并优化旧小窗退出与新视频起播的切换速度。\n  - 修复在应用内画中画中点击暂停后仍自动恢复播放的问题。\n  - 修复",
-          "minOSVersion": "26.1"
-        },
-        {
-          "version": "1.1.6",
-          "date": "2026-11-19T21:24:27Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v1.1.6/bili-release-unsigned.ipa",
-          "size": 24747937,
-          "localizedDescription": "## 更新内容（1.1.5 → 1.1.6）\n\n• **原生播放底层转正与手感优化**：正式采用系统原生 `AVPlayerViewController` 底座配合通透液态玻璃自绘控件，优化横向滑动调进度响应与松手出帧速度，统一手动全屏、重力横屏与系统画中画衔接体验。\n• **弹幕架构收敛与旋转稳定性修复**：点播由原生 `AVSynchronizedLayer` 同步驱动、直播由 `Metal` 渲染并彻底移除第三方 `DanmakuKit` 依赖；解决横竖屏旋转时弹幕闪烁、位置偏移与清晰度切换闪退问题，新增大会员渐变彩色弹幕及「同屏弹幕上限」设置。\n• **杜比视界与 HDR 播放精简**：移除旧版「杜比视界渲染」开关与双层叠加播放器，统一交由系统原生高动态范围输出配合内置防过曝兼容处理，避免额外功耗与画中画/全屏割裂。\n• **底栏动效与评论弹窗细节**：彻底修复二级页面返回一级页面时底部 TabBar 闪现及滚动最小化失效问题；新增「评论弹窗不展开到最大高度」开关，保持更舒适的阅读视野。\n\n--------\n\n安装说明：附件为未签名 IPA（`1.1.6` Build `218`），需自行签名后安装。",
           "minOSVersion": "26.1"
         }
       ],
@@ -1301,6 +1333,14 @@
       "category": "developer",
       "versions": [
         {
+          "version": "1.6.0",
+          "date": "2026-11-30T17:00:12Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
+          "size": 136827035,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 ",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.5.0",
           "date": "2026-11-29T19:30:15Z",
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
@@ -1314,14 +1354,6 @@
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.1/dsh-go-1.4.1-ios-unsigned.ipa",
           "size": 129673089,
           "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.4.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.4.1/dsh-go-1.4.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.4.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.4.1/dsh-go-1.4.1-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 ",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.4.0",
-          "date": "2026-11-25T14:53:25Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ios-unsigned.ipa",
-          "size": 129653636,
-          "localizedDescription": "**下载 · Downloads**\n\n- [Android arm64 APK](https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-arm64.apk)\n- [iOS IPA](https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ios-unsigned.ipa) · 未签名 / Unsigned\n- [鸿蒙 HarmonyOS HAP](https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ohos-unsigned.hap) · 未签名旁加载包 / Unsigned sideload build\n\n### 中文\n\n#### 新功能\n\n- **伙伴小屋有了完整模式。** 伙伴可以在自己的 DSH 会话里工作，小屋里能直接看进度、打电话或打开她的主会话。也可以养多个伙伴，或在 Android 上把伙伴设为系统默认助理。\n- **Android 手机操控有了悬浮岛和手机技能。** 操作进度能显示在屏幕顶部或支持的系统灵动岛里。完成任务后，可以把做法保存成手机技能，下次直接调用。\n- **",
           "minOSVersion": "15.0"
         }
       ]
@@ -1463,6 +1495,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.1.0",
+          "date": "2026-11-30T09:08:57Z",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
+          "size": 21045449,
+          "localizedDescription": "EhPanda 3.1.0 includes the following improvements.\n\n- Tags you keep in My Tags are marked in every list and on gallery pages. Add or remove a tag from its menu, and manage your tag sets in Settings.\n- Webtoons can always be read vertically. Turn it on in Reading settings, and EhPanda switches when a gallery's pages are tall.\n- Waiting downloads are listed in the order they will run, and each gallery's menu can download it now, next or at another place in the queue.\n- The Read button shows the page you will resume at and how far you've read. Lists mark the galleries you've favorited and strike ",
+          "minOSVersion": "27.0",
+          "buildVersion": "170",
+          "buildNumber": "170"
+        },
+        {
           "version": "3.0.0",
           "date": "2026-11-12T18:13:21Z",
           "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.0.0/EhPanda-AltStore.ipa",
@@ -1481,16 +1523,6 @@
           "minOSVersion": "26.0",
           "buildVersion": "158",
           "buildNumber": "158"
-        },
-        {
-          "version": "2.7.10",
-          "date": "2024-12-21T03:22:53Z",
-          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.7.10/EhPanda.ipa",
-          "size": 7231227,
-          "localizedDescription": "1. Fixed reading page scroll functionality.",
-          "minOSVersion": "17.0",
-          "buildVersion": "156",
-          "buildNumber": "156"
         }
       ],
       "appPermissions": {
@@ -1900,6 +1932,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.1.2",
+          "date": "2026-11-30T14:54:03Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.2/GuoDuo-1.1.2-unsigned.ipa",
+          "size": 8011626,
+          "localizedDescription": "# GuoDuo 1.1.2 · 换上绿果播放核心，选集和起播更快\n\n## 播放\n- **全集列表和取流换成绿果核心**：几百集的剧也能很快列出全集，点开一集通常不到 1 秒就能拿到片源，清晰度最高到 1080p。核心出问题时会自动退回原来的方式，不会因此放不了。\n- **切到后台再回来也能接着放**：修复了切出 App 一会儿再回来，后面的剧集一直加载失败的问题。\n- **个别剧集只有声音没有画面**：已修复。之前缓存下来的有问题的剧集，第一次打开新版时会自动清掉重新下载。\n\n## 账号\n- 设备身份在重启 App 后继续沿用，减少重复注册设备和登录状态丢失。\n\n## 验证\n- 作者在 iPhone 真机上验证过：选集、起播、切后台回来继续播放，之前只有声音的剧集现在画面正常。",
+          "minOSVersion": "18.4"
+        },
+        {
           "version": "1.1.1",
           "date": "2026-11-29T11:04:30Z",
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.1/GuoDuo-1.1.1-unsigned.ipa",
@@ -1913,14 +1953,6 @@
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.0/GuoDuo-1.1.0-unsigned.ipa",
           "size": 5847328,
           "localizedDescription": "# GuoDuo 1.1.0 · 清晰度调节 · 问题反馈 · 普通投屏\n\n## 新增：清晰度调节\n- 播放页「更多」里可以选清晰度：自动（按网速）/ 1080P / 720P / 480P / 360P，选一次全局记住，预下载和推荐也按它取。\n- 这一集没有你选的档位时，自动用最接近的更高一档。\n\n## 新增：问题反馈\n- 「我的 → 设置 → 问题反馈」可以直接把问题发给开发者：机型和系统版本自动填好，可以附截图和一段录屏（超过 10MB 自动压缩），可选附带播放日志。\n- 「我的反馈」里能看到处理进度和开发者回复，有新进度会提示；开发者没能复现时，可以补充说明或补一段录屏。\n- 只有点「提交」时才会发送，新增隐私说明（PRIVACY.md）写明会发送哪些内容。\n\n## 投到电视\n- 没有绑定 GuoDuo TV 时也能投屏：支持 AirPlay 和 DLNA 电视，投出去后手机可以继续看别的剧。\n\n## 播放\n- 播放时屏幕常亮，暂停或离开播放页后恢复自动锁屏。\n- 极简模式：播放时隐藏顶部频道，暂停时显示；沉浸式：隐藏顶部频道，退出键只在暂停时出现。\n\n## 适配\n- 直板 iPhone：推荐页顶部频道不再被灵动岛和状态栏挡住。",
-          "minOSVersion": "18.4"
-        },
-        {
-          "version": "1.0.1",
-          "date": "2026-11-26T16:49:45Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.0.1/GuoDuo-1.0.1-unsigned.ipa",
-          "size": 5439351,
-          "localizedDescription": "# GuoDuo 1.0.1\n\n## 修复\n- 修复每部剧只显示前 3 集的问题：红果官网收紧了分集列表，现在改从红果 App 接口取完整分集，所有集数都能看到、都能播。\n\n## 播放\n- 边下边播：点开一集，文件头一到就开始播，不用等整集下完；往后拖到还没下到的地方也能接着播。\n- 上滑下一集更顺：下一集提前准备好，滑过去直接接上，不再闪黑、不再先铺满再缩回。\n- 滑动切集时不再闪出暂停键和标题（极简模式同样）。\n- 折叠屏外屏：横竖屏切换不再从头播放，竖屏转横屏不再黑一下。",
           "minOSVersion": "18.4"
         }
       ],
@@ -2039,27 +2071,27 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.6.6",
+          "date": "2026-11-30T15:21:19Z",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.6/HermesEnabler.ipa",
+          "size": 964996,
+          "localizedDescription": "Added support for watchOS 27.0 beta 1~8\r\n**NOT 27.3 beta 2**\r\n**NOT 26.x**",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.6.5",
+          "date": "2026-11-30T14:08:15Z",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.5/HermesEnabler.ipa",
+          "size": 964468,
+          "localizedDescription": "Added support for watchOS 27.2 beta 3 (24S5101f)\r\n**NOT 27.3 beta 2**\r\n**NOT 27.3 beta 3**\r\n**NOT 26.x**",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.6.4",
           "date": "2026-11-29T07:34:30Z",
           "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.4/HermesEnabler.ipa",
           "size": 964401,
           "localizedDescription": "Added support for watchOS 27.2 RC (24S116)\r\n**NOT 27.3 beta 2**\r\n**NOT 26.x**",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.6.3",
-          "date": "2026-11-19T02:24:27Z",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.3/HermesEnabler.ipa",
-          "size": 964226,
-          "localizedDescription": "Added support for watchOS 27.2 beta 2 (24S5091f). (**NOT 27.3 beta 2**)",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.6.2",
-          "date": "2026-11-16T09:22:09Z",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.2/HermesEnabler.ipa",
-          "size": 963892,
-          "localizedDescription": "- Added support for DeviceSupportsWatchSpeakerPlayback.\r\n- Users have reported that the app does not work on watchOS 26. It is not officially supported, but the implementation has been retained.",
           "minOSVersion": "17.0"
         }
       ],
@@ -2078,14 +2110,30 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.2.1",
-          "buildVersion": "3.2.1",
-          "date": "2026-11-29",
-          "localizedDescription": "HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n新增与优化\n1. OLED 防烧屏保护（#343）：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 ±2px 微像素位移（不移动 <video> 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. 全屏长按默认加速，可选保留左半屏慢放（#342）：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 2× 加速并沿 1.5×–6× 无感调速，开启后恢复左半屏 0.5× 慢放与 0.5×–6× 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. 使用系统字体开关（#345）：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（system-ui）并停用应用内置具名字体回退链。\n修复\n1. 竖屏播放自动或手动切横屏跳成别的视频（#337",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
-          "size": 5324985,
+          "version": "3.3.0",
+          "date": "2026-11-30T22:01:11Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.0/HGhubX_3.3.0_ios.ipa",
+          "size": 5341310,
+          "localizedDescription": "# HGhubX v3.3.0\n\n这次更新把手机播放手势、视频源管理和设置界面整理到一起，并修复横屏错切、桌面切集及安卓返回问题。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\n\n## 新增与优化\n1. **手机播放手势（#358）**：双击画面左侧／右侧后退／前进 10 秒，双击中间暂停／播放。长按后左右滑动调节 1.5 至 3 倍速；滑入画面上方区域后松手即可锁定，松手前滑出则取消待锁定。顶部半透明倍速提示适配横竖屏，点按已锁定的倍速提示即可解锁。\n2. **播放控件闲置后先淡化、再隐藏（#353）**：在「设置 → 播放」可调整淡化透明度，全屏和非全屏均可使用。手机首页播放时，底栏与播放控件一起淡化和隐藏，轻点画面恢复；OLED 防烧屏仍保留静止待机时的暗屏保护。\n3. **视频源置顶、备注、分组和检测（#348）**：在「设置 → 视频源与连接 → 视频源」可置顶常用源、编辑备注或分组，也可以一键检测已安装的源并查看最近结果。\n4. **分类预览和横向视频卡片（#349、#356）**：预览数量和「更多」去向随视频源配置，保留既有分类布局与帖子入口。横向卡片补回播放量并区分连载与完结；帖子列表移除与图文无关的分栏和重复的小标题。\n5. **设置整理与反馈入口（#352、#359、#360）**：设置按用途重新分组，「启",
           "minOSVersion": "15.0",
-          "buildNumber": "3.2.1"
+          "buildVersion": "3.3.0",
+          "buildNumber": "3.3.0"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2026-11-28T14:12:09Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.0/HGhubX_3.2.0_ios.ipa",
+          "size": 5320793,
+          "localizedDescription": "# HGhubX v3.2.0\r\n\r\nHGhubX 3.2.0 正式版：新增 MacCMS v10 订阅源导入与端到端可用性探测、自定义跳过片头与 5 秒可取消跳过片尾倒计时、缓冲实时网速、全量诊断日志原生分享、源自定义排序标签、评论触底自动加载与按源分桶片库，同时修复切源后线路与个人页错乱、限区/超时源长时间无提示转圈、重复刷新叠提示卡片及全端交互细节；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\r\n\r\n## 新增与优化\r\n1. **MacCMS v10 订阅清单导入与端到端测活（#309）**：在「设置 → 视频源管理」与首启「导入视频源」支持导入 Base58 / Base64 / JSON（`{ api_site }`）及 TVBox `type: 1` 订阅清单，自动探测叶分类并隐藏空专题；新增「测试可用性」「停止测试」「一键选可用」「仅看可用」，端到端实测接口与直链片源连通性并实时反馈延迟与本地化失败原因；统一扫码与深链对订阅清单的识别，并对 TV / 局域网单源入口误传订阅清单提供明确引导；批量移除源新增内联二次确认并保持搜索筛选栏可见。\r\n2. **自定义跳过片头与 5 秒可取消跳过片尾（#309）**：在「设置 → 播放设置」新增「跳过片头 / 跳过片尾」（`0–600s`、默认 `0`，支持快捷挡位与自定义秒数）",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.1.2",
+          "date": "2026-11-27T19:01:14Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.1.2/HGhubX_3.1.2_ios.ipa",
+          "size": 5216729,
+          "localizedDescription": "# HGhubX v3.1.2\n\nHGhubX 3.1.2 正式版：正式纳入 HarmonyOS 鸿蒙未签名安装包（自签可用），新增视频加载 DNS 并发竞速与 Rust 媒体代理层 HLS 后台并发预取，统一全端网络、视频源与播放器错误代号层，并修复安卓端返回退出后重新打开闪退与切后台继续拉流问题；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **正式纳入 HarmonyOS 鸿蒙自签版（#283）**：同步标准版全部功能与界面，随本版同步提供 `HGhubX_3.1.2_ohos_arm64_unsigned.hap` 未签名安装包；前端自动识别 HarmonyOS 平台，内置更新检查支持优先匹配 `.hap` 产物。\n2. **视频加载与首播提速**：\n   - 底层客户端构建与域名解析引入同主机 single-flight 合并与 900ms 系统 DNS / 阿里 DoH 并发竞速（保留严格模式既有 IP 与重定向安全校验），降低冷启动并发排队与弱网 DNS 阻塞。\n   - Rust 媒体代理层新增 HLS 后台并发预取：解析播放列表后即并发预热加密 Key、初始化片段与前 2 个分片，播放期间按当前分片自动预取后续 `N+1` / `N+2` 分片（全局并发限流 3，切线、切集或清缓存即时取消",
+          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {

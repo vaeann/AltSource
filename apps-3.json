@@ -694,17 +694,29 @@
       "developerName": "kolbicz",
       "subtitle": "文件浏览器与 App 数据管理器",
       "localizedDescription": "面向 iOS 26 与 27 的文件浏览器、应用数据管理器与缓存清理工具，基于 worse_query 沙盒技术实现，无需越狱也无需内核漏洞。可浏览每个应用的数据容器、App Group、扩展与守护进程目录。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "tintColor": "#27D7D7",
-      "category": "other",
+      "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.32",
+          "date": "2026-11-30T11:23:15Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+          "size": 2368670,
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that n",
+          "minOSVersion": "26.0",
+          "buildVersion": "117",
+          "buildNumber": "117"
+        },
         {
           "version": "0.9.31",
           "date": "2026-11-28T15:25:42Z",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
           "size": 2291693,
           "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.31\n\nChange permissions in Get Info, Import as Backup works on iOS 27.2.1, and a clearer \"Backup was edited\" warning.\n\n## New",
-          "minOSVersion": "26.0"
+          "minOSVersion": "26.0",
+          "buildVersion": "116",
+          "buildNumber": "116"
         },
         {
           "version": "0.9.30",
@@ -712,20 +724,17 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.30/WQFiles.ipa",
           "size": 2268148,
           "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.30\n\nShortcuts actions, and a round of fixes after a full review of the code: safer restores and imports, fewer hangs, and fa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.20",
-          "date": "2026-11-21T21:41:37Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.20/WQFiles.ipa",
-          "size": 2199929,
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.20\n\nApps Manager backups, and safer handling of databases that are in use.\n\n## New\n\n- **Import Apps Manager backups** ([#19]",
-          "minOSVersion": "26.0"
+          "minOSVersion": "26.0",
+          "buildVersion": "115",
+          "buildNumber": "115"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/images/home.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      }
     },
     {
       "name": "WQGuard",
@@ -846,6 +855,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.0.29",
+          "date": "2026-11-30T13:16:28Z",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
+          "size": 7310602,
+          "localizedDescription": "## WrapPin 1.0.29（Build 108）\n\n### 更新内容\n\n- 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n- 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n- 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\n### What's New\n\n- Custom Route Road Planning (#74): Added a Straight line / Walking / Driving routing selector to the custom route editor, with up to 3 alternative routes for 2-point routes, sequential road routing for up to 25 waypoints, and offline-cached saved road routes.\n- Fix Custom Route Preview ",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.28",
           "date": "2026-11-29T14:42:45Z",
           "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Standard-1.0.28-build107-unsigned.ipa",
@@ -859,14 +876,6 @@
           "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa",
           "size": 7254821,
           "localizedDescription": "## WrapPin 1.0.27（Build 106）\n\n### 更新内容\n- **支持保存自定义路线**：可在“收藏与历史”中管理、重命名或删除已保存的自定义路线，一键载入路线途经点、坐标模式与速度。\n- **地图最近搜索记录**：在搜索框下方展示近期搜过的地点，点击即可快速复用。\n- **iOS 26+ Liquid Glass 与交互打磨**：适配 Liquid Glass 视觉风格，优化底部面板拖拽物理手感，以及首页地图、路线编辑和精确选点的浮层细节。\n\n### What's New\n- **Saved Custom Routes**: Save custom routes for reuse, rename or delete them in Saved Places, and reload their waypoints, coordinate mode and speed in one tap.\n- **Recent Map Searches**: Show recent searches below the map search bar for quick reuse without retyping.\n- **iOS 26+ Liquid Glass & Interaction Polish**: Refined Liquid Glass styling, sm",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.26",
-          "date": "2026-11-24T07:09:57Z",
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.26/WrapPin-Standard-1.0.26-build96-unsigned.ipa",
-          "size": 7161177,
-          "localizedDescription": "## WrapPin 1.0.26（Build 96）\n\n- **当前模拟目标** · 固定模拟时，地图单独标出当前目标。选中其他地点后，点「查看模拟位置」可以回到当前目标。#57\n- **精确选点** · 打开地图上的准星按钮，拖动地图或用摇杆微调。点「确认选点」后，再点「开始模拟定位」或「更换模拟位置」应用坐标。#58 #59\n- **选点面板** · 地点标题、收藏和清除按钮固定在面板上方。空间不足时可以滚动下方选项。\n- **收藏重命名** · 在「收藏与历史」里点收藏旁的铅笔，改名后保留原坐标和地址。#61\n\n### 安装\n\n- **Standard** · 使用 SideStore 等工具签装，运行时使用兼容的外部设备隧道。\n- **Tunnel** · 主 App 和内置扩展都需要支持 Packet Tunnel 的签名配置。\n\n两版均为未签名 IPA，支持 iOS/iPadOS 18.0 及以上。覆盖升级时使用原版本类型和签名身份。[安装说明](https://github.com/suversal/WrapPin/blob/v1.0.26/Documentation/Installation.zh-CN.md)\n\n[简体中文更新说明](https://github.com/suversal/WrapPin/blob/v1.0.26/Documentation/Re",
           "minOSVersion": "18.0"
         }
       ],
@@ -909,10 +918,20 @@
       "developerName": "Xanerix",
       "subtitle": "多平台短剧影视客户端",
       "localizedDescription": "Flutter 编写的短剧与影视客户端，包含全部站源并可在设置里逐个开关。支持追剧、观看记录、多用户、本地下载与备份。站源可用性取决于源站与网络状况。",
-      "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/app-v2.0.4-116/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/app-v2.0.5-117/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#3350D0",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2026-11-30T18:26:21Z",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.5-117/guoapp-2.0.5%2B117-ios-unsigned.ipa",
+          "size": 34755551,
+          "buildVersion": "117",
+          "buildNumber": "117",
+          "localizedDescription": "更新内容：\n\n- 扩展通用站源账号登录接口，声明 `account` 能力的站源均可在模块页和播放页直接登录与退出，支持自定义表单字段及滑块验证（#280，开发快照，需在实机验证）。\n- 青空站源账号登录自动完成滑块验证，自动验证失败时回退手动拖动。\n- 安装或更新支持游客账号的站源（如青空）时若未登录，自动用设备号注册游客账号并登录，失败时可手动登录。\n- 修复 macOS 跨应用切回窗口单击直接穿透触发暂停/播放，以及播放页方向键与空格等快捷键因焦点丢失间歇失效的问题（#283，macOS 切窗交互为开发快照，需在 macOS 实机验证）。\n- Windows 设置 › 播放 的「窗口置顶」下方新增「小窗置顶」开关，可关闭小窗强制置顶（#273）。\n- 最近搜索保存上限由 20 条提高至 100 条，并纳入 WebDAV 多端双向同步（#278）。\n- 设置 › 外观 的「在主页显示模糊封面按钮」「模糊所有界面的封面」默认开启，「开屏自动模糊封面」默认设为「仅限制级」。\n- 普通用户新增「允许浏览发现与搜索」权限开关，关闭后隐藏发现页与搜索，仅可观看追剧和观看记录中的剧集；管理员可在剧集详情页直接「为其他用户追剧」（#285）。\n- Android 新增蓝牙鼠标与空中飞鼠右键及侧键返回支持，电视模式自动隐藏系统状态栏，电视模式播放页支持单击切换控制栏、双击暂停/播放与进度条点击",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "2.0.4",
           "date": "2026-11-27T01:29:07Z",
@@ -931,16 +950,6 @@
           "buildVersion": "115",
           "buildNumber": "115",
           "localizedDescription": "更新内容：\n\n- 手机上标题栏和底栏更紧凑；往下翻时收起发现页的标题和底栏，快速往回翻时恢复（#208）。\n- 修复 Windows 触摸屏上左右滑切换分类时内容偏在半路不动。\n- 下拉刷新时往回推可以收起并取消刷新，拉过触发点后不再必定刷新。\n- 外观的预设色板新增「白色」，浅色使用白底，深色使用中性色。\n- 播放失败且已有进度时，可点「从头播放」从当前集开头重试。\n- 手机上点开剧集恢复先进详情页，设置 › 播放 新增「点开剧集直接播放」开关，电视以外可用，默认关闭（#214）。\n- 设置 › 代理 可按站源单独设置连接方式，未单独设置的站源跟随全局。\n- 发现页左右滑切换分类不再等待加载，未加载完的分类显示封面骨架，并提前加载相邻分类（#215）。\n- 发现页分类、下载页标签和详情页选集分组改为跟手翻页，左右两页同时可见，分类栏下划线随手指移动；发现页每个分类各自滚动和下拉刷新（#215）。\n- 分类栏选中文字颜色改为渐变过渡（#215）。\n- 移除打开详情页时封面飞入的过渡动画。\n- Windows 小窗拖到屏幕边缘自动收起，鼠标移到边缘展开，设置 › 摸鱼 可开启（#228）。\n- Windows 新增「贴边自动暂停」，小窗贴边收起时暂停，展开后继续。\n- 设置新增「摸鱼」分类，老板键和小窗贴边设置移入其中。\n- Windows 小窗拖近屏幕边缘时吸附到边缘，不再拖出屏幕",
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-11-19T01:03:04Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.2-114/guoapp-2.0.2%2B114-ios-unsigned.ipa",
-          "size": 34234019,
-          "buildVersion": "114",
-          "buildNumber": "114",
-          "localizedDescription": "更新内容：\n\n- 修复红果部分剧集提示「未返回兼容的媒体」，改用 H.265 线路。\n- 手机竖屏看横屏视频时可在简介下方切换多季，竖屏播放页的选集菜单也新增选季，切换后从该季上次位置继续。\n- 播放器上拉菜单顶部更紧凑，菜单间切换不再闪动。\n- 手机上点开剧集直接播放，返回直接回到列表，加载失败时仍显示详情页。\n- 已缓存的封面直接显示，不再闪烁。\n- 站源模块可在播放凭证里声明 `omitFetchMetadata`，请求视频时不带 Sec-Fetch 头（开发快照，需用声明该项的站源实测）。\n- Android 新增「硬解（修正偏蓝）」解码方式，用于海思等画面偏蓝的设备（#144，开发快照，需在海思电视上实测）。\n- Windows 升级 libmpv，改为 D3D11 直接渲染，移除 ANGLE 依赖（#164）。\n- 横屏锁定后左右两侧都显示锁图标并可解锁；竖屏的锁按钮移到右上角最右侧。\n- 红果弹幕的方括号表情显示为表情图（#143）。\n- 弹幕设置新增「合并重复」，同一时段的相同弹幕并成一条并标出次数（#143）。\n- 修复 Windows 最大化后进入全屏仍显示任务栏，退出全屏后恢复最大化（#152）。\n- 修复从 1.x 升级后红果分类缺少「听书」「小说」（#169）。\n- 红果听书的封面角标改为「听书 · 共 N 章」，搜索结果可区分短剧和听书（#179）。\n-",
           "minOSVersion": "15.1"
         }
       ],
