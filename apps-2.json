@@ -1,7 +1,7 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 126 个，按更新频率分成 3 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 128 个，按更新频率分成 3 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -296,6 +296,16 @@
       "category": "other",
       "versions": [
         {
+          "version": "2.3.0",
+          "date": "2026-12-01T13:25:01Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "size": 25073464,
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "localizedDescription": "## What’s new:\r\n- iPhone Duo support.\r\n- iPhone Duo oriented VLC mode, in tabletop mode, watch on the top half and keep VLC’s playback controls within reach on the bottom half.\r\n- Pinch to fill. Pinch out in VLC to fill the screen, then pinch in to fit the whole picture again.\r\n- Tamil and Turkish are now available in iTorrent.\r\n\r\n## Improvements:\r\n- Polished navigation and toolbars for iOS 27.\r\n- Refreshed download Live Activities on the Lock Screen.\r\n- Updated libtorrent to 2.1.2 \r\n- Improved Picture in Picture and AirPlay playback in VLC.\r\n- Refreshed the Patreon supporters list.\r\n\r\n## Fixe",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.2.0",
           "date": "2026-07-19T09:59:41Z",
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
@@ -313,16 +323,6 @@
           "buildVersion": "1",
           "buildNumber": "1",
           "localizedDescription": "## What’s new\r\n* Import/Export of RSS channels\r\n\r\n## Improvements\r\n* Files thumbnails now looks properly\r\n* Minor UI changes\r\n\r\n## Fixes\r\n* HTTPS trackers now works!\r\n* App crash on launch fixed\r\n* RSS magnet links now works\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.1.0-1...v2.1.1-1",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2025-10-25T08:40:14Z",
-          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.0-1/iTorrent.ipa",
-          "size": 7092275,
-          "buildVersion": "1",
-          "buildNumber": "1",
-          "localizedDescription": "## What’s new\r\n* iOS 26 Support, iTorrent fully adopted new Liquid Glass design\r\n* LibTorrent updated to version 2.0.11\r\n* On first launch, app will ask if you'd like to use Cellular connection, instead of disabling it by default\r\n* Added German localization by @soebbing in https://github.com/XITRIX/iTorrent/pull/369\r\n* Added Italian localization by @fraucs in https://github.com/XITRIX/iTorrent/pull/385\r\n* Added Polish localization by @yaptx in https://github.com/XITRIX/iTorrent/pull/391\r\n* Added Spanish localization  by @Deci8BelioS in https://github.com/XITRIX/iTorrent/pull/396\r\n\r\n## Fixes\r\n",
           "minOSVersion": "16.0"
         }
       ],
@@ -343,27 +343,27 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.0.7",
+          "date": "2026-12-01T13:37:16Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.7-release/STV-1.0.7b8-unsigned.ipa",
+          "size": 59198721,
+          "localizedDescription": "### i短剧 v1.0.7\n\n本版本带来了 **三端统一「频道折叠工作台」插件管理与首页频道管理重构**、**`idj1` 小说插件体系与统一书城体验**，并修复了 **桌面端首次备份与 iOS 的 WebDAV 同步兼容性**。\n\n#### 三端插件管理与首页频道管理全面重构（iOS / Android / Desktop）\n- **方案 B · 频道折叠工作台**：面向数百插件与数十订阅源规模重新设计后台管理：\n  - 顶部 3 卡健康总览（已启用/总计、可更新/运行异常、订阅源状态），点击直达对应筛选。\n  - 按内容频道（短剧 / 小说 / 漫画 / 音乐 / 长视频 / 直播）分组折叠抽屉，大分组默认自动收起，支持分组一键「全开 / 全停」、搜索与多维状态过滤、底部悬浮批量治理条（批量启用 / 停用 / 卸载）。\n  - 订阅源升级为两级结构（一级摘要卡 + 6 路并发刷新 + 清理失效；二级详情页支持订阅内搜索、分类筛选、安装态筛选、重复源提醒与按筛选批量安装/更新）。\n  - 全端采用真正虚拟化列表渲染（SwiftUI `List` / Compose `LazyColumn` 独立项 / Flutter `ListView.builder`），百级插件顺滑滚动。\n- **首页 Tab / 频道管理同步升级**：\n  - 三端首页「频道管理 / 顶部片源管理」同步升",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-12-01T06:20:32Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.6-release/STV-1.0.6b7-unsigned.ipa",
+          "size": 58414585,
+          "localizedDescription": "### i短剧 v1.0.6\n\n本版本重点完成了 **iOS / Android 手机端发热与功耗专项优化**，并全面修复了 **全端漫画插件加载、漫画三层预加载与桌面端键盘翻话体验**。\n\n#### 移动端（iOS / Android）发热与功耗深度优化\n- **消除静置与后台 Tab 持续渲染**：\n  - **iOS**：为根 Tab 容器注入 `rootTabActive` 可见状态，停用「我的」与空状态页常驻 60/120Hz `YMAnimatedWave` 波浪动画；音乐页私人 FM 波浪仅在播放且可见时动画；首页 `PosterHero` 6 秒自动轮播仅在当前可见来源与前台活跃时运行，彻底消除后台静置 CPU/GPU 空转（模拟器实测静置 CPU 降至 **0.0%**）。\n  - **Android**：移除 `RootScreen`、`HomeScreen`、`SiteFeedPage`、`DetailScreen`、`MangaDetailScreen`、`PlayerStage` 多处无效或叠加的全屏离屏 `layerBackdrop` 捕获；停用空状态页及音乐暂停时的 `DoodleCrayonWave` 无限动画。\n- **视频播放与弹幕渲染降耗**：\n  - **iOS**：弹幕移除每帧全屏高斯离屏滤镜 `addFilter(.shadow)` 与全",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.5",
           "date": "2026-12-01T02:08:24Z",
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.5-release/STV-1.0.5b6-unsigned.ipa",
           "size": 58406943,
           "localizedDescription": "### i短剧 v1.0.5\n\n本版本针对 **PC 桌面端（macOS / Windows）** 进行了全页面实机 UI 驱动逐屏审查与集中修复，彻底解决了 v1.0.4 升级后出现的横向栏全部居中、切换标签页面鬼影重叠串台、亮色模式断层以及多处布局与弹窗细节 Bug。\n\n#### 核心修复（P0）\n- **修复横向导航/分类栏全部居中**：重构 `HorizontalWheelScrollView` 为全宽左对齐，顶部片源栏、首页分组栏（全部/真人剧/漫剧/AI剧）、二级分类芯片与多维筛选行全部恢复严格左对齐，并加宽边缘渐隐遮罩避免箭头后透出半截文字。\n- **修复切换 Tab 后旧页面鬼影叠加串台**：重构 `DesktopShell` 保活标签层，将失活页面严格 `Offstage` 并停用 `TickerMode`、为每个页面补充不透明背景画布，彻底消除首页 / 找剧 / 音乐多页透明重叠，同时保留滚动与图片缓存。\n- **修复 `Wrap` 内胶囊按钮撑满整行并居中**：全站统一修正 `YMControlSurface` / `YMAsyncButton` 内 `Center(widthFactor: 1.0)`，修复设置页与播放页 7 档 EQ 音效芯片、插件配置选项等被撑成整行宽条的问题。\n- **修复亮色模式（暖纸昼光）首屏以下黑底断层与头图灰带折痕**：修复页面",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.4",
-          "date": "2026-11-30T15:15:22Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.4-release/STV-1.0.4b5-unsigned.ipa",
-          "size": 58406958,
-          "localizedDescription": "### i短剧 v1.0.4\n\n本版本全面重构并修复了 **PC 桌面端（macOS / Windows）** 与 **移动端（iOS / Android）** 的跨端体验，重点解决了移动端 `.idjbackup` 备份无法导入 PC、播放偶发黑屏与残帧、音乐与漫画交互短板、以及移动端频道排序与插件 WebView 登录等问题。\n\n#### 跨端核心修复与升级\n- **`.idjbackup` 备份 100% 跨端互通**：\n  - 修复 PC 端原先误用 Zlib 帧头导致 iOS / Android（RFC 1951 raw deflate）导出的 `.idjbackup` 无法导入的问题；同时兼容旧版 PC v1.0.3 备份与无后缀内容嗅探。\n  - 对齐 Apple 参考时间戳（`Double`）、`pluginSubscriptions` / `homeHidden` 键名，并完整互通 **四协议个人 NAS 配置** 与移动端音乐收藏，仍 100% 原样保留移动端小说等独立字段。\n  - 修复 macOS 原生文件选择器（`NSOpenPanel`）将 `.idjbackup` / `.idjplugin` 灰显不可选的问题。\n- **全局播放与弹幕偏好（四端统一）**：\n  - PC / iOS / Android 均新增全局默认视频倍速与弹幕默认设置（字号、透明",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.3",
-          "date": "2026-11-30T12:43:17Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.3-release/STV-1.0.3b4-unsigned.ipa",
-          "size": 58362661,
-          "localizedDescription": "### i短剧 v1.0.3\n\n本版本正式推出全新 **PC 桌面端（macOS / Windows）**，采用 **Rust 核心引擎（`idj_core`）+ Flutter 桌面端**架构，完整对齐移动端 `v1.0.2` 插件、音乐、同步与播放协议，并纳入四端统一自动构建发版流程。\n\n#### 主要更新\n- **全新 PC 桌面端（macOS Apple Silicon `.dmg` / Windows x64 便携 `.zip`）**\n  - **纯插件空壳，零内置片源，精简无小说模块**：复用完整 `idj1` QuickJS 安全沙箱（支持 `host.cookie.get/set`、父域 `cookieShare`、AES-GCM `aad`、`roUd` PNG-HLS 解包、内联加密 HLS、CENC MP4 代理、封面 `stripes`/`aes`/`xor` 解密与 SSRF 防护），兼容 MacCMS、TVBox/M3U 直播与漫画。\n  - **真·双窗口独立悬浮播放（macOS）**：一键弹出独立于主窗口的原生 `NSPanel` 置顶悬浮窗——主窗保持大尺寸继续找剧、刷榜、查演员；悬浮窗采用 `.nonactivatingPanel` 非抢焦置顶与 `.fullScreenAuxiliary` 全屏空间穿透，支持 **🎮 游戏超置顶**、**透明度",
           "minOSVersion": "16.0"
         }
       ],
@@ -594,6 +594,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.0.53",
+          "date": "2026-12-01T13:14:13Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.53/LiLite-1.0.53-unsigned.ipa",
+          "size": 34670468,
+          "localizedDescription": "**播放**\n\n- 起播更快：画面和声音同时打开；画面出来之前不再弹控件，也不再闪上一个视频的画面和弹幕。\n- 详情页数据没到之前先显示灰块，到了一次换上；点开简介不再盖住下面的视频。\n- 长按倍速时，高帧率 4K 的画面不再落后于声音。\n- 新增音量均衡，按稿件自带的响度调整，默认关闭。\n- 视频页的点赞、不喜欢、投币、收藏、分享改成一排玻璃圆钮。\n- 竖屏视频：可以清屏，默认显示完整画面，不再放大裁切；「⋯」里可以选铺满（#17）。\n\n**列表与搜索**\n\n- 首页、分区、排行榜、收藏、历史、搜索结果、UP 主空间等统一成一套样式：封面上放时长、进度和角标，页签改成下划线。\n- 搜索结果按类型排版：番剧带评分和选集，用户带最近的视频，专栏标题两行。\n- 搜索结果里的特殊字符不再显示成代码。\n\n**离线缓存**\n\n- 全屏播放和在线使用同一套播放界面：更多、倍速、字幕、弹幕都有，旋转不再露白边。\n- 列表、缓存视频页、分组页重做，多选操作放到底栏，删除确认在按钮旁边。\n\n**直播**\n\n- 直播间和直播首页重做：页头、弹幕区、输入条、分区；竖屏直播铺满。\n\n**首页、动态与评论**\n\n- 推荐过滤可以按发布时间，首页卡片可以显示发布日期（默认关闭）；网页端推荐也能屏蔽竖屏视频。\n- 动态页顶部和两级标签重做，加了写动态按钮。\n- 评论可以按用户名正则屏蔽；评论设置、推荐过滤从返回",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.52",
           "date": "2026-11-30T22:51:54Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.52/LiLite-1.0.52-unsigned.ipa",
@@ -607,14 +615,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.51/LiLite-1.0.51-unsigned.ipa",
           "size": 34237463,
           "localizedDescription": "**评论**\n\n- 评论详情（楼内）重做打开过程：直接停在要看的那条，不再先抽动再跳位置，点得早也一样；从「相关回复」点进较后面的楼层时，可以往上翻看前面的回复。\n- 楼内滚动更顺：表情图片没到时先占好位置，短评论不再反复计算「展开」。\n- 「展开更多评论」按官方位置放进评论列表里，点一下就地展开，不再跳页。\n- 粉丝装扮卡与序号不再叠在一起；收藏集装扮按官方的样子显示勋章和序号。\n- 评论详情去掉下拉刷新。\n- 点赞、点踩、分享、回复换成同一套图标；「置顶」与正文同一行；回复预览显示表情图片；「展开」和文字同一行；评论字号跟随应用字体设置。\n- 滚动、按压时，名字、点赞图标不再从别的行掉下来。\n\n**播放**\n\n- 弹幕设置加「弹幕速度」，0.5 到 2 倍。\n- 双击中间始终是暂停或播放：快进、快退之后接着双击中间，不再被算成继续跳。\n- 双击快进、快退之后，隔开的单击不再当成继续跳。\n- 长按倍速的提示换成半透明的细胶囊；视频页按钮行跟着界面缩放。\n- 充电专属视频可以从简介或播放失败处去充电，充完自动刷新。\n- 后台没有东西在播时放开音频，不再和别的设备抢耳机；后台打开的视频等回到前台再播。\n\n**直播间**\n\n- 「更多」里加「弹幕设置」，弹幕的大小、速度、区域可以在直播间里直接调。\n- 竖屏直播铺满画面，聊天不再盖在中间那条画面上。\n- 聊天和输入条重做：连续开合键盘时",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.50",
-          "date": "2026-11-29T10:12:39Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
-          "size": 29162122,
-          "localizedDescription": "**弹幕**\n\n- 修复弹幕闪烁：画面尺寸、弹幕样式或规则变化时，屏上的弹幕原地换到新位置，不再整屏清掉重来；切清晰度、换线路时等新画面出来再继续。\n- 暂停、缓冲、拖动进度后，弹幕不再来回抽动。\n- 弹幕提前加载下一段，失败会自动重试。\n- 被撤回、被屏蔽的弹幕立即消失。\n- 切换账号后，离线视频的弹幕会重新读取。\n\n**输入**\n\n- 修复微信输入法语音转文字说一个字就被打断的问题（评论、动态、私信、弹幕和直播间）。\n- 修复直播间用拼音输入时，没选完的字被改写的问题。\n- 输入栏贴键盘更紧，不再躲到键盘后面。\n\n**直播间**\n\n- 点一条留言，操作改成贴着那一行弹出的菜单：回复、复制、主页、屏蔽、举报，不再弹出整页。点飞行中的弹幕只停住那一条。\n- 写弹幕时聊天跟着输入栏一起上移，不再闪到旧消息，聊天较长时也不再往回滚。\n\n**视频页**\n\n- 按官方调整评论排版：时间和属地移到名字下面，赞、踩、分享、回复排成一行，正文行距加大；评论数字小一号，标签栏收矮。\n- 「赞助」等标签与标题放在同一行。\n- iPad 和 iPhone Duo：点作者时，面板从右栏滑入，播放器下的简介不再消失，左上角「返回视频」可以关掉；列表里有日期、播放和弹幕数。\n- 修复评论滚动时，点赞、点踩图标偶尔从上方掉下来的问题。\n- 竖屏视频发弹幕、看评论时，画面缩放跟着输入栏走，不再缩过头又弹回，弹幕",
           "minOSVersion": "17.0"
         }
       ],
@@ -1060,6 +1060,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "5.5.0",
+          "date": "2026-12-01T09:08:10Z",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.0/Mornye-v5.5.0-ios-unsigned.ipa",
+          "size": 35990172,
+          "localizedDescription": "## What's New\n\n### Added\n\n- **Live Radio, Podcasts and Audiobooks**: A new *Radio* tab plays live stations, follows podcasts with new episodes on Home, and plays audiobooks from your folders with chapters and bookmarks. Turn it on in *Settings > Podcasts and audiobooks*.\n- **Flatpak for Linux**: Install Mornye from the release bundle and open it from the application menu.\n- **Dolby Atmos on Windows**: Dolby Digital Plus and AC-4 songs play through Windows' own Dolby decoders. Thanks @xCrypti.\n- **CUE Sheets Play Directly**: An album kept as one file with a `.cue` sheet plays track by track fro",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "5.4.5",
           "date": "2026-11-24T16:54:31Z",
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.4.5/Mornye-v5.4.5-ios-unsigned.ipa",
@@ -1073,14 +1081,6 @@
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.4.0/Mornye-v5.4.0-ios-unsigned.ipa",
           "size": 41067187,
           "localizedDescription": "### New Features\n\n- **home**: Let Continue listening be left off Home\n- **motion**: Give Mornye Apple-style springs and Material a true fade through\n- **metadata**: Rebuild track details on the collection header for both styles\n- **downloads**: Save the album cover as folder.jpg in the album folder\n- **link**: Show Play together in the computer's Devices\n- **link**: Share a phone's storage access songs with other phones\n- **link**: Serve songs the app lends to the Link server\n- **link**: Add Share with other phones to the phone's Link page\n- **link**: Host Link on a phone while it is open or p",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "5.3.1",
-          "date": "2026-11-05T10:34:12Z",
-          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.3.1/Mornye-v5.3.1-ios-unsigned.ipa",
-          "size": 38671004,
-          "localizedDescription": "### New Features\n\n- **artist**: Give Mornye's album card Music's plus and note\n- **search**: Drop Mornye desktop's filter chips, as in Music\n- **artist**: Shuffle an artist's Library songs from the Mornye hero\n- **mornye**: Music's glass inspector, player actions and Home text\n- **home**: Make Mornye's Home Music's own, picks included\n- **home**: Recently Played and extension playlists for Mornye\n- **theme**: Move a stored red Mornye accent to blue once\n- **search**: Mornye Top Results and a compact desktop toolbar\n- **home**: Open Mornye Home with Top Picks banners\n- **mornye**: Pour menus, f",
           "minOSVersion": "16.0"
         }
       ],
@@ -1177,6 +1177,48 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/images/detail.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/images/player.webp"
+      ]
+    },
+    {
+      "name": "NeoFreeBird",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "NeoFreeBird",
+      "subtitle": "Modified Twitter with classic branding and QoL tweaks",
+      "localizedDescription": "NeoFreeBird is a modified Twitter app with classic branding reverts, BHTwitter, and other quality-of-life modifications. Open the NeoFreeBird settings by holding the Twitter/X icon at the top of the main feed.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
+      "tintColor": "#ADD628",
+      "category": "other",
+      "versions": [
+        {
+          "version": "7.4.0",
+          "date": "2026-11-30T17:48:50Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-Twitter_7.4.0_12.46.1.ipa",
+          "size": 322963218,
+          "localizedDescription": "# Version 7.4.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the “Calls” button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated “Block Link Tracking” to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the “Videos” and “Articles” tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental “Undo refresh” option for all users\r\n- Added a vertical tab bar option for iPhone Duo by @SeahDev in https://git",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "6.11.0",
+          "date": "2026-11-30T17:48:33Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.0/NeoFreeBird-sideloaded-Twitter_6.11.0_12.46.1.ipa",
+          "size": 322942351,
+          "localizedDescription": "# Version 6.11.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the “Calls” button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated “Block Link Tracking” to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the “Videos” and “Articles” tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental “Undo refresh” option for all users\r\n- Added a vertical tab bar option for iPhone Duo by @SeahDev in https://gi",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.3.1",
+          "date": "2026-11-06T21:49:13Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.1/NeoFreeBird-sideloaded-Twitter_7.3.1_12.39.ipa",
+          "size": 273601732,
+          "localizedDescription": "# Version 7.3.1\r\n\r\n## New Features\r\n- Add a toggle for the Split View on iPad\r\n- Add support for the Split View on macOS (tested) and iPhone Duo (untested)\r\n- Added a toggle to hide the “Made on X” footer\r\n- Added a section in settings to thank all translators for NeoFreeBird!\r\n- Updated X to 12.39\r\n\r\n## Fixes\r\n- Fixed the sharing domain not working\r\n- Fixed issues with custom tints and the classic tab bar\r\n- Fixed tab labels not showing on the old design\r\n- Fixed the legacy tab selector not respecting the profile button\r\n- Fixed the blur when scrolling from not being dim when dim theme was en",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline3.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline4.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline5.webp"
       ]
     },
     {
@@ -1357,6 +1399,14 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.0.12",
+          "date": "2026-12-01T14:56:52Z",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.12/OpenScreenSharing.ipa",
+          "size": 11817127,
+          "localizedDescription": "* Fixes and improvements",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.11",
           "date": "2026-11-26T04:39:39Z",
           "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.11/OpenScreenSharing.ipa",
@@ -1370,14 +1420,6 @@
           "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.10/OpenScreenSharing.ipa",
           "size": 11765704,
           "localizedDescription": "* Replace floating toolbar handle with assistive ball\n* Fixes and improvements",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.9",
-          "date": "2026-11-23T11:24:00Z",
-          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.9/OpenScreenSharing.ipa",
-          "size": 11742697,
-          "localizedDescription": "* Add High Definition option for Internet connections\r\n* Add multiple addresses and Tailscale discovery\r\n* Fixes and improvements",
           "minOSVersion": "15.0"
         }
       ],
@@ -1780,30 +1822,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/list.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/area.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/auth.webp"
-      ]
-    },
-    {
-      "name": "Reloc",
-      "bundleIdentifier": "dev.reloc.ios",
-      "developerName": "Reukix",
-      "subtitle": "外设级定位模拟工具",
-      "localizedDescription": "通过本机回环连接系统服务，以 iAP2 / MFi-v3 / NMEA 外设身份向系统下发实时坐标，实现定位模拟。需要外部代理提供指向 10.7.0.1 的本机回环，并先导入配对文件；仅支持 iPhone（iOS 17.0+）。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Reloc/icon.webp",
-      "tintColor": "#3CCCB4",
-      "category": "other",
-      "versions": [
-        {
-          "version": "1.0.7",
-          "date": "2026-11-29T08:58:46Z",
-          "localizedDescription": "## Reloc v1.0.7\r\n\r\n### 更新\r\n\r\n- **内部地图方向箭头跟随**：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\r\n- **手绘轨迹支持续画与分段撤销**：单指画完一节后支持保留绘图态，双指平移或缩放地图后可从蓝色终点磁吸续接下一节（靠近最初绿色起点松手自动闭合绕圈），退出绘图后也提供独立「续画」入口，撤销升级为最多 20 层分段撤销栈。\r\n- **轨迹模拟自由调节配速**：步行与跑步模式下支持按配速（步进 `5s/km`）直接滑动及 `-` / `+` 微调；点击配速或速度胶囊可在模拟前与模拟中途实时打开自由配速面板，支持精确到 1 秒的「分 / 秒」调节、常用配速一键切换及 `km/h` 直接输入。\r\n- **页面内一键切换预设路线**：轨迹卡片新增横向已保存预设快捷栏，一键切换已保存路线及对应配速、循环与停靠目标配置，标题栏右侧新增独立书签按钮快速保存当前路线。\r\n- **拟真卫星遥测与 EGM96 大地水准面**：在 `$GPGGA` / `$GPRMC` 报文中引入随时间自然缓慢波动的卫星数、HDOP、微漂移速度/航向与内置 EGM96 全球大地水准面起伏值，并新增 Stash 防回弹代",
-          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
-          "size": 4749498,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Reloc/images/location.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Reloc/images/pair.webp"
       ]
     },
     {
