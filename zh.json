@@ -578,5 +578,9 @@
   "com.wm0104.RepoPocket": {
     "subtitle": "随身 GitHub 仓库管家",
     "description": "在 iPhone、iPad 上浏览 GitHub 与管理 Git 项目：浏览仓库与代码、编辑提交、管理发行版与 Actions，并支持本地 Git 操作。"
+  },
+  "com.frizzlem.sideinstaller": {
+    "subtitle": "免电脑装 SideStore",
+    "description": "在 iPhone 上直接安装 SideStore 与 LiveContainer，全程不用电脑：配对文件、证书配置等整个安装流程都在设备上完成。面向 iOS 27 的侧载安装工具。"
   }
 }

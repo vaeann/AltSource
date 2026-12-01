@@ -33,6 +33,8 @@ exclude = [
   # 上面几个应用在上游还有 beta 通道的独立条目，稳定版删掉后会顶上来，一并排除
   "com.rileytestut.Clip.Beta",
   "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+  # 2026-12-02：SideInstaller 官方源捎带的影视应用，本次只收 SideInstaller
+  "FrizzleM.NightFlix",
 ]
 
 # 源信息
@@ -172,6 +174,11 @@ tier = 0
 [[upstream]]
 label = "知乎-- 官方"
 url = "https://github.com/huamurui/zhihu-minus-minus/releases/latest/download/altstore-source.json"
+tier = 0
+
+[[upstream]]
+label = "SideInstaller 官方"
+url = "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/frizzlem.json"
 tier = 0
 
 # ==========================================================
