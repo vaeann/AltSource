@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 128 个，按更新频率分成 3 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 129 个，按更新频率分成 3 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -44,8 +44,16 @@
       "localizedDescription": "记录每个邮箱、手机号注册或绑定了哪些网站和 App。支持卡包视图、关系图、隐私打码与可选的端到端加密同步，数据默认仅保存在本地。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp",
       "tintColor": "#672CB8",
-      "category": "other",
+      "category": "utilities",
       "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-02T10:43:44Z",
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.7/Atlas.ipa",
+          "size": 4780507,
+          "localizedDescription": "## 更新内容\n\n- 可更换 App 图标：新增「星轨」图标（iOS / Android）\n- 密码（iOS / 安卓，仅本机）：网站与 App 的详情页加「密码」——可以存一个密码，只放在这台设备的系统钥匙串里，查看和复制都要先验证面容 / 指纹或锁屏密码，复制 30 秒后自动清除；不同步、不备份、不导出。同时去掉 dev 上还没发布的「密码存在哪」（选择密码管理器 + 一键打开）\n- iOS：卡包 AppGrid 拆出的 grid 加 @ViewBuilder，修复「不透明返回类型没有 return 语句」导致 iOS 编译失败\n- 卡包：选中卡片下面的网站与 App 最多显示两行——超过 8 个时显示 7 个加一个「+N 全部」，8 个以内全部显示、不加「+N」（原来最多三行：11 个加「+N 全部」）\n- 卡包：滑到最后一张虚线「添加邮箱 / 添加手机号 / 添加微信或 QQ」卡片时，下面不再突然换成「全部网站与 App」和全部 App，改成一行灰色小字「添加后，它注册过的网站会出现在这里」，淡入淡出切换；「最近添加」不变\n- 关系图：右边的 App 也能点一下聚焦——第一次点 App 只聚焦它（放大一点、只亮它的连线和它连着的邮箱 / 手机号 / 微信或 QQ 卡片，其他都变暗），再点一次才打开详情，和左边卡片一样；点卡片会把聚焦换到卡片，点空白处取消；网页缓存 atla",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.6",
           "date": "2026-11-29T04:50:31Z",
@@ -60,14 +68,6 @@
           "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.5/Atlas.ipa",
           "size": 4468980,
           "localizedDescription": "## 更新内容\n\n- version.json：2.5 更新说明\n- 编辑 App：更换图标菜单加入「从 App Store 搜索」（iOS / 安卓 / 网页）。打开即用当前名称搜索，改名后防抖再搜；点结果立刻显示图标，并按添加流程下载、缩成 128px 保存；取消不改动；没有结果显示「没有找到」，断网显示「网络不可用」；图标下载中暂不能保存，下载失败保留原图标\n- 安卓：弹出页上滑时不画阴影（整屏圆角层的 20dp 阴影每帧重算），停稳后随玻璃一起淡入\n- iOS：切回「全部 App」时分类标签仍会闪成灰白块（录屏确认是页面已显示后玻璃重新生成），未选中标签改用平面玻璃底色、不再用实时 glassEffect；同时恢复 fad995e（关系图页切换主题用定格位图，之前误以为是它导致闪烁而撤回）\n- 安卓：弹出页上滑一直有点卡（液态玻璃之前就有）。加入 profileinstaller，安装时就装好 Compose / Material3 自带的 baseline profile；蓝奏云侧载的 APK 拿不到 Play 的云端配置，之前 Compose 长期以解释 / JIT 运行\n- 安卓：弹出页上滑卡顿（滑动时每帧都对整屏背景重新模糊 + 透镜着色器）。弹出页移动 / 拖动时先用不透明底色，停稳后 0.22 秒淡入液态玻璃；标签栏不变\n- 撤回 fad995e：drawHie",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.4",
-          "date": "2026-11-26T04:38:00Z",
-          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.4/Atlas.ipa",
-          "size": 4351784,
-          "localizedDescription": "## 更新内容\n\n- 安卓：QQ 图标改用和网页同一个企鹅轮廓（之前画出来像一条鱼）\n- 软件更新页（iOS / 安卓）：打开即检查，显示当前版本、更新日志和去下载，自动检查更新开关移入；检查失败不计入每日一次；关系图删除后立即一致（不再残留焦点 / 节点状态）\n- 检查更新：iOS / 安卓发现新版本时弹窗（version.json 随网页发布、发版时自动更新）；「更多」里加入源代码 / GitHub 仓库\n- 2.6 iOS：设置页拆成几部分，修复编译器类型检查超时\n- 2.6 安全：应用锁（iOS / Android）、导出前验证、备份密码加密（三端通用）\n- 2.5：成人 App 过滤、复制账号、自动绑定、示例数据不覆盖、操作演示、QQ 多绑定、两级隐藏、分享星图\n- 2.4 登录重构：登录是 App 和身份之间的连线；Apple ID 改为邮箱/手机号上的标记；先选 App 再选身份；关系图每个号一个节点；重复身份一次性确认合并\n\n## 下载\n\n- **Atlas.apk**：安卓（Android 8.0+），直接安装；覆盖安装，数据保留。\n- **Atlas.ipa**：iPhone（iOS 17+），未签名，用 SideStore / 爱思助手 / Sideloadly / 全能签自签后安装。\n- 网页版：https://huichen.dev/account-atl",
           "minOSVersion": "17.0"
         }
       ],
@@ -119,7 +119,7 @@
       "localizedDescription": "开源漫画阅读器，通过扩展机制添加在线漫画源，支持书架追踪、离线下载与本地文件阅读。GPL-3.0 开源，可在设置里安装社区扩展源。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/icon.webp",
       "tintColor": "#BFCB38",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "0.9.1",
@@ -162,7 +162,7 @@
       "localizedDescription": "Apple Wallet 卡片样式与锁屏密码主题定制工具，可自行设计卡片外观与密码键盘主题。部分功能依赖较新的 iOS 版本，实际可安装版本以安装包元数据为准。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/icon.webp",
       "tintColor": "#B18E2F",
-      "category": "other",
+      "category": "lifestyle",
       "versions": [
         {
           "version": "1.3.2",
@@ -203,7 +203,7 @@
       "localizedDescription": "开源跨平台动画播放应用，这里提供的是上游发布的未签名 iOS 构建，需要自备证书签名后安装。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
       "tintColor": "#3D90CB",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "5.2.5",
@@ -250,8 +250,16 @@
       "localizedDescription": "多平台动漫应用，支持多番剧源切换、实时超分辨率、弹幕过滤、追番管理与离线缓存。安装包来自上游发布，需自行签名。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
       "tintColor": "#8633C1",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
+        {
+          "version": "1.5.29",
+          "date": "2026-12-03T00:07:41Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
+          "size": 41583725,
+          "localizedDescription": "- 新增消息中心\r\n- 新增显示未识别剧集的功能\r\n- 新增番剧纠错功能\r\n- 新增网络图片缓存功能\r\n- 新增缓存清理功能\r\n- 观看记录页面新增搜索功能\r\n- 观看记录页面新增云端/本地/画廊(本地)\r\n- 安卓平台新增帧率设置功能\r\n- 优化性能\r\n- 优化错误页UI\r\n- 修复退出播放页面时系统媒体控制器不消失的问题\r\n- 修复安卓平台应用内更新没有存储权限的问题\r\n- 尝试修复平板会变成TV模式的问题",
+          "minOSVersion": "12.0"
+        },
         {
           "version": "1.5.28",
           "date": "2026-11-27T01:01:29Z",
@@ -266,14 +274,6 @@
           "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.27/anich-ios-no_sign-1.5.27.ipa",
           "size": 41226765,
           "localizedDescription": "- 修复内存泄漏的问题",
-          "minOSVersion": "12.0"
-        },
-        {
-          "version": "1.5.26",
-          "date": "2026-10-01T23:19:57Z",
-          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.26/anich-ios-no_sign-1.5.26.ipa",
-          "size": 41219984,
-          "localizedDescription": "- 修复应用有时会莫名卡死的问题\r\n- 降低部分组件的刷新频率以优化性能\r\n- 修改观看记录上传逻辑以降低服务器压力\r\n- 修改本地缓存的检测逻辑",
           "minOSVersion": "12.0"
         }
       ],
@@ -291,7 +291,7 @@
       "localizedDescription": "跨平台追番应用，支持 Bangumi 收藏同步与弹幕播放，可离线缓存。AGPL-3.0 开源。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/icon.webp",
       "tintColor": "#2D6EB7",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "2.7.1",
@@ -332,7 +332,7 @@
       "localizedDescription": "集找番、追番、看番于一体的弹幕追番平台，支持 Bangumi 云收藏同步、离线缓存、BitTorrent 下载与弹幕云过滤。基于 Kotlin 与 Compose Multiplatform 实现。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
       "tintColor": "#7CD533",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "6.4.1",
@@ -442,7 +442,7 @@
       "localizedDescription": "Applesauce 能在现代 iPhone 上运行受支持的 32 位 iOS 老游戏，不需要越狱，但需要开启 JIT。适合回味早期的 iPhone 独占游戏。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/icon.webp",
       "tintColor": "#3394D5",
-      "category": "other",
+      "category": "games",
       "versions": [
         {
           "version": "0.4.2",
@@ -483,14 +483,14 @@
       "localizedDescription": "基于 PCSX2 的开源 PlayStation 2 模拟器，带原生 ARM64 JIT 重编译器，可在手机、PC 与掌机上运行 PS2 游戏。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
       "tintColor": "#712ED5",
-      "category": "other",
+      "category": "games",
       "versions": [
         {
-          "version": "2.6.1-nightly.20261129.1658",
-          "date": "2026-11-29T17:28:13Z",
+          "version": "2.6.1-nightly.20261202.0547",
+          "date": "2026-12-02T06:19:40Z",
           "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261129/ARMSX2-nightly-20261129-c727c2d13c-iOS-arm64.ipa",
-          "size": 41401946,
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261202/ARMSX2-nightly-20261202-b97f4f1e49-iOS-arm64.ipa",
+          "size": 41401936,
           "minOSVersion": "17.0"
         }
       ],
@@ -506,7 +506,7 @@
       "developerName": "ARMSX2",
       "subtitle": "PS3 模拟器 iOS 移植",
       "localizedDescription": "基于 RPCS3 的 PlayStation 3 模拟器移植版，需要 A14 或更新芯片、iOS 17.4 以上。运行游戏还需要开启 JIT，并自备 PS3 系统软件与游戏镜像。重签时请保留原始 entitlements，当成完全未签名包处理会丢权限并闪退。",
-      "iconURL": "https://raw.githubusercontent.com/ARMSX2/ARMSX3/ios-0.0.4/ios/app/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/ARMSX2/ARMSX3/ios-0.0.5/ios/app/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#2F4DC5",
       "category": "games",
       "versions": [
@@ -516,7 +516,9 @@
           "downloadURL": "https://github.com/ARMSX2/ARMSX3/releases/download/ios-0.0.5/ARMSX3-0.0.5.ipa",
           "size": 49793978,
           "localizedDescription": "## First boot and memory\r\n\r\n**Games with more than one executable boot sooner.** The first boot used to compile every executable on the disc, such as a multiplayer or Zombies build, before the game showed anything. Now the boot compiles only the executable being started, along with the game's libraries as before, and each of the others compiles the first time the game starts it. With two compile threads on a Mac, Call of Duty: Black Ops reached its first frame in 125 s instead of 335 s, Black Ops II in 147 s instead of 273 s and Ghosts in 98 s instead of 186 s.\r\n\r\n**The first multiplayer start",
-          "minOSVersion": "17.4"
+          "minOSVersion": "17.4",
+          "buildVersion": "13",
+          "buildNumber": "13"
         },
         {
           "version": "0.0.4",
@@ -524,9 +526,7 @@
           "downloadURL": "https://github.com/ARMSX2/ARMSX3/releases/download/ios-0.0.4/ARMSX3-0.0.4.ipa",
           "size": 46267291,
           "localizedDescription": "## Graphics and memory\r\n\r\n**Faster frame submission.** MoltenVK now turns each frame into Metal work on its own thread instead of on the graphics thread, so the graphics thread spends almost no time submitting a frame. Framebuffers are now freed only after the GPU has finished with them, which this needed. Thanks to RewindBox, whose work led to this.\r\n\r\n**Freed textures give their memory back.** Large texture allocations now get memory of their own, which goes back to iOS when the texture is freed. Before, one texture still in use kept a whole 64 MB block, and One Piece held 2.3 GB of blocks f",
-          "minOSVersion": "17.4",
-          "buildVersion": "7",
-          "buildNumber": "7"
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.0.3",
@@ -550,7 +550,7 @@
       "localizedDescription": "在一个应用里管理多个 Apple ID 的不同区服商店，可即时切换、浏览并下载各区的官方 IPA，保留可搜索的历史版本库，全程不用登出设备。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/icon.webp",
       "tintColor": "#C3A430",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "4.2.2",
@@ -666,7 +666,7 @@
       "localizedDescription": "Beans Music 是用 SwiftUI 写的开源音乐播放器，聚合多个音乐平台，支持本地歌单、歌词显示、下载离线与高度可定制的播放界面。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Beans-Music/icon.webp",
       "tintColor": "#32BD8F",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "1.6.6",
@@ -687,6 +687,53 @@
       ]
     },
     {
+      "name": "BiliFast",
+      "bundleIdentifier": "com.kaichuan.bilifast",
+      "developerName": "KaiC",
+      "subtitle": "还是熟悉的味道，就是快了亿点点",
+      "localizedDescription": "从零写的第三方 B 站客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与哔哩哔哩无关。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
+      "tintColor": "#B96827",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-03T07:11:18Z",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-4/BiliFast-1.5.0-4.ipa",
+          "size": 19391555,
+          "buildVersion": "4",
+          "buildNumber": "4",
+          "localizedDescription": "## 更新内容\n\n- 新增更多播放设置（小屏 ⋮ 里）：可关闭全屏时的同时在看人数，可选是否优先播放 HDR\n- 弹幕开关改为默认不记忆，和官方一致；想记住可在 播放设置 → 弹幕/字幕设置 打开“记忆弹幕开关状态”\n- 修复直接搜索默认词时带上“几小时前更新”的问题\n- 细节优化\n\n## 安装\n\n未签名的 IPA，用 SideStore、AltStore、Sideloadly 或 Feather 签名后安装。免费 Apple ID 的签名 7 天后过期，到期重签就行，数据不会丢。\n\nSideStore、AltStore Classic 和 Feather 可以添加源 `https://github.com/KaiC5504/BiliFast/releases/latest/download/source.json`，之后新版本直接在里面更新。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-11-15T13:10:32Z",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.4.0-2/BiliFast-1.4.0-2.ipa",
+          "size": 16056384,
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "localizedDescription": "## 更新内容\n\n- 新增应用图标：设置 → 应用图标，可换成猫猫图标\n- 改用系统字体，安装包更小\n- 设置页精简：BTR 单独一页，版本号移到页面底部\n\n## 安装\n\n未签名的 IPA，用 SideStore、AltStore、Sideloadly 或 Feather 签名后安装。免费 Apple ID 的签名 7 天后过期，到期重签就行，数据不会丢。\n\nSideStore、AltStore Classic 和 Feather 可以添加源 `https://github.com/KaiC5504/BiliFast/releases/latest/download/source.json`，之后新版本直接在里面更新。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-11-08T19:09:55Z",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.3.0-11/BiliFast-1.3.0-11.ipa",
+          "size": 19153109,
+          "buildVersion": "11",
+          "buildNumber": "11",
+          "localizedDescription": "未签名的 IPA，用 SideStore、AltStore、Sideloadly 或 Feather 签名后安装。免费 Apple ID 的签名 7 天后过期，到期重签就行，数据不会丢。\n\nSideStore、AltStore Classic 和 Feather 可以添加源 `https://github.com/KaiC5504/BiliFast/releases/latest/download/source.json`，之后新版本直接在里面更新。",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/images/video.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/images/landscape.webp"
+      ]
+    },
+    {
       "name": "BiliSponsorBlock",
       "bundleIdentifier": "tv.danmaku.bilianime",
       "developerName": "lcmovie",
@@ -694,7 +741,7 @@
       "localizedDescription": "BiliSponsorBlock 是官方哔哩哔哩 App 的空降助手插件，通过注入 dylib 实现 SponsorBlock 片段识别、提示与自动跳过，数据来自 BilibiliSponsorBlock 项目。需要自行注入到 B 站客户端里使用。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp",
       "tintColor": "#C29127",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "9.10.0",
@@ -719,7 +766,7 @@
       "localizedDescription": "BitChord 是开源的 YouTube Music 客户端，从安卓版移植而来。可以搜索、播放、管理播放列表，界面原生，支持后台播放。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/icon.webp",
       "tintColor": "#2BCE33",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "1.0.2",
@@ -744,7 +791,7 @@
       "localizedDescription": "Flutter 构建的漫画阅读器，通过插件机制接入图源，已支持哔咔、禁漫、E-Hentai、nhentai、拷贝漫画、包子漫画等多个来源。MPL-2.0 开源。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
       "tintColor": "#CE2BBB",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "3.1.2",
@@ -834,7 +881,7 @@
       "localizedDescription": "Chance 是用 Flutter 写的图板（imageboard）浏览器，支持 iOS 与安卓，可以浏览、发帖、收藏与下载图片。内容由各图板站点自行提供。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/icon.webp",
       "tintColor": "#85B12F",
-      "category": "other",
+      "category": "social",
       "versions": [
         {
           "version": "1.2.9",
@@ -859,7 +906,7 @@
       "localizedDescription": "使用 SwiftUI 开发的 B 站第三方客户端实验项目，重点探索更轻量的 B 站浏览、动态、视频播放和弹幕体验。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
       "tintColor": "#6BB828",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "2.0.0",
@@ -899,7 +946,7 @@
       "localizedDescription": "粘贴一个链接就能解析并高速下载：支持夸克、百度、115、阿里云盘、Google 云端硬盘、OneDrive、PikPak、天翼云盘、Dropbox、蓝奏云、城通以及自建 WebDAV 等网盘，也支持抖音、哔哩哔哩、YouTube、X 等平台的短视频、网页内嵌视频、GitHub 文件与磁力链接。多连接分片并发、断点续传，锁屏或切到后台由系统接着下载，进度显示在锁屏与灵动岛。提取码、口令、带文案的整段分享文字都能直接粘贴识别。开源免费、无广告，所有解析都在手机本地完成，登录凭证只存系统钥匙串。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/icon.webp",
       "tintColor": "#BB832A",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "1.4.2",
@@ -940,7 +987,7 @@
       "localizedDescription": "面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/icon.webp",
       "tintColor": "#6B26BA",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "0.1.4",
@@ -983,7 +1030,7 @@
       "localizedDescription": "基于 Tauri 2、Vue 3 和 Rust 的非官方酷安第三方客户端，支持浏览动态、搜索、收藏、私信等功能。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
       "tintColor": "#2A4CBB",
-      "category": "other",
+      "category": "social",
       "versions": [
         {
           "version": "1.49.0",
@@ -1024,7 +1071,7 @@
       "localizedDescription": "D2R Mobile 让《暗黑破坏神 2：重制版》能在 iPhone、iPad 与 Apple 芯片 Mac 上离线运行，原生 ARM 构建。需要自备正版游戏文件，程序本身不提供任何游戏资源。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/icon.webp",
       "tintColor": "#C42BB0",
-      "category": "other",
+      "category": "games",
       "versions": [
         {
           "version": "1.0.1",
@@ -1058,7 +1105,7 @@
       "localizedDescription": "Dartotsu 是开源的动漫管理与观看客户端，通过 AniList 同步追番进度，支持在线观看、下载离线、记录已看集数与评分。跨 iOS、Android 与桌面端。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp",
       "tintColor": "#5E23BC",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "1.2.2",
@@ -1177,7 +1224,7 @@
       "localizedDescription": "受 ipatool 启发的 iOS 应用。用你自己的 Apple ID 登录，搜索 App Store、把任意应用下载成 IPA（含旧版本），并直接安装或分享，无需越狱。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/icon.webp",
       "tintColor": "#2AC04D",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "1.4",
@@ -1218,7 +1265,7 @@
       "localizedDescription": "Linux.do 论坛的原生 iOS 客户端，UIKit 与 Swift 编写，主应用不使用 SwiftUI。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
       "tintColor": "#D39326",
-      "category": "other",
+      "category": "social",
       "versions": [
         {
           "version": "1.8.8.1",
@@ -1259,30 +1306,30 @@
       "localizedDescription": "开源免费的第三方抖音客户端（非官方），原生 SwiftUI 编写，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
       "tintColor": "#B4472B",
-      "category": "other",
+      "category": "social",
       "versions": [
+        {
+          "version": "2.0.7",
+          "date": "2026-12-02T17:30:40Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.7/DouDuo-2.0.7-unsigned.ipa",
+          "size": 22015999,
+          "localizedDescription": "# DouDuo 2.0.7 · 作者页跟着视频换人 · 下播的直播自动跳过 · 更省电\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 推荐\n- 划到的直播卡如果已经下播，会提示一下并自动跳过，不再停在黑屏上。\n\n## 作者页\n- 侧栏的作者主页会跟着你划到的视频换成对应作者，不再停在上一个人。\n\n## 播放\n- 静音保活只在连着蓝牙耳机时启用，用扬声器或有线耳机时不再多耗电。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0.6",
+          "date": "2026-12-02T07:05:15Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.6/DouDuo-2.0.6-unsigned.ipa",
+          "size": 22008261,
+          "localizedDescription": "# DouDuo 2.0.6 · 刷到直播更快出画面 · 评论验证后能正常关闭 · 播放时屏幕常亮\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 推荐\n- **刷到直播更快出画面**：手指开始往直播那一页划就提前连上，松手停住时画面直接接上；没划过去会立刻断开，看视频时不额外花流量。\n- 直播卡不再先闪一张截图，直接显示直播画面。\n\n## 评论\n- 发评论遇到抖音身份验证时，验证页重新显示加载进度，超时会提示。\n- 验证完成后评论区可以正常关闭（iPhone Duo 上之前可能卡住关不掉）。\n\n## 关注\n- 刚从后台切回来时点关注更稳，不再偶尔被拒。\n\n## 播放\n- 看视频和直播时屏幕保持常亮，暂停或切到后台后恢复自动锁屏。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "2.0.5",
           "date": "2026-12-01T13:03:04Z",
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5/DouDuo-2.0.5-unsigned.ipa",
           "size": 21986304,
           "localizedDescription": "# DouDuo 2.0.5 · 直播发言更稳 · 图文音乐可暂停 · 横屏右侧栏不再顶出屏幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 直播\n- **发言更稳**：消息直接发出去，不再依赖网页输入框。没登录会直接提示；直播间还没连上时先排队，连上后自动发出。\n\n## 图文\n- **背景音乐单击可暂停**；没有单独配乐的图文，用作品原声播放。\n- 照片和背景音乐提前加载，翻到就能看、能听。\n\n## 分享\n- 分享给好友时好友列表出得更快；列表来得晚也会补上，不会混进上一条作品的结果。\n\n## 登录\n- 抖音要求二次验证时，会显示官方的验证页面，按提示完成就能登录。\n\n## 界面\n- 横屏且屏幕较矮时，右侧按钮列收紧，不再顶出屏幕；外屏横屏、摄像头在下方时，右侧栏也跟着下移。\n- 宽屏下视频设置和分享面板居中显示。\n- 默认和简洁模式点赞时有轻微震动。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.0.4",
-          "date": "2026-11-29T19:19:27Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.4/DouDuo-2.0.4-unsigned.ipa",
-          "size": 21959206,
-          "localizedDescription": "# DouDuo 2.0.4 · 长视频不再断续卡顿 · 清晰度可选 · 设置加回三个开关\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 播放\n- **长视频不再断断续续**：前后画面复杂程度差别大的长视频，之前没快进也会每隔几秒卡一下，现在会按实际剩余的缓冲继续下载。\n- **清晰度可选**：设置里新增「清晰度」，Wi-Fi 和蜂窝数据分开选，可选自动、1080p、720p、540p。默认自动，用这条视频最清晰的一档，蜂窝网络下不再自动降画质。选的档没有时，用比它低的最近一档。\n\n## 设置\n- **加回三个开关**：\n  - 应用内私信通知（默认开）\n  - 横屏时只放横屏内容（默认关）\n  - 竖屏时固定 70% 竖屏视频（默认关）\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证与仍需确认的边界\n- 长视频卡顿：模拟器上用前高后低码率的长视频、同一网速做前后对比：修复前前 70 秒卡 19 次，修复后不卡；作者真机上的长视频还在观察。\n- 清晰度：模拟器上逐档切换核对过选中的档位；真机只确认了默认自动档。\n- ",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.0.3",
-          "date": "2026-11-29T16:38:22Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.3/DouDuo-2.0.3-unsigned.ipa",
-          "size": 21945158,
-          "localizedDescription": "# DouDuo 2.0.3 · 转发不再掉登录 · 完整朋友名单与搜索 · 私信消息类型补齐\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 转发\n- **转发不再掉登录**：之前转发视频后会被抖音踢下线，现在不会了。\n- **点头像直接发送**：分享面板里点朋友头像就发出去，发完提示「已转发」。暂不支持附带留言。\n- **完整朋友名单**：转发时显示全部朋友，不再只有十来个最近联系人。\n- **搜索朋友**：分享面板加了搜索框，可以按名字在全部朋友里查找。\n\n## 私信\n- **消息类型补齐**：群通知、视频和图文分享卡片、转发的评论、新格式图片、直播分享、福袋等卡片通知，不再显示「暂不支持的消息类型」。\n- **消息横幅**：只给能识别出对方的单聊弹横幅。\n\n## 播放\n- **划走的视频不再占网络**：视频划走后，还没下完的资源请求会超时自动结束。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证与仍需确认的边界\n- 转发不掉登录、完整朋友名单、搜索朋友：作者 iPhone Duo 上试过。\n- 私信消息类型：用",
           "minOSVersion": "26.0"
         }
       ],
@@ -1334,7 +1381,7 @@
       "localizedDescription": "面向 iOS 的 xemu 实验性前端，把 xemu 内核嵌进原生 Swift 外壳，通过 MoltenVK 与原生 Metal 呈现 Vulkan 渲染。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/icon.webp",
       "tintColor": "#D42FB3",
-      "category": "other",
+      "category": "games",
       "versions": [
         {
           "version": "1.0.2",
@@ -1375,7 +1422,7 @@
       "localizedDescription": "Dusklight 是对《塞尔达传说：黄昏公主》的逆向重实现，原生运行在 iOS 与 Mac 上，支持高清渲染与现代手柄。需要自备游戏资源文件。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/icon.webp",
       "tintColor": "#C32CBB",
-      "category": "other",
+      "category": "games",
       "versions": [
         {
           "version": "2.0.3",
@@ -1415,7 +1462,7 @@
       "localizedDescription": "Dylix 把插件开发工作台塞进 iPhone 与 iPad：可以在设备上直接构建、编译与调试插件项目，内置 AI 开发助手、Git 管理与二进制工具。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/icon.webp",
       "tintColor": "#C62480",
-      "category": "other",
+      "category": "developer",
       "versions": [
         {
           "version": "1.1.4",
@@ -1617,7 +1664,7 @@
       "localizedDescription": "EscapeOS 用来浏览和备份其他 App 的 Data 容器，不需要越狱也不碰钥匙串。适合导出应用数据、做本机备份，需要配合 iPASide 侧载。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/icon.webp",
       "tintColor": "#C02A36",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "0.3.2",
@@ -1690,7 +1737,7 @@
       "localizedDescription": "Fladder 是开源的 Jellyfin 客户端，连接你自建的 Jellyfin 服务器后可以浏览媒体库、看剧集与电影、管理播放进度。跨 iOS、Android 与桌面端，界面简洁，支持转码与字幕。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/icon.webp",
       "tintColor": "#4FBC2D",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "0.12.1",
@@ -1774,7 +1821,7 @@
       "localizedDescription": "可修改设备区域码、应用设备预设、备份与还原配置，支持 7 种语言。需要 iOS 26.0 及以上。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
       "tintColor": "#2888B8",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "1.1.1",
@@ -1813,7 +1860,7 @@
       "localizedDescription": "iGhostVT 是 iPhone、iPad 与 Mac 上的真实终端，渲染引擎与桌面版 Ghostty 同源。命令可以后台继续跑，切回来还能接着用，支持连接其他设备。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "tintColor": "#36D2D0",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "1.6.43",
@@ -1855,7 +1902,7 @@
       "localizedDescription": "全局高刷悬浮窗工具，利用 iOS 画中画机制在屏幕上挂一个悬浮窗，把刷新率拉到高刷，适合给不支持高刷的场景兜底。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/icon.webp",
       "tintColor": "#C9822A",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "1.1.2",
@@ -1897,30 +1944,30 @@
       "localizedDescription": "开源免费的红果短剧客户端（非官方），原生 SwiftUI 编写，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
       "tintColor": "#B6452F",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
-          "version": "1.1.3",
-          "date": "2026-12-01T13:00:47Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.3/GuoDuo-1.1.3-unsigned.ipa",
-          "size": 8024292,
-          "localizedDescription": "# GuoDuo 1.1.3 · 选集分页对齐\n\n## 播放\n- **选集列表按页对齐**：翻页停稳后只显示当前这一页，选集铺满时不再露出半截下一集。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。",
+          "version": "1.1.6",
+          "date": "2026-12-02T17:16:31Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
+          "size": 8225246,
+          "localizedDescription": "# GuoDuo 1.1.6 · 半折叠触控板 + 双指手势\n\n## 半折叠（iPhone Duo / 折叠屏桌面模式）\n- **下半屏改成触控板**：双指上下滑切集，双指左滑进剧集详情，双指右滑返回；单指左右滑快进快退，左半边上下调亮度、右半边调音量。\n- 常用按钮常驻在触控板上，不用再点「更多」。播放时按钮几秒后自动淡出，暂停时回来。\n\n## 手势\n- **双指右滑 = 返回上一层**：推荐页回首页，从别处进的播放页回原处，详情页里回视频。\n- **沉浸式默认打开**，只留一个开关按钮；沉浸式下也显示弹幕。\n- 每次打开 App 第一次看视频时，会弹一张手势提示卡，几秒后自动消失。\n\n## 修复\n- 白天模式下「更多」面板不再是浅字浅底，看得清了。\n- 静音保活只在连着蓝牙耳机时启用，用扬声器 / 有线耳机时不再多耗电。",
           "minOSVersion": "18.4"
         },
         {
-          "version": "1.1.2",
-          "date": "2026-11-30T14:54:03Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.2/GuoDuo-1.1.2-unsigned.ipa",
-          "size": 8011626,
-          "localizedDescription": "# GuoDuo 1.1.2 · 换上绿果播放核心，选集和起播更快\n\n## 播放\n- **全集列表和取流换成绿果核心**：几百集的剧也能很快列出全集，点开一集通常不到 1 秒就能拿到片源，清晰度最高到 1080p。核心出问题时会自动退回原来的方式，不会因此放不了。\n- **切到后台再回来也能接着放**：修复了切出 App 一会儿再回来，后面的剧集一直加载失败的问题。\n- **个别剧集只有声音没有画面**：已修复。之前缓存下来的有问题的剧集，第一次打开新版时会自动清掉重新下载。\n\n## 账号\n- 设备身份在重启 App 后继续沿用，减少重复注册设备和登录状态丢失。\n\n## 验证\n- 作者在 iPhone 真机上验证过：选集、起播、切后台回来继续播放，之前只有声音的剧集现在画面正常。",
+          "version": "1.1.5",
+          "date": "2026-12-02T08:33:40Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.5/GuoDuo-1.1.5-unsigned.ipa",
+          "size": 8141152,
+          "localizedDescription": "# GuoDuo 1.1.5 · 跟进红果播放接口 + 同步官方账号\n\n## 播放\n- **修复又播不了**：红果再次收紧播放接口，跟进绿果 1.1.8 的新取片路线（video_tab 优先，旧路线兜底），各集恢复 1080p。\n- 备用取源核心同步跟进；以后红果再改接口，修复会在后台自动下发，不用等新版本。\n\n## 官方账号同步（登录红果账号后生效）\n- **收藏**：在 GuoDuo 里收藏 / 取消，会同步到红果官方「追剧」书架。\n- **点赞**：单集点赞 / 取消同步到官方账号。\n- **观看进度**：边看边上报，官方 App 的「继续看 / 观看历史」能接着看。\n- 没登录时照旧只存本机；同步失败不影响本机记录。",
           "minOSVersion": "18.4"
         },
         {
-          "version": "1.1.1",
-          "date": "2026-11-29T11:04:30Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.1/GuoDuo-1.1.1-unsigned.ipa",
-          "size": 5873716,
-          "localizedDescription": "# GuoDuo 1.1.1 · 播放更稳 · 收藏显示看到第几集 · 问题反馈看进度\n\n## 播放\n- **部分剧集放不了**：有些剧集的片源只有 iPhone 解不了的编码，现在会先换一条能放的片源再播，不再直接报错。\n- **「匿名播放设备注册失败」**：注册服务器连不上时自动换备用地址重试，不用再手动重进。\n\n## 收藏与点赞\n- 收藏页和点赞列表显示「看到第 N 集 · 共 M 集」，接着看更方便。\n\n## 剧集详情\n- 分集列表两个来源都读不到时，显示明确提示，不再是一片空白。\n\n## 问题反馈\n- 「我的反馈」里能看到每条问题的处理进度：待审查 → 调查中 → 待合并 → 已合并 → 已发布。\n\n## 验证与仍需确认的边界\n- 以上修复均按问题日志定位，编译通过；片源切换和备用注册地址依赖服务器当时的状态，未覆盖所有剧集。",
+          "version": "1.1.4",
+          "date": "2026-12-02T07:16:46Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.4/GuoDuo-1.1.4-unsigned.ipa",
+          "size": 8129073,
+          "localizedDescription": "# GuoDuo 1.1.4 · 修复播放 + 取源核心自动更新\n\n## 播放\n- **修复视频播放不了**：红果改了播放校验，换上新的取片源方式，各集恢复 1080p。\n- **取源核心自动更新**：以后红果再改接口，修复会在后台自动下发到 App，不用等新版本、不用重装。下发内容带签名校验，校验不过就继续用 App 自带的。\n- **沉浸式**：右侧栏加了沉浸式按钮，可开自动沉浸式。\n- **手势**：双指左滑进剧集详情，详情里双指左滑回视频；全集收进「更多」。\n- **画中画连播**：小窗里切集不换播放器，播完自动接下一集。\n- 横竖屏 / 内外屏菜单栏高度对齐，图标更紧凑。\n\n## 外观\n- 新增白天 / 夜晚模式，首页配色跟随外观。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。",
           "minOSVersion": "18.4"
         }
       ],
@@ -2036,7 +2083,7 @@
       "localizedDescription": "在任意 Apple Watch 上解锁 Hermès 与 Ultra 表盘，并提供显示、传感器与 Siri 相关调整，附带自动备份。需要 watchOS 27.0 至 27.3 beta 1 以及付费开发者账号。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/icon.webp",
       "tintColor": "#5627CD",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "1.6.6",
@@ -2066,48 +2113,6 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/images/watch.webp"
       ]
-    },
-    {
-      "name": "HGhubX",
-      "bundleIdentifier": "com.hghubx.app",
-      "developerName": "zxsos",
-      "subtitle": "沉浸式竖屏播放客户端",
-      "localizedDescription": "HGhubX 是沉浸式竖屏视频播放客户端，为全屏刷视频场景优化，支持手势切换、自动连播与后台播放。",
-      "iconURL": "https://github.com/zxsos.png?size=460",
-      "tintColor": "#B92746",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "3.3.0",
-          "date": "2026-11-30T22:01:11Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.0/HGhubX_3.3.0_ios.ipa",
-          "size": 5341310,
-          "localizedDescription": "# HGhubX v3.3.0\r\n\r\n本次更新把手机播放手势、视频源管理和设置界面整理到一起，并修复横屏错切、桌面切集及安卓返回问题。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\r\n\r\n## 新增与优化\r\n1. **手机播放手势（#358）**：双击画面左侧／右侧后退／前进 10 秒，双击中间暂停／播放。长按后左右滑动调节 1.5 至 3 倍速；滑入画面上方区域后松手即可锁定，松手前滑出则取消待锁定。顶部半透明倍速提示适配横竖屏，点按已锁定的倍速提示即可解锁。\r\n2. **播放控件闲置后先淡化、再隐藏（#353）**：在「设置 → 播放」可调整淡化透明度，全屏和非全屏均可使用。手机首页播放时，底栏与播放控件一起淡化和隐藏，轻点画面恢复；OLED 防烧屏仍保留静止待机时的暗屏保护。\r\n3. **视频源置顶、备注、分组和检测（#348）**：在「设置 → 视频源与连接 → 视频源」可置顶常用源、编辑备注或分组，也可以一键检测已安装的源并查看最近结果。\r\n4. **分类预览和横向视频卡片（#349、#356）**：预览数量和「更多」去向随视频源配置，保留既有分类布局与帖子入口。横向卡片补回播放量并区分连载与完结；帖子列表移除与图文无关的分栏和重复的小标题。\r\n5. **设置整理与反馈入口（#352、#359、#360）**：设置按",
-          "minOSVersion": "15.0",
-          "buildVersion": "3.3.0",
-          "buildNumber": "3.3.0"
-        },
-        {
-          "version": "3.2.1",
-          "date": "2026-11-29T15:39:47Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
-          "size": 5324985,
-          "localizedDescription": "# HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **OLED 防烧屏保护（#343）**：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 `±2px` 微像素位移（不移动 `<video>` 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. **全屏长按默认加速，可选保留左半屏慢放（#342）**：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 `2×` 加速并沿 `1.5×–6×` 无感调速，开启后恢复左半屏 `0.5×` 慢放与 `0.5×–6×` 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. **使用系统字体开关（#345）**：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（`system-ui`）并停用应用内置具名字体回退",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-11-28T14:12:09Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.0/HGhubX_3.2.0_ios.ipa",
-          "size": 5320793,
-          "localizedDescription": "# HGhubX v3.2.0\r\n\r\nHGhubX 3.2.0 正式版：新增 MacCMS v10 订阅源导入与端到端可用性探测、自定义跳过片头与 5 秒可取消跳过片尾倒计时、缓冲实时网速、全量诊断日志原生分享、源自定义排序标签、评论触底自动加载与按源分桶片库，同时修复切源后线路与个人页错乱、限区/超时源长时间无提示转圈、重复刷新叠提示卡片及全端交互细节；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\r\n\r\n## 新增与优化\r\n1. **MacCMS v10 订阅清单导入与端到端测活（#309）**：在「设置 → 视频源管理」与首启「导入视频源」支持导入 Base58 / Base64 / JSON（`{ api_site }`）及 TVBox `type: 1` 订阅清单，自动探测叶分类并隐藏空专题；新增「测试可用性」「停止测试」「一键选可用」「仅看可用」，端到端实测接口与直链片源连通性并实时反馈延迟与本地化失败原因；统一扫码与深链对订阅清单的识别，并对 TV / 局域网单源入口误传订阅清单提供明确引导；批量移除源新增内联二次确认并保持搜索筛选栏可见。\r\n2. **自定义跳过片头与 5 秒可取消跳过片尾（#309）**：在「设置 → 播放设置」新增「跳过片头 / 跳过片尾」（`0–600s`、默认 `0`，支持快捷挡位与自定义秒数）",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
     }
   ],
   "news": []

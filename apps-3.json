@@ -1,7 +1,7 @@
 {
   "name": "热门应用源③",
   "subtitle": "第 3 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 128 个，按更新频率分成 3 个源，这里是第 3 个（28 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 129 个，按更新频率分成 3 个源，这里是第 3 个（29 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.3",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -29,7 +29,7 @@
           "date": "2026-11-30T22:11:26Z",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
           "size": 11989802,
-          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh the"
+          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of."
         },
         {
           "version": "2.3.0",
@@ -55,7 +55,7 @@
       "localizedDescription": "社区维护的替代应用商店，无需越狱也无需电脑：用你自己的 Apple ID 重签并安装 IPA，并在后台自动刷新签名。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
       "tintColor": "#C9263E",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "0.7.0-20261027.1507+cd260851",
@@ -79,7 +79,7 @@
       "localizedDescription": "Simple Live 把多个直播平台的频道聚到一个 App 里，支持弹幕、画质切换、IPTV 源导入与自定义直播源。Flutter 开发，跨 iOS 与 Android。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp",
       "tintColor": "#C62490",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "1.13.4",
@@ -120,7 +120,7 @@
       "localizedDescription": "Spotube 是跨平台开源音乐播放器，用 Spotify 的元数据配你自己的音源，通过社区插件扩展音源，界面清爽，支持歌词与下载。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
       "tintColor": "#C32C54",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "6.1.0",
@@ -212,7 +212,7 @@
       "localizedDescription": "基于 idevice 的设备内调试器与开发者工具箱，适用于 iOS 17.4 以上。注意需要 LocalDevVPN，且不能在 LiveContainer 内部给同一个 LiveContainer 开 JIT。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
       "tintColor": "#58D32B",
-      "category": "other",
+      "category": "developer",
       "versions": [
         {
           "version": "3.2.2",
@@ -253,30 +253,30 @@
       "localizedDescription": "原生 SwiftUI 开发的第三方酷安客户端，支持 Liquid Glass 液态玻璃界面、实况/HDR 图片、私信、收藏夹同步与关键词过滤。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
       "tintColor": "#30BA85",
-      "category": "other",
+      "category": "social",
       "versions": [
         {
-          "version": "2.1.10",
-          "date": "2026-11-30T02:43:17Z",
-          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.1.10/Swift-C001APK-unsigned.ipa",
-          "size": 9475246,
-          "localizedDescription": "## Swift C001APK（S001）v2.1.10\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.1.10`\n- **Commit**：`bf14579` — 重构App\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.1.10-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.1.10/Swift-C001APK-v2.1.10-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.1.10/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/downloa",
+          "version": "2.2.5",
+          "date": "2026-12-02T20:54:48Z",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa",
+          "size": 14720338,
+          "localizedDescription": "## Swift C001APK（S001）v2.2.5\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.5`\n- **Commit**：`76e35b2` — 重写图片加载方式，缓存清理机制，修复部分话题/板块进入后无限加载的问题\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.5-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-v2.2.5-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-",
           "minOSVersion": "26.0"
         },
         {
-          "version": "1.2.19",
-          "date": "2026-11-29T18:07:00Z",
-          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v1.2.19/Swift-C001APK-unsigned.ipa",
-          "size": 9210043,
-          "localizedDescription": "## Swift C001APK（S001）v1.2.19\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v1.2.19`\n- **Commit**：`1ec55c6` — 修复若干bug\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v1.2.19-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v1.2.19/Swift-C001APK-v1.2.19-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v1.2.19/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/downl",
+          "version": "2.2.3",
+          "date": "2026-12-02T17:46:49Z",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-unsigned.ipa",
+          "size": 14661060,
+          "localizedDescription": "## Swift C001APK（S001）v2.2.3\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.3`\n- **Commit**：`9782bdc` — 修改提及用户/插入话题面板UI，修复私信图片无法加载原图\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.3-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-v2.2.3-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk",
           "minOSVersion": "26.0"
         },
         {
-          "version": "1.2.15",
-          "date": "2026-11-29T16:34:47Z",
-          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v1.2.15/Swift-C001APK-unsigned.ipa",
-          "size": 9164631,
-          "localizedDescription": "## Swift C001APK（S001）v1.2.15\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v1.2.15`\n- **Commit**：`e2b97a4` — 修复收藏夹详情页分类\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v1.2.15-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v1.2.15/Swift-C001APK-v1.2.15-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v1.2.15/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/do",
+          "version": "2.2.2",
+          "date": "2026-12-02T17:15:53Z",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-unsigned.ipa",
+          "size": 14645013,
+          "localizedDescription": "## Swift C001APK（S001）v2.2.2\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.2`\n- **Commit**：`02e7213` — 修复私信图片显示，修改表情面板UI\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.2-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-v2.2.2-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/d",
           "minOSVersion": "26.0"
         }
       ],
@@ -297,7 +297,7 @@
       "localizedDescription": "用 JavaScript 编写的 swiplet 脚本，自动化操作 iPhone 或 iPad。上游只提供 nightly 预发布构建，版本每日更新。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
       "tintColor": "#2ED5B7",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "0.1.0",
@@ -322,7 +322,7 @@
       "localizedDescription": "TDrive 把 Telegram 的私有存储变成一个可以浏览、搜索、预览、分享与挂载的云盘，不限速也不占本地空间。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/icon.webp",
       "tintColor": "#52C731",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "3.1.9",
@@ -406,8 +406,16 @@
       "localizedDescription": "Suwayomi-Server 的原生客户端，为长时间刷条漫优化：支持离线下载与本地目录、重做的连续滚动阅读器、隐身模式和 13 种语言。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
       "tintColor": "#4EC529",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
+        {
+          "version": "1.6.6",
+          "date": "2026-12-02T17:52:32Z",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
+          "size": 17582268,
+          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added a **Page gap** slider to **Long strip with gaps**, saved per series and shared with WebUI (@aaronbamblett)\n- Added support for both iPhone Duo displays (@saralilyb)\n\n### ⚙️ Changes\n\n- Made **Open in browser** on Browse covers open the source page (@aaronbamblett)\n- Made finishing a chapter also mark its copies from other groups as read (@aaronbamblett)\n\n### 🚀 Improvements\n\n- Made the library appear sooner after launch (@yohanim)\n- Made the app settle on a server address within 2 seconds a",
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.6.5",
           "date": "2026-11-07T23:44:29Z",
@@ -422,14 +430,6 @@
           "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.4/tsumiru-v1.6.4-ios.ipa",
           "size": 17154795,
           "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added MangaBaka tracking for servers that support it (@aaronbamblett)\n- Let Linux windows shrink to phone size, switching to the phone layout (@aaronbamblett)\n\n### 🚀 Improvements\n\n- Showed the number of extension updates on the **Extensions** tab (@aaronbamblett)\n- Gave desktop pages one consistent layout, with a single row top bar and content clear of the scrollbar (@aaronbamblett)\n- Gave Linux windows rounded corners and GNOME style window buttons (@aaronbamblett)\n- Showed the full sidebar fr",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.6.3",
-          "date": "2026-10-30T05:42:54Z",
-          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.3/tsumiru-v1.6.3-ios.ipa",
-          "size": 18404468,
-          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ⚙️ Changes\n\n- Changed the Android signing key, and updates still install without a reinstall (@aaronbamblett)\n- Added a weekly reminder to switch away from Basic Auth, which is deprecated (@aaronbamblett)\n\n### 🚀 Improvements\n\n- Added support for AVIF images on Linux (@aaronbamblett)\n- Made **Custom brightness** in the reader work on desktop and web (@aaronbamblett)\n- Moved the sign-in, **Incognito mode** and **Updating library…** banners beside the sidebar on wide screens, so they no longer push it down (@aaronb",
           "minOSVersion": "14.0"
         }
       ],
@@ -446,8 +446,16 @@
       "localizedDescription": "TwinDesk 让一套鼠标键盘同时控制多台电脑和 iPhone，屏幕、文件、剪贴板、通知、摄像头与短信互通。开源免费，不需要账号也不经过云端。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
       "tintColor": "#B1BB2A",
-      "category": "other",
+      "category": "utilities",
       "versions": [
+        {
+          "version": "3.3.1",
+          "date": "2026-12-03T01:37:06Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa",
+          "size": 4283611,
+          "localizedDescription": "## TwinDesk 3.3.1: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\n### 🩹 What 3.3.1 fixes\r\n\r\n- **Android 17 phones couldn't connect over Wi-Fi** (#403, #405). Phones weren't found, sessions stayed on Bluetooth, QR and address pairing timed out, and screens failed. Update the phone app (and TwinDesk TV).\r\n- **Deck: OBS Connect did nothing in Multi-device** (#394), on the Mac, Windows and Linux.\r\n- **Deck: a new Go to page tile turned into a Label** (#394). It now waits with *Choose a page*.\r\n- **Deck brightness on Windows laptops** (#395): the built-in display is also found",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "3.2.1",
           "date": "2026-11-15T04:43:39Z",
@@ -623,8 +631,18 @@
       "localizedDescription": "Venera 的 fork，Flutter 跨平台漫画阅读器，覆盖 iOS、Android、Windows、Linux 与 macOS。长篇作品可用瀑布流跨章节连续阅读，支持收藏、追更、离线下载与 WebDAV 多设备同步。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "tintColor": "#257ABF",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
+        {
+          "version": "1.19.0",
+          "date": "2026-12-03T05:31:37Z",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0%2B256.ipa",
+          "size": 22073920,
+          "buildVersion": "256",
+          "buildNumber": "256",
+          "localizedDescription": "### 新增\n\n- 支持在应用内下载新版本安装包，按平台、架构和手机／TV 版本选择。安装包下载遇到连接问题时自动使用公益 CDN，并用官方摘要验证文件。Android 可进入系统覆盖安装流程，Windows 安装版会先保存数据并退出，再启动安装程序。\n- 每次启动检查新版本，自动提醒默认开启，每个本地日历日最多提醒一次。可在「设置 → 关于」关闭自动提醒，手动检查随时可用。\n- 更新弹窗显示目标版本的更新内容，默认折叠；展开后可滚动查看，安装和取消按钮保持可见。\n- 连续与瀑布流阅读支持按本书手动裁剪左右白边，也可隔页交换两侧裁剪量，适配白边严格交替的扫描件。升级后停用旧自动裁剪设置（#139）。\n- 官网提供《春日车票》大窗试读，展示瀑布流、连续、画廊和跨页拆分，支持五种语言及示例漫画下载。\n\n### 改进\n\n- 应用和官网的赞助名单统一为「单独鸣谢」「集体鸣谢」，只显示昵称，去掉金额和皇冠。保留加粗与当前置顶权益，按首次赞助时间排序；集体鸣谢支持昵称搜索，改名、续费和小额赞助继续沿用同一账号的鸣谢记录。\n- 完善赞助者改名和爱心档同步，赞助名单通过 GitHub Pages 更新；应用、官网及项目说明统一采用自愿赞助口径。\n- 官网完善手机排版、安装说明和滚动转场，支持系统的「减少动态效果」偏好。\n\n### 修复\n\n- 修复详情页封面被首张正文图片或源站默认图标替换的问题，从",
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.18.6",
           "date": "2026-11-29T15:55:36Z",
@@ -643,16 +661,6 @@
           "buildVersion": "254",
           "buildNumber": "254",
           "localizedDescription": "### 正式发布与鸿蒙下载\n\n- 发布 `1.18.5+254`，鸿蒙与 Android 手机／TV、Windows、macOS、iOS、Linux 从同一正式标签重新构建，统一在 GitHub Releases 提供安装包；鸿蒙取消 Beta 分类，用户可从公开发布页直接取得 HAP，应用内稳定更新检查可识别同版本的 HAP 和 manifest。\n- 鸿蒙采用 `distribution: bundled`、`channel: harmonyos` 与可选真机报告，HAP、来源 manifest 和 SHA-256 随 Release 长期提供，四种语言 README 与安装指南同步统一下载入口。保持现有包名、桌面名称及递增构建号，覆盖升级仍需沿用用户原签名密钥。\n- 构建、源码、版本、原生库及原始包摘要核验仍为发布前置条件；HAP 继续如实记录 `signed: false`、`runtime_verified: false` 和已知平台能力限制。缺少真机报告不阻止发布，主动提供的无效或失败报告仍会被拒绝；历史标签读取原提交的分发、渠道和验收策略。\n\n### 新增语言\n\n- 新增德语和日语各 1067 条界面翻译，覆盖设置、阅读器、收藏、导入导出、备份恢复和错误提示；语言设置、系统语言匹配、Flutter 组件及 JS `APP.locale` 同步支持 `de_DE`、`j",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.18.4",
-          "date": "2026-11-23T03:27:29Z",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.4/VeneraNext-ios-1.18.4%2B253.ipa",
-          "size": 21589601,
-          "buildVersion": "253",
-          "buildNumber": "253",
-          "localizedDescription": "### 正式发布与验收\n\n- 发布 `1.18.4+253`，汇总 RC1–RC3 和后续反馈修复。Android 手机／TV、Windows、macOS、iOS、Linux x64／ARM64 从同一正式标签重新构建，公开并核验后推进稳定更新渠道、AltStore 和 Winget 元数据。\n- 鸿蒙改为独立 Actions Beta 分发，继续从准确主线提交构建 ARM64／API 26 未签名 HAP，提供来源 manifest、校验值和独立设备验收模板；本次正式 Release 不附带 HAP，也不声明鸿蒙真机验收通过。历史 RC、正式版及其鸿蒙附件保持原样。\n- #178 的 Android 120 Hz 连续翻页和 #188 的收藏目录切换已获提出者明确确认；#129、#152 已交付可安装修复且超过 72 小时未收到新的失败反馈，按约定接受，不将超时视为真机确认。\n- #166 的强 Cloudflare／TLS 兼容问题及 #186 原设备更新检查网络故障因缺少充分证据暂缓，相关异常处理与诊断改进不代表原始问题已修复。白边裁剪仍会保留带扫描痕迹、压缩灰点或靠边内容的区域；#159 长期外部目录及 #163、#81、#123 等增强继续后续安排。\n- 升级前导出并另存完整应用数据备份、保留原漫画文件；沿用原包名与签名身份覆盖安装，无需清库或重新导入。鸿蒙独立 Beta",
           "minOSVersion": "14.0"
         }
       ],
@@ -716,7 +724,7 @@
       "localizedDescription": "跨平台的 VRChat 伴侣应用，围绕社交关系与便利性设计：浏览社交圈、记录一起玩过的时间，从分享链接顺畅跳到世界、互动与线下聚会。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/icon.webp",
       "tintColor": "#3875CB",
-      "category": "other",
+      "category": "social",
       "versions": [
         {
           "version": "1.1.6",
@@ -757,7 +765,7 @@
       "localizedDescription": "面向 iOS 26 与 27 的文件浏览器、应用数据管理器与缓存清理工具，基于 worse_query 沙盒技术实现，无需越狱也无需内核漏洞。可浏览每个应用的数据容器、App Group、扩展与守护进程目录。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "tintColor": "#27D7D7",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "0.9.32",
@@ -796,7 +804,7 @@
       "localizedDescription": "面向 iOS 26.2 以上与 27.x 的零依赖沙盒逃逸检测引擎，附带 Mach-O 静态二进制审计与固件 CVE 防护。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
       "tintColor": "#264ED3",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "1.3.6",
@@ -837,7 +845,7 @@
       "localizedDescription": "WQManager 是免越狱的应用数据管理工具，可以备份与还原应用的 Documents 与 Preferences、清理缓存、查看容器占用。基于沙盒漏洞实现，不需要越狱也不需要连接电脑。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
       "tintColor": "#8FB927",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "0.6.2",
@@ -879,7 +887,7 @@
       "localizedDescription": "基于 App Group 容器查询能力构建的工具箱，无需越狱即可浏览、清理与检查自己的应用数据容器。包含文件浏览器、缓存扫描、设备信息与 MobileGestalt 缓存面板。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/icon.webp",
       "tintColor": "#2F8CCF",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "1.0",
@@ -904,7 +912,7 @@
       "localizedDescription": "WrapPin 在一张地图上选择、测试并移动 iPhone 向系统报告的位置，适合测试基于位置的 App 与步行导航。iOS 18–26 需要用电脑生成配对文件，iOS 27 以上可以在设备上用六位码配对。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/icon.webp",
       "tintColor": "#2FB0CA",
-      "category": "other",
+      "category": "utilities",
       "versions": [
         {
           "version": "1.0.29",
@@ -946,17 +954,33 @@
       "localizedDescription": "YouTube 的 YouPro 修改版，包含去广告、后台播放、下载、iSponsorBlock、画中画，以及大量可自定义的选项。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp",
       "tintColor": "#49CF34",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
+          "version": "20.21.6",
+          "date": "2026-12-02T20:56:32Z",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa5/YouTubePlus_20.21.6_6.0.1.ipa",
+          "size": 124943168,
+          "localizedDescription": "### iOS15+ Release, ENJOY!!\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support with YTUHD\r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1)\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTUHD` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n> - - -\r\n\r\n> [!WARNING]\r\n> - ⚠️ Disable Liquid Glass option in Interfa",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "21.33.6",
-          "buildVersion": "21.33.6",
-          "date": "2026-11-23T00:34:29Z",
-          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n> [!NOTE]\r\n> - 📺Full 4KHDR support.\r\n> - 📦Downloads working partially. depending on hardware codecs. \r\n> - 🆕 `YTLowContrastMode` tweak, enabled by default.\r\n> \r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTweaks` `YouSpeed` `YouMute` `YouLoop` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa2/YouProExtra_21.33.6_1.3.4.ipa",
-          "size": 126259311,
+          "date": "2026-12-02T20:51:54Z",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
+          "size": 145365676,
+          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑  No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support. \r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1) \r\n> - 🆕 `YTLowContrastMode` tweak,\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]",
           "minOSVersion": "16.0",
+          "buildVersion": "21.33.6",
           "buildNumber": "21.33.6"
+        },
+        {
+          "version": "21.47.6",
+          "date": "2026-12-02T20:50:50Z",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
+          "size": 154843952,
+          "localizedDescription": "### Latest Release, ENJOY!!\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1)\r\n> - 🫧  Liquid Glass and iPhone Duo support.\r\n> - 🆕 `YTLowContrastMode` tweak\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`  `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari E",
+          "minOSVersion": "16.0"
         }
       ],
       "screenshots": [
@@ -970,10 +994,20 @@
       "developerName": "Xanerix",
       "subtitle": "多平台短剧影视客户端",
       "localizedDescription": "Flutter 编写的短剧与影视客户端，包含全部站源并可在设置里逐个开关。支持追剧、观看记录、多用户、本地下载与备份。站源可用性取决于源站与网络状况。",
-      "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/app-v2.0.5-117/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/app-v2.0.6-118/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#3350D0",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "2.0.6",
+          "date": "2026-12-02T03:56:28Z",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+          "size": 49682434,
+          "buildVersion": "118",
+          "buildNumber": "118",
+          "localizedDescription": "更新内容：\n\n- 修复 Android 使用 ExoPlayer 播放视频时自动息屏的问题。\n- 修复 Android ExoPlayer 在部分设备上将视频误判为纯音频仅显示封面、视频轨无法解码或未渲染画面时未自动回退 mpv，以及软解竖屏视频右侧出现绿边的问题（#292）。\n- Android 与 iOS 英文界面下新增「翻译站源内容」开关，使用 ML Kit 设备端翻译在标题和简介下方显示英文，iOS 最低版本升至 15.5（#291，iOS 为开发快照，需在 iOS 实机验证）。\n- 修复英文界面列表分隔符、站源安装失败信息冒号和备份恢复说明句间缺少空格（#291）。\n\n版本 2.0.6+118。安装包内置红果站源，其余站源在 设置 › 站源 › 模块管理 的模块商店安装。\n\nAndroid：\n- *-arm64-v8a.apk：适用于较新的安卓设备\n- *-armeabi-v7a.apk：适用于较老的安卓设备，电视推荐使用此版本\n- *-x86_64.apk：适用于模拟器\n\niOS：\n- *-ios-unsigned.ipa：未签名 IPA，可用相关工具安装\n\nWindows：\n- *-windows-x64-setup.exe：安装包，默认安装到当前用户，无需管理员权限；安装时可改为所有用户\n- *-windows-x64.zip：便携版，解压后运行 guoapp.ex",
+          "minOSVersion": "15.5"
+        },
         {
           "version": "2.0.5",
           "date": "2026-11-30T18:26:21Z",
@@ -982,7 +1016,7 @@
           "buildVersion": "117",
           "buildNumber": "117",
           "localizedDescription": "更新内容：\n\n- 扩展通用站源账号登录接口，声明 `account` 能力的站源均可在模块页和播放页直接登录与退出，支持自定义表单字段及滑块验证（#280，开发快照，需在实机验证）。\n- 青空站源账号登录自动完成滑块验证，自动验证失败时回退手动拖动。\n- 安装或更新支持游客账号的站源（如青空）时若未登录，自动用设备号注册游客账号并登录，失败时可手动登录。\n- 修复 macOS 跨应用切回窗口单击直接穿透触发暂停/播放，以及播放页方向键与空格等快捷键因焦点丢失间歇失效的问题（#283，macOS 切窗交互为开发快照，需在 macOS 实机验证）。\n- Windows 设置 › 播放 的「窗口置顶」下方新增「小窗置顶」开关，可关闭小窗强制置顶（#273）。\n- 最近搜索保存上限由 20 条提高至 100 条，并纳入 WebDAV 多端双向同步（#278）。\n- 设置 › 外观 的「在主页显示模糊封面按钮」「模糊所有界面的封面」默认开启，「开屏自动模糊封面」默认设为「仅限制级」。\n- 普通用户新增「允许浏览发现与搜索」权限开关，关闭后隐藏发现页与搜索，仅可观看追剧和观看记录中的剧集；管理员可在剧集详情页直接「为其他用户追剧」（#285）。\n- Android 新增蓝牙鼠标与空中飞鼠右键及侧键返回支持，电视模式自动隐藏系统状态栏，电视模式播放页支持单击切换控制栏、双击暂停/播放与进度条点击",
-          "minOSVersion": "15.1"
+          "minOSVersion": "15.5"
         },
         {
           "version": "2.0.4",
@@ -992,17 +1026,7 @@
           "buildVersion": "116",
           "buildNumber": "116",
           "localizedDescription": "更新内容：\n\n- 优化桌面端和平板的有声书详情页与音频播放页布局，支持左右独立滚动、分段选择、常驻选集栏、就近浮层和音量条（#219）。\n- 优化桌面端 Esc 键返回，并新增鼠标后退侧键返回（#196）。\n- 启动时检查已安装站源的新版本，可选择更新、稍后或此版本不再提醒（#230）。\n- 模块仓库新增多组 jsDelivr 与 GitHub 镜像源，提升直连拉取与安装成功率。\n- Android 手机播放页新增「返回主页」按钮，竖屏和横屏均可一键返回，免去逐层后退（#242）。\n- iPhone 和 iPad 支持系统画中画，进入系统小窗后隐藏页内播放器画面，可在播放器手动打开或在设置 › 播放 开启「离开应用时自动小窗」（#238、#243）。\n- iOS 默认启用 VideoToolbox 原始帧硬解直通播放，可在设置 › 播放 切换解码方式（#243）。\n- 修复 iOS 暂停后锁屏一段时间，回到 App 换集或重试失败（#241，开发快照，需在 iOS 上实测）。\n- 修复追剧页和历史页没有内容时，上滑仍会收起底栏。\n- 修复未开启「后台播放」时，Windows 小窗贴边自动暂停和桌面端老板键暂停不生效（#249）。\n- 修复从正常界面点小窗时偶发暂停播放（#249）。\n- 红果站源收回为私有，撤出在线仓库，安装包内置并支持应用内静默云更新。\n\n版本 2.0.4+116",
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "2.0.3",
-          "date": "2026-11-21T18:31:19Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.3-115/guoapp-2.0.3%2B115-ios-unsigned.ipa",
-          "size": 34300644,
-          "buildVersion": "115",
-          "buildNumber": "115",
-          "localizedDescription": "更新内容：\n\n- 手机上标题栏和底栏更紧凑；往下翻时收起发现页的标题和底栏，快速往回翻时恢复（#208）。\n- 修复 Windows 触摸屏上左右滑切换分类时内容偏在半路不动。\n- 下拉刷新时往回推可以收起并取消刷新，拉过触发点后不再必定刷新。\n- 外观的预设色板新增「白色」，浅色使用白底，深色使用中性色。\n- 播放失败且已有进度时，可点「从头播放」从当前集开头重试。\n- 手机上点开剧集恢复先进详情页，设置 › 播放 新增「点开剧集直接播放」开关，电视以外可用，默认关闭（#214）。\n- 设置 › 代理 可按站源单独设置连接方式，未单独设置的站源跟随全局。\n- 发现页左右滑切换分类不再等待加载，未加载完的分类显示封面骨架，并提前加载相邻分类（#215）。\n- 发现页分类、下载页标签和详情页选集分组改为跟手翻页，左右两页同时可见，分类栏下划线随手指移动；发现页每个分类各自滚动和下拉刷新（#215）。\n- 分类栏选中文字颜色改为渐变过渡（#215）。\n- 移除打开详情页时封面飞入的过渡动画。\n- Windows 小窗拖到屏幕边缘自动收起，鼠标移到边缘展开，设置 › 摸鱼 可开启（#228）。\n- Windows 新增「贴边自动暂停」，小窗贴边收起时暂停，展开后继续。\n- 设置新增「摸鱼」分类，老板键和小窗贴边设置移入其中。\n- Windows 小窗拖近屏幕边缘时吸附到边缘，不再拖出屏幕",
-          "minOSVersion": "15.1"
+          "minOSVersion": "15.5"
         }
       ],
       "appPermissions": {
@@ -1057,6 +1081,47 @@
           "NSPhotoLibraryUsageDescription": "允许知乎--访问你的照片，以便在评论和正文中上传图片。"
         }
       }
+    },
+    {
+      "name": "红果独立版",
+      "bundleIdentifier": "com.ooiua.hongguo.ios",
+      "developerName": "OOIUa",
+      "subtitle": "在 iPhone 上发现好剧，随时接着看",
+      "localizedDescription": "基于 SwiftUI 与 AVFoundation 构建的原生 iOS 短剧客户端。请求签名、媒体解密、缓存与播放均在本机完成，无需部署服务器或配置 API key。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
+      "tintColor": "#3D5CCB",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.36",
+          "date": "2026-12-02T14:58:12Z",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.36/Hongguo-iOS-0.1.36-unsigned.ipa",
+          "size": 2604323,
+          "localizedDescription": "### 优化\n- 优化分集播放，优先使用单集接口，并校验返回的片源是否属于所选分集。\n- 统一播放和推荐请求中的设备信息，减少不同接口之间的参数差异。\n\n### 修复\n- 修复部分短剧在首集或切换到后续分集时提示未返回片源、无法播放的问题。\n- 修复片源为空时重复注册设备、掩盖原始错误的问题。遇到限流时按服务端要求等待。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.35",
+          "date": "2026-12-02T06:56:22Z",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.35/Hongguo-iOS-0.1.35-unsigned.ipa",
+          "size": 2603426,
+          "localizedDescription": "### 优化\n- 播放时优先获取单集片源，遇到空响应自动重试一次。部分分集仍可能起播失败。\n- 画中画开启自动连播时，临近片尾提前准备下一集，减少小窗在换集时退出的情况。\n\n### 修复\n- 修复开启下一集预加载后，自动换集可能一直显示加载中的问题。\n- 修复播放服务直接返回清晰度列表时无法识别片源，以及主线路和官网备用线路均不可用时只提示访客限制的问题。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.34",
+          "date": "2026-11-30T21:47:39Z",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.34/Hongguo-iOS-0.1.34-unsigned.ipa",
+          "size": 2618523,
+          "localizedDescription": "### 新增\n- 新增播放器清晰度切换与「默认播放清晰度」设置，支持自动、480p、720p、1080p，本集缺档时自动匹配最接近画质并给出轻量提示。\n- 新增 2.5× 与 3× 播放倍速，长按临时加速支持至少 2×（当前倍速高于 2× 时保持当前倍速）。\n- 新增演员榜（剧星榜 / 星光榜）、详情页评分与文字剧评面板、详情页原图全屏预览及选集正序 / 倒序切换。\n- 新增「软件设置」四分组原生界面（外观、播放、账号、存储），补齐默认开启官方弹幕开关、账号云同步管理与视频/图片/安装包分类缓存清理。\n- 新增横屏播放防误触锁定与播放设置「离开应用时自动进入画中画」开关（默认关闭）。\n\n### 优化\n- 优化「我的」页面为继续追剧 Bento 布局，并将软件设置与关于软件（含更新线路与启动查新）分层整合。\n- 优化剧集详情页为柔焦左右头图（左完整竖版海报与看原图角标，右剧名与热度/收藏/剧评 2+1 数据卡）并升级相关作品海报卡与预约按钮。\n- 优化沉浸暗场首页支持点剧名直达详情并精简右侧操作栏，默认主题调整为「沉浸暗场」、外观模式默认「跟随系统」，统一海报为 7:10 比例并适配宽屏双栏布局。\n- 优化自动连播切集体验，同剧复用播放队列无缝衔接已预加载的下一集，减少黑屏闪烁与缓冲提示闪现。\n- 优化弹幕显示密度、表情映射与 20 赞起高赞角标，以及首页推荐首批剧目即刻展示。\n\n#",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/theater.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/my.webp"
+      ]
     },
     {
       "name": "豆瓣",
