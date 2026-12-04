@@ -1,19 +1,45 @@
 {
   "name": "热门应用源③",
   "subtitle": "第 3 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 129 个，按更新频率分成 3 个源，这里是第 3 个（29 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 130 个，按更新频率分成 3 个源，这里是第 3 个（30 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.3",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.shirox.app",
     "com.frizzlem.sideinstaller",
     "com.SideStore.SideStore",
     "com.xycz.simple-live",
-    "org.spotube.spotube.Spotube",
-    "com.ishtiaqsyed.StatsForIOS"
+    "org.spotube.spotube.Spotube"
   ],
   "apps": [
+    {
+      "name": "Shirox",
+      "bundleIdentifier": "com.shirox.app",
+      "developerName": "xibrox",
+      "subtitle": "动漫漫画库管理",
+      "localizedDescription": "Shirox 是个人动漫与漫画库管理工具，记录看到第几集、读到第几话，支持评分与观看状态同步，数据完全存在本机。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/icon.webp",
+      "tintColor": "#4536D2",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-10-08T13:11:34Z",
+          "localizedDescription": "Discord: your status now goes out while something plays, not only once you pause, and it has a progress bar that follows seeks and playback speed. Titles played from Simkl show their season (\"Season 2 · Episode 5\"), and manga shows the same TV icon as anime. The status keeps working after the app was away for a while, and two token refreshes at once no longer sign you out of Discord without a word.\n\nSubtitles: every cue on screen is shown at once, so a long sign no longer hides the dialogue under it. Bottom Padding goes up to 400 pt, so subtitles can sit on the picture when you watch in portra",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "size": 27327422,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/library.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/player.webp"
+      ]
+    },
     {
       "name": "SideInstaller",
       "bundleIdentifier": "com.frizzlem.sideinstaller",
@@ -256,6 +282,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.2.7",
+          "date": "2026-12-03T14:22:42Z",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa",
+          "size": 10354082,
+          "localizedDescription": "## Swift C001APK（S001）v2.2.7\r\n\r\n> **iOS 端最好的酷安第三方客户端，没有之一**\r\n\r\n### 🏷️ 版本与提交信息\r\n- **Tag 版本**：`v2.2.7`\r\n- **Commit**：`f0af1b2` — 动态详情页点赞/收藏/转发按钮UI修改，修复Live图保存失败\r\n\r\n\r\n### 📦 安装包下载与加速镜像\r\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.7-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-v2.2.7-unsigned.ipa)\r\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\r\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuw",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.2.5",
           "date": "2026-12-02T20:54:48Z",
           "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa",
@@ -269,14 +303,6 @@
           "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-unsigned.ipa",
           "size": 14661060,
           "localizedDescription": "## Swift C001APK（S001）v2.2.3\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.3`\n- **Commit**：`9782bdc` — 修改提及用户/插入话题面板UI，修复私信图片无法加载原图\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.3-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-v2.2.3-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.2.2",
-          "date": "2026-12-02T17:15:53Z",
-          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-unsigned.ipa",
-          "size": 14645013,
-          "localizedDescription": "## Swift C001APK（S001）v2.2.2\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.2`\n- **Commit**：`02e7213` — 修复私信图片显示，修改表情面板UI\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.2-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-v2.2.2-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/d",
           "minOSVersion": "26.0"
         }
       ],
@@ -301,10 +327,10 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-01T13:56:58Z",
-          "localizedDescription": "* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI work",
+          "date": "2026-12-03T10:25:21Z",
+          "localizedDescription": "* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound d",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 48264251,
+          "size": 65347901,
           "minOSVersion": "16.4"
         }
       ],
@@ -449,11 +475,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.3.1",
-          "date": "2026-12-03T01:37:06Z",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa",
-          "size": 4283611,
-          "localizedDescription": "## TwinDesk 3.3.1: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\n### 🩹 What 3.3.1 fixes\r\n\r\n- **Android 17 phones couldn't connect over Wi-Fi** (#403, #405). Phones weren't found, sessions stayed on Bluetooth, QR and address pairing timed out, and screens failed. Update the phone app (and TwinDesk TV).\r\n- **Deck: OBS Connect did nothing in Multi-device** (#394), on the Mac, Windows and Linux.\r\n- **Deck: a new Go to page tile turned into a Label** (#394). It now waits with *Choose a page*.\r\n- **Deck brightness on Windows laptops** (#395): the built-in display is also found",
+          "version": "3.3.3",
+          "date": "2026-12-04T01:47:23Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+          "size": 4315769,
+          "localizedDescription": "## TwinDesk 3.3.3: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\nTwinDesk 3.3 rebuilds **Multi-device** around what each device can do: drag any screen onto any monitor, jump the pointer to a monitor with a shortcut, let one computer manage the others, and unlock them with your phone's fingerprint. The **File Shelf** holds files on their way somewhere, the **Deck** turns into a desk dashboard with coding agents, usage and build status, and **controllers**, **photos** and the **phone's internet** can now be shared too. iPhones connect over a USB cable, and **TwinDesk TV**",
           "minOSVersion": "16.0"
         },
         {
@@ -1093,6 +1119,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.1.37",
+          "date": "2026-12-03T11:37:47Z",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.37/Hongguo-iOS-0.1.37-unsigned.ipa",
+          "size": 2704780,
+          "localizedDescription": "### 新增\n- 横屏播放时，默认在左侧上下滑动调亮度、右侧调音量，左右滑动调进度。可在播放设置中将任一侧改为上下滑动切集，或关闭对应手势。\n- 横屏播放时轻点画面，顶部可查看系统时间和电量。\n- 弹幕支持官方表情包，文字和表情可在同一条弹幕中显示。\n\n### 优化\n- 统一本机和云端收藏入口，登录后可在同一处查看和管理收藏。\n- 调整沉浸暗场首页布局、底栏名称和预览进度显示。\n- 减少切换标签和滚动片单时的重复计算，复用已绘制的弹幕文字，降低播放时的绘制开销。\n\n### 修复\n- 修复剧集详情加载失败、选集列表为空导致无法开始播放的问题。\n- 修复搜索翻页失败时已获取的结果丢失的问题。",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.36",
           "date": "2026-12-02T14:58:12Z",
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.36/Hongguo-iOS-0.1.36-unsigned.ipa",
@@ -1106,14 +1140,6 @@
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.35/Hongguo-iOS-0.1.35-unsigned.ipa",
           "size": 2603426,
           "localizedDescription": "### 优化\n- 播放时优先获取单集片源，遇到空响应自动重试一次。部分分集仍可能起播失败。\n- 画中画开启自动连播时，临近片尾提前准备下一集，减少小窗在换集时退出的情况。\n\n### 修复\n- 修复开启下一集预加载后，自动换集可能一直显示加载中的问题。\n- 修复播放服务直接返回清晰度列表时无法识别片源，以及主线路和官网备用线路均不可用时只提示访客限制的问题。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.34",
-          "date": "2026-11-30T21:47:39Z",
-          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.34/Hongguo-iOS-0.1.34-unsigned.ipa",
-          "size": 2618523,
-          "localizedDescription": "### 新增\n- 新增播放器清晰度切换与「默认播放清晰度」设置，支持自动、480p、720p、1080p，本集缺档时自动匹配最接近画质并给出轻量提示。\n- 新增 2.5× 与 3× 播放倍速，长按临时加速支持至少 2×（当前倍速高于 2× 时保持当前倍速）。\n- 新增演员榜（剧星榜 / 星光榜）、详情页评分与文字剧评面板、详情页原图全屏预览及选集正序 / 倒序切换。\n- 新增「软件设置」四分组原生界面（外观、播放、账号、存储），补齐默认开启官方弹幕开关、账号云同步管理与视频/图片/安装包分类缓存清理。\n- 新增横屏播放防误触锁定与播放设置「离开应用时自动进入画中画」开关（默认关闭）。\n\n### 优化\n- 优化「我的」页面为继续追剧 Bento 布局，并将软件设置与关于软件（含更新线路与启动查新）分层整合。\n- 优化剧集详情页为柔焦左右头图（左完整竖版海报与看原图角标，右剧名与热度/收藏/剧评 2+1 数据卡）并升级相关作品海报卡与预约按钮。\n- 优化沉浸暗场首页支持点剧名直达详情并精简右侧操作栏，默认主题调整为「沉浸暗场」、外观模式默认「跟随系统」，统一海报为 7:10 比例并适配宽屏双栏布局。\n- 优化自动连播切集体验，同剧复用播放队列无缝衔接已预加载的下一集，减少黑屏闪烁与缓冲提示闪现。\n- 优化弹幕显示密度、表情映射与 20 赞起高赞角标，以及首页推荐首批剧目即刻展示。\n\n#",
           "minOSVersion": "17.0"
         }
       ],
