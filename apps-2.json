@@ -26,29 +26,13 @@
       "versions": [
         {
           "version": "3.4.1",
-          "date": "2026-12-04T23:11:15Z",
+          "buildVersion": "3.4.1",
+          "date": "2026-12-04",
+          "localizedDescription": "HGhubX v3.4.1\n\n本版升级移动端播放交互、向桌面端开放「平衡音量」、补齐 iOS／HarmonyOS 原生体验与全平台外部源文件直接导入，并加入首页快捷切源、MP4 直链播放及多端稳定性修复。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 tv-v3.4.0）。\n新增与优化\n1. 移动端播放交互与画面按钮自定义（#418、#423）：支持长按画面加速并单手上滑锁速、顶栏点击 HD/SD 切换清晰度；竖屏、全屏与 iPhone Duo 统一接入「更多」快捷控制中心；全移动端可在「设置 → 播放 → 播放控件」自定义画面按钮显隐。\n2. 桌面端开放「平衡音量」（#419）：Windows 与 macOS 桌面端现与移动端一致开放「平衡音量」。\n3. iOS 与 HarmonyOS 原生体验补齐（#420、#421）：接入原生触觉震动反馈，支持全屏沉浸隐藏系统栏及 HarmonyOS 原生横竖屏旋转。\n4. 全平台外部源文件直接打开与源管理增强（#377、#391、#392、#422）：支持在桌面全平台与 iOS／Android 直接从系统文件管理器或分享面板打开 .json／.hgsrc 视频源（不抢占默认 JSON 编辑器）；应用内选文件免二次确认，导入后留在设置页，并新增分享口令复制与「",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
           "size": 5519883,
-          "localizedDescription": "# HGhubX v3.4.1\n\n本版升级移动端播放交互、向桌面端开放「平衡音量」、补齐 iOS／HarmonyOS 原生体验与全平台外部源文件直接导入，并加入首页快捷切源、MP4 直链播放及多端稳定性修复。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.4.0`）。\n\n## 新增与优化\n1. **移动端播放交互与画面按钮自定义（#418、#423）**：支持长按画面加速并单手上滑锁速、顶栏点击 `HD/SD` 切换清晰度；竖屏、全屏与 iPhone Duo 统一接入「更多」快捷控制中心；全移动端可在「设置 → 播放 → 播放控件」自定义画面按钮显隐。\n2. **桌面端开放「平衡音量」（#419）**：Windows 与 macOS 桌面端现与移动端一致开放「平衡音量」。\n3. **iOS 与 HarmonyOS 原生体验补齐（#420、#421）**：接入原生触觉震动反馈，支持全屏沉浸隐藏系统栏及 HarmonyOS 原生横竖屏旋转。\n4. **全平台外部源文件直接打开与源管理增强（#377、#391、#392、#422）**：支持在桌面全平台与 iOS／Android 直接从系统文件管理器或分享面板打开 `.json`／`.hgsrc` 视频源（不抢占默认 JSON 编辑器）；应用",
           "minOSVersion": "15.0",
-          "buildVersion": "3.4.1",
           "buildNumber": "3.4.1"
-        },
-        {
-          "version": "3.3.1",
-          "date": "2026-12-02T02:53:45Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.1/HGhubX_3.3.1_ios.ipa",
-          "size": 5353722,
-          "localizedDescription": "# HGhubX v3.3.1\n\n本版本新增并完善桌面／Android 应用内更新下载与安装能力，接入源声明的通用备选封面回退，改进 MacCMS 订阅接口报错与包装地址兼容，并统一 v1 视频源开发工具包与清理反馈入口。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\n\n## 新增与优化\n1. **自动检查与桌面／Android 应用内更新（#363、#367）**：发现正式版更新时在「设置 → 更新与关于」提示，不打断播放；桌面安装版（Windows NSIS、macOS、Linux DEB／RPM）与 Android 按平台架构校验安装包后交由系统安装，Windows 便携版及 iOS／HarmonyOS 自签包维持原有安装方式。\n2. **通用多图床备选封面回退（#369、#370）**：视频源可在列表、详情、排行、帖子与专题返回可选 `cover_fallbacks`；主封面加载失败时自动依次尝试备选地址，全部失败再回退「HG」占位，客户端不硬编码任何站点域名。\n3. **统一 v1 视频源插件开发工具包（#368）**：在 `sdk/source-plugin/v1`、`docs/source-plugins/` 与 `scripts/pack-source.mjs` 统一 v1 接口类型、文档及预检／验签流程。\n4",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.3.0",
-          "date": "2026-11-30T22:01:11Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.0/HGhubX_3.3.0_ios.ipa",
-          "size": 5341310,
-          "localizedDescription": "# HGhubX v3.3.0\r\n\r\n本次更新把手机播放手势、视频源管理和设置界面整理到一起，并修复横屏错切、桌面切集及安卓返回问题。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\r\n\r\n## 新增与优化\r\n1. **手机播放手势（#358）**：双击画面左侧／右侧后退／前进 10 秒，双击中间暂停／播放。长按后左右滑动调节 1.5 至 3 倍速；滑入画面上方区域后松手即可锁定，松手前滑出则取消待锁定。顶部半透明倍速提示适配横竖屏，点按已锁定的倍速提示即可解锁。\r\n2. **播放控件闲置后先淡化、再隐藏（#353）**：在「设置 → 播放」可调整淡化透明度，全屏和非全屏均可使用。手机首页播放时，底栏与播放控件一起淡化和隐藏，轻点画面恢复；OLED 防烧屏仍保留静止待机时的暗屏保护。\r\n3. **视频源置顶、备注、分组和检测（#348）**：在「设置 → 视频源与连接 → 视频源」可置顶常用源、编辑备注或分组，也可以一键检测已安装的源并查看最近结果。\r\n4. **分类预览和横向视频卡片（#349、#356）**：预览数量和「更多」去向随视频源配置，保留既有分类布局与帖子入口。横向卡片补回播放量并区分连载与完结；帖子列表移除与图文无关的分栏和重复的小标题。\r\n5. **设置整理与反馈入口（#352、#359、#360）**：设置按",
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -473,6 +457,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.1.6",
+          "date": "2026-12-05T11:38:27Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
+          "size": 21472249,
+          "localizedDescription": "**交流群：** <https://t.me/kazumiswift>\n\n### 优化\n\n- 播放器时间标签恢复按实际文字宽度排列，短视频不再在进度条旁留出大段空档；横屏进度条两侧仍按是否满一小时保留最小宽度\n- 第三方许可证页同步移除已不再随包分发的许可条目\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "3.1.5",
           "date": "2026-12-04T08:50:01Z",
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.5/Kazumi_ios_v3.1.5_no_sign.ipa",
@@ -486,14 +478,6 @@
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.4/Kazumi_ios_v3.1.4_no_sign.ipa",
           "size": 21581388,
           "localizedDescription": "### 推荐页\n\n- 主视觉改为可循环的 Cover Flow，突出当前封面并展示相邻封面，适配窄屏、横竖屏和 Duo/iPad 布局，支持系统的「减弱动态效果」设置\n- 优化封面尺寸、倒影、简介和播放入口；切换页面或转屏后重新校准轮播位置，避免转场错位\n- 调整货架布局和排序，主轮播扩至最多 10 部，并加入缓存、下拉刷新和收藏标记\n\n### 时间表与追番页\n\n- 时间表改用原生季度菜单，筛选集中到同一入口；快速切季时只应用最后一次选择，避免较早的缓存或网络结果覆盖当前列表，刷新失败时保留已有内容\n- 手动补番仅加入本季；查看往季时保留该季官方条目和手动设置的播出星期。首屏对齐所选日期，转屏后重新校准分页位置\n- 追番页的分类、排序、搜索和同步控件随列表滚动，标题由系统导航栏适配常规与窄窗口\n\n### 其他修正与回归\n\n- 修正播放器的 AniSkip 进度标记；验证页现在会等 WebKit 完成 Cookie 清理后再加载\n- 更新推荐页、时间表和追番页截图；PR 与发版工作流升级至 `actions/cache@v5`，仅改文档或截图的 PR 不再触发构建\n- 新增回归用例，覆盖推荐页轮播、布局和缓存，以及时间表切季、刷新失败和手动补番范围\n\n### 已知问题\n\n- 部分番剧的详情页侧滑退出无法打断，按钮悬空慢淡出。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.1.3",
-          "date": "2026-11-25T02:28:50Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.3/Kazumi_ios_v3.1.3_no_sign.ipa",
-          "size": 21572090,
-          "localizedDescription": "### 修复\n\n- 修复点全屏后画面有时缩到左下角并越出边界、必须退出再进一次才恢复的问题\n- 修复在 Bangumi 上标记单集看过失败时只说一句「失败」、看不出原因的问题，现在会说明是令牌失效、单集不存在还是番剧未收藏\n- 修复时间表滑到底后大量过滤或切换排序时整页空白的问题\n- 修复番剧详情页的验证码弹窗在大字号或横屏下撑满整屏的问题，现在限制在半屏高度、内容可滚动\n- 修复截图偶发失败：`screenshot-raw` 取不到帧时先在 GPU 侧按片源分辨率读回，不再为此切换解码器\n\n### 优化\n\n- 横屏播放页的进度条改用独立布局，与时间显示对齐更整齐\n- 弹幕：屏蔽规则预编译复用、轨道判定提速，无弹幕时段降低刷新频率，高密度弹幕下更省电\n- 追番页只按需加载可视区封面，之后 15 张提前预取，滚动更顺\n- 下载重试改为 0.5 秒 → 1.5 秒 → 3 秒的退避；App 被强杀后重开也能按已下载的分片恢复进度\n- 云同步内容没有变化时不再重复上传，上传过程中的提示会分阶段显示进度\n- 更新提醒的封面改为复用同一张图，不再为每条提醒重复准备\n- 图片搜索选图后改为后台压缩再上传，选择大图时不再卡顿\n- 日志缓冲改为固定容量的环形结构，长时间使用后内存占用更稳定\n\n### 已知问题\n\n- 部分番剧的详情页侧滑退出无法打断，按钮悬空慢淡出。这是 SwiftUI 原生转场机",
           "minOSVersion": "26.0"
         }
       ],
@@ -636,27 +620,27 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.63",
+          "date": "2026-12-05T11:58:51Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
+          "size": 35833118,
+          "localizedDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.62",
+          "date": "2026-12-05T09:50:25Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.62/LiLite-1.0.62-unsigned.ipa",
+          "size": 35824375,
+          "localizedDescription": "### 新功能\n\n- 扫一扫：在「我的」右上角菜单里。可以像官方客户端一样扫码登录电视、平板和电脑网页，确认页显示当前账号，异地登录时会提示；也能扫视频、空间、直播等链接直接打开，其他网址和文字可以复制或在浏览器打开。支持相机、从相册识别和手电筒。\n- 主题包：设置 › 外观与布局 › 主题，导入 `.lilitetheme` 主题包，可以自定义配色（浅色、深色各一套）、底栏和各处图标、首页和「我的」头图、加载和空状态插图、进度条滑块，以及切换底栏、下拉刷新、加载时的小动画。轻哩不内置主题包。\n- 播放器按钮可自定义：设置 › 播放器 › 详情与播放控制 › 播放器按钮。竖屏、竖屏全屏、横屏全屏、竖屏刷视频四处的按钮都能增删和排序；原来的「显示截图按钮」并入其中，全屏的点赞、投币、收藏可以加到右上角。\n- 视频章节：有章节的视频在播放器上方显示当前章节，点开是带缩略图的章节列表，点一段就跳过去；竖屏刷视频拖动进度时也显示章节名。\n- 首页单列模式：设置 › 内容与推荐 › 推荐过滤 › 首页单列模式，推荐和热门一行一张大卡片，iPad 上居中显示。默认仍是双列。\n- 屏蔽大肥鱼：设置 › 内容与推荐 › 评论设置，隐藏评论区的 AI 人格账号「大肥鱼」和召唤它的评论，有四档强度，默认关闭。\n- AI 空降助手（实验性）：设置 › 实验性功能。用大模型读视频字幕，找出口播广告并自动跳",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.61",
           "date": "2026-12-04T18:25:32Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
           "size": 35316205,
           "localizedDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n- iPad：调整了首页和动态顶栏给顶部标签栏让位的方式，针对横屏来回切换「首页 / 动态」时首页顶栏跳一下的问题。\n\n### 播放\n\n- 播放内核选 AVPlayer 时最高 2 倍速：AVPlayer 超过 2 倍会卡成幻灯片、没有声音。倍速面板、长按加速、键盘和设置里的倍速列表都只到 2 倍，设成更高时按 2 倍播放；换回 mpv 后恢复原来设置的倍速。\n- 竖屏视频流的长按加速触发时间从 0.38 秒缩短到 0.25 秒，和普通播放器一致。\n\n### 评论\n\n- 修复图片按钮在所有评论区都是灰的、发不了带图评论的问题，视频截图工具也恢复可用。\n- 回复评论时不再显示图片按钮；只有图片没有文字时，发送前就提示要写点文字；修改文字后上一次的错误提示会消失。\n- iPhone Duo 外屏的评论输入面板铺满整个宽度，文字不会钻到时钟和 Wi‑Fi 图标下面。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideSt",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.60",
-          "date": "2026-12-04T01:13:54Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
-          "size": 35311561,
-          "localizedDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论再也打不开的问题。\n- 评论区刚弹出就收起时，不再从屏幕顶部滑下来。\n- 展开和收起评论区时，作者、标题和右侧按钮跟着评论区渐隐和恢复，不再先缩小再弹回；弹幕随评论区逐步上移，不再一下跳一行。\n- 收起评论区时把手不再多停留一瞬，展开后评论内容更早出现。\n\n### iPhone Duo\n\n- 合上再展开后不再留下空白侧栏，外屏上不再多出一张空白表单。\n- 内屏点评论时，视频随右侧评论栏一起让位。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.59",
-          "date": "2026-12-03T18:09:05Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.59/LiLite-1.0.59-unsigned.ipa",
-          "size": 35289116,
-          "localizedDescription": "### 评论\n\n- 修复评论发出后只有自己能看到、游客看不到的问题。原因是读取评论、发表评论和设备激活用的客户端身份不一致，现在统一成同一个身份，评论也从所在页面发出。\n- 评论可见性检查只给出明确结果：游客能看到、仅自己可见，或没找到这条评论。\n\n### 竖屏视频\n\n- 打开评论区时视频继续播放，不再暂停。\n- 展开和收起评论区时，视频和评论区一起移动。\n- iPad 和 iPhone Duo 展开时，评论区显示在右侧栏，楼中楼在栏内展开。右侧评论栏不再被竖向标签栏挡住，右边不再空出一条。\n- iPhone Duo 外屏打开评论后展开，评论转到右侧栏，视频停在原来那一页；外屏进入竖屏视频再展开，不再出现空白侧栏和底栏。\n- 从推荐页进入竖屏视频时，已关注的 UP 主不再显示「+关注」。\n- 上下滑动切换视频时不再有触感反馈。\n\n### 首页、动态和播放\n\n- iPad 启动时，首页顶栏不再在顶部标签栏旁边和下一行之间来回跳动。\n- 优化 iPad 动态瀑布流的上下滚动性能。动态页顶栏不再随滚动自动收起，修复顶栏高度来回抽动。\n- 锁屏或切到后台一会儿再回来，系统播放器不再黑屏一直加载。\n- 应用内小窗可以用双指缩放大小，松手后记住。\n- 投币成功、已投过币和已完成三连改为轻提示，不再弹出需要关闭的对话框。\n- iOS 26 起，「点我发弹幕」和关注按钮使用液态玻璃。直播页分区改为",
           "minOSVersion": "17.0"
         }
       ],
@@ -940,6 +924,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.6.0",
+          "date": "2026-12-05T12:37:23Z",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-no-watch-unsigned.ipa",
+          "size": 29832862,
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.0`\n- Commit: `8dc1142308582a4e26e11598bd0d26e6418365a9`\n- Build: `188`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.5.0",
           "date": "2026-11-28T15:34:29Z",
           "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.5.0/MeloX-iOS-unsigned.ipa",
@@ -953,14 +945,6 @@
           "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.4.1/MeloX-iOS-unsigned.ipa",
           "size": 30440912,
           "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Download\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n\n### Installation\n\nThe IPA is unsigned and must be signed before installation.\n\n### Build Information\n\n- Version: `v1.4.1`\n- Commit: `09713edb847a0f0a3515a34f779cc630d4fe5985`\n- Build: `148`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melo",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.4.0",
-          "date": "2026-10-24T16:34:34Z",
-          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.4.0/MeloX-iOS-unsigned.ipa",
-          "size": 30363506,
-          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Download\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n\n### Installation\n\nThe IPA is unsigned and must be signed before installation.\n\n### Build Information\n\n- Version: `v1.4.0`\n- Commit: `9c2f87b57b54ddbab76a4a53736f4840719a0947`\n- Build: `138`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melo",
           "minOSVersion": "26.0"
         }
       ],
@@ -1070,6 +1054,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "5.5.1",
+          "date": "2026-12-05T19:55:03Z",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.1/Mornye-v5.5.1-ios-unsigned.ipa",
+          "size": 36222344,
+          "localizedDescription": "## What's New\n\n### Added\n\n- **Direct USB volume on Android**: The phone's volume buttons can now adjust a compatible USB DAC while keeping playback bit-perfect.\n- **Back up your listening history and recommendations**: A backup can now include your listening statistics and what personalized autoplay, mixes and recommendations learned from your listening. Restore it on a new phone or after reinstalling and they carry on where you left off. Turn off *Listening history and recommendations* on the Backup page to leave them out.\n- **Artist pictures in your Library**: Artists in the Library can show",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "5.5.0",
           "date": "2026-12-01T09:08:10Z",
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.0/Mornye-v5.5.0-ios-unsigned.ipa",
@@ -1083,14 +1075,6 @@
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.4.5/Mornye-v5.4.5-ios-unsigned.ipa",
           "size": 34972605,
           "localizedDescription": "## What's New\n\n### Added\n\n- **Parametric Equalizer**: Switch between Graphic and Parametric modes with up to 20 custom filters (peak, low shelf, and high shelf; 20 Hz to 20 kHz, +/-24 dB, Q 0.1 to 20), exact numeric entry, and import/export of plain-text AutoEQ-style filter lists (`Preamp` and `Filter` lines). Supported on Desktop, iOS, and Android (via the new playback engine DSP).\n- **Personal Home & Dedicated Search Tab**: Home is now always your personal page in both Material and Mornye styles, while Search becomes its own tab/destination opening directly on the extension feed (*Search fee",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "5.4.0",
-          "date": "2026-11-17T09:32:14Z",
-          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.4.0/Mornye-v5.4.0-ios-unsigned.ipa",
-          "size": 41067187,
-          "localizedDescription": "### New Features\n\n- **home**: Let Continue listening be left off Home\n- **motion**: Give Mornye Apple-style springs and Material a true fade through\n- **metadata**: Rebuild track details on the collection header for both styles\n- **downloads**: Save the album cover as folder.jpg in the album folder\n- **link**: Show Play together in the computer's Devices\n- **link**: Share a phone's storage access songs with other phones\n- **link**: Serve songs the app lends to the Link server\n- **link**: Add Share with other phones to the phone's Link page\n- **link**: Host Link on a phone while it is open or p",
           "minOSVersion": "16.0"
         }
       ],
