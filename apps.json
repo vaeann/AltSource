@@ -376,6 +376,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "4.2.0",
+          "date": "2026-12-04T21:05:49Z",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0-GLASS-NOEXTENSIONS.ipa",
+          "size": 124759278,
+          "localizedDescription": "### Features\n\n- Add Reddit's **For You** feed to Home: pick For You in Home's Sort by… menu to see the posts Reddit picks for you, drawn with Apollo's own post cards (#1641: @jordanearle)\n  - It needs a signed-in account: API-Key-Free accounts load it right away, and API-key accounts sign in to reddit.com once, the same sign-in Polls use. It stays on across launches until you pick another sort\n- Add **GraphQL (Beta)** for **API-Key-Free** accounts: with **Use GraphQL** on, Apollo loads a subreddit's posts, a post's comments and their \"more replies\" through Reddit's GraphQL API, the one Reddit'",
+          "buildVersion": "305",
+          "buildNumber": "305"
+        },
+        {
           "version": "4.1.0",
           "date": "2026-11-14T03:22:21Z",
           "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.1.0/Apollo-Reborn-4.1.0-GLASS-NOEXTENSIONS.ipa",
@@ -392,15 +401,6 @@
           "localizedDescription": "### Performance\n\n- Send fewer Reddit requests on **API-Key-Free** accounts by not repeating link preview lookups for sites that block previews and by briefly reusing the Inbox's reply lookups, so ordinary reading reaches Reddit's rate limit later (#1579: @icpryde)\n  - New replies, and anything you post or edit, still refresh right away\n\n### Fixes\n\n- Fix **multi-photo posts** showing a reddit.com link and 0 photos since Reddit began marking their photos as failed, so the gallery, feed carousel, media viewer, Save All and Gallery View show them again (#1589: @icpryde)\n  - Covers galleries posted",
           "buildVersion": "303",
           "buildNumber": "303"
-        },
-        {
-          "version": "4.0.0",
-          "date": "2026-10-25T17:15:04Z",
-          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.0.0/Apollo-Reborn-4.0.0-GLASS-NOEXTENSIONS.ipa",
-          "size": 118896090,
-          "localizedDescription": "### Features\r\n\r\n- Add **iPhone Duo** support with layouts that adapt to the closed display, open portrait, open landscape and partially folded positions, using the existing Apollo Reborn builds (#1245: @IllIIllIllIllII)\r\n  - Browse a feed beside its comments, choose Original or Focused content widths, and open the subreddit list in a Standard or Liquid Glass panel\r\n  - Inbox, Account and Settings gain sidebar/detail layouts in open landscape, while Search can keep results beside the page you open\r\n  - Pixel Pals is unavailable on Duo; regular iPhones keep it\r\n- Add an optional **iPad Layout (B",
-          "buildVersion": "302",
-          "buildNumber": "302"
         }
       ],
       "appPermissions": {
@@ -990,6 +990,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.1.5",
+          "date": "2026-12-05T07:18:47Z",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5-beta4.ipa",
+          "size": 10058702,
+          "localizedDescription": "0.1.5会有闪退问题，先用beta4过渡！\r\n\r\n### 新增\r\n\r\n- QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\r\n- 新增聚合模式：Coda 同时使用所有已登录并启用的平台（网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐），首页、探索、搜索、侧边栏歌单与音乐库按启用的账号合并展示；账号卡片改为开关，单击启用或关闭，每个平台同时只能启用一个账号，移除账号改到右键或长按菜单。\r\n- 聚合首页按平台依次展示歌曲、歌单、专辑与歌手；首行「每日推荐」等渐变卡片会缓慢流动，窗口不可见、开启「减弱动态效果」或低电量模式时保持静止；汽水音乐「听歌模式」并入首页，按情绪使用 14 组配色，并缓存上次的列表以加快打开。\r\n- 新增聚合搜索：分为「综合」与各已登录平台，「综合」同时搜索所有平台，并将同一首歌、同一张专辑、同一位歌手合并为一条（区分 Live、伴奏、Remix 等版本，不合并翻唱与仿冒歌手）；右键或长按可选择播放平台或在其他平台中查看。\r\n- 探索页聚合所有已启用平台：同类歌单合并为一个货架并统一分类名称（如「国语」并入「华语」、「电音」并入「电子」），各平台轮流排列；新增「排行榜」货架汇总各平台榜单，排行榜页按平台分为两行横向货架，点平台标题可查看该平台的全部榜单。\r\n- 播放详情页与 M",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.4",
           "date": "2026-11-29T19:36:07Z",
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
@@ -1003,14 +1011,6 @@
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.3/Coda-iOS-0.1.3.ipa",
           "size": 8828035,
           "localizedDescription": "### 新增\n\n- 新增波点音乐：支持波点音乐 App 扫码登录与会员状态；首页按波点发现页展示个性化歌单、偶遇心动单曲、宝藏歌单库、心动收藏相似推荐、你的主题歌单与波波排行榜，「每日推荐」对应潮趣日推，并提供私人漫游按钮；搜索歌曲、歌手、专辑与歌单，并提供搜索建议与热搜；歌单广场分类、歌单、专辑与歌手页、私人漫游、歌曲评论、逐字歌词；我的歌单的新建、删除、重命名与增删歌曲，收藏歌单与专辑、关注歌手、红心收藏；「最近播放」读取波点账号的播放历史，在 Coda 里起播的歌也会同步到波点手机端的最近播放。\n- 歌词自动优选与手动切换来源新增波点音乐，其他平台的歌曲也可匹配波点的逐字歌词。\n- 新增「设置 → 自定义音源」：可从文件或链接导入Lx自定义音源。\n\n### 修复\n\n- 修复 Mac 主窗口在内容区按住拖动（含触控板单指拖动）时整个窗口跟着移动的问题，现在只有顶部标题栏可以拖动窗口。\n\n### 改进\n\n- iPhone 与竖屏播放详情页的歌词、评论、待播清单与加入歌单改为互相独立的页面：从封面直接切到对应面板，关闭后直接回到封面，不再途经歌词页。\n- Mac 与 iPad 宽屏播放详情页左侧按屏幕高度自适应：封面、歌曲信息、进度条与播放控件随可用高度同步缩放，多余空间均分到上下两侧，不再在 4:3 iPad、4:3 与 5:4 外接显示器或竖放显示器上留下大块空白。\n- 改善 ",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.2",
-          "date": "2026-11-25T19:37:23Z",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.2/Coda-iOS-0.1.2.ipa",
-          "size": 8400541,
-          "localizedDescription": "### 修复\r\n\r\n- 修复汽水音乐新账号扫码后需要安全验证时，中文系统下汽水安全验证组件因编码识别错误无法加载导致验证窗口显示 404、提示「汽水安全验证组件暂时不可用」而无法登录的问题，验证组件所需的 React 改为随应用内置，不再依赖外部 CDN。\r\n- 修复 QQ 音乐登录数天后过期需要重新扫码的问题：QQ 扫码登录的凭证此前无法续期，现在 QQ、微信、QQ 音乐 App 扫码登录都会在凭证到期前约 6 小时自动续期，应用运行期间也会持续续期，续期失败 5 分钟后重试。\r\n- 修复 iPadOS 16 上手指点不动搜索候选词与热搜词（只有 Apple Pencil 能点）的问题；横向滚动的歌单、专辑货架及设置中账号卡片的移除按钮也一并修复了靠近上下边缘时手指点击无效的问题。",
           "minOSVersion": "16.0"
         }
       ],
@@ -1742,25 +1742,9 @@
         {
           "version": "0.12.1",
           "date": "2026-11-20T18:51:46Z",
+          "localizedDescription": "## 📋 What's Changed\r\n\r\n>INFO\r\n0.12.1 is a hot-fix for Linux users, specifically those using Nvidia gpus. Flutter contained a bug causing the screen to render at 1/4 of the actual window size. Other platforms remain the same as 0.12.0\r\n\r\nThis was supposed to be a small release that improves performance for low-end devices I swear.\r\n\r\n## Performance Improvements\r\nFladder now checks the device available RAM and adjusts accordingly disabling things that might overfill the memory, all of this can be tweaked later on by the user in Settings -> Fladder.\r\nThere where also a lot of small performance im",
           "downloadURL": "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-iOS-0.12.1.ipa",
           "size": 36768050,
-          "localizedDescription": "## 📋 What's Changed\r\n\r\n>INFO\r\n0.12.1 is a hot-fix for Linux users, specifically those using Nvidia gpus. Flutter contained a bug causing the screen to render at 1/4 of the actual window size. Other platforms remain the same as 0.12.0\r\n\r\nThis was supposed to be a small release that improves performance for low-end devices I swear.\r\n\r\n## Performance Improvements\r\nFladder now checks the device available RAM and adjusts accordingly disabling things that might overfill the memory, all of this can be tweaked later on by the user in Settings -> Fladder.\r\nThere where also a lot of small performance im",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.12.0",
-          "date": "2026-11-15T20:34:56Z",
-          "downloadURL": "https://github.com/DonutWare/Fladder/releases/download/v0.12.0/Fladder-iOS-0.12.0.ipa",
-          "size": 36759408,
-          "localizedDescription": "## 📋 What's Changed\r\n\r\nThis was supposed to be a small release that improves performance for low-end devices I swear.\r\n\r\n## Performance Improvements\r\nFladder now checks the device available RAM and adjusts accordingly disabling things that might overfill the memory, all of this can be tweaked later on by the user in Settings -> Fladder.\r\nThere where also a lot of small performance improvements throughout the app no matter the device or settings.\r\n<img width=\"1017\" height=\"78\" alt=\"image\" src=\"https://github.com/user-attachments/assets/04030c2b-b5c2-47ba-82ba-9f47998f5e56\" />\r\n\r\n## Improved lib",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.11.1",
-          "date": "2026-09-08T18:59:42Z",
-          "downloadURL": "https://github.com/DonutWare/Fladder/releases/download/v0.11.1/Fladder-iOS-0.11.1.ipa",
-          "size": 41137245,
-          "localizedDescription": "<!-- Release notes generated using configuration in .github/release.yml at v0.11.1 -->\r\n\r\n## What's Changed\r\nRelease is v0.11.1 is a hot-fix release for v0.11.0 mainly fixing local network connections not working on Android. Besides that the changelog remains the same.\r\n\r\n## Music playback\r\n\r\nMusic playback has finally arrived after a long time.\r\n\r\n<img height=\"480\" alt=\"music_dashboard\" src=\"https://github.com/user-attachments/assets/a5f829d2-bd65-4502-b06f-7c55bf465b58\" />\r\n\r\nThe music dashboard can be accessed by long pressing the home button and selecting music dashboard.\r\n\r\nIncluding the ",
           "minOSVersion": "15.0"
         }
       ],
