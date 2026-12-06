@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，132 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，133 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -193,6 +193,49 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/wallet.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/pairing.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/wallpapers.webp"
+      ]
+    },
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "imxieyi",
+      "subtitle": "Android on iPhone and iPad",
+      "localizedDescription": "Andarium runs the Android system on iPhone and iPad. It is built on the Kernarium runtime, which runs a real Linux kernel natively and emulates only the code of the apps, with graphics drawn through Metal. It needs iOS 26 or later. With a free Apple ID, Android gets less memory. JIT is optional and experimental.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/icon.webp",
+      "tintColor": "#C82CA1",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-01T15:01:20Z",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+          "size": 1269242800,
+          "localizedDescription": "### What's new\r\n- **Screen area**: Android now fills the whole screen by default. Choose Safe area, Extend to bottom or Whole screen under Screen area on Home.\r\n- **JIT**: JIT now turns on by itself when StikDebug attaches: on iPhone and iPad, tap Turn on JIT in Performance on Home. JIT improves CPU performance by more than 100% while reducing host load by about 5%. 32-bit apps run much slower with JIT, so leave JIT off if you use them. JIT is optional and experimental.\r\n- **Keep media playing**: music and podcasts now keep playing after you leave Andarium, with controls on the Lock Screen and",
+          "minOSVersion": "26.0",
+          "buildVersion": "19",
+          "buildNumber": "19"
+        },
+        {
+          "version": "1.1",
+          "date": "2026-11-22T18:45:39Z",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
+          "size": 1248669708,
+          "localizedDescription": "### What's new\r\n- **Root access**: apps you allow in Magisk can now run as root. Turn on Root access on Home, and the next start installs the official Magisk app.\r\n- **AOT**: Android's system libraries now run from code translated ahead of time, so Android runs faster. It is on by default, in Performance on Home.\r\n- **120 Hz**: on a ProMotion iPhone or iPad, Android can now run at 120 Hz for smoother motion, using more battery. It is off until you turn it on in Performance on Home.\r\n- **Add to Home Screen**: on iPhone and iPad with iOS 27, put an Android app's icon on the Home Screen, and open",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0",
+          "date": "2026-11-18T19:26:48Z",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/1.0b15-release/Andarium-1.0-15.ipa",
+          "size": 1061900449,
+          "localizedDescription": "### Release IPA\r\nThe IPA must be sideloaded with [Increased Memory Limit](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.increased-memory-limit) and [Extended Virtual Addressing](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.extended-virtual-addressing) entitlements. It also supports experimental JIT via [StikDebug](https://github.com/StikDebug/StikDebug).\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-…-vd2.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/images/1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/images/2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/images/3.webp"
       ]
     },
     {
@@ -949,6 +992,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.0.2",
+          "date": "2026-12-06T13:50:03Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
+          "size": 27564242,
+          "localizedDescription": "## v2.0.2 更新说明（Build 503）\n\n本版本在 `v2.0.1` 基础上累计推进 **85 个提交**，带来了 **底部 TabBar 自由定制与全站底部返回导航**、**空降助手（SponsorBlock）服务迁移与本地多信号识别**、**弹幕防挡字幕与原生 UIKit 同步层渲染重构**、**零脱离全屏转场与原生 iOS 27 底部栏弹窗**、**评论区独立「屏蔽置顶抽奖动态」开关**、**iPhone Duo 折叠屏内外屏全宽与竖栏深度适配**、**设置脱敏 JSON 备份/恢复** 等核心新功能与全方位体验优化。\n\n---\n\n### 一、底部 TabBar 自由定制与单手导航体验升级\n\n- **可选一级 Tab 扩展与 5 个上限管理**：\n  - 在原有默认页面之外，新增 **「账号收藏」「消息」「稍后再看」「历史（观看记录）」** 4 个可选根级 Tab（其中「消息」Tab 支持原生未读计数红点徽标）。\n  - 底部 TabBar 统一限制最多显示 **5 个 Tab**；在「外观与显示 → 底部 Tab 显示」中支持独立开关与 **拖拽调整顺序**，首页右上角菜单仅保留被隐藏的默认一级页面。\n- **全站二级页面底部返回栏**：\n  - 将二级与深层推送页面的返回按钮统一移至底部工具栏左侧（支持长按调出导航历史菜单），配合优化后的系统边缘/内容右滑返回",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "2.0.1",
           "date": "2026-12-03T09:38:46Z",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
@@ -962,14 +1013,6 @@
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
           "size": 27322877,
           "localizedDescription": "## v2.0.0 更新说明\n\n### 界面与 Apple HIG 体验升级\n- **首页重构**：卡片字号、圆角、间距与原生顶栏动效对齐 Apple HIG，支持自适应多列网格，优化卡片排版与封面角标精简展示。\n- **动态页优化**：默认采用「等高网格」布局，统一经典列表、等高网格与瀑布流在各尺寸屏幕下的标准左右边距（iPhone 16pt / 20pt，平板 24 / 28 / 32pt），规范空白/错误态与卡片视觉层次。\n- **「我的」页与设置分组重构**：新增显式「账号管理与分流」入口、独立页尾退出区与柔和低饱和度图标徽章；将设置按功能域重组为「外观与显示」「首页、动态与搜索」「详情与评论」「播放设置」「内容过滤」「隐私」「缓存空间与清理」「开发者与诊断」，并移除应用内版本号后的构建号显示。\n- **视频详情与评论区**：优化竖屏进度条交互热区与视频简介排版，新增无评论空状态友好提示，修复评论输入框时间点按钮图标。\n\n### 性能优化\n- **首页推荐流**：提升上传时间（`pubdate`）流式分批补全并发与优先级，首屏卡片更快显示发布时间。\n- **动态页**：合并 `ScrollView` 双重几何监听，隔离列表/网格状态订阅，改为尾部第 4 条哨兵预分页，新增瀑布流布局 $O(1)$ 缓存并缩短翻页图片预取延迟。\n- **「我的」页**：隔离全局状态订阅避免播放",
-          "minOSVersion": "26.1"
-        },
-        {
-          "version": "1.1.8",
-          "date": "2026-11-23T17:50:55Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v1.1.8/bili-release-unsigned.ipa",
-          "size": 25470044,
-          "localizedDescription": "## v1.1.8 更新内容\n\n### ✨ 新增功能与正式转正\n- **大屏自适应布局正式转正（iPad / iPhone Duo）**：\n  - 宽屏、iPad、iPhone Duo 展开态及分屏窗口全面启用自适应多栏网格、自适应侧边/底部导航、双栏视频详情页与双栏直播间，并移除实验室开关固化为正式默认体验。\n  - 折叠态 iPhone Duo 适配左侧 9:16 主内容区与右侧竖向功能栏，弹窗严格限定在内容区内不遮挡侧边栏。\n- **动态页新增多栏布局与纯文本引用卡排版**：\n  - 支持**列表**、**瀑布流**、**16:9 等高网格**三种布局自由切换，可在动态页顶部菜单或设置页随时调整。\n  - 纯文本短动态按字数自动阶梯放大并居中排布，搭配极淡引号角标与柔和微渐变底纹，消除短句卡片留白空洞感。\n- **播放器长按滑动调速与上滑锁定**：\n  - 长按默认触发 `1.5x` 倍速，左右滑动可丝滑切换档位（`1.25x / 1.5x / 2.0x`），上滑锁定持续倍速播放；点按锁定胶囊即可恢复原速且不唤醒播放控件。\n- **内容过滤新增充电专属屏蔽**：\n  - 支持在过滤设置中按需开启屏蔽首页推荐与动态流中的充电专属及提前看视频（默认关闭）。\n- **搜索与「我的」页交互升级**：\n  - 搜索页支持原生 TabBar 形态切换与宽屏多栏发现/结果网格；「我的」页内",
           "minOSVersion": "26.1"
         }
       ],
@@ -1349,6 +1392,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.1.1",
+          "date": "2026-12-06T18:53:29Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
+          "size": 22110375,
+          "localizedDescription": "# 抖多 2.1.1 · 直播间双击点赞 · 4K/2K 清晰度 · 沉浸弹幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 直播\n- **直播间双击屏幕点赞**：进房后双击画面，在触点冒爱心并发出点赞，可以连点；没登录时会提示先登录。\n- 在直播间点礼物、打开网页后返回，不再把直播间重置。\n- 竖屏放不下时，在线人数换到第二行显示。\n\n## 播放\n- **沉浸模式的弹幕照常显示**，只跟随弹幕设置里的开关，不额外加入口。\n- 直板机的右侧操作栏贴近屏幕右边缘。\n- 弹幕的顶部起点避开标题栏，不再被遮挡。\n- 边下边播时，跳读窗口尾段不足一批的部分也会照常下载。\n\n## 设置\n- 清晰度新增 4K、2K 选项，且不再把 2K、4K 档当成弱网档过滤掉。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1.0",
           "date": "2026-12-05T20:20:01Z",
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
@@ -1362,14 +1413,6 @@
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
           "size": 22084386,
           "localizedDescription": "# DouDuo 2.0.9 · 沉浸按钮 · 弹幕调节 · 震动反馈\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 播放\n- 长按视频面板即可进入设置，入口位置固定，不用再到处找。\n- 默认模式的右侧栏新增沉浸按钮，一键进入沉浸播放。\n- 自动连播开关现在打开或关闭后立即生效。\n- 滑回已经播完的上一条视频时，会先回到开头再播放，不再卡住。\n- 从视频页切到消息页更流畅，不再卡顿掉帧。\n\n## 评论\n- 楼中楼回复会清楚显示回复的是谁。\n\n## 私信与消息\n- 聊天列表里可以删除聊天好友，删除后不会再被同步加回来。\n- 修复消息里的图文内容背景音乐不播放的问题。（#96，感谢 @TastSong）\n\n## 直播\n- 未拉伸模式下，直播间画面右侧不再出现黑条。\n\n## 下载与分享\n- 下载和分享完成时会有震动提示。\n- 分享时要等联系人列表加载完成后才能点击发送，避免误发给别人。\n\n## 设置\n- 弹幕设置新增字体大小和透明度滑块，可按喜好调节。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.0.8",
-          "date": "2026-12-03T17:02:47Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
-          "size": 22076053,
-          "localizedDescription": "# DouDuo 2.0.8 · 长视频快进修复 · 点赞同步 · 沉浸播放优化\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 播放\n- 修复长视频拖动进度条后可能卡住、不继续播放的问题。\n- 关闭听书模式时，退出 App 会立即停止推荐页直播卡的播放，不再继续留声。\n- 沉浸模式播放时隐藏状态栏和操作界面，暂停后恢复；刷到直播卡时保持沉浸，并保留进入直播间的按钮。\n- 环境光改用画面边缘实时延展，减少黑边带来的突兀感。\n\n## 喜欢与私信\n- 点赞以服务端确认为准；成功后同步红心与「我的喜欢」，刚取消的作品不会被尚未同步的旧列表加回来。\n- 从私信打开作品时，点击作者头像可进入主页。\n\n## 设置\n- 换成更清晰的分组布局和图标样式。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
           "minOSVersion": "26.0"
         }
       ],
@@ -2144,34 +2187,34 @@
       "developerName": "zxsos",
       "subtitle": "沉浸式竖屏播放客户端",
       "localizedDescription": "HGhubX 是沉浸式竖屏视频播放客户端，为全屏刷视频场景优化，支持手势切换、自动连播与后台播放。",
-      "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/v3.5.4/src-tauri/icons/ios/AppIcon-512@2x.png",
+      "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/v3.5.7/src-tauri/icons/ios/AppIcon-512@2x.png",
       "tintColor": "#B92746",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.5.7",
+          "date": "2026-12-06T17:36:13Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
+          "size": 6253778,
+          "localizedDescription": "# HGhubX v3.5.7\n\n本版继 `v3.5.5` 后正式发布（`v3.5.6` 因 iOS 与 HarmonyOS 打包报错未对外发版），新增视频源插件异步执行、严格 HTTPS 子域通配符与白名单播放请求头，提供全端零权限无痕「浏览源站」兜底窗口，升级完整 Android Material Design 3 动态主题与 Windows NSIS 原地免卸载覆盖安装向导，并修复 iOS 取消静音被动暂停、浅色模式全黑界面系统栏图标发黑、收藏筛选乱序及 iOS/HarmonyOS 构建问题；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.5.1`）。\n\n## 新增与优化\n1. **视频源插件异步方法、HTTPS 子域通配符与安全播放请求头（#517）**：QuickJS 插件沙箱支持 `async`/`Promise` 方法在超时窗口内自动解析；`manifest.network.origins` 与 `mediaOrigins` 上限扩至 64 项并支持严格 `https://*.<domain>.<tld>` 通配符；`PlayInfo.headers` 支持白名单 `Referer` 与 `User-Agent`（剥离敏感凭据并在切线、切源时自动隔离）。\n2. **全端零",
+          "minOSVersion": "15.0",
+          "buildVersion": "3.5.7",
+          "buildNumber": "3.5.7"
+        },
+        {
+          "version": "3.5.5",
+          "date": "2026-12-06T14:33:25Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.5/HGhubX_3.5.5_ios.ipa",
+          "size": 6202419,
+          "localizedDescription": "# HGhubX v3.5.5\n\n本版带来三端原生媒体控制中心与后台播放（Android / iOS 锁屏与灵动岛 / HarmonyOS AVSession）、Android 自动画中画与 Material You 动态取色、视频源短链分享与多选打包、源声明频道列表服务端排序、移动端丝滑手势切剧重构，以及精装 Windows NSIS 安装向导与 Retina macOS DMG 安装界面；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.5.1`）。\n\n## 新增与优化\n1. **三端原生媒体控制中心与后台音频播放（#491、#493、#494、#499、#504、#505、#507）**：Android 接入原生 `MediaSession` 播放通知卡片、后台播放服务与锁屏播控并修复重复申请 `AudioFocus`；iOS 接入 `AVAudioSession` 后台播放及锁屏/灵动岛媒体同步且静音不打断其他应用音频；HarmonyOS 接入原生 `AVSession` 播控卡片与后台播放。\n2. **Android 原生自动画中画（#495、#509）**：播放中返回桌面自动进入原生画中画小窗（默认开启），保持手势过渡与切回主界面时的播放状态连贯。\n3. **Android ",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.5.4",
           "date": "2026-12-06T08:24:15Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.4/HGhubX_3.5.4_ios.ipa",
           "size": 6137346,
           "localizedDescription": "# HGhubX v3.5.4\n\n本版带来视频源插件同源 Cookie 会话框架、移动端「我的」页整页顶部下拉刷新、分类页频道胶囊单行横滑、GitHub API 限流自动回退、iOS 播放流切滑防卡死加固，以及 Apple WebKit「画面增强」门控与网络诊断错误码翻译修复；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.5.0`）。\n\n## 新增与优化\n1. **视频源插件同源 Cookie 会话、手动重定向与业务错误透传（#481）**：`host.fetch()` 现支持在授权同源业务域收发结构化 `cookies`、`res.cookies`、`res.cookieHeader` 与 `redirect: \"manual\"`（跨 origin 重定向自动剥离 Cookie 与 `Authorization`，严格隔离发布页与一键检测），并支持插件通过 `APP_ERROR` / `userFacing` 透传单行可读错误文案，完整适配 Cookie 会话型视频源注册与登录。\n2. **频道分类胶囊改为单行横滑（#484）**：分类页频道标签切换为单行横向滚动条，右侧排序菜单固定不跟随横滑，溢出时右缘渐隐并在切换分类后自动居中当前项；保留内容区左右滑切分类手势。\n3. **移动",
-          "minOSVersion": "15.0",
-          "buildVersion": "3.5.4",
-          "buildNumber": "3.5.4"
-        },
-        {
-          "version": "3.5.3",
-          "date": "2026-12-06T06:48:32Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.3/HGhubX_3.5.3_ios.ipa",
-          "size": 6108530,
-          "localizedDescription": "# HGhubX v3.5.3\n\n本版带来统一跨平台局域网互联与「播放接力」、全端多屏幕比例与折叠形态统一布局、官方语言包按需下载与全端语义化多语言、桌面/移动界面重构与性能深度优化、插件声明式登录表单，以及旧版 Safari 启动、HarmonyOS 深色模式与日志导出等多项跨端修复；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.5.0`）。\n\n## 新增与优化\n1. **统一跨平台局域网互联与「播放接力」（#461、#466、#467）**：桌面端、手机端与 Android TV 现可通过「设置 → 局域网互联」可视化空间互联视图相互发现、配对并双向同步视频源、收藏、观看记录、屏蔽标签与线路偏好；播放页支持一键「播放接力」将当前剧集与进度无缝转交至局域网内已配对设备。已配对设备支持后台静默在线发现、固定端口优先直连与离线卡片直接重连，并保留与旧版 `tv-v3.4.0`/`3.4.1` 及浏览器推源的兼容互通。\n2. **全端屏幕比例与折叠形态统一布局（#478）**：针对 `21:9` 细长外屏、`16:10`/`3:4` 阔屏、`1:1`–`4:3` 大折叠内屏、上下小折叠悬停与三折屏/平板建立统一的屏幕比例分档；Android、HarmonyOS 与 iPad/iOS 展开",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.4.1",
-          "date": "2026-12-04T23:11:15Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
-          "size": 5519883,
-          "localizedDescription": "# HGhubX v3.4.1\r\n\r\n本版升级移动端播放交互、向桌面端开放「平衡音量」、补齐 iOS／HarmonyOS 原生体验与全平台外部源文件直接导入，并加入首页快捷切源、MP4 直链播放及多端稳定性修复。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.4.0`）。\r\n\r\n## 新增与优化\r\n1. **移动端播放交互与画面按钮自定义（#418、#423）**：支持长按画面加速并单手上滑锁速、顶栏点击 `HD/SD` 切换清晰度；竖屏、全屏与 iPhone Duo 统一接入「更多」快捷控制中心；全移动端可在「设置 → 播放 → 播放控件」自定义画面按钮显隐。\r\n2. **桌面端开放「平衡音量」（#419）**：Windows 与 macOS 桌面端现与移动端一致开放「平衡音量」。\r\n3. **iOS 与 HarmonyOS 原生体验补齐（#420、#421）**：接入原生触觉震动反馈，支持全屏沉浸隐藏系统栏及 HarmonyOS 原生横竖屏旋转。\r\n4. **全平台外部源文件直接打开与源管理增强（#377、#391、#392、#422）**：支持在桌面全平台与 iOS／Android 直接从系统文件管理器或分享面板打开 `.json`／`.hgsrc` 视频源（不抢占默认 JSON",
           "minOSVersion": "15.0"
         }
       ],
@@ -2553,6 +2596,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.4.8",
+          "date": "2026-12-06T14:02:10Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+          "size": 30473508,
+          "localizedDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题",
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "2.4.7",
           "date": "2026-11-26T05:31:42Z",
           "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
@@ -2566,14 +2617,6 @@
           "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.6/Kazumi_ios_2.4.6_no_sign.ipa",
           "size": 30369553,
           "localizedDescription": "- 修复 Bangumi 同步无法使用的问题",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "2.4.5",
-          "date": "2026-11-21T05:56:21Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_ios_2.4.5_no_sign.ipa",
-          "size": 30370674,
-          "localizedDescription": "- 重新设计播放页的选集与评论面板\r\n- 番剧详情页的评分编辑在窄屏上改为底部面板\r\n- 追番页头部随列表滚动，竖屏可显示更多内容 (#2859)\r\n- 优化 Material 3 Expressive 组件的选中配色与过渡动画\r\n- 精简各页面的说明文案\r\n- 修复 Linux 下部分 NVIDIA 设备画面偏移到左下角的问题 (#2838)\r\n- 修复 Windows 启动后画面偶发拉伸的问题",
           "minOSVersion": "13.0"
         }
       ],
@@ -2597,6 +2640,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.1.7",
+          "date": "2026-12-06T14:49:48Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
+          "size": 21460605,
+          "localizedDescription": "### 优化\n\n- 改追番状态时界面立即生效，不再等 Bangumi 返回；「自动同步追番」开着时改为后台推送，推送期间切到后台也会继续完成\n- 推送失败时自动把状态改回修改前的样子，并提示具体原因；收藏页同步期间那颗按钮会变淡\n- 推荐页「开始观看」按钮改为进入番剧详情页并自动弹出选源面板，以减少轮播封面尺寸变化；不再按观看历史直接跳到播放器\n- 推荐页轮播优先加载当前页与左右相邻封面，其余封面按顺序加载，切页时不再先看到空图\n- 海报格子按自身显示尺寸解码，不再统一按较大尺寸处理\n\n### 修复\n\n- 修复 HLS 视频在分片较多时频繁新建连接导致的卡顿：恢复默认的持久连接，保留短超时与断线重连，并兼容后缀与实际格式不符的源\n- 修复播放器续播位置在总时长还没就绪时就跳转、导致续播失效的问题\n\n### 调整\n\n- 片尾不再弹出「下一集 / 取消」提示，与片头一致，统一走「跳过 + 撤销」倒计时；仍按播放设置里的「自动连播」决定播完是否切下一集\n- 图片磁盘缓存上限由 120MB 放宽到 300MB\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Side",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "3.1.6",
           "date": "2026-12-05T11:38:27Z",
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
@@ -2610,14 +2661,6 @@
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.5/Kazumi_ios_v3.1.5_no_sign.ipa",
           "size": 21607361,
           "localizedDescription": "### 新增\n\n- Mac Catalyst 新增 Intel 版（`x86_64`）安装包，与 Apple Silicon 版分别打包，发版时两个 dmg 都提供\n\n### 优化\n\n- 搜索页改用系统导航栏搜索，区分草稿和已提交查询；清空搜索、结果保留和搜索控制行为一并调整\n- 以图搜番按链接实际响应内容校验，区分无法读取、图片过大和请求受限等失败原因，并补齐繁体中文文案\n- 下载列表把行尾操作收进同一处：下载中显示圆形进度环，点一下暂停，暂停后变回继续，已下载时这里改为播放按钮；同一集不会再重复入队\n- 设置备份编码和临时文件写入移至后台，文件面板默认从「下载」打开；修复导出卡住问题\n- 为播放器时间标签、详情页放送时刻、规则仓库预览和下载行预留空间，减少内容加载后的跳动；推荐页键盘弹出时轮播不再被压缩\n- 收藏页分类与排序选择器改为内嵌显示\n\n### 已知问题\n\n- 部分番剧的详情页侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sid",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.1.4",
-          "date": "2026-12-02T11:51:38Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.4/Kazumi_ios_v3.1.4_no_sign.ipa",
-          "size": 21581388,
-          "localizedDescription": "### 推荐页\n\n- 主视觉改为可循环的 Cover Flow，突出当前封面并展示相邻封面，适配窄屏、横竖屏和 Duo/iPad 布局，支持系统的「减弱动态效果」设置\n- 优化封面尺寸、倒影、简介和播放入口；切换页面或转屏后重新校准轮播位置，避免转场错位\n- 调整货架布局和排序，主轮播扩至最多 10 部，并加入缓存、下拉刷新和收藏标记\n\n### 时间表与追番页\n\n- 时间表改用原生季度菜单，筛选集中到同一入口；快速切季时只应用最后一次选择，避免较早的缓存或网络结果覆盖当前列表，刷新失败时保留已有内容\n- 手动补番仅加入本季；查看往季时保留该季官方条目和手动设置的播出星期。首屏对齐所选日期，转屏后重新校准分页位置\n- 追番页的分类、排序、搜索和同步控件随列表滚动，标题由系统导航栏适配常规与窄窗口\n\n### 其他修正与回归\n\n- 修正播放器的 AniSkip 进度标记；验证页现在会等 WebKit 完成 Cookie 清理后再加载\n- 更新推荐页、时间表和追番页截图；PR 与发版工作流升级至 `actions/cache@v5`，仅改文档或截图的 PR 不再触发构建\n- 新增回归用例，覆盖推荐页轮播、布局和缓存，以及时间表切季、刷新失败和手动补番范围\n\n### 已知问题\n\n- 部分番剧的详情页侧滑退出无法打断，按钮悬空慢淡出。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n",
           "minOSVersion": "26.0"
         }
       ],
@@ -2760,27 +2803,27 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.66",
+          "date": "2026-12-06T15:00:56Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
+          "size": 35999434,
+          "localizedDescription": "### 新功能\n\n- 竖屏视频和视频详情页之间连贯播放：从详情页点「竖屏」、在竖屏里点「详情」或返回，播放器都不停、不重新加载、不黑屏。在竖屏里滑到别的视频再返回，详情页会接着放那一条。\n- 导航布局：主栏目可以加「消息」和「搜索」。加了「消息」后未读数标在消息上，「搜索」固定在底栏最后。主题包也可以给消息栏目配图标。\n- iPad 和 Duo：设置 › 内容与推荐 › 推荐过滤 里可以选「首页列数」（自动或 2–6 列，窗口变窄时自动减少）。\n\n### 改进\n\n- iPad 默认首页 4 列、动态瀑布流 2 列，原来是 5 列和 3 列。\n- 设置 › 外观与布局 里加回「顶栏渐变模糊」开关。打开后，首页和动态顶栏上的各个按钮各自悬浮，后面的列表渐变模糊。没手动设置过时，iPad 和 Duo 内屏默认打开，手机默认关闭（保持整条磨砂）。\n\n### 修复\n\n- iPad 上顶栏和系统标签栏在同一排时，频道条等横排标签的字不再发糊。\n- 视频页开「播放画面延伸到屏幕边缘」时，顶部阴影从画面最上沿开始画，状态栏下沿不再留一条硬线；返回键和右上角按钮回到同一行。\n- iPad 开「改用侧边栏」后，横屏显示左下角竖栏时，系统顶部标签栏不再一起出现；在视频页上转屏，顶栏也不会盖到视频页上。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltSto",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.65",
+          "date": "2026-12-06T12:17:38Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.65/LiLite-1.0.65-unsigned.ipa",
+          "size": 35969973,
+          "localizedDescription": "### 新功能\n\n- 竖屏视频右上角 ⋯ 菜单加了「倍速」，不用把倍速键放进底栏也能选一个持续的速度。\n- 视频页画面支持多指操作：长按倍速时，另一只手指仍然可以点暂停等按钮。\n- `piliplus://story/<id>` 链接可以直接打开竖屏视频。\n\n### 改进\n\n- 底栏后面的内容不再被一层很重的模糊盖住，和系统自带 App 一样。\n- 顶栏：手机上首页和动态的顶栏回到整条磨砂；iPad 和 Duo 内屏展开时，头像、频道、搜索、铃铛各自悬浮，后面不再垫模糊。设置里的「顶栏渐变模糊」已去掉。\n- 半屏评论的「回复」页有了自己的顶栏（返回、简洁列表、发评论、关闭），侧滑返回用系统原生转场。\n- 竖屏视频左下角重新排版：名字比标题醒目，标题不再比名字大。\n- 切换底栏改用系统淡入，切换过程中底栏一直可以点。\n- 全面减少加载和切换时的闪烁与跳动：\n  - 列表第一页直接出现，不再先空白、转圈再淡入；换排序或筛选时不再整页重建。\n  - 消息、粉丝、黑名单、关注分组，以及删除、置顶 UP 动态时，都在原地更新，不再跳回顶部重载。\n  - 「我的」里观看记录等横排刷新时，不再先闪一排空白封面。\n  - 动态正文不再闪白，表情加载前先占好位置。\n  - 各处倍速菜单一出来就是当前倍速，不再先显示 1.0×；全屏顶部的时钟和电量不再晚到。\n  - 番剧和单集链接先显示播放页形状的占",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.64",
           "date": "2026-12-06T04:49:53Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.64/LiLite-1.0.64-unsigned.ipa",
           "size": 35911770,
           "localizedDescription": "### 新功能\n\n- 签名到期提醒（自签安装）：设置 › 关于与支持 › 版本与更新 › 签名到期提醒，默认开启。可以看到签名类型和到期时间。免费 Apple ID 签名从到期前两天起每天提醒，最后一天每隔几小时提醒一次；其他证书从到期前一周起每天提醒。用 AltStore / SideStore 装的，点提醒可以直接打开它们刷新。\n- 巨魔（TrollStore）安装可以在应用内直接更新：点「立即更新」交给 TrollStore 下载安装。越狱等其他安装方式会先试 TrollStore，没有的话在 Safari 里下载安装包。\n- 「发现新版本」弹窗重做：显示应用图标和版本变化，更新说明按标题、列表排好，太长时可以滚动。\n- 直播小窗可以甩到或拖到屏幕两侧收起，声音照常播放；点边上的把手或往里拉就放出来。点播小窗不变。\n\n### 改进\n\n- 播放器里选的「画面尺寸」只对当前视频有效，换视频后回到设置里的「视频比例」。全屏「更多」里「画面尺寸」挪到了「播放方式」前面。\n- 顶栏渐变模糊在深色模式下不再发灰发脏；设置等二级页面的标题栏也改成逐渐淡出的柔和边缘。\n- 推入、返回子页面时，标题和搜索框跟着页面一起滑动，不再原地淡入淡出。\n- 从链接打开视频时提前请求视频详情；mpv 内核从头播放时少一次多余的定位，起播更快。\n- 观看记录、离线缓存合集和播放器进度预览更流畅。\n\n### ",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.63",
-          "date": "2026-12-05T11:58:51Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
-          "size": 35833118,
-          "localizedDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.62",
-          "date": "2026-12-05T09:50:25Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.62/LiLite-1.0.62-unsigned.ipa",
-          "size": 35824375,
-          "localizedDescription": "### 新功能\n\n- 扫一扫：在「我的」右上角菜单里。可以像官方客户端一样扫码登录电视、平板和电脑网页，确认页显示当前账号，异地登录时会提示；也能扫视频、空间、直播等链接直接打开，其他网址和文字可以复制或在浏览器打开。支持相机、从相册识别和手电筒。\n- 主题包：设置 › 外观与布局 › 主题，导入 `.lilitetheme` 主题包，可以自定义配色（浅色、深色各一套）、底栏和各处图标、首页和「我的」头图、加载和空状态插图、进度条滑块，以及切换底栏、下拉刷新、加载时的小动画。轻哩不内置主题包。\n- 播放器按钮可自定义：设置 › 播放器 › 详情与播放控制 › 播放器按钮。竖屏、竖屏全屏、横屏全屏、竖屏刷视频四处的按钮都能增删和排序；原来的「显示截图按钮」并入其中，全屏的点赞、投币、收藏可以加到右上角。\n- 视频章节：有章节的视频在播放器上方显示当前章节，点开是带缩略图的章节列表，点一段就跳过去；竖屏刷视频拖动进度时也显示章节名。\n- 首页单列模式：设置 › 内容与推荐 › 推荐过滤 › 首页单列模式，推荐和热门一行一张大卡片，iPad 上居中显示。默认仍是双列。\n- 屏蔽大肥鱼：设置 › 内容与推荐 › 评论设置，隐藏评论区的 AI 人格账号「大肥鱼」和召唤它的评论，有四档强度，默认关闭。\n- AI 空降助手（实验性）：设置 › 实验性功能。用大模型读视频字幕，找出口播广告并自动跳",
           "minOSVersion": "17.0"
         }
       ],
@@ -3239,8 +3282,8 @@
           "version": "2.1.2",
           "date": "2026-12-06T09:23:56Z",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.2/MoviePilot-2.1.2-ios-unsigned.ipa",
-          "size": 53713610,
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.2`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **三端播前多版本选择与起播透传**：iOS、Android 与 HarmonyOS 均支持在媒体服务器电影与剧集详情页播前切换版本、音轨与字幕；点击多版本分集未预先确认版本时自动弹出版本选择，并将所选 `media_source_id` 完整透传至起播接口。\n- **修复 iPad 登录后卡死闪退**：修复 iPad 宽屏下发现页嵌套 `LazyVStack` 与未约束高度占位触发的主线程无限布局循环，并同步修复登录切壳时的悬浮助手状态发布时机与表单滚动边界。\n- **Android 插件自动刷新与登录体验优化**：插件配置保存及自定义动作执行成功后自动刷新原生详情与数据页；规范登录验证码输入并明确多因素认证错误提示。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS** | `2.1.2` | `MoviePilot-2.1.2-ios-unsigned.ipa`",
+          "size": 53718920,
+          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.2`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **三端播前多版本选择与起播透传**：iOS、Android 与 HarmonyOS 均支持在媒体服务器电影与剧集详情页播前切换版本、音轨与字幕；点击多版本分集未预先确认版本时自动弹出版本选择，并将所选 `media_source_id` 完整透传至起播接口。\n- **修复 iPad 登录后卡死闪退与 3D 勋章渲染崩溃**：修复 iPad 宽屏下发现页嵌套 `LazyVStack` 与未约束高度占位触发的主线程无限布局循环，推迟悬浮助手独立窗口挂载与状态发布并适配分屏窗口边界，同时统一社区 3D 勋章 Metal 纹理为标准 8-bit sRGB RGBA8 格式。\n- **Android 插件自动刷新与登录体验优化**：插件配置保存及自定义动作执行成功后自动刷新原生详情与数据页；规范登录验证码输入并明确多因素认证错误提示。\n- **三端设置与服务器更新页重构**：将「服务器更新」统一归入「服务与账号」分组，服务器更新页收敛为单张聚合卡片与统一检测按钮，主程序与站点资源均有更新时支持同时下载并",
           "minOSVersion": "16.0",
           "buildVersion": "48",
           "buildNumber": "48"
@@ -4494,6 +4537,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.3.1",
+          "date": "2026-12-06T16:37:59Z",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa",
+          "size": 10563607,
+          "localizedDescription": "## Swift C001APK（S001）v2.3.1\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.3.1`\n- **Commit**：`4e27285` — 问题修复 - 修复：顶栏宽度异常 - 加入取色器，可自定义主题色 - 加入是否自动收起底栏开关 - 修复：进入内置浏览器返回后底栏消失 - 顶栏分类按钮尺寸优化\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.3.1-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-v2.3.1-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-p",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.3.0",
           "date": "2026-12-06T10:07:45Z",
           "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa",
@@ -4507,14 +4558,6 @@
           "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa",
           "size": 10354082,
           "localizedDescription": "## Swift C001APK（S001）v2.2.7\r\n\r\n> **iOS 端最好的酷安第三方客户端，没有之一**\r\n\r\n### 🏷️ 版本与提交信息\r\n- **Tag 版本**：`v2.2.7`\r\n- **Commit**：`f0af1b2` — 动态详情页点赞/收藏/转发按钮UI修改，修复Live图保存失败\r\n\r\n\r\n### 📦 安装包下载与加速镜像\r\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.7-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-v2.2.7-unsigned.ipa)\r\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\r\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuw",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.2.5",
-          "date": "2026-12-02T20:54:48Z",
-          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa",
-          "size": 14720338,
-          "localizedDescription": "## Swift C001APK（S001）v2.2.5\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.5`\n- **Commit**：`76e35b2` — 重写图片加载方式，缓存清理机制，修复部分话题/板块进入后无限加载的问题\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.5-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-v2.2.5-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-",
           "minOSVersion": "26.0"
         }
       ],
@@ -5220,6 +5263,14 @@
       "tintColor": "#C8273A",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-06T16:31:06Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.3/WCLab_1.0.3.ipa",
+          "size": 835208,
+          "localizedDescription": "- 新增：首页加号菜单排序，拖动调整顺序，可以隐藏不用的项，也可以加入我的二维码、我的收藏、朋友圈、我的相册、支付、表情商店、写笔记、群发助手、面对面建群、雷达加朋友、摇一摇、附近的人、游戏\n- 新增：巨魔版 .tipa，直接读写微信容器、不受系统版本限制，最低 iOS 16\n- 新增：通知铃声替换，列出微信铃声，可试听、换成自选音频、一键还原\n- 新增：启动图替换，预览当前启动图，可换成自选图片、一键还原\n- 新增：首次启动的安装与兼容引导，按安装方式说明支持哪些系统",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.2",
           "date": "2026-12-06T10:03:28Z",

@@ -1,19 +1,58 @@
 {
   "name": "热门应用源③",
   "subtitle": "第 3 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 132 个，按更新频率分成 3 个源，这里是第 3 个（32 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 133 个，按更新频率分成 3 个源，这里是第 3 个（33 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.3",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "ryuk2.anoxclan.com",
     "app.scenebox.SceneBox",
     "com.shirox.app",
     "com.frizzlem.sideinstaller",
-    "com.SideStore.SideStore",
-    "com.xycz.simple-live"
+    "com.SideStore.SideStore"
   ],
   "apps": [
+    {
+      "name": "RyukSign",
+      "bundleIdentifier": "ryuk2.anoxclan.com",
+      "developerName": "faroukbmiled",
+      "subtitle": "本地签名与安装工具",
+      "localizedDescription": "RyukSign 用你自己的证书在设备上签名并安装 IPA，是 Feather 的分支版本。适合手里有开发者证书、想直接在手机上装包的人。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
+      "tintColor": "#D930B1",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.3.0",
+          "date": "2026-12-02T03:07:32Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
+          "size": 22479916,
+          "localizedDescription": "## What's new in 4.3.0\r\n\r\n### New\r\n\r\n- Added signing presets that save every signing setting, including bundle ID, icon and tweaks\r\n- Added Undo when deleting apps, sources and tweaks\r\n- Added Library sorting by name, date or size\r\n- Added Settings search that finds any option and jumps right to it\r\n- Added retry for failed downloads and a Recent downloads list\r\n- Added certificate expiry reminders\r\n- Added in-app translation for descriptions and release notes in other languages\r\n- Added Re-sign, Install and Get Info when swiping right on a Library app\r\n- Added a Reset button to the Name, Iden",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "4.2.0",
+          "date": "2026-11-25T22:41:34Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.2.0/RyukSign.ipa",
+          "size": 22247678,
+          "localizedDescription": "## What's new in 4.2.0\r\n\r\n### New\r\n\r\n- Added on-device pairing on iOS 27, no computer needed for a pairing file\r\n- Added certificate reordering with Move to Top, used everywhere you pick a certificate\r\n- Added certificate search\r\n- Added Japanese translation by @kinboy56\r\n\r\n### Improvements\r\n\r\n- Improved installs to show progress while the app is sent to iOS\r\n\r\n### Fixes\r\n\r\n- Fixed installs failing after the SSL certificate renews\r\n- Fixed installs staying stuck halfway when iOS hides install progress\r\n- Fixed untranslated text in the Tweak Manager\r\n\r\n\r\n**Full changelog:** https://github.com/f",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "4.1.0",
+          "date": "2026-11-18T16:37:57Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.1.0/RyukSign.ipa",
+          "size": 22041701,
+          "localizedDescription": "## What's new in 4.1.0\n\n### New\n\n- Added Update All to Sources updates with search, a source picker for each app, and a choice to add, sign, or sign and install\n- Added long press actions to grouped updates, including Ignore Updates\n- Added a Versions to Delete option to Automatic Cleanup to also remove same or newer copies after installing\n- Added your Library's identifiers for the same app to the Identifier editor when signing\n\n### Improvements\n\n- Improved updates to keep the bundle identifier of your installed or signed copy, so they replace it instead of installing a second app\n\n### Fixes\n",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/images/main.webp"
+      ]
+    },
     {
       "name": "SceneBox",
       "bundleIdentifier": "app.scenebox.SceneBox",
@@ -315,6 +354,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.3.1",
+          "date": "2026-12-06T16:37:59Z",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa",
+          "size": 10563607,
+          "localizedDescription": "## Swift C001APK（S001）v2.3.1\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.3.1`\n- **Commit**：`4e27285` — 问题修复 - 修复：顶栏宽度异常 - 加入取色器，可自定义主题色 - 加入是否自动收起底栏开关 - 修复：进入内置浏览器返回后底栏消失 - 顶栏分类按钮尺寸优化\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.3.1-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-v2.3.1-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-p",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.3.0",
           "date": "2026-12-06T10:07:45Z",
           "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa",
@@ -328,14 +375,6 @@
           "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa",
           "size": 10354082,
           "localizedDescription": "## Swift C001APK（S001）v2.2.7\r\n\r\n> **iOS 端最好的酷安第三方客户端，没有之一**\r\n\r\n### 🏷️ 版本与提交信息\r\n- **Tag 版本**：`v2.2.7`\r\n- **Commit**：`f0af1b2` — 动态详情页点赞/收藏/转发按钮UI修改，修复Live图保存失败\r\n\r\n\r\n### 📦 安装包下载与加速镜像\r\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.7-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-v2.2.7-unsigned.ipa)\r\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\r\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuw",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.2.5",
-          "date": "2026-12-02T20:54:48Z",
-          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa",
-          "size": 14720338,
-          "localizedDescription": "## Swift C001APK（S001）v2.2.5\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.5`\n- **Commit**：`76e35b2` — 重写图片加载方式，缓存清理机制，修复部分话题/板块进入后无限加载的问题\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.5-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-v2.2.5-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-",
           "minOSVersion": "26.0"
         }
       ],
@@ -1041,6 +1080,14 @@
       "tintColor": "#C8273A",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-06T16:31:06Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.3/WCLab_1.0.3.ipa",
+          "size": 835208,
+          "localizedDescription": "- 新增：首页加号菜单排序，拖动调整顺序，可以隐藏不用的项，也可以加入我的二维码、我的收藏、朋友圈、我的相册、支付、表情商店、写笔记、群发助手、面对面建群、雷达加朋友、摇一摇、附近的人、游戏\n- 新增：巨魔版 .tipa，直接读写微信容器、不受系统版本限制，最低 iOS 16\n- 新增：通知铃声替换，列出微信铃声，可试听、换成自选音频、一键还原\n- 新增：启动图替换，预览当前启动图，可换成自选图片、一键还原\n- 新增：首次启动的安装与兼容引导，按安装方式说明支持哪些系统",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.2",
           "date": "2026-12-06T10:03:28Z",
