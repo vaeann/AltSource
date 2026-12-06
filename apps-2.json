@@ -1,7 +1,7 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 131 个，按更新频率分成 3 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 132 个，按更新频率分成 3 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -59,10 +59,20 @@
       "developerName": "zxsos",
       "subtitle": "沉浸式竖屏播放客户端",
       "localizedDescription": "HGhubX 是沉浸式竖屏视频播放客户端，为全屏刷视频场景优化，支持手势切换、自动连播与后台播放。",
-      "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/v3.4.1/src-tauri/icons/ios/AppIcon-512@2x.png",
+      "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/v3.5.4/src-tauri/icons/ios/AppIcon-512@2x.png",
       "tintColor": "#B92746",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.5.4",
+          "date": "2026-12-06T08:24:15Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.4/HGhubX_3.5.4_ios.ipa",
+          "size": 6137346,
+          "localizedDescription": "# HGhubX v3.5.4\n\n本版带来视频源插件同源 Cookie 会话框架、移动端「我的」页整页顶部下拉刷新、分类页频道胶囊单行横滑、GitHub API 限流自动回退、iOS 播放流切滑防卡死加固，以及 Apple WebKit「画面增强」门控与网络诊断错误码翻译修复；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.5.0`）。\n\n## 新增与优化\n1. **视频源插件同源 Cookie 会话、手动重定向与业务错误透传（#481）**：`host.fetch()` 现支持在授权同源业务域收发结构化 `cookies`、`res.cookies`、`res.cookieHeader` 与 `redirect: \"manual\"`（跨 origin 重定向自动剥离 Cookie 与 `Authorization`，严格隔离发布页与一键检测），并支持插件通过 `APP_ERROR` / `userFacing` 透传单行可读错误文案，完整适配 Cookie 会话型视频源注册与登录。\n2. **频道分类胶囊改为单行横滑（#484）**：分类页频道标签切换为单行横向滚动条，右侧排序菜单固定不跟随横滑，溢出时右缘渐隐并在切换分类后自动居中当前项；保留内容区左右滑切分类手势。\n3. **移动",
+          "minOSVersion": "15.0",
+          "buildVersion": "3.5.4",
+          "buildNumber": "3.5.4"
+        },
         {
           "version": "3.5.3",
           "date": "2026-12-06T06:48:32Z",
@@ -77,16 +87,6 @@
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
           "size": 5519883,
           "localizedDescription": "# HGhubX v3.4.1\r\n\r\n本版升级移动端播放交互、向桌面端开放「平衡音量」、补齐 iOS／HarmonyOS 原生体验与全平台外部源文件直接导入，并加入首页快捷切源、MP4 直链播放及多端稳定性修复。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.4.0`）。\r\n\r\n## 新增与优化\r\n1. **移动端播放交互与画面按钮自定义（#418、#423）**：支持长按画面加速并单手上滑锁速、顶栏点击 `HD/SD` 切换清晰度；竖屏、全屏与 iPhone Duo 统一接入「更多」快捷控制中心；全移动端可在「设置 → 播放 → 播放控件」自定义画面按钮显隐。\r\n2. **桌面端开放「平衡音量」（#419）**：Windows 与 macOS 桌面端现与移动端一致开放「平衡音量」。\r\n3. **iOS 与 HarmonyOS 原生体验补齐（#420、#421）**：接入原生触觉震动反馈，支持全屏沉浸隐藏系统栏及 HarmonyOS 原生横竖屏旋转。\r\n4. **全平台外部源文件直接打开与源管理增强（#377、#391、#392、#422）**：支持在桌面全平台与 iOS／Android 直接从系统文件管理器或分享面板打开 `.json`／`.hgsrc` 视频源（不抢占默认 JSON",
-          "minOSVersion": "15.0",
-          "buildVersion": "3.4.1",
-          "buildNumber": "3.4.1"
-        },
-        {
-          "version": "3.3.1",
-          "date": "2026-12-02T02:53:45Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.1/HGhubX_3.3.1_ios.ipa",
-          "size": 5353722,
-          "localizedDescription": "# HGhubX v3.3.1\n\n本版本新增并完善桌面／Android 应用内更新下载与安装能力，接入源声明的通用备选封面回退，改进 MacCMS 订阅接口报错与包装地址兼容，并统一 v1 视频源开发工具包与清理反馈入口。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\n\n## 新增与优化\n1. **自动检查与桌面／Android 应用内更新（#363、#367）**：发现正式版更新时在「设置 → 更新与关于」提示，不打断播放；桌面安装版（Windows NSIS、macOS、Linux DEB／RPM）与 Android 按平台架构校验安装包后交由系统安装，Windows 便携版及 iOS／HarmonyOS 自签包维持原有安装方式。\n2. **通用多图床备选封面回退（#369、#370）**：视频源可在列表、详情、排行、帖子与专题返回可选 `cover_fallbacks`；主封面加载失败时自动依次尝试备选地址，全部失败再回退「HG」占位，客户端不硬编码任何站点域名。\n3. **统一 v1 视频源插件开发工具包（#368）**：在 `sdk/source-plugin/v1`、`docs/source-plugins/` 与 `scripts/pack-source.mjs` 统一 v1 接口类型、文档及预检／验签流程。\n4",
           "minOSVersion": "15.0"
         }
       ],
@@ -424,6 +424,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.15",
+          "date": "2026-12-06T08:59:51Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
+          "size": 60637483,
+          "localizedDescription": "### i短剧 v1.0.15\n\n本版本为热修版本，重点修复 **WebDAV Sync v2 大体积书源/附件同步时触发 OOM（`本机同步段无法生成：Failed to allocate ... until OOM`）** 与峰值内存放大问题。\n\n#### Sync v2 同步内存优化与 OOM 修复（Android / iOS）\n- **消除 `prefs` 段全量深拷贝**：修复 Android `SyncV2Archive.prefsOf()` 与 iOS `Sync2Archive.prefsData()` 先序列化整份含数十 MB Base64 书源/插件/附件的归档再删字段导致的巨额单次连续内存分配，改为仅按顶层 `prefs` 键浅拷贝后规范化编码。\n- **压低 Android 双向同步峰值堆内存**：\n  - `SyncV2Flow` 按阶段拆分协程帧，完成远端合并恢复后立即释放云端 `remote.root`，完成分段后立即释放本机归档 `root`，避免多份大附件同时常驻堆内。\n  - `SyncMergeSession.localDoc()` 仅提取三方合并所需字段，跳过未读取的插件/小说/TVBox 附件；Sync v2 导出直接跳过默认排除的 `novel-local.txt` 与 TVBox `.jar` 文件（本地手动 `.idjbackup` ",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.14",
           "date": "2026-12-06T07:17:51Z",
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.14-release/STV-1.0.14b15-unsigned.ipa",
@@ -437,14 +445,6 @@
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa",
           "size": 60525586,
           "localizedDescription": "### i短剧 v1.0.13\n\n本版本带来 **三端分片增量同步 Sync v2**、**Android TV 交互全面升级**、**三端详情页跨源换源与桌面端全屏**、**红果协议 v4 (74732) 单集优先与高清流回退合并**，并集中修复播放器回退、局域网直播直连与小说阅读等多项核心问题，同时完成四端核心架构模块化拆分。\n\n#### 三端分片增量同步 Sync v2 与历史保序（#81 / #83）\n- **内容寻址分片增量同步（Sync v2）**：iOS、Android（含 TV 端）、Desktop 全端接入分片增量同步引擎，未变更分片免重复传输，支持备份幂等写入与恢复后首页指纹精准刷新。\n- **跨端兼容性与稳定性加固**：修复桌面端 WebDAV 多级目录逐级 `MKCOL`、v1/v2 混用基线门禁，以及跨端插件 `extraDomains` 与 `prefs` 稳定序列化。\n- **云端观看历史保序**：修复三端合并无时间戳云端账号历史时误用当前时间兜底，避免历史排序反转或旧记录覆盖本机最新播放进度。\n\n#### Android TV 体验升级与双端互切（#71 / #74 / #82）\n- **高对比度焦点光晕与低版本兼容**：修复 Android 6 电视盒无限动画卡死导致遥控器焦点框不可见问题，升级三层高对比度焦点高亮、返回焦点记忆与骨架屏加载；修复低",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.12",
-          "date": "2026-12-03T13:24:50Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.12-release/STV-1.0.12b13-unsigned.ipa",
-          "size": 60250677,
-          "localizedDescription": "### i短剧 v1.0.12\n\n本版本合入 **Android TV 正式端（含 Android 5.0 兼容）**、**全端 WebDAV 配置三方合并引擎**，并集中修复多个影响播放、同步与桌面端交互的核心问题。\n\n#### Android TV 正式端与低版本兼容（#64 / #58）\n- 新增独立 Android TV 遥控器端界面（首页、片源、搜索、播放器与 WebDAV 同步），支持焦点导航与 TV 端交互。\n- Android 最低系统支持下探至 Android 5.0（API 21），补齐画中画与宽色域等高版本 API 降级保护。\n\n#### WebDAV 配置三方合并（三端 + 电视端，#69）\n- 引入跨端统一规格与共享测试集，基于本地哈希基线 `sync-base.json`（不含密码）对设置项、采集站、订阅、插件、TG 频道、首页文件夹、TVBox 与书源执行三方合并，彻底解决旧云端覆盖本机最新配置及已删除条目复活问题。\n- 接入 HTTP `ETag` / `If-Match` / `If-None-Match: *` 乐观并发与 412 自动重试机制，并在三端统一补齐恢复后过渡基线（`interimBase`）、混合大小写 TG 频道删除与排序、插件清空设置/域名同步、Android `music.preferLXSource` 合并及桌面端移动端前缀",
           "minOSVersion": "16.0"
         }
       ],
@@ -1151,14 +1151,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.2",
+          "date": "2026-12-06T09:23:56Z",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.2/MoviePilot-2.1.2-ios-unsigned.ipa",
+          "size": 53713610,
+          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.2`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **三端播前多版本选择与起播透传**：iOS、Android 与 HarmonyOS 均支持在媒体服务器电影与剧集详情页播前切换版本、音轨与字幕；点击多版本分集未预先确认版本时自动弹出版本选择，并将所选 `media_source_id` 完整透传至起播接口。\n- **修复 iPad 登录后卡死闪退**：修复 iPad 宽屏下发现页嵌套 `LazyVStack` 与未约束高度占位触发的主线程无限布局循环，并同步修复登录切壳时的悬浮助手状态发布时机与表单滚动边界。\n- **Android 插件自动刷新与登录体验优化**：插件配置保存及自定义动作执行成功后自动刷新原生详情与数据页；规范登录验证码输入并明确多因素认证错误提示。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS** | `2.1.2` | `MoviePilot-2.1.2-ios-unsigned.ipa`",
+          "minOSVersion": "16.0",
+          "buildVersion": "48",
+          "buildNumber": "48"
+        },
+        {
           "version": "2.1.1",
           "date": "2026-12-05T23:12:45Z",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa",
           "size": 53676485,
           "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.1`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **订阅卡片更简洁**：三端统一收起卡片底部按钮，搜索、文件、详情、编辑、暂停或恢复、取消订阅均可通过长按菜单操作。\n- **订阅上线时间一目了然**：显示电影上映日期或当前首个缺集的播出日期，区分即将上线、今天、已过和待定；支持剧集组、跳集和洗版进度，下拉刷新同步更新排期。\n- **三端文件管理补齐**：支持新建文件夹、文件识别、刮削、整理、批量智能重命名和删除，完善多实例隔离与操作反馈。\n- **Android 插件管理完善**：补齐原生管理菜单，修复多行配置保存和草稿丢失；插件仪表盘与自定义「我的」模块整合，移除四项展示限制。\n- **播放与电视操作修复**：修复 Android / iOS MPV 跳转、Android 章节缩略图和电视详情页遥控器焦点问题，以及鸿蒙章节缩略图鉴权续期。\n- **设置与模块布局同步**：三端遵循服务端全局功能策略，鸿蒙持久化「发现」与「我的」模块编排；修复 iOS Access OAuth 请求头和 Android 前台更新检查。\n\n### 安装包说明\n\n",
-          "minOSVersion": "16.0",
-          "buildVersion": "47",
-          "buildNumber": "47"
+          "minOSVersion": "16.0"
         },
         {
           "version": "2.1.0",
@@ -1166,14 +1174,6 @@
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.0/MoviePilot-2.1.0-ios-unsigned.ipa",
           "size": 53444096,
           "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.0`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **播放体验全面升级**：章节列表支持 16:9 缩略图，Android 采用右侧章节抽屉，iOS 修复部分设备起播卡住与音频会话激活问题，三端补齐海报缩放与发现页视觉转场。\n- **多实例文件与整理流程**：文件浏览、媒体识别与整理支持实例级身份隔离，避免跨服务器误操作；管理员可在设置中查看服务器更新状态。\n- **插件与通知能力增强**：插件市场增加多维筛选，Android 支持通知驱动的按需刷新，iOS 通知扩展可展示海报、站点和插件图标。\n- **订阅工作台优化**：订阅编辑固定顶栏并独立滚动，搜索与筛选栏按需展开，取消操作移至表单底部独立展示；订阅文件详情支持跳转影片详情页。\n- **跨端认证与系统兼容性修复**：继续保留三端原生通行密钥、中文路径/IPv6/反代子路径规范化，以及 HarmonyOS 深浅色模式和应用图标兼容修复。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.18",
-          "date": "2026-11-30T23:03:38Z",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.18/MoviePilot-2.0.18-ios-unsigned.ipa",
-          "size": 52383706,
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.0.18`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **完善三端原生通行密钥**：保持默认启用，密码登录后可在“设置 → 通行密钥”添加 App 密钥；新实例管理员可直接确认并启用当前地址，无需手工填写域名环境变量（需同步更新后端）。原生认证调用系统窗口。\n- **修复跨端认证兼容性**：HarmonyOS 将系统返回的 `clientDataJson` 转换为标准 WebAuthn 字段；统一中文路径、IDNA 域名、IPv6、百分号转义与反代子路径的实例摘要，防止入口规范化不一致导致认证失败。\n- **加强发行校验与故障提示**：检查实际鸿蒙字节码和商店域名声明，提供 iOS 最终重签身份/权限校验，并补充系统版本、密码管理器与域名关联失败提示。\n- **修复 AgentPets 自主移动失效（#120）**：移除联邦插件壳 `plugin-shell` 对 AgentPets `/settings` 接口的 `surfaces -> { roam: \"free\", movement: \"fixed\" }` 强行改写，三端完整保留用户的「自",
           "minOSVersion": "16.0"
         }
       ],
