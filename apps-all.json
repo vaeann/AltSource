@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，130 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，131 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -794,6 +794,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.1.3",
+          "date": "2026-12-06T05:42:29Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
+          "size": 28853719,
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.3]\n\n### 功能更新\n\n- 漫画列表筛选面板新增固定「跳转页面」功能，支持直接输入页码跳转\n- 漫画下载支持批量选章与指定目标文件夹，下载任务页支持按漫画分组展示\n- 漫画封面新增本地收藏星标，可在外观设置中通过「封面收藏标记」开关控制显示\n- 阅读器章节选择弹窗新增正序 / 倒序切换\n- 阅读设置新增「章节衔接卡片」开关，并优化卡片在不同屏幕下的视觉适配\n- 鸿蒙端新增图像超分（waifu2x）支持\n\n### 修复\n\n- 修复标题栏与阅读页页数弹窗的文字显示错误\n- 修复书架文件夹选择器与书架列表显示顺序不一致的问题\n- 修复关于页版本加载会等待贡献者列表网络请求的问题\n- 修复手机底部弹窗与筛选面板的底部安全区、导航遮罩及拖动关闭问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复发现页账号头像内缩与顶部状态栏色差问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复搜索框聚焦跳动、书架就地编辑搜索词与空文件夹下多选工具栏不可用等问题 by [wCSnDb](https://github.com/wCSnDb)\n\n### 优化\n\n- 漫画详情页的章节已读状态改为实时刷新，阅读返回后即刻更新\n- 多选悬浮操作栏改为单行可横向滚动布局，避免窄屏下换行遮挡内容\n- ",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.1.2",
           "date": "2026-12-01T15:26:28Z",
           "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
@@ -807,14 +815,6 @@
           "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa",
           "size": 27816907,
           "localizedDescription": "## 📝 更新日志\n## [v3.1.1]\n\n### 功能更新\n\n- 书架文件夹支持显示封面，默认使用最新加入的漫画封面，也可手动从文件夹内挑选封面\n- 书架筛选新增「不显示文件夹」开关，开启后可直接平铺展示所有漫画\n- 搜索历史支持按当前输入内容实时模糊过滤（支持忽略大小写与简繁匹配）\n- 新增评论区屏蔽词功能，可在设置中添加关键词，自动过滤包含屏蔽词的评论与楼中楼回复\n- 完善云同步功能：\n  - 优化设置同步逻辑\n  - 支持自定义同步密钥，并在密钥不匹配时给出提示与手动覆盖确认\n  - 调整手上上传下载逻辑，调整为与自动同步逻辑一致\n  - 已读章节状态纳入云同步\n\n### 修复\n\n- 修复部分 32 位安卓设备无法正常使用的问题\n- 修复移动端滚动条无法直接拖动的问题\n- 修复进入书架子文件夹后返回上级目录时滚动位置重置的问题\n- 修复书架文件夹未将子文件夹内的漫画计入总数的问题\n- 修复部分情况下自动同步触发异常报错的问题\n\n### 优化\n\n- 优化性能\n- 优化首页与云收藏页切换漫画源的交互体验（窄屏支持右下角浮空胶囊滑动快切与自动隐藏，宽屏顶栏展示漫画源图标）\n- 优化搜索历史、弹出菜单、悬浮操作按钮与插件卡片的交互细节与多端适配\n\n### ui调整\n\n- 修改ui样式\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n|",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.1.0",
-          "date": "2026-11-21T13:52:36Z",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-iOS-v3.1.0.ipa",
-          "size": 27861953,
-          "localizedDescription": "## 📝 更新日志\r\n## [v3.1.0]\r\n\r\n### 功能更新\r\n\r\n- 添加鸿蒙（HarmonyOS NEXT）支持\r\n- 添加导入外部漫画功能，支持文件夹与 CBZ / CBR / CB7 / CBT 等压缩包\r\n- 编辑已下载漫画时支持导入章节与图片、编辑分卷\r\n- 外观设置新增「漫画详情页」样式，可分别隐藏点赞、评论、本地收藏与云收藏按钮\r\n- 新增显示滚动条与滚动条常驻开关\r\n- 同步设置支持自定义自动同步间隔\r\n- 阅读设置新增「条漫放大后连续滚动」实验性开关 by [0kitasan](https://github.com/0kitasan)\r\n\r\n### 修复\r\n\r\n- 修复书架文件夹的漫画数量不随来源筛选变化的问题\r\n- 修复下载任务重启后进度丢失的问题\r\n- 修复不包含下载内容的备份无法导入的问题\r\n\r\n### 优化\r\n\r\n- 优化插件启动速度\r\n- 优化内存占用\r\n\r\n### ui调整\r\n\r\n- 调整部分ui样式\r\n\r\n### 杂项\r\n\r\n- 数据存储全面迁移到 SQLite\r\n\r\n---\r\n\r\n### 📦 推荐下载\r\n| 平台 | 下载链接 |\r\n| :--- | :--- |\r\n| **Windows** | [windows-installer-v3.1.0.exe](https://github.com/breeze-project-org/Br",
           "minOSVersion": "15.0"
         }
       ],
@@ -872,6 +872,46 @@
           "NSPhotoLibraryUsageDescription": "用于选择锁屏变身图片、视频或实况照片制作动态壁纸。"
         }
       }
+    },
+    {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "subtitle": "在 iPhone 上直接运行 CarPlay，可投屏到摩托车仪表",
+      "localizedDescription": "CarWithin 能在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife，并兼容春风、极核、九号等多款摩托车仪表，把 CarPlay 界面投到仪表上显示。开源项目，发布的是未签名 IPA，需自行签名安装。",
+      "iconURL": "https://raw.githubusercontent.com/xmz28/CarWithin/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#53C633",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.10",
+          "date": "2026-12-04T08:31:43Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.10/CarWithin-1.0.10-unsigned.ipa",
+          "size": 4659063,
+          "localizedDescription": "## CarWithin iOS 1.0.10\r\n\r\n- **新增仪表档位**：张雪 820R、极核 AE6 Pro、五羊本田 NWG150（实验）和豪爵 UFR150 VVL（实验）。后两款本轮已通过手机兼容性检查，仍待实车长测。\r\n- **仪表回连**：改善凯越 450RR 曼岛Ⅱ H.264 档、极核 6.2 寸和春风 5／6.2 寸断线后的恢复。\r\n- **快捷指令与实时活动**：可用快捷指令打开 App 或启停投屏。可分别选择在悬浮窗和实时活动显示电池数据。\r\n- **车把按键**：极核 AE6 Pro 支持仪表按键透传。音量键兼容模式可用经典、Siri＋主页预设，也可自定义单击和双击映射。\r\n- **BMS**：扫描中的设备按首次发现顺序排列。新增部分蚂蚁保护板的蓝牙通道及旧版数据帧读取。\r\n\r\n最低安装目标为 iOS/iPadOS 16.0。下载未签名 IPA 后自行签名，覆盖安装时沿用原有 Bundle ID 和兼容的签名方式。\r\n\r\n感谢 [Kisscor](https://github.com/xmz28/CarWithin/pull/181)、[evansFang](https://github.com/xmz28/CarWithin/pull/138) 和 [chang797](https://github.com/xmz28/CarWithin/pull/",
+          "minOSVersion": "16.0",
+          "buildVersion": "22",
+          "buildNumber": "22"
+        },
+        {
+          "version": "1.0.9",
+          "date": "2026-12-03T08:07:57Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.9/CarWithin-1.0.9-unsigned.ipa",
+          "size": 4475283,
+          "localizedDescription": "## CarWithin 1.0.9（21）\n\n- **九号自动启动与回连**：开启「仪表自动启动」后，回到车旁，iPhone 连上仪表 Wi-Fi，打开 CarWithin 即可自动启动 CarPlay。需要蓝牙唤醒的车辆先完成配对。离车后再回来，九号 4.3／5 寸支持自动恢复投屏，已通过实车测试。 4.3／5／7 寸分别保存配对记录，配对后自动选车。7 寸仍待实车验证。\n- **浏览器回连**：连接超时会自动重试，回连时优先请求新画面。CarPlay 视频源中断时可尝试在后台恢复，已通过连续切换 Wi-Fi 的测试。\n- **仪表自动启动**：支持部分极核、春风、九号车型，以及台铃 4.3 寸和首驱 4.3 寸。可在「连接设置」打开，默认关闭。\n- **凯越 800X 硬汉（实验）**：新增 592×800 竖屏投屏。加入仪表 Wi-Fi 后启动 CarPlay，再按仪表 ESC 键进入投屏页。感谢 xxjtong 提供适配源码与实车反馈，整合版仍待复测。\n- **首驱仪表**：调整 4.3 寸 JPEG 回连，5 寸提供独立 H.264 和 JPEG 实验档，6.2 寸按仪表上报尺寸协商。持续投屏和回连仍待实车验证。\n- **首帧和 ANT**：改善 CarPlay 首帧与 ANT 实时数据恢复。新 iPhone 首帧兼容性及 BMS 自动测试通过，旧 iPhone 和 A",
+          "minOSVersion": "16.0",
+          "buildVersion": "21",
+          "buildNumber": "21"
+        },
+        {
+          "version": "1.0.8",
+          "date": "2026-12-02T08:48:42Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.8/CarWithin-1.0.8-unsigned.ipa",
+          "size": 4434029,
+          "localizedDescription": "## CarWithin iOS 1.0.8\n\n- **首驱仪表**：4.3 寸静止画面会定时补帧。新增 5 寸、6.2 寸实验档，6.2 寸兼容仪表上报的 1024×512 和 1024×544。首驱持续出画仍待实车复测。\n- **九号 4.3 寸**：缩短新画面等待发送的时间，已通过实车验证。\n- **极核**：修复使用 AE4i Pro+ 档的部分仪表约 10 秒后断开的问题，新增 AE5i Pro 6.2 寸档位。\n- **新车型**：新增本田 NS150GX（25 款）、赛科龙 RT150E，以及 Leon 提供的十个实验仪表档。凯越 450RR 曼岛Ⅱ另有独立 H.264 实验档。\n- 设置里的「车辆」改为「车辆名称与按钮」，补充开发与测试贡献名单。\n\n构建 20，支持 iOS／iPadOS 16 或更新版本。IPA 未签名，请自行签名安装。覆盖安装时请沿用原来的签名后 Bundle ID。",
+          "minOSVersion": "16.0"
+        }
+      ]
     },
     {
       "name": "Chance",
@@ -2023,7 +2063,7 @@
       "developerName": "drdon1234",
       "subtitle": "图集与视频聚合客户端",
       "localizedDescription": "跨平台内容聚合客户端，把图集、视频、音声、小说等资源集中到一处，支持聚合搜索、排行榜、订阅追更与离线下载。内容面向成年人，请自行确认所在地法律法规与年龄限制。",
-      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/v0.15.5/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/v0.15.6/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#38AFD0",
       "category": "entertainment",
       "versions": [
@@ -2033,7 +2073,9 @@
           "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
           "size": 18053575,
           "localizedDescription": "## 中文\n\n### 新功能\n- Android 可以从 Pornhub 作者页按原站顺序播放全部视频，也可以从书架继续上次的队列和进度。无痕播放时，队列位置仅保留在当前会话中。\n\n### 修复\n- 修复查看开源许可证后界面意外变成英文的问题。跟随系统语言时，世界书术语也会随语言切换。\n- 修复应用检查更新时提示“软件版本信息无效”的问题。\n- 修复 Windows 上部分 AI 短剧无法获取播放地址，以及站点请求失败时看不到原始错误提示的问题。\n- 修复 Windows 打开站点后关闭窗口可能卡在“应用正在关闭”的问题。\n- Windows 快捷方式、任务栏、标题栏和安装程序现在显示应用图标。\n\n### 插件更新\n- Pornhub 0.0.14 支持逐页浏览作者的完整视频列表。\n\n### 注意事项\n- 如果旧版应用提示“软件版本信息无效”，请从本次 GitHub 发布页下载适合设备的安装包并覆盖安装。\n\n## English\n\n### New\n- On Android, play all videos from a Pornhub creator in their original order, or resume the queue and playback position from your library. In incognito mode, your queue p",
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "buildVersion": "87",
+          "buildNumber": "87"
         },
         {
           "version": "0.15.5",
@@ -2041,9 +2083,7 @@
           "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.5/HentaiPark-0.15.5-86-ios-arm64-unsigned.ipa",
           "size": 18037274,
           "localizedDescription": "## 中文\n\n### 新功能\n- 在作品详情选择多个标签后，可在支持的站点搜索同时包含这些标签的作品；订阅入口也会随站点支持的功能显示。\n\n### 改进\n- 折叠屏和分屏布局会按可用窗口、铰链及系统栏调整；从发现页返回时可继续浏览原来的位置。\n- Windows 可从文章详情阅读正文，从游戏详情进入在线游戏或资源渠道，从角色卡打开或开始本地酒馆会话。\n- Windows 与移动端可交换阅读标注、酒馆资源、编辑历史和会话；Web 与 Android 可交换收藏分类、进度、历史、标注、订阅、酒馆、共享设置和选择导出的站点登录状态。部分项目无法恢复时会显示提示。\n\n### 修复\n- 修复 Android 视频全屏后意外转回竖屏并重新加载，以及分屏、切到后台后播放和恢复进度异常的问题。\n- 修复部分网络下媒体无法连接，以及 iOS 中文字体回退与小说排版异常的问题。\n- 修复 Windows 分发包缺少界面资源导致的启动崩溃，以及备份恢复被中断后设置、站点会话与书库状态不一致的问题。\n- Web 导出的备份会排除酒馆模型连接、参数和 API 密钥；导入旧文件时会保留本机模型配置。\n\n### 插件更新\n- E-Hentai 0.0.23、nhentai 0.0.14、禁漫天堂 0.0.13、绅士漫画 0.0.9 支持按多个标签筛选作品。\n- 51吃瓜网、黑料网、每日大赛均更新至 0.0.11",
-          "minOSVersion": "15.0",
-          "buildVersion": "86",
-          "buildNumber": "86"
+          "minOSVersion": "15.0"
         },
         {
           "version": "0.15.4",
@@ -2110,13 +2150,29 @@
       "versions": [
         {
           "version": "3.4.1",
-          "buildVersion": "3.4.1",
-          "date": "2026-12-04",
-          "localizedDescription": "HGhubX v3.4.1\n\n本版升级移动端播放交互、向桌面端开放「平衡音量」、补齐 iOS／HarmonyOS 原生体验与全平台外部源文件直接导入，并加入首页快捷切源、MP4 直链播放及多端稳定性修复。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 tv-v3.4.0）。\n新增与优化\n1. 移动端播放交互与画面按钮自定义（#418、#423）：支持长按画面加速并单手上滑锁速、顶栏点击 HD/SD 切换清晰度；竖屏、全屏与 iPhone Duo 统一接入「更多」快捷控制中心；全移动端可在「设置 → 播放 → 播放控件」自定义画面按钮显隐。\n2. 桌面端开放「平衡音量」（#419）：Windows 与 macOS 桌面端现与移动端一致开放「平衡音量」。\n3. iOS 与 HarmonyOS 原生体验补齐（#420、#421）：接入原生触觉震动反馈，支持全屏沉浸隐藏系统栏及 HarmonyOS 原生横竖屏旋转。\n4. 全平台外部源文件直接打开与源管理增强（#377、#391、#392、#422）：支持在桌面全平台与 iOS／Android 直接从系统文件管理器或分享面板打开 .json／.hgsrc 视频源（不抢占默认 JSON 编辑器）；应用内选文件免二次确认，导入后留在设置页，并新增分享口令复制与「",
+          "date": "2026-12-04T23:11:15Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
           "size": 5519883,
+          "localizedDescription": "# HGhubX v3.4.1\r\n\r\n本版升级移动端播放交互、向桌面端开放「平衡音量」、补齐 iOS／HarmonyOS 原生体验与全平台外部源文件直接导入，并加入首页快捷切源、MP4 直链播放及多端稳定性修复。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.4.0`）。\r\n\r\n## 新增与优化\r\n1. **移动端播放交互与画面按钮自定义（#418、#423）**：支持长按画面加速并单手上滑锁速、顶栏点击 `HD/SD` 切换清晰度；竖屏、全屏与 iPhone Duo 统一接入「更多」快捷控制中心；全移动端可在「设置 → 播放 → 播放控件」自定义画面按钮显隐。\r\n2. **桌面端开放「平衡音量」（#419）**：Windows 与 macOS 桌面端现与移动端一致开放「平衡音量」。\r\n3. **iOS 与 HarmonyOS 原生体验补齐（#420、#421）**：接入原生触觉震动反馈，支持全屏沉浸隐藏系统栏及 HarmonyOS 原生横竖屏旋转。\r\n4. **全平台外部源文件直接打开与源管理增强（#377、#391、#392、#422）**：支持在桌面全平台与 iOS／Android 直接从系统文件管理器或分享面板打开 `.json`／`.hgsrc` 视频源（不抢占默认 JSON",
           "minOSVersion": "15.0",
+          "buildVersion": "3.4.1",
           "buildNumber": "3.4.1"
+        },
+        {
+          "version": "3.3.1",
+          "date": "2026-12-02T02:53:45Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.1/HGhubX_3.3.1_ios.ipa",
+          "size": 5353722,
+          "localizedDescription": "# HGhubX v3.3.1\n\n本版本新增并完善桌面／Android 应用内更新下载与安装能力，接入源声明的通用备选封面回退，改进 MacCMS 订阅接口报错与包装地址兼容，并统一 v1 视频源开发工具包与清理反馈入口。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\n\n## 新增与优化\n1. **自动检查与桌面／Android 应用内更新（#363、#367）**：发现正式版更新时在「设置 → 更新与关于」提示，不打断播放；桌面安装版（Windows NSIS、macOS、Linux DEB／RPM）与 Android 按平台架构校验安装包后交由系统安装，Windows 便携版及 iOS／HarmonyOS 自签包维持原有安装方式。\n2. **通用多图床备选封面回退（#369、#370）**：视频源可在列表、详情、排行、帖子与专题返回可选 `cover_fallbacks`；主封面加载失败时自动依次尝试备选地址，全部失败再回退「HG」占位，客户端不硬编码任何站点域名。\n3. **统一 v1 视频源插件开发工具包（#368）**：在 `sdk/source-plugin/v1`、`docs/source-plugins/` 与 `scripts/pack-source.mjs` 统一 v1 接口类型、文档及预检／验签流程。\n4",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.3.0",
+          "date": "2026-11-30T22:01:11Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.0/HGhubX_3.3.0_ios.ipa",
+          "size": 5341310,
+          "localizedDescription": "# HGhubX v3.3.0\r\n\r\n本次更新把手机播放手势、视频源管理和设置界面整理到一起，并修复横屏错切、桌面切集及安卓返回问题。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\r\n\r\n## 新增与优化\r\n1. **手机播放手势（#358）**：双击画面左侧／右侧后退／前进 10 秒，双击中间暂停／播放。长按后左右滑动调节 1.5 至 3 倍速；滑入画面上方区域后松手即可锁定，松手前滑出则取消待锁定。顶部半透明倍速提示适配横竖屏，点按已锁定的倍速提示即可解锁。\r\n2. **播放控件闲置后先淡化、再隐藏（#353）**：在「设置 → 播放」可调整淡化透明度，全屏和非全屏均可使用。手机首页播放时，底栏与播放控件一起淡化和隐藏，轻点画面恢复；OLED 防烧屏仍保留静止待机时的暗屏保护。\r\n3. **视频源置顶、备注、分组和检测（#348）**：在「设置 → 视频源与连接 → 视频源」可置顶常用源、编辑备注或分组，也可以一键检测已安装的源并查看最近结果。\r\n4. **分类预览和横向视频卡片（#349、#356）**：预览数量和「更多」去向随视频源配置，保留既有分类布局与帖子入口。横向卡片补回播放量并区分连载与完结；帖子列表移除与图文无关的分栏和重复的小标题。\r\n5. **设置整理与反馈入口（#352、#359、#360）**：设置按",
+          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -2704,6 +2760,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.64",
+          "date": "2026-12-06T04:49:53Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.64/LiLite-1.0.64-unsigned.ipa",
+          "size": 35911770,
+          "localizedDescription": "### 新功能\n\n- 签名到期提醒（自签安装）：设置 › 关于与支持 › 版本与更新 › 签名到期提醒，默认开启。可以看到签名类型和到期时间。免费 Apple ID 签名从到期前两天起每天提醒，最后一天每隔几小时提醒一次；其他证书从到期前一周起每天提醒。用 AltStore / SideStore 装的，点提醒可以直接打开它们刷新。\n- 巨魔（TrollStore）安装可以在应用内直接更新：点「立即更新」交给 TrollStore 下载安装。越狱等其他安装方式会先试 TrollStore，没有的话在 Safari 里下载安装包。\n- 「发现新版本」弹窗重做：显示应用图标和版本变化，更新说明按标题、列表排好，太长时可以滚动。\n- 直播小窗可以甩到或拖到屏幕两侧收起，声音照常播放；点边上的把手或往里拉就放出来。点播小窗不变。\n\n### 改进\n\n- 播放器里选的「画面尺寸」只对当前视频有效，换视频后回到设置里的「视频比例」。全屏「更多」里「画面尺寸」挪到了「播放方式」前面。\n- 顶栏渐变模糊在深色模式下不再发灰发脏；设置等二级页面的标题栏也改成逐渐淡出的柔和边缘。\n- 推入、返回子页面时，标题和搜索框跟着页面一起滑动，不再原地淡入淡出。\n- 从链接打开视频时提前请求视频详情；mpv 内核从头播放时少一次多余的定位，起播更快。\n- 观看记录、离线缓存合集和播放器进度预览更流畅。\n\n### ",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.63",
           "date": "2026-12-05T11:58:51Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
@@ -2717,14 +2781,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.62/LiLite-1.0.62-unsigned.ipa",
           "size": 35824375,
           "localizedDescription": "### 新功能\n\n- 扫一扫：在「我的」右上角菜单里。可以像官方客户端一样扫码登录电视、平板和电脑网页，确认页显示当前账号，异地登录时会提示；也能扫视频、空间、直播等链接直接打开，其他网址和文字可以复制或在浏览器打开。支持相机、从相册识别和手电筒。\n- 主题包：设置 › 外观与布局 › 主题，导入 `.lilitetheme` 主题包，可以自定义配色（浅色、深色各一套）、底栏和各处图标、首页和「我的」头图、加载和空状态插图、进度条滑块，以及切换底栏、下拉刷新、加载时的小动画。轻哩不内置主题包。\n- 播放器按钮可自定义：设置 › 播放器 › 详情与播放控制 › 播放器按钮。竖屏、竖屏全屏、横屏全屏、竖屏刷视频四处的按钮都能增删和排序；原来的「显示截图按钮」并入其中，全屏的点赞、投币、收藏可以加到右上角。\n- 视频章节：有章节的视频在播放器上方显示当前章节，点开是带缩略图的章节列表，点一段就跳过去；竖屏刷视频拖动进度时也显示章节名。\n- 首页单列模式：设置 › 内容与推荐 › 推荐过滤 › 首页单列模式，推荐和热门一行一张大卡片，iPad 上居中显示。默认仍是双列。\n- 屏蔽大肥鱼：设置 › 内容与推荐 › 评论设置，隐藏评论区的 AI 人格账号「大肥鱼」和召唤它的评论，有四档强度，默认关闭。\n- AI 空降助手（实验性）：设置 › 实验性功能。用大模型读视频字幕，找出口播广告并自动跳",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.61",
-          "date": "2026-12-04T18:25:32Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
-          "size": 35316205,
-          "localizedDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n- iPad：调整了首页和动态顶栏给顶部标签栏让位的方式，针对横屏来回切换「首页 / 动态」时首页顶栏跳一下的问题。\n\n### 播放\n\n- 播放内核选 AVPlayer 时最高 2 倍速：AVPlayer 超过 2 倍会卡成幻灯片、没有声音。倍速面板、长按加速、键盘和设置里的倍速列表都只到 2 倍，设成更高时按 2 倍播放；换回 mpv 后恢复原来设置的倍速。\n- 竖屏视频流的长按加速触发时间从 0.38 秒缩短到 0.25 秒，和普通播放器一致。\n\n### 评论\n\n- 修复图片按钮在所有评论区都是灰的、发不了带图评论的问题，视频截图工具也恢复可用。\n- 回复评论时不再显示图片按钮；只有图片没有文字时，发送前就提示要写点文字；修改文字后上一次的错误提示会消失。\n- iPhone Duo 外屏的评论输入面板铺满整个宽度，文字不会钻到时钟和 Wi‑Fi 图标下面。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideSt",
           "minOSVersion": "17.0"
         }
       ],
@@ -3050,6 +3106,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.7.1",
+          "date": "2026-12-06T05:02:49Z",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "size": 3381818,
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 修复\n\n- **电池能量可以直接输入。** 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\n---\n\n## Fixes\n\n- **The battery energy can be typed.** Settings → Battery energy is a number field now, to two decimals (for example 36.59 Wh), applied when you tap Done above the keyboard; the +/− buttons are still there for small adjustments. The range is 1–100 Wh, so an iPad's battery fits too. It us",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.7.0",
           "date": "2026-11-07T08:08:32Z",
           "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
@@ -3063,14 +3127,6 @@
           "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.6.0/MiniWatts-unsigned.ipa",
           "size": 3332420,
           "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **iPhone 18 Pro 高功率充电时会提示读数可能只有一半。** 在 iPhone 18 Pro 系列上用有线充电、协商功率超过 30 W 时，表盘旁会显示\"可能只读到一半\"，功率页和适配器页也会说明原因：这种情况下输入和电芯两侧的传感器都可能只测到一半功率。数值本身不做修正。\n- **新增\"电量核对\"。** 充电时，App 会把电量上升的速度换算成功率，和电芯传感器在同一段时间里测到的功率对比。如果电量涨得明显比传感器测到的快（1.6 倍以上），表盘旁会显示\"读数偏低\"，并给出两边的数值；如果两边一致，会显示核对通过，上面那条\"可能只读到一半\"的提示也会隐藏。电量要上涨至少 3% 才能给出结果，通常需要几分钟。\n- **传感器按 SMC key 识别，重复的读数会合并。** iOS 27 上每个传感器都会出现两份，以前只取第一份，现在取两份的平均值；发热页的列表里每个传感器也只出现一次。发热页和原始数据会在传感器名旁边标出 key（比如电池温度偏高的那个是 `TG0B`）。\n- **电池能量按机型给默认值。** iPhon",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.5.1",
-          "date": "2026-10-13T02:45:39Z",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.5.1/MiniWatts-unsigned.ipa",
-          "size": 3305290,
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **输入读数不完整时，不再当作输入功率显示。** 在 iPad Pro 和 iPhone 18 Pro Max 上，输入传感器只测到了一部分功率（比如实际 43.5 W 只显示 21.8 W）。现在当进入电芯的功率比输入读数还大时，表盘改为显示\"进入电池\"的功率，不再计算效率和适配器利用率，并在功率页和适配器页说明原因。\n- **电池温度改用中位数。** 部分机型有四个同名的电池温度传感器，其中一个明显偏高。\"电池\"读数、热力图上的电池标记和分区标题现在都用中位数，四个读数仍然逐个列出。\n- **异常温度不再参与计算。** 以下读数不再计入热力图和最高温度，但仍保留在\"原始数据\"里，并注明原因：低于 −10 °C 的 PMU 传感器、高于 85 °C 而结温对不上的充电芯片温度、恰好为 0.0 °C 的传感器。\n- **支持 iPad。** 支持横竖屏，内容不再横向拉满。iPad 的传感器对应关系还没有验证，数据仅供参考。\n- **文案更准确。** \"来自充电器\"改为\"手机接口处 / 充电线圈处\"；适配器页注明额定功率是协商出的上限",
           "minOSVersion": "17.0"
         }
       ],
@@ -3180,14 +3236,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.1",
+          "date": "2026-12-05T23:12:45Z",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa",
+          "size": 53676485,
+          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.1`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **订阅卡片更简洁**：三端统一收起卡片底部按钮，搜索、文件、详情、编辑、暂停或恢复、取消订阅均可通过长按菜单操作。\n- **订阅上线时间一目了然**：显示电影上映日期或当前首个缺集的播出日期，区分即将上线、今天、已过和待定；支持剧集组、跳集和洗版进度，下拉刷新同步更新排期。\n- **三端文件管理补齐**：支持新建文件夹、文件识别、刮削、整理、批量智能重命名和删除，完善多实例隔离与操作反馈。\n- **Android 插件管理完善**：补齐原生管理菜单，修复多行配置保存和草稿丢失；插件仪表盘与自定义「我的」模块整合，移除四项展示限制。\n- **播放与电视操作修复**：修复 Android / iOS MPV 跳转、Android 章节缩略图和电视详情页遥控器焦点问题，以及鸿蒙章节缩略图鉴权续期。\n- **设置与模块布局同步**：三端遵循服务端全局功能策略，鸿蒙持久化「发现」与「我的」模块编排；修复 iOS Access OAuth 请求头和 Android 前台更新检查。\n\n### 安装包说明\n\n",
+          "minOSVersion": "16.0",
+          "buildVersion": "47",
+          "buildNumber": "47"
+        },
+        {
           "version": "2.1.0",
           "date": "2026-12-02T23:36:18Z",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.0/MoviePilot-2.1.0-ios-unsigned.ipa",
           "size": 53444096,
           "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.0`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **播放体验全面升级**：章节列表支持 16:9 缩略图，Android 采用右侧章节抽屉，iOS 修复部分设备起播卡住与音频会话激活问题，三端补齐海报缩放与发现页视觉转场。\n- **多实例文件与整理流程**：文件浏览、媒体识别与整理支持实例级身份隔离，避免跨服务器误操作；管理员可在设置中查看服务器更新状态。\n- **插件与通知能力增强**：插件市场增加多维筛选，Android 支持通知驱动的按需刷新，iOS 通知扩展可展示海报、站点和插件图标。\n- **订阅工作台优化**：订阅编辑固定顶栏并独立滚动，搜索与筛选栏按需展开，取消操作移至表单底部独立展示；订阅文件详情支持跳转影片详情页。\n- **跨端认证与系统兼容性修复**：继续保留三端原生通行密钥、中文路径/IPv6/反代子路径规范化，以及 HarmonyOS 深浅色模式和应用图标兼容修复。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **",
-          "minOSVersion": "16.0",
-          "buildVersion": "46",
-          "buildNumber": "46"
+          "minOSVersion": "16.0"
         },
         {
           "version": "2.0.18",
@@ -3195,14 +3259,6 @@
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.18/MoviePilot-2.0.18-ios-unsigned.ipa",
           "size": 52383706,
           "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.0.18`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **完善三端原生通行密钥**：保持默认启用，密码登录后可在“设置 → 通行密钥”添加 App 密钥；新实例管理员可直接确认并启用当前地址，无需手工填写域名环境变量（需同步更新后端）。原生认证调用系统窗口。\n- **修复跨端认证兼容性**：HarmonyOS 将系统返回的 `clientDataJson` 转换为标准 WebAuthn 字段；统一中文路径、IDNA 域名、IPv6、百分号转义与反代子路径的实例摘要，防止入口规范化不一致导致认证失败。\n- **加强发行校验与故障提示**：检查实际鸿蒙字节码和商店域名声明，提供 iOS 最终重签身份/权限校验，并补充系统版本、密码管理器与域名关联失败提示。\n- **修复 AgentPets 自主移动失效（#120）**：移除联邦插件壳 `plugin-shell` 对 AgentPets `/settings` 接口的 `surfaces -> { roam: \"free\", movement: \"fixed\" }` 强行改写，三端完整保留用户的「自",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.17",
-          "date": "2026-11-30T14:58:11Z",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.17/MoviePilot-2.0.17-ios-unsigned.ipa",
-          "size": 52365827,
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.0.17`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **登录入口更清楚**：通行密钥与 Cloudflare Access 使用主登录按钮下方的小尺寸图标按钮，按可用数量自动等宽排列；连接页继续保留网关授权入口。\n- **插件卡片与「更多」工作台重构**：三端插件图标配色、通透纯平面深色卡片、诊断日志与网络测试全面对齐；三端「更多」页升级为非对称 Bento 拼图与 3×2 系统工具图标坞，与「我的」实时仪表盘职责解耦；优化 Android / 鸿蒙底部导航栏质感；重写 iOS 浮动智能助手交互层，修复拖拽后无法触摸及左侧贴边缩进对称性。\n- **三端播放器界面与交互优化（#117）**：右下角调整为字幕、音轨、转向，倍速移入更多，画面比例移至右上角并根据当前模式动态切换图标；竖屏顶栏辅助图标自动收起至更多菜单；选择面板改为右侧小巧滑出抽屉；中央左右键优先定位章节、无章节时直接切集；手机端起播默认进入横屏并保持播放期间屏幕常亮不自动锁屏，同时统一 iOS 顶栏图标视觉尺寸。\n- **Android 与鸿蒙功能对齐**：完善工作流、站点、用户管理",
           "minOSVersion": "16.0"
         }
       ],
