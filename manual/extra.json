@@ -94,6 +94,43 @@
           "minOSVersion": "15.0"
         }
       ]
+    },
+    {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "subtitle": "在 iPhone 上直接运行 CarPlay，可投屏到摩托车仪表",
+      "localizedDescription": "CarWithin 能在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife，并兼容春风、极核、九号等多款摩托车仪表，把 CarPlay 界面投到仪表上显示。开源项目，发布的是未签名 IPA，需自行签名安装。",
+      "iconURL": "https://raw.githubusercontent.com/xmz28/CarWithin/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.10",
+          "buildVersion": "22",
+          "date": "2026-12-04T08:31:43Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.10/CarWithin-1.0.10-unsigned.ipa",
+          "size": 4659063,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## CarWithin iOS 1.0.10 - **新增仪表档位**：张雪 820R、极核 AE6 Pro、五羊本田 NWG150（实验）和豪爵 UFR150 VVL（实验）。后两款本轮已通过手机兼容性检查，仍待实车长测。 - **仪表回连**：改善凯越 450RR 曼岛Ⅱ H.264 档、极核 6.2 寸和春风 5／6.2 寸断线后的恢复。 - **快捷指令与实时活动**：可用快捷指令打开 App 或启停投屏。可分别选择在悬浮窗和实时活动显示电池数据。 - **车把按键**：极核 AE6 Pro 支持仪表按键透传。音量键兼容模式可用经典、Siri＋"
+        },
+        {
+          "version": "1.0.9",
+          "buildVersion": "21",
+          "date": "2026-12-03T08:07:57Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.9/CarWithin-1.0.9-unsigned.ipa",
+          "size": 4475283,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## CarWithin 1.0.9（21） - **九号自动启动与回连**：开启「仪表自动启动」后，回到车旁，iPhone 连上仪表 Wi-Fi，打开 CarWithin 即可自动启动 CarPlay。需要蓝牙唤醒的车辆先完成配对。离车后再回来，九号 4.3／5 寸支持自动恢复投屏，已通过实车测试。 4.3／5／7 寸分别保存配对记录，配对后自动选车。7 寸仍待实车验证。 - **浏览器回连**：连接超时会自动重试，回连时优先请求新画面。CarPlay 视频源中断时可尝试在后台恢复，已通过连续切换 Wi-Fi 的测试。 - **仪表自动启动**：支持部"
+        },
+        {
+          "version": "1.0.8",
+          "date": "2026-12-02T08:48:42Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.8/CarWithin-1.0.8-unsigned.ipa",
+          "size": 4434029,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## CarWithin iOS 1.0.8 - **首驱仪表**：4.3 寸静止画面会定时补帧。新增 5 寸、6.2 寸实验档，6.2 寸兼容仪表上报的 1024×512 和 1024×544。首驱持续出画仍待实车复测。 - **九号 4.3 寸**：缩短新画面等待发送的时间，已通过实车验证。 - **极核**：修复使用 AE4i Pro+ 档的部分仪表约 10 秒后断开的问题，新增 AE5i Pro 6.2 寸档位。 - **新车型**：新增本田 NS150GX（25 款）、赛科龙 RT150E，以及 Leon 提供的十个实验仪表档。凯越 450RR"
+        }
+      ]
     }
   ],
   "news": []
