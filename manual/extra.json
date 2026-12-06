@@ -131,6 +131,34 @@
           "localizedDescription": "## CarWithin iOS 1.0.8 - **首驱仪表**：4.3 寸静止画面会定时补帧。新增 5 寸、6.2 寸实验档，6.2 寸兼容仪表上报的 1024×512 和 1024×544。首驱持续出画仍待实车复测。 - **九号 4.3 寸**：缩短新画面等待发送的时间，已通过实车验证。 - **极核**：修复使用 AE4i Pro+ 档的部分仪表约 10 秒后断开的问题，新增 AE5i Pro 6.2 寸档位。 - **新车型**：新增本田 NS150GX（25 款）、赛科龙 RT150E，以及 Leon 提供的十个实验仪表档。凯越 450RR"
         }
       ]
+    },
+    {
+      "name": "微信实验室",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "subtitle": "在 iPhone 上开关微信的灰度实验",
+      "localizedDescription": "微信实验室（WCLab）可以在 iPhone 上直接开关微信的灰度实验：液态玻璃、首页右上角搜索、朋友圈个人页改版等按分类开关，实验清单远程同步、持续更新。不注入、不重签微信、不需要越狱，改的是微信本地的实验缓存，写入前自动备份，可整组还原。支持 iOS 27.3 beta 1 及以下（iOS 26.x 需开启 alt flags）；发布包为 ad-hoc 签名并内嵌 App Group 能力，签名时须保留 App Groups。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "12061802",
+          "date": "2026-12-06T10:03:28Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.2/WCLab_1.0.2.ipa",
+          "size": 575001,
+          "minOSVersion": "17.0",
+          "localizedDescription": "修复：重装或更新过微信后定位不到账号。"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-06T09:04:53Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.0/WCLab_1.0.0.ipa",
+          "size": 561265,
+          "minOSVersion": "17.0",
+          "localizedDescription": "首个发布版本：在 iPhone 上开关微信灰度实验，改微信本地实验缓存，不注入、不重签、不越狱。"
+        }
+      ]
     }
   ],
   "news": []
