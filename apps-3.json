@@ -360,10 +360,10 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-05T06:19:10Z",
-          "localizedDescription": "* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version rang",
+          "date": "2026-12-06T06:04:44Z",
+          "localizedDescription": "* Support local device backend without Developer Disk Image on jailbroken iOS\n* Support unsandboxed background assertions and privileges on jailbroken iOS\n* Fix iOS build tags in computer package\n* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm pa",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65547249,
+          "size": 65676016,
           "minOSVersion": "16.4"
         }
       ],
@@ -1136,6 +1136,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.2.0",
+          "date": "2026-12-06T07:13:33Z",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.0/Hongguo-iOS-0.2.0-unsigned.ipa",
+          "size": 3299604,
+          "localizedDescription": "### 新增\n- 适配 iOS 16.0，保留沉浸首页与上下滑动切集体验。\n- 新增分集评论面板，支持查看当前分集评论、分页加载与登录后发表评论。\n- 新增定时关闭功能，支持播完本集关闭、常用预设、自定义时长或关闭时刻及计时结束播完当前集。\n- 新增后台播放（息屏听剧）功能，退后台自动解绑视频层保持音频续播并支持锁屏控制。\n- 新增竖屏沉浸模式与「竖屏默认隐藏状态栏」开关，支持双指放大进入、双指捏合退出且切集保持。\n- 新增弹幕屏蔽词功能，支持最多 200 条关键词、批量添加与实时过滤。\n- 新增国际及港澳台手机号区号登录，内置常用区号并支持自定义区号。\n- 新增「新剧上新」日历模块，支持查看官方近 7/14 天上新及账号预约待上线排期倒计时。\n- 新增本地搜索历史记录（保留最近 15 条），支持一键快搜、单条删除与清空。\n\n### 优化\n- 优化竖屏播放页与「更多」面板布局，采用官方风格界面与控制中心式面板。\n- 优化倍速播放人声清晰度，所有播放项启用频谱级时间拉伸算法。\n- 优化预约列表分页同步与预计上线时间补全，按上线时间先后排序。\n\n### 修复\n- 修复画中画（PiP）手动开启超时及与后台播放共存时的冲突问题。\n- 修复收藏列表批量拉取元数据失败导致显示占位剧名与无封面的问题，并增加自动补拉与下拉/手动刷新。\n- 修复收藏写入核对慢、遇风控或拒绝码长期卡在待核对状态及缺少",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.37",
           "date": "2026-12-03T11:37:47Z",
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.37/Hongguo-iOS-0.1.37-unsigned.ipa",
@@ -1149,14 +1157,6 @@
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.36/Hongguo-iOS-0.1.36-unsigned.ipa",
           "size": 2604323,
           "localizedDescription": "### 优化\n- 优化分集播放，优先使用单集接口，并校验返回的片源是否属于所选分集。\n- 统一播放和推荐请求中的设备信息，减少不同接口之间的参数差异。\n\n### 修复\n- 修复部分短剧在首集或切换到后续分集时提示未返回片源、无法播放的问题。\n- 修复片源为空时重复注册设备、掩盖原始错误的问题。遇到限流时按服务端要求等待。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.35",
-          "date": "2026-12-02T06:56:22Z",
-          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.35/Hongguo-iOS-0.1.35-unsigned.ipa",
-          "size": 2603426,
-          "localizedDescription": "### 优化\n- 播放时优先获取单集片源，遇到空响应自动重试一次。部分分集仍可能起播失败。\n- 画中画开启自动连播时，临近片尾提前准备下一集，减少小窗在换集时退出的情况。\n\n### 修复\n- 修复开启下一集预加载后，自动换集可能一直显示加载中的问题。\n- 修复播放服务直接返回清晰度列表时无法识别片源，以及主线路和官网备用线路均不可用时只提示访客限制的问题。",
           "minOSVersion": "17.0"
         }
       ],
