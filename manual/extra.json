@@ -159,6 +159,44 @@
           "localizedDescription": "首个发布版本：在 iPhone 上开关微信灰度实验，改微信本地实验缓存，不注入、不重签、不越狱。"
         }
       ]
+    },
+    {
+      "name": "LaunchShield",
+      "bundleIdentifier": "com.sociart.launchshield",
+      "developerName": "soci-art",
+      "subtitle": "让各应用的开屏广告不再弹出来",
+      "localizedDescription": "LaunchShield 是 iOS 去开屏广告工具：找出各应用缓存的开屏广告素材，先备份、再原地清零并冻结，让开屏广告出不来；清掉的素材随时可以还原。广告规则由服务器下发、在线更新，无需更新应用。正式版支持 iOS 26/27，iOS 17/18 请用内核专用版（同仓库发行）；iOS 27.3 beta 2 起系统不再支持该通道。免费 Apple ID 签名可用，带可用 App Group 时效果最佳。",
+      "iconURL": "https://raw.githubusercontent.com/soci-art/LaunchShield/main/LaunchShield/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.3.7",
+          "buildVersion": "1",
+          "date": "2026-12-04T06:47:34Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.7/LaunchShield-0.3.7-unsigned.ipa",
+          "size": 3165910,
+          "minOSVersion": "17.0",
+          "localizedDescription": "备份校验三处误报修好（精确同步、重新去除、复发重冻），应用内更新下载更稳。"
+        },
+        {
+          "version": "0.3.6",
+          "buildVersion": "1",
+          "date": "2026-12-03T11:51:29Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.6/LaunchShield-0.3.6-unsigned.ipa",
+          "size": 3158875,
+          "minOSVersion": "17.0",
+          "localizedDescription": "仅升版本号，内容与 0.3.5 完全一致。"
+        },
+        {
+          "version": "0.3.5",
+          "buildVersion": "2",
+          "date": "2026-12-03T06:44:23Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.5/LaunchShield-0.3.5-unsigned.ipa",
+          "size": 3158876,
+          "minOSVersion": "17.0",
+          "localizedDescription": "主页顶部新增「关于作者」卡片。"
+        }
+      ]
     }
   ],
   "news": []
