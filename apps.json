@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 134 个，按更新频率分成 3 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 135 个，按更新频率分成 3 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -55,6 +55,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.9",
+          "date": "2026-12-07T08:20:35Z",
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
+          "size": 4960117,
+          "localizedDescription": "## 更新内容\n\n- 2.9 更新说明\n- 启动画面改为 Telegram 式（iOS / 安卓）：只有居中的 Logo，系统启动屏与 App 内启动画面同尺寸同位置无缝衔接；去掉星轨 / 星图连线和星点\n- iOS 关系图：点选 / 只看它的移动改为按值动画（挂在整张图上），卡片、App、组名不再一帧跳到位；CI 截图改为手动勾选才跑\n- iOS: Sync.FILE 默认参数改为字面量（去掉 Swift 6 isolation 警告）\n- 同步：关闭后记住连接（令牌/应用密码+同步密码存本机钥匙串），设置页一键重新连接、长按/左滑忘记；网站密码随加密同步端到端加密同步（独立文件 atlas.pw.enc.json，网页版不碰），修改/删除也同步，旧密码可一键加入；iOS + Android，PwSyncTest\n- iOS 关系图：卡片和 App 的外观拆成 Equatable 小视图，点选时只改位置 / 透明度 / 缩放，不再每次重建 ~60 个卡面——之前主线程卡住让卡片直接跳到终点、只有连线在滑；宽度在滚动视图外量一次\n- iOS 关系图：宽度改在滚动视图外量一次，地图内容不再包在 GeometryReader 里——选中卡片 / App 时高度变化不再让整张图每帧重算，动画更稳\n- 安卓：从关系图切回卡包时顶部闪一下——关系图离开时更快淡出（120 ms，先快后慢），不",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.8",
           "date": "2026-12-04T08:38:26Z",
           "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.8/Atlas.ipa",
@@ -68,14 +76,6 @@
           "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.7/Atlas.ipa",
           "size": 4780507,
           "localizedDescription": "## 更新内容\n\n- 可更换 App 图标：新增「星轨」图标（iOS / Android）\n- 密码（iOS / 安卓，仅本机）：网站与 App 的详情页加「密码」——可以存一个密码，只放在这台设备的系统钥匙串里，查看和复制都要先验证面容 / 指纹或锁屏密码，复制 30 秒后自动清除；不同步、不备份、不导出。同时去掉 dev 上还没发布的「密码存在哪」（选择密码管理器 + 一键打开）\n- iOS：卡包 AppGrid 拆出的 grid 加 @ViewBuilder，修复「不透明返回类型没有 return 语句」导致 iOS 编译失败\n- 卡包：选中卡片下面的网站与 App 最多显示两行——超过 8 个时显示 7 个加一个「+N 全部」，8 个以内全部显示、不加「+N」（原来最多三行：11 个加「+N 全部」）\n- 卡包：滑到最后一张虚线「添加邮箱 / 添加手机号 / 添加微信或 QQ」卡片时，下面不再突然换成「全部网站与 App」和全部 App，改成一行灰色小字「添加后，它注册过的网站会出现在这里」，淡入淡出切换；「最近添加」不变\n- 关系图：右边的 App 也能点一下聚焦——第一次点 App 只聚焦它（放大一点、只亮它的连线和它连着的邮箱 / 手机号 / 微信或 QQ 卡片，其他都变暗），再点一次才打开详情，和左边卡片一样；点卡片会把聚焦换到卡片，点空白处取消；网页缓存 atla",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.6",
-          "date": "2026-11-29T04:50:31Z",
-          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.6/Atlas.ipa",
-          "size": 4720976,
-          "localizedDescription": "## 更新内容\n\n- 卡片背景：去掉官方背景（删除 b1–b3 三张图片，三端登记清空，编号作废不再复用），只保留「无」和自己上传的图片；网页缓存 atlas-v32；version.json 写好 2.6 更新说明\n- iOS：首页 RootView 的 body 拆成几段（标签页 / 浮层 / 弹窗 / 启动时），修复加入启动画面后 Xcode 26 报「表达式过于复杂、无法在合理时间内完成类型检查」导致 iOS 编译失败\n- 卡片背景：加入 3 张官方背景（b1 人民大会堂、b2 海绵宝宝、b3 蜡笔小新，1200×757 JPEG，去掉 EXIF，每张 ≤150 KB），三端登记同一组编号；网页部署带上 backgrounds/\n- 启动画面「星图点亮」（iOS / 安卓）：图标居中在页面底色上（跟随系统浅色 / 深色），几条细星座线和小星点从图标向外画出并淡入（约 0.8 秒），图标 0.92→1 放大并带柔光，随后整体淡出进入首页；总长 ≤1.2 秒，点一下跳过\n- 网页：新建身份的 5 个选项（邮箱 手机号 微信 QQ Facebook）放不下时换行，不再挤在一行\n- 安卓：桌面小组件「账号星图」——只显示 App 图标（够高时下面加「账号星图」），可横竖自由缩放（最小 40dp，默认 1×1，最大 600dp），图标按比例缩放居中、圆角和启动器图标一致；点一下打开 ",
           "minOSVersion": "17.0"
         }
       ],
@@ -1071,49 +1071,6 @@
       ]
     },
     {
-      "name": "Coda",
-      "bundleIdentifier": "wow.caicai.coda",
-      "developerName": "Wow-CaiCai",
-      "subtitle": "多平台原生音乐客户端",
-      "localizedDescription": "面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/icon.webp",
-      "tintColor": "#6B26BA",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.1.5",
-          "date": "2026-12-05T12:31:45Z",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
-          "size": 10058226,
-          "localizedDescription": "### 新增\r\n\r\n- QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\r\n- 新增聚合模式：Coda 同时使用所有已登录并启用的平台（网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐），首页、探索、搜索、侧边栏歌单与音乐库按启用的账号合并展示；账号卡片改为开关，单击启用或关闭，每个平台同时只能启用一个账号，移除账号改到右键或长按菜单。\r\n- 聚合首页按平台依次展示歌曲、歌单、专辑与歌手；首行「每日推荐」等渐变卡片会缓慢流动，窗口不可见、开启「减弱动态效果」或低电量模式时保持静止；汽水音乐「听歌模式」并入首页，按情绪使用 14 组配色，并缓存上次的列表以加快打开。\r\n- 新增聚合搜索：分为「综合」与各已登录平台，「综合」同时搜索所有平台，并将同一首歌、同一张专辑、同一位歌手合并为一条（区分 Live、伴奏、Remix 等版本，不合并翻唱与仿冒歌手）；右键或长按可选择播放平台或在其他平台中查看。\r\n- 探索页聚合所有已启用平台：同类歌单合并为一个货架并统一分类名称（如「国语」并入「华语」、「电音」并入「电子」），各平台轮流排列；新增「排行榜」货架汇总各平台榜单，排行榜页按平台分为两行横向货架，点平台标题可查看该平台的全部榜单。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「播放平台」：可将当前",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.4",
-          "date": "2026-11-29T19:36:07Z",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
-          "size": 8940737,
-          "localizedDescription": "### 新增\r\n\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\r\n- 「设置 → 自定义音源」新增「检测延迟」：显示每个已启用音源从请求播放地址到收到音频数据的时间，检测失败时说明原因；也可在音源的右键或长按菜单中单独检测。\r\n- 「设置 → 关于」新增「交流群」入口，欢迎大家加入Coda的[Telegram 交流群](https://t.me/+pn4N_e-CBCZiMTc9)。\r\n\r\n### 修复\r\n\r\n- 修复 QQ 音乐歌曲无法播放或一直加载的问题：播放地址不再被改成未经验证的协议；弱网下个别节点拒绝时不再误判为整首不可播；登录凭证失效时自动续期并重试一次；播放失败后会重新获取地址而不是复用失效地址。\r\n- 修复自定义音源在其他应用可用、在 Coda 中无法播放的问题：目标音质不可用时逐档降级；加长脚本、搜索与取地址的等待时间；支持含中文与空格的地址；修复多首歌同时首次加载音源时误报未加载。\r\n- 修复 iOS 与 iPadOS 上音频服务器连不上时一直缓冲、不会切换到其他音源的问题；备用音源打不开时会继续尝试下一个，",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.3",
-          "date": "2026-11-27T06:37:17Z",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.3/Coda-iOS-0.1.3.ipa",
-          "size": 8828035,
-          "localizedDescription": "### 新增\n\n- 新增波点音乐：支持波点音乐 App 扫码登录与会员状态；首页按波点发现页展示个性化歌单、偶遇心动单曲、宝藏歌单库、心动收藏相似推荐、你的主题歌单与波波排行榜，「每日推荐」对应潮趣日推，并提供私人漫游按钮；搜索歌曲、歌手、专辑与歌单，并提供搜索建议与热搜；歌单广场分类、歌单、专辑与歌手页、私人漫游、歌曲评论、逐字歌词；我的歌单的新建、删除、重命名与增删歌曲，收藏歌单与专辑、关注歌手、红心收藏；「最近播放」读取波点账号的播放历史，在 Coda 里起播的歌也会同步到波点手机端的最近播放。\n- 歌词自动优选与手动切换来源新增波点音乐，其他平台的歌曲也可匹配波点的逐字歌词。\n- 新增「设置 → 自定义音源」：可从文件或链接导入Lx自定义音源。\n\n### 修复\n\n- 修复 Mac 主窗口在内容区按住拖动（含触控板单指拖动）时整个窗口跟着移动的问题，现在只有顶部标题栏可以拖动窗口。\n\n### 改进\n\n- iPhone 与竖屏播放详情页的歌词、评论、待播清单与加入歌单改为互相独立的页面：从封面直接切到对应面板，关闭后直接回到封面，不再途经歌词页。\n- Mac 与 iPad 宽屏播放详情页左侧按屏幕高度自适应：封面、歌曲信息、进度条与播放控件随可用高度同步缩放，多余空间均分到上下两侧，不再在 4:3 iPad、4:3 与 5:4 外接显示器或竖放显示器上留下大块空白。\n- 改善 ",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/images/search.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/images/album-12.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/images/artist-3.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/images/player-7.webp"
-      ]
-    },
-    {
       "name": "CoolapkDesktop",
       "bundleIdentifier": "com.coolapk.desktop",
       "developerName": "coolapk-desktop",
@@ -1123,6 +1080,14 @@
       "tintColor": "#2A4CBB",
       "category": "social",
       "versions": [
+        {
+          "version": "1.51.0",
+          "date": "2026-12-07T07:23:34Z",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0/coolapk-v1.51.0-ios-arm64-unsigned.ipa",
+          "size": 9368319,
+          "localizedDescription": "## v1.51.0 更新日志\r\n\r\n**比较范围**：`v1.50.0 → v1.51.0`\r\n\r\n### 新增\r\n\r\n- **应用评分明细与打星评分**：在应用详情页点击评分卡片可查看评分用户明细列表（支持分页加载与跳转用户主页），登录后可直接为应用进行 1–5 星打分、修改或撤回评分，并同步更新评分概览。\r\n- **游戏礼包中心与「我的礼包」**：新增全站「游戏礼包中心」与「我的礼包」页面，并在「我的」「更多」（支持检索）及「应用详情 › 礼包」提供入口；支持查看礼包剩余数量与使用说明、在客户端直接领取并复制兑换码，以及在「我的礼包」中查看、复制或移除已领取记录。\r\n- **自定义主题配色**：在外观设置「主题强调色」中新增「自定义」配色，支持分别自定义主色（按钮底色）与强调色（导航高亮、标签与链接），同时适配浅色与深色模式，提供实时预览与一键重置。\r\n- **二手搜索排序与同城筛选**：二手搜索页新增排序方式（综合排序、按发布时间、价格从低到高、价格从高到低、只看面议）以及「只看同城」筛选，支持自动识别当前城市并一键开关。\r\n- **酷友主页「应用评论」栏**：用户主页新增「应用评论」标签页，支持分页查看该用户的公开应用评论并跳转至对应应用详情页。\r\n- **图文发布前转换确认**：发布图文前自动预检内容，当内容较少会被转为普通动态时弹出确认提示，可选择返回修改或直接以普通",
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.50.0",
           "date": "2026-12-03T08:08:29Z",
@@ -1137,14 +1102,6 @@
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
           "size": 8953801,
           "localizedDescription": "# v1.49.0 更新日志\r\n\r\n比较范围：`v1.48.0 → v1.49.0`\r\n\r\n## 新增\r\n- 支持 HDR 图片显示，默认开启，可在内容偏好中关闭。\r\n- 支持用 `Ctrl+Shift+T` 恢复最近关闭的标签页。\r\n\r\n## 优化\r\n- 调整桌面图片查看器顶栏，看图时可以直接拖动和控制窗口。\r\n\r\n## 修复\r\n- 修复选中动态用户名时误跳转的问题，个人主页支持右键复制用户名。\r\n- 修复装备页保存或移除装备时提示「请求不合法」，以及 Android 装备缩略图破图的问题。",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.48.0",
-          "date": "2026-11-24T03:05:28Z",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.48.0/coolapk-v1.48.0-ios-arm64-unsigned.ipa",
-          "size": 8935653,
-          "localizedDescription": "# v1.48.0 更新日志\r\n\r\n比较范围 `v1.47.0 → v1.48.0`\r\n\r\n## 新增\r\n\r\n- 首页支持用 `H` 和 `L` 向前、向后循环切换栏目。\r\n- 外观设置新增三个选项，可居中对齐头条快捷入口和关注分组、隐藏头条快捷入口，以及隐藏页面滚动条。\r\n\r\n## 优化\r\n\r\n- 精简桌面侧栏和窄屏快捷菜单，版本信息、检查更新和反馈可在「关于酷安」查看。\r\n- 开启自动数盟设备 ID 后，启动时会为缺少设备 ID 的当前账号自动获取并保存。\r\n\r\n## 修复\r\n\r\n- 修复快速拖动窗口时首页栏目横向抖动、侧栏反复切换以及窗口边缘闪黑的问题。\r\n- 修复窗口较矮时设置菜单底部条目被裁切的问题，并自动将当前栏目滚动到可见位置。\r\n- 修复移动端打开动态图片时画面跳动的问题。\r\n- 修复部分 H.264 实况照片能在悬停预览播放、打开大图却误报「不支持」的问题。",
           "minOSVersion": "14.0"
         }
       ],
@@ -2107,6 +2064,48 @@
         "https://raw.githubusercontent.com/Leviidev/Henge/main/Screenshots/install.png",
         "https://raw.githubusercontent.com/Leviidev/Henge/main/Screenshots/ipad.jpg"
       ]
+    },
+    {
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "drdon1234",
+      "subtitle": "图集与视频聚合客户端",
+      "localizedDescription": "跨平台内容聚合客户端，把图集、视频、音声、小说等资源集中到一处，支持聚合搜索、排行榜、订阅追更与离线下载。内容面向成年人，请自行确认所在地法律法规与年龄限制。",
+      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/v0.15.6/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#38AFD0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.15.6",
+          "date": "2026-12-05T19:42:57Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
+          "size": 18053575,
+          "localizedDescription": "## 中文\n\n### 新功能\n- Android 可以从 Pornhub 作者页按原站顺序播放全部视频，也可以从书架继续上次的队列和进度。无痕播放时，队列位置仅保留在当前会话中。\n\n### 修复\n- 修复查看开源许可证后界面意外变成英文的问题。跟随系统语言时，世界书术语也会随语言切换。\n- 修复应用检查更新时提示“软件版本信息无效”的问题。\n- 修复 Windows 上部分 AI 短剧无法获取播放地址，以及站点请求失败时看不到原始错误提示的问题。\n- 修复 Windows 打开站点后关闭窗口可能卡在“应用正在关闭”的问题。\n- Windows 快捷方式、任务栏、标题栏和安装程序现在显示应用图标。\n\n### 插件更新\n- Pornhub 0.0.14 支持逐页浏览作者的完整视频列表。\n\n### 注意事项\n- 如果旧版应用提示“软件版本信息无效”，请从本次 GitHub 发布页下载适合设备的安装包并覆盖安装。\n\n## English\n\n### New\n- On Android, play all videos from a Pornhub creator in their original order, or resume the queue and playback position from your library. In incognito mode, your queue p",
+          "minOSVersion": "15.0",
+          "buildVersion": "87",
+          "buildNumber": "87"
+        },
+        {
+          "version": "0.15.5",
+          "date": "2026-11-29T00:11:59Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.5/HentaiPark-0.15.5-86-ios-arm64-unsigned.ipa",
+          "size": 18037274,
+          "localizedDescription": "## 中文\n\n### 新功能\n- 在作品详情选择多个标签后，可在支持的站点搜索同时包含这些标签的作品；订阅入口也会随站点支持的功能显示。\n\n### 改进\n- 折叠屏和分屏布局会按可用窗口、铰链及系统栏调整；从发现页返回时可继续浏览原来的位置。\n- Windows 可从文章详情阅读正文，从游戏详情进入在线游戏或资源渠道，从角色卡打开或开始本地酒馆会话。\n- Windows 与移动端可交换阅读标注、酒馆资源、编辑历史和会话；Web 与 Android 可交换收藏分类、进度、历史、标注、订阅、酒馆、共享设置和选择导出的站点登录状态。部分项目无法恢复时会显示提示。\n\n### 修复\n- 修复 Android 视频全屏后意外转回竖屏并重新加载，以及分屏、切到后台后播放和恢复进度异常的问题。\n- 修复部分网络下媒体无法连接，以及 iOS 中文字体回退与小说排版异常的问题。\n- 修复 Windows 分发包缺少界面资源导致的启动崩溃，以及备份恢复被中断后设置、站点会话与书库状态不一致的问题。\n- Web 导出的备份会排除酒馆模型连接、参数和 API 密钥；导入旧文件时会保留本机模型配置。\n\n### 插件更新\n- E-Hentai 0.0.23、nhentai 0.0.14、禁漫天堂 0.0.13、绅士漫画 0.0.9 支持按多个标签筛选作品。\n- 51吃瓜网、黑料网、每日大赛均更新至 0.0.11",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.15.4",
+          "date": "2026-11-20T02:09:37Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.4/HentaiPark-0.15.4-85-ios-arm64-unsigned.ipa",
+          "size": 18027346,
+          "localizedDescription": "## 中文\n\n### 改进\n- 酒馆会话进入主页“继续看”，可直接恢复对应对话，删除会话时同步移除历史条目。\n- 酒馆域页按创作与导入、管理分组显示操作入口。\n- Windows 安装程序和便携包随移动端版本同步发布。\n\n### 修复\n- 修复吃瓜域在线与离线图库中放大图片后横拖提前翻页、双指缩放受阻的问题。\n- 修复文章列表遗漏原站封面模糊效果，以及离线图片解码失败后重试反复读取坏缓存的问题。\n- 改善附件较多的离线文章的打开和续传性能。\n\n## English\n\n### Improvements\n- Resume individual Tavern conversations from Continue on the home page. Deleting a conversation also removes its history entry.\n- Tavern actions are grouped into creation and import tools and management tools.\n- Windows installers and portable packages now ship alongside mobile releases.\n\n### Fixes\n- Fixed premature page turns and interrupted p",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": []
