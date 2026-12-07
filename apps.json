@@ -17,22 +17,30 @@
     {
       "name": "3106",
       "bundleIdentifier": "com.qingtang.3106",
-      "developerName": "QuinnTang74",
+      "developerName": "QuinnTangO",
       "subtitle": "免越狱的 iOS 容器管理工具",
       "localizedDescription": "3106 是一款免越狱的 iOS 容器管理工具，基于沙盒漏洞实现。可以浏览每个应用的数据容器、替换任意文件（带备份与一键恢复）、编辑 MobileGestalt 参数（31 条预设、支持一键恢复原厂）、清理缓存、把应用存档打包备份并在重装后还原、在两个应用之间迁移文件夹，还能替换通知音、制作 .tendies 锁屏壁纸与拨号键主题、写锁屏文字和调整灵动岛布局。支持 iOS 17.0–18.7.1 与 26.0–27.3 beta 1，界面有简体中文、英文、越南语三种。注意：iOS 26.7 及以上重签名时需要 App Group 权限。",
-      "iconURL": "https://raw.githubusercontent.com/QuinnTang74/3106/main/docs/images/app-icon.png",
+      "iconURL": "https://raw.githubusercontent.com/QuinnTangO/3106/main/docs/images/app-icon.png",
       "tintColor": "#D033AC",
       "category": "utilities",
       "versions": [
         {
-          "version": "3.2.6",
-          "buildVersion": "25",
-          "date": "2026-11-17T02:55:19Z",
-          "localizedDescription": "iOS 27 写入失败专项修复：授权链四处单点加固、失败码诊断透传（文件页横幅 + 设置页沙盒诊断 + 一键导出）、写入遇权限拒绝自动清理。",
-          "downloadURL": "https://github.com/QuinnTang74/3106/releases/download/v3.2.6/3106-3.2.6-unsigned.ipa",
-          "size": 5753848,
+          "version": "3.2.12",
+          "date": "2026-11-27T05:44:00Z",
+          "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.12/3106-3.2.12-unsigned.ipa",
+          "size": 6282387,
+          "localizedDescription": "# 3106 v3.2.12 发布说明\n\n- 版本：3.2.12 (build 40)\n- 日期：2026-11-27\n- 包名：`3106-3.2.12-unsigned.ipa`\n- SHA256：以 `dist/SHA256SUMS.txt` 为准；GitHub 与 Gitee 使用同一 IPA 与同一哈希。\n\n## 新增\n\n### 广告锁页面按参考项目重做\n\n- 概览卡：命中目标数、涉及容器数、防重建锁就绪比例、白名单跳过数、可释放广告体积。\n- 按应用/共享组分 Section，表头显示状态摘要、白名单徽标与批量操作菜单（浏览容器、加白/取消加白、全锁该组/全部恢复）。\n- 行内操作：定位、预览、加白/取消加白、锁死/加固、恢复读写、移除自定义收藏。\n- 「显示暂未检出广告目录的容器」开关、右上角白名单与添加按钮、边界与搭配建议卡片。\n\n### 开屏广告缓存精准锁死\n\n- 内置 26 个应用、65 条广告缓存路径，覆盖淘宝、京东、大众点评、中国移动、腾讯视频、番茄小说、携程等常见开屏广告目录。\n- 在 `Documents` / `Library/Caches` / `Library/Application Support` / `tmp` 做浅层扫描，匹配 `KSAdSDK`、`BUAdSDK`/Pangle、`GDTMobSDK`、`BaiduMobAd`、`Spla",
           "minOSVersion": "17.0",
-          "buildNumber": "25"
+          "buildVersion": "40",
+          "buildNumber": "40"
+        },
+        {
+          "version": "3.2.11",
+          "date": "2026-11-26T13:59:33Z",
+          "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.11/3106-3.2.11-unsigned.ipa",
+          "size": 5984948,
+          "localizedDescription": "3106 v3.2.11 (build 38) — 更新检查迁到 Gitee\n\n## 本版要点\n\n- **更新检查整体迁到 Gitee**：静态清单改读 `gitee.com/tangzhanyuan/3106/raw/3106/update.json`，兜底接口换成 Gitee Releases API，更新弹窗与「打开下载」都指向 Gitee。旧 GitHub 账号已停用，GitHub API、raw 域名与 releases 页面三条链路均不可用，因此不再保留 GitHub 回退。\n- **适配 Gitee 的返回结构**：Gitee 的 release 响应没有 `html_url`，`ReleasePayload.html_url` 改为可选，缺失时用 `releases/tag/v<tag>` 拼出页面地址，网页链接与 IPA 直链都不再依赖该字段。\n- 设置页「仓库」入口改为 `tangzhanyuan/3106`（Gitee 地址），四语文案中的 GitHub 字样统一改为 Gitee。\n- **IOSurface UAF 可用性探测**：设置 → 沙箱诊断新增手动探测，验证 `IOSurfaceRoot` 注册表的注册 / 注销 / 重复注册状态机能否由用户态完整操控（120 轮）。结果分「可控 / 部分可控 / 不可用 / 服务不可见」四态并写入诊断报告。探测只",
+          "minOSVersion": "17.0"
         }
       ]
     },
