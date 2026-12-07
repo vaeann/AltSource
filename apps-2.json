@@ -1,7 +1,7 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 133 个，按更新频率分成 3 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 134 个，按更新频率分成 3 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -106,6 +106,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.5.8",
+          "date": "2026-12-07T02:29:42Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.8/HGhubX_3.5.8_ios.ipa",
+          "size": 6370082,
+          "localizedDescription": "# HGhubX v3.5.8\n\n本版新增按视频源隔离的账号会话与本机凭据、媒体层 PNG 自定义 chunk 封装 HLS 直接解包、Android Material 3 动态配色风格与规范选择、官方语言包 Ed25519 强制验签及千源自动分片短链与导入导出旋转进度，同时大幅优化大源包导入导出与千源列表性能，并修复外部打开大 JSON 源包卡死、Linux 桌面视频源分组崩溃及选定分组导入未归组问题；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见同步发布的独立 `tv-v3.5.2`）。\n\n## 新增与优化\n1. **按视频源隔离账号会话与本机凭据（#533、#538）**：每个视频源拥有独立的登录会话槽位与静默重登凭据；切换或移除其他视频源不再覆盖或清空原源登录态，不同视频源拥有相同账号 ID 时本地账号桶与收藏详情快照互不串号。\n2. **媒体层支持 PNG 自定义 chunk 封装 HLS 解包与诊断（#530、#536）**：支持视频源通过 `manifest.media.hlsUnwrap`（`png-chunk`）声明将封装在 PNG 辅助块中的 m3u8 播放列表与 MPEG-TS 分片由本地媒体层直接解包播放，无需额外架设外部中继；遇到非法清单时在诊断日志中输出脱敏后的响应类型与前 ",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.5.7",
           "date": "2026-12-06T17:36:13Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
@@ -121,14 +129,6 @@
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.5/HGhubX_3.5.5_ios.ipa",
           "size": 6202419,
           "localizedDescription": "# HGhubX v3.5.5\n\n本版带来三端原生媒体控制中心与后台播放（Android / iOS 锁屏与灵动岛 / HarmonyOS AVSession）、Android 自动画中画与 Material You 动态取色、视频源短链分享与多选打包、源声明频道列表服务端排序、移动端丝滑手势切剧重构，以及精装 Windows NSIS 安装向导与 Retina macOS DMG 安装界面；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.5.1`）。\n\n## 新增与优化\n1. **三端原生媒体控制中心与后台音频播放（#491、#493、#494、#499、#504、#505、#507）**：Android 接入原生 `MediaSession` 播放通知卡片、后台播放服务与锁屏播控并修复重复申请 `AudioFocus`；iOS 接入 `AVAudioSession` 后台播放及锁屏/灵动岛媒体同步且静音不打断其他应用音频；HarmonyOS 接入原生 `AVSession` 播控卡片与后台播放。\n2. **Android 原生自动画中画（#495、#509）**：播放中返回桌面自动进入原生画中画小窗（默认开启），保持手势过渡与切回主界面时的播放状态连贯。\n3. **Android ",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.5.4",
-          "date": "2026-12-06T08:24:15Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.4/HGhubX_3.5.4_ios.ipa",
-          "size": 6137346,
-          "localizedDescription": "# HGhubX v3.5.4\n\n本版带来视频源插件同源 Cookie 会话框架、移动端「我的」页整页顶部下拉刷新、分类页频道胶囊单行横滑、GitHub API 限流自动回退、iOS 播放流切滑防卡死加固，以及 Apple WebKit「画面增强」门控与网络诊断错误码翻译修复；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.5.0`）。\n\n## 新增与优化\n1. **视频源插件同源 Cookie 会话、手动重定向与业务错误透传（#481）**：`host.fetch()` 现支持在授权同源业务域收发结构化 `cookies`、`res.cookies`、`res.cookieHeader` 与 `redirect: \"manual\"`（跨 origin 重定向自动剥离 Cookie 与 `Authorization`，严格隔离发布页与一键检测），并支持插件通过 `APP_ERROR` / `userFacing` 透传单行可读错误文案，完整适配 Cookie 会话型视频源注册与登录。\n2. **频道分类胶囊改为单行横滑（#484）**：分类页频道标签切换为单行横向滚动条，右侧排序菜单固定不跟随横滑，溢出时右缘渐隐并在切换分类后自动居中当前项；保留内容区左右滑切分类手势。\n3. **移动",
           "minOSVersion": "15.0"
         }
       ],
@@ -664,6 +664,48 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/search.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/featured.webp"
+      ]
+    },
+    {
+      "name": "LaunchShield",
+      "bundleIdentifier": "com.sociart.launchshield",
+      "developerName": "soci-art",
+      "subtitle": "让各应用的开屏广告不再弹出来",
+      "localizedDescription": "LaunchShield 是 iOS 去开屏广告工具：找出各应用缓存的开屏广告素材，先备份、再原地清零并冻结，让开屏广告出不来；清掉的素材随时可以还原。广告规则由服务器下发、在线更新，无需更新应用。正式版支持 iOS 26/27，iOS 17/18 请用内核专用版（同仓库发行）；iOS 27.3 beta 2 起系统不再支持该通道。免费 Apple ID 签名可用，带可用 App Group 时效果最佳。",
+      "iconURL": "https://raw.githubusercontent.com/soci-art/LaunchShield/main/LaunchShield/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
+      "tintColor": "#CE307C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.3.7",
+          "date": "2026-12-04T06:47:34Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.7/LaunchShield-0.3.7-unsigned.ipa",
+          "size": 3165910,
+          "localizedDescription": "LaunchShield 0.3.7 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.3.7 正式版：备份校验三处误报修好，应用内更新更稳\r\n本版重点：\r\n之前有三处拿备份做校验的地方算错了，会误报失败：LaunchHack 精确同步、「重新去除」、还有「复发重冻」——重冻那处更麻烦，校验失败前就把旧备份换掉了，现在改成先验好新备份、确认无误才换旧的\r\n更新下载更稳了：服务器给错文件会当场认出来、自动换下一个地址；下完还会核对大小和指纹，对不上不装；能翻的发行历史也从最近 10 个放宽到 100 个，免得明明有新版却说没更新\r\n别的小修：备份索引读不出来时不再误删备份文件；应用路径查不到的结果不再缓存五分钟\r\n-->\r\n\r\n\r\n- 备份校验三处误报修好：LaunchHack 精确同步、「重新去除」、「复发重冻」以前都会拿一份真实指纹去和备份记录里故意留空的指纹比，永远对不上、永远报失败。最麻烦的是「复发重冻」：它在校验之前就把旧备份记录删了、新备份登记了，校验再一失败，原始备份就被复发后的文件悄悄换掉。现在改成：先算好新备份的指纹、验过没问题，最后才换旧记录。\r\n- 应用内更新下载加固：下载时先看服务器状态，给错文件（比如 404）立刻认出来换下一个地址，不再把错误页面当安装包；下载完按发行页登记的大小和 SHA-256 指纹核对，对不上就删掉换地址；更新检",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "0.3.6",
+          "date": "2026-12-03T11:51:29Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.6/LaunchShield-0.3.6-unsigned.ipa",
+          "size": 3158875,
+          "localizedDescription": "LaunchShield 0.3.6 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.3.6 正式版：版本号更新，内容与 0.3.5 一致\r\n本版重点：\r\n三条线一起升版本号，正式版升到 0.3.6\r\n应用功能和界面与 0.3.5 相同，没有其他改动\r\n-->\r\n\r\n\r\n- 本版只是升版本号，应用内容与 0.3.5 完全一致。\r\n- 主页顶部「关于作者」卡片照旧：作者 soci-art；「开源仓库」一行点开就是本项目的 GitHub 仓库页；卡里写明「此APP为开源项目，永久免费」。\r\n- 全盘扫描确认提示的文案照旧：中途把应用关掉，下次打开能接着扫；要是点了「停止」，下次得从头扫。",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "0.3.5",
+          "date": "2026-12-03T06:44:23Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.5/LaunchShield-0.3.5-unsigned.ipa",
+          "size": 3158876,
+          "localizedDescription": "LaunchShield 0.3.5 正式版\r\n构建号：2\r\n\r\n\r\n0.3.5 正式版：主页顶部新增「关于作者」\r\n本版重点：\r\n主页最上面新增「关于作者」卡片\r\n卡里有作者、开源仓库链接和开源免费声明\r\n点仓库那一行直接打开 GitHub 仓库页\r\n\r\n\r\n- 主页顶部新增「关于作者」卡片：作者 soci-art；「开源仓库」一行点开就是本项目的 GitHub 仓库页；卡里写明「此APP为开源项目，永久免费」。\r\n- 全盘扫描确认提示的文案改准：中途把应用关掉，下次打开能接着扫；要是点了「停止」，下次得从头扫——之前那句把「停止」也算进了能续扫，说反了。",
+          "minOSVersion": "17.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        }
       ]
     },
     {
@@ -2084,31 +2126,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/06-lottery.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/07-missile-film.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/08-party-taunt.webp"
-      ]
-    },
-    {
-      "name": "Roam Control",
-      "bundleIdentifier": "com.sean.roamcontrol",
-      "developerName": "seanhowarthdev",
-      "subtitle": "定位固定与路线模拟",
-      "localizedDescription": "在一张地图上设定固定的上报位置、预览并模拟 Apple 地图步行路线、保存收藏与历史。需要 iOS 27 或更新版本，并配合 LocalDevVPN 会话使用。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/icon.webp",
-      "tintColor": "#9D2EC6",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.9.9",
-          "date": "2026-10-20T19:33:03Z",
-          "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
-          "size": 4627321,
-          "localizedDescription": "<!-- roam-control-distribution-update -->\n\n> [!IMPORTANT]\n> **Distribution update - 25 November 2026**\n>\n> Roam Control was released on the App Store on 24 November 2026. Following a subsequent re-evaluation by Apple, App Store and TestFlight availability have been disabled.\n>\n> The original [Roam Control 0.9.9 (Build 105)](https://github.com/seanhowarthdev/Roam-Control/releases/tag/v0.9.9) IPA is available again for independent sideloading. This is an existing release, not a new update.\n>\n> Apple has been contacted and clarification is pending.\n>\n> **Do not unnecessarily delete or uninstall y",
-          "minOSVersion": "27.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/images/welcome.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/images/fixed-location.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/images/walking-preview.webp"
       ]
     }
   ],
