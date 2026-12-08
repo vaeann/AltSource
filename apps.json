@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 135 个，按更新频率分成 3 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 136 个，按更新频率分成 3 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -748,6 +748,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.6.1",
+          "date": "2026-12-07T09:18:13Z",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
+          "size": 19772825,
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "localizedDescription": "## 更新内容\n\n- 空降助手：可跳过恰饭、片头等社区标记的片段（在 设置 → 播放设置 开启）\n- 动态详情：可以查看赞和转发\n- 竖屏视频在简介和评论之间切换时，播放器不再忽大忽小\n- 修复历史记录、关注和直播的几处问题\n\n感谢 @checkpoint1112 的反馈（#21）\n\n安装方法见 [README](https://github.com/KaiC5504/BiliFast#-%E5%AE%89%E8%A3%85)",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.6.0",
           "date": "2026-12-04T20:04:16Z",
           "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.0-1/BiliFast-1.6.0-1.ipa",
@@ -765,16 +775,6 @@
           "buildVersion": "4",
           "buildNumber": "4",
           "localizedDescription": "## 更新内容\n\n- 新增更多播放设置（小屏 ⋮ 里）：可关闭全屏时的同时在看人数，可选是否优先播放 HDR\n- 弹幕开关改为默认不记忆，和官方一致；想记住可在 播放设置 → 弹幕/字幕设置 打开“记忆弹幕开关状态”\n- 修复直接搜索默认词时带上“几小时前更新”的问题\n- 细节优化\n\n## 安装\n\n未签名的 IPA，用 SideStore、AltStore、Sideloadly 或 Feather 签名后安装。免费 Apple ID 的签名 7 天后过期，到期重签就行，数据不会丢。\n\nSideStore、AltStore Classic 和 Feather 可以添加源 `https://github.com/KaiC5504/BiliFast/releases/latest/download/source.json`，之后新版本直接在里面更新。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.4.0",
-          "date": "2026-11-15T13:10:32Z",
-          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.4.0-2/BiliFast-1.4.0-2.ipa",
-          "size": 16056384,
-          "buildVersion": "2",
-          "buildNumber": "2",
-          "localizedDescription": "## 更新内容\n\n- 新增应用图标：设置 → 应用图标，可换成猫猫图标\n- 改用系统字体，安装包更小\n- 设置页精简：BTR 单独一页，版本号移到页面底部\n\n## 安装\n\n未签名的 IPA，用 SideStore、AltStore、Sideloadly 或 Feather 签名后安装。免费 Apple ID 的签名 7 天后过期，到期重签就行，数据不会丢。\n\nSideStore、AltStore Classic 和 Feather 可以添加源 `https://github.com/KaiC5504/BiliFast/releases/latest/download/source.json`，之后新版本直接在里面更新。",
           "minOSVersion": "26.0"
         }
       ],
@@ -935,6 +935,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.11",
+          "date": "2026-12-07T09:27:14Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.11/CarWithin-1.0.11-unsigned.ipa",
+          "size": 5580347,
+          "localizedDescription": "# CarWithin iOS 1.0.11（23）\n\n- 新增台铃 7 寸、升仕 150D、极核 AE3／AE3i 5 寸实验档。台铃 7 寸和升仕 150D 已通过模拟仪表测试，仍待实车确认出画。\n- 修正极核 AE5i Pro 与贝纳利 552X 24 款通用档的初始画布。\n- 改善九号 5／7 寸回连。首驱控制通道断开后，如果画面仍能发送，会继续投屏。春风及极核 6.2 寸回连超时后，开启自动启动的设备可在重新检测到仪表时再次启动。\n- 灵动岛与实时活动在全新安装时默认关闭，保留已有设置。\n\n下载 IPA 后用原来的工具签名，覆盖更新时沿用原先的 Bundle ID 和签名配置。IPA 内置本机 CarPlay 所需的 MFi 配件身份。源码构建与开发测试见 [SOURCE-BUILD.md](https://github.com/xmz28/CarWithin/blob/v1.0.11/SOURCE-BUILD.md)。",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.10",
           "date": "2026-12-04T08:31:43Z",
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.10/CarWithin-1.0.10-unsigned.ipa",
@@ -953,14 +961,6 @@
           "minOSVersion": "16.0",
           "buildVersion": "21",
           "buildNumber": "21"
-        },
-        {
-          "version": "1.0.8",
-          "date": "2026-12-02T08:48:42Z",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.8/CarWithin-1.0.8-unsigned.ipa",
-          "size": 4434029,
-          "localizedDescription": "## CarWithin iOS 1.0.8\n\n- **首驱仪表**：4.3 寸静止画面会定时补帧。新增 5 寸、6.2 寸实验档，6.2 寸兼容仪表上报的 1024×512 和 1024×544。首驱持续出画仍待实车复测。\n- **九号 4.3 寸**：缩短新画面等待发送的时间，已通过实车验证。\n- **极核**：修复使用 AE4i Pro+ 档的部分仪表约 10 秒后断开的问题，新增 AE5i Pro 6.2 寸档位。\n- **新车型**：新增本田 NS150GX（25 款）、赛科龙 RT150E，以及 Leon 提供的十个实验仪表档。凯越 450RR 曼岛Ⅱ另有独立 H.264 实验档。\n- 设置里的「车辆」改为「车辆名称与按钮」，补充开发与测试贡献名单。\n\n构建 20，支持 iOS／iPadOS 16 或更新版本。IPA 未签名，请自行签名安装。覆盖安装时请沿用原来的签名后 Bundle ID。",
-          "minOSVersion": "16.0"
         }
       ]
     },
@@ -1000,6 +1000,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.0.3",
+          "date": "2026-12-07T17:12:34Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
+          "size": 27994435,
+          "localizedDescription": "## v2.0.3 更新说明（Build 569）\n\n本版本在 `v2.0.2`（Build `503`）基础上累计推进 31 个提交，带来了 **iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画** 等核心新特性与稳定性修复。\n\n---\n\n### 一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n\n- **三区同屏响应式双栏布局**：\n  - 横屏双栏下左栏（占 `63%–69%` 宽度）采用 **顶部固定吸顶播放器 + 下方独立滚动简介与推荐** 布局（播放器舞台受 `min(60% 屏高, 可用高 - 240pt)` 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 `≥ 660pt` 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。\n  - 右栏（`320–420pt`）全高独立承载评论区，常驻固定「评论 + 实时条数 + 排序切换」顶栏与 UIKit 评论列表，两栏以 `1px` 系统语义分割线分隔。\n  - 移除双栏模式下冗余的「简介 ",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "2.0.2",
           "date": "2026-12-06T13:50:03Z",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
@@ -1013,14 +1021,6 @@
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
           "size": 27768231,
           "localizedDescription": "## v2.0.1 更新说明（Build 334）\n\n本版本在 `v2.0.0` 基础上累计推进 80 个提交，重点补齐 **iOS 原生搜索联想词与最近历史体验**，全面重塑 **直播广场与直播间播放/聊天交互**，采用 **Apple HIG 与 Liquid Glass 规范升级播放器控件与设置面板**，并统一全端自适应页面边距与弹幕渲染架构。\n\n---\n\n### 一、搜索体验升级\n\n- **iOS 原生搜索联想词**：\n  - 修复 B 站联想词接口地址为 `https://s.search.bilibili.com/main/suggest`，将输入防抖缩短至 `200ms`，并在输入与请求在途期间保持联想态，避免每次键入时闪回“大家都在搜”。\n  - 采用 iOS `InsetGrouped` 圆角分组卡片与 `44pt` 内缩分割线设计；自动置顶最多 2 条命中的本地搜索历史（前缀匹配优先，展示时钟图标）并与远端联想词（放大镜图标）合并去重，最多展示 8 条。\n  - 支持关键词高亮：优先解析接口 `<em class=\"suggest_high_light\">` 标记并兜底不区分大小写子串匹配，以强调色半粗体突出匹配词。\n  - 实现双热区交互：点击整行直接收起键盘并搜索，点击右侧 `44×46pt` 的 `↖` 按钮将词条填入搜索框、保持聚焦并拉取下一级联想；卡片",
-          "minOSVersion": "26.1"
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-11-30T18:44:55Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
-          "size": 27322877,
-          "localizedDescription": "## v2.0.0 更新说明\n\n### 界面与 Apple HIG 体验升级\n- **首页重构**：卡片字号、圆角、间距与原生顶栏动效对齐 Apple HIG，支持自适应多列网格，优化卡片排版与封面角标精简展示。\n- **动态页优化**：默认采用「等高网格」布局，统一经典列表、等高网格与瀑布流在各尺寸屏幕下的标准左右边距（iPhone 16pt / 20pt，平板 24 / 28 / 32pt），规范空白/错误态与卡片视觉层次。\n- **「我的」页与设置分组重构**：新增显式「账号管理与分流」入口、独立页尾退出区与柔和低饱和度图标徽章；将设置按功能域重组为「外观与显示」「首页、动态与搜索」「详情与评论」「播放设置」「内容过滤」「隐私」「缓存空间与清理」「开发者与诊断」，并移除应用内版本号后的构建号显示。\n- **视频详情与评论区**：优化竖屏进度条交互热区与视频简介排版，新增无评论空状态友好提示，修复评论输入框时间点按钮图标。\n\n### 性能优化\n- **首页推荐流**：提升上传时间（`pubdate`）流式分批补全并发与优先级，首屏卡片更快显示发布时间。\n- **动态页**：合并 `ScrollView` 双重几何监听，隔离列表/网格状态订阅，改为尾部第 4 条哨兵预分页，新增瀑布流布局 $O(1)$ 缓存并缩短翻页图片预取延迟。\n- **「我的」页**：隔离全局状态订阅避免播放",
           "minOSVersion": "26.1"
         }
       ],
@@ -2071,34 +2071,34 @@
       "developerName": "drdon1234",
       "subtitle": "图集与视频聚合客户端",
       "localizedDescription": "跨平台内容聚合客户端，把图集、视频、音声、小说等资源集中到一处，支持聚合搜索、排行榜、订阅追更与离线下载。内容面向成年人，请自行确认所在地法律法规与年龄限制。",
-      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/v0.15.6/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://github.com/twobirdsfly.png?size=460",
       "tintColor": "#38AFD0",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "0.16.1",
+          "date": "2026-12-07T17:03:44Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
+          "size": 15545295,
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- 每个站点都可以单独设置 User-Agent、添加 HTTPS 请求头和手动导入 Cookie。\n\n### 修复\n\n- 修复 iOS 打开 91 视频等站点时，完成原站验证后仍无法重新读取内容的问题。\n- 修复 SWAG 短视频在原生播放器中可能一直停在首帧或无法起播的问题。\n\n## English\n\n### New\n\n- Each site now has settings for a custom User-Agent, HTTPS request headers, and manual cookie import.\n\n### Fixes\n\n- Fixed an issue on iOS where content from sites such as 91porn could still fail to load after completing site verification.\n- Fixed SWAG short videos getting stuck on the first frame or failing to start in the native player.",
+          "minOSVersion": "15.0",
+          "buildVersion": "90",
+          "buildNumber": "90"
+        },
+        {
+          "version": "0.16.0",
+          "date": "2026-12-07T13:01:58Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.0/HentaiPark-0.16.0-89-ios-arm64-unsigned.ipa",
+          "size": 15463896,
+          "localizedDescription": "## 中文\n\n### 新功能\n- iPhone、iPad 与 macOS 提供原生客户端。可使用书库、收藏、阅读、播放与站点插件。\n\n### 改进\n- Android 手机和平板更新为原生界面，继续使用原应用的书库、进度及下载。\n- Windows 和 Web 更新书库、下载及备份界面。\n\n### 修复\n- 修复 Android 黑料网文章内的视频起播失败。\n- 修复 JMComic 在首页加载时未正确发送线路所需信息的问题。\n\n### 插件更新\n- JMComic 更新到 0.0.14，色文网更新到 0.0.12。\n\n### 注意事项\n- iPhone 和 iPad 的 unsigned IPA 需要侧载签名，覆盖安装时使用与原包一致的 Bundle ID 和签名身份。\n- macOS ZIP 是原型体验包，采用临时签名，尚未通过 Apple 公证。\n\n## English\n\n### New\n- Native clients are available for iPhone, iPad, and macOS, with access to the library, favorites, reading, playback, and site plugins.\n\n### Improvements\n- Android phones and tablets have a native ",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.15.6",
           "date": "2026-12-05T19:42:57Z",
           "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
           "size": 18053575,
           "localizedDescription": "## 中文\n\n### 新功能\n- Android 可以从 Pornhub 作者页按原站顺序播放全部视频，也可以从书架继续上次的队列和进度。无痕播放时，队列位置仅保留在当前会话中。\n\n### 修复\n- 修复查看开源许可证后界面意外变成英文的问题。跟随系统语言时，世界书术语也会随语言切换。\n- 修复应用检查更新时提示“软件版本信息无效”的问题。\n- 修复 Windows 上部分 AI 短剧无法获取播放地址，以及站点请求失败时看不到原始错误提示的问题。\n- 修复 Windows 打开站点后关闭窗口可能卡在“应用正在关闭”的问题。\n- Windows 快捷方式、任务栏、标题栏和安装程序现在显示应用图标。\n\n### 插件更新\n- Pornhub 0.0.14 支持逐页浏览作者的完整视频列表。\n\n### 注意事项\n- 如果旧版应用提示“软件版本信息无效”，请从本次 GitHub 发布页下载适合设备的安装包并覆盖安装。\n\n## English\n\n### New\n- On Android, play all videos from a Pornhub creator in their original order, or resume the queue and playback position from your library. In incognito mode, your queue p",
-          "minOSVersion": "15.0",
-          "buildVersion": "87",
-          "buildNumber": "87"
-        },
-        {
-          "version": "0.15.5",
-          "date": "2026-11-29T00:11:59Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.5/HentaiPark-0.15.5-86-ios-arm64-unsigned.ipa",
-          "size": 18037274,
-          "localizedDescription": "## 中文\n\n### 新功能\n- 在作品详情选择多个标签后，可在支持的站点搜索同时包含这些标签的作品；订阅入口也会随站点支持的功能显示。\n\n### 改进\n- 折叠屏和分屏布局会按可用窗口、铰链及系统栏调整；从发现页返回时可继续浏览原来的位置。\n- Windows 可从文章详情阅读正文，从游戏详情进入在线游戏或资源渠道，从角色卡打开或开始本地酒馆会话。\n- Windows 与移动端可交换阅读标注、酒馆资源、编辑历史和会话；Web 与 Android 可交换收藏分类、进度、历史、标注、订阅、酒馆、共享设置和选择导出的站点登录状态。部分项目无法恢复时会显示提示。\n\n### 修复\n- 修复 Android 视频全屏后意外转回竖屏并重新加载，以及分屏、切到后台后播放和恢复进度异常的问题。\n- 修复部分网络下媒体无法连接，以及 iOS 中文字体回退与小说排版异常的问题。\n- 修复 Windows 分发包缺少界面资源导致的启动崩溃，以及备份恢复被中断后设置、站点会话与书库状态不一致的问题。\n- Web 导出的备份会排除酒馆模型连接、参数和 API 密钥；导入旧文件时会保留本机模型配置。\n\n### 插件更新\n- E-Hentai 0.0.23、nhentai 0.0.14、禁漫天堂 0.0.13、绅士漫画 0.0.9 支持按多个标签筛选作品。\n- 51吃瓜网、黑料网、每日大赛均更新至 0.0.11",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.15.4",
-          "date": "2026-11-20T02:09:37Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.4/HentaiPark-0.15.4-85-ios-arm64-unsigned.ipa",
-          "size": 18027346,
-          "localizedDescription": "## 中文\n\n### 改进\n- 酒馆会话进入主页“继续看”，可直接恢复对应对话，删除会话时同步移除历史条目。\n- 酒馆域页按创作与导入、管理分组显示操作入口。\n- Windows 安装程序和便携包随移动端版本同步发布。\n\n### 修复\n- 修复吃瓜域在线与离线图库中放大图片后横拖提前翻页、双指缩放受阻的问题。\n- 修复文章列表遗漏原站封面模糊效果，以及离线图片解码失败后重试反复读取坏缓存的问题。\n- 改善附件较多的离线文章的打开和续传性能。\n\n## English\n\n### Improvements\n- Resume individual Tavern conversations from Continue on the home page. Deleting a conversation also removes its history entry.\n- Tavern actions are grouped into creation and import tools and management tools.\n- Windows installers and portable packages now ship alongside mobile releases.\n\n### Fixes\n- Fixed premature page turns and interrupted p",
           "minOSVersion": "15.0"
         }
       ],
