@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，136 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，138 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -537,11 +537,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.6.1-nightly.20261205.1714",
-          "date": "2026-12-05T17:48:50Z",
+          "version": "2.6.1-nightly.20261208.0830",
+          "date": "2026-12-08T09:04:14Z",
           "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261205/ARMSX2-nightly-20261205-5288308cc8-iOS-arm64.ipa",
-          "size": 41414625,
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261208/ARMSX2-nightly-20261208-fbecbf74de-iOS-arm64.ipa",
+          "size": 41423407,
           "minOSVersion": "17.0"
         }
       ],
@@ -666,19 +666,27 @@
       "developerName": "thebcd69",
       "subtitle": "Windows 游戏启动器",
       "localizedDescription": "面向手柄优化的快速启动器，在 iOS 与 iPadOS 上通过 Wine、FEX 与 Metal（DXMT）运行 Windows 游戏，内置 Steam 与 GOG 支持。",
-      "iconURL": "https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.1000/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.1005/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#30CEAC",
       "category": "games",
       "versions": [
+        {
+          "version": "0.1.1005",
+          "date": "2026-12-08T05:15:35Z",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1005/BCD.ipa",
+          "size": 239422382,
+          "localizedDescription": "# BCD 0.1.1005 (Beta)\n\nBCD 0.1.1005 brings opt-in single-pass **Native Metal Post-FX + `.cube` 3D LUT** color grading across Direct3D, OpenGL/Zink and Vulkan, real **Steam achievement icons**, **1 GiB / 4 GiB streaming local mod imports** for texture mods, a clearer **Performance HUD battery percentage (`Batt XX%`)**, fast permanent folder deletion inside `drive_c`, customizable Windows Desktop entries, smoother Steam downloads, iOS 27 external display support, and engine, Auto-Tune and recommended-settings fixes based on 0.1.1000 beta reports.\n\n## Visual effects, Achievements, Mods & HUD\n\n- *",
+          "minOSVersion": "18.0",
+          "buildVersion": "1005",
+          "buildNumber": "1005"
+        },
         {
           "version": "0.1.1000",
           "date": "2026-12-04T04:32:18Z",
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1000/BCD.ipa",
           "size": 239041250,
           "localizedDescription": "# BCD 0.1.1000 (Beta)\n\nBCD moves from alpha to beta with a new Arcade interface, a Store catalog, Steam achievements, local mod management, compatibility reports and additional game compatibility improvements. This release includes all changes since BCD 0.1.724.\n\n## Store, achievements and mods\n\n- Browse games from connected stores in Arcade’s **Store** tab. Filter by provider, search your catalog, sort by title and open a game’s existing details and install flow.\n- Open a Steam game’s **Achievements** to see icons and descriptions. Account progress is shown when Steam provides it.\n- **Mods** ",
-          "minOSVersion": "18.0",
-          "buildVersion": "1000",
-          "buildNumber": "1000"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.1.724",
@@ -686,14 +694,6 @@
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.724/BCD.ipa",
           "size": 236294165,
           "localizedDescription": "BCD can put the game on an external display while keeping the controls on your device. This release also fixes specific shutdown and startup failures in Reignbreaker, Slay the Spire 2, Unravel and Trine 2, and adds new Auto-Tune options based on the logs players sent.\n\n## TV and external displays\n\n- Connect through AirPlay or a cable and start a game. When iOS provides BCD with an external display, BCD puts the game picture on that screen and keeps the touch controls and session menus on your iPhone or iPad. The picture uses the external screen's bounds and your **Aspect & scaling** setting.\n-",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.721",
-          "date": "2026-11-25T12:47:58Z",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.721/BCD.ipa",
-          "size": 231480629,
-          "localizedDescription": "**BCD is in alpha:** an early stage of development, before beta. Many games run, many do not yet, and things can break between builds. When a game fails, please send a log.\n\n> **Everything new in this release is experimental and has been tried on only a few devices so far.** It may work great on yours, or it may not work at all. Either way, a log helps a lot.\n\n> **Tried a game on an earlier build? Reset its settings first.** On the game's page: **Options › Recommended settings › Reset to Recommended**. The recommended list changed for 17 games in this release.\n\nThis build brings everything sin",
           "minOSVersion": "18.0"
         }
       ],
@@ -935,6 +935,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.1.0",
+          "date": "2026-12-08T03:29:35Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.0/CarWithin-1.1.0-unsigned.ipa",
+          "size": 6363202,
+          "localizedDescription": "# CarWithin iOS 1.1.0（构建 24）\n\n- **快捷指令**可直接选「启动本机 CarPlay」和「停止 CarPlay」。也可在「自动化」中选定车辆 Wi-Fi，连上后用当前仪表档位启动。\n- **画中画**修复关闭后，本机预览仍残留灰色图标和提示的问题。\n- **仪表适配**新增春风 800MT-X 和无极 250RR 实验档。春风 700MT-ADV 等 EasyConn 档可开启实验性自动启动，收到仪表应答后开始投屏。\n- **CarLink（实验）**新增 iPhone 直连输出。车机配对、出画和触控仍待实车验证。\n- **旧版 iOS**调整 CarPlay 握手和首帧等待，并改善由 iPhone 输出声音时的兼容性。iOS 16 与巨魔安装仍待对应设备实测。\n- **ANT BMS**改善 App 回到前台后的重连。裁剪仪表依赖以缩小安装包，并更新应用内贡献者名单。\n\n## 安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。\n\n已在 iPhone 上验证浏览器出画、触控、Wi-Fi 回连、画中画关闭及快捷指令启停。新增仪表档和 ANT 重连仍需对应设备复测。此次为 iOS 更新。",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.11",
           "date": "2026-12-07T09:27:14Z",
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.11/CarWithin-1.0.11-unsigned.ipa",
@@ -951,16 +959,6 @@
           "minOSVersion": "16.0",
           "buildVersion": "22",
           "buildNumber": "22"
-        },
-        {
-          "version": "1.0.9",
-          "date": "2026-12-03T08:07:57Z",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.9/CarWithin-1.0.9-unsigned.ipa",
-          "size": 4475283,
-          "localizedDescription": "## CarWithin 1.0.9（21）\n\n- **九号自动启动与回连**：开启「仪表自动启动」后，回到车旁，iPhone 连上仪表 Wi-Fi，打开 CarWithin 即可自动启动 CarPlay。需要蓝牙唤醒的车辆先完成配对。离车后再回来，九号 4.3／5 寸支持自动恢复投屏，已通过实车测试。 4.3／5／7 寸分别保存配对记录，配对后自动选车。7 寸仍待实车验证。\n- **浏览器回连**：连接超时会自动重试，回连时优先请求新画面。CarPlay 视频源中断时可尝试在后台恢复，已通过连续切换 Wi-Fi 的测试。\n- **仪表自动启动**：支持部分极核、春风、九号车型，以及台铃 4.3 寸和首驱 4.3 寸。可在「连接设置」打开，默认关闭。\n- **凯越 800X 硬汉（实验）**：新增 592×800 竖屏投屏。加入仪表 Wi-Fi 后启动 CarPlay，再按仪表 ESC 键进入投屏页。感谢 xxjtong 提供适配源码与实车反馈，整合版仍待复测。\n- **首驱仪表**：调整 4.3 寸 JPEG 回连，5 寸提供独立 H.264 和 JPEG 实验档，6.2 寸按仪表上报尺寸协商。持续投屏和回连仍待实车验证。\n- **首帧和 ANT**：改善 CarPlay 首帧与 ANT 实时数据恢复。新 iPhone 首帧兼容性及 BMS 自动测试通过，旧 iPhone 和 A",
-          "minOSVersion": "16.0",
-          "buildVersion": "21",
-          "buildNumber": "21"
         }
       ]
     },
@@ -1357,6 +1355,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.2.0",
+          "date": "2026-12-08T08:26:06Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa",
+          "size": 22620807,
+          "localizedDescription": "# 抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：[81199000/YinDuo](https://github.com/81199000/YinDuo)。\n- [▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户](https://v.douyin.com/f5C47rVQCFo/)\n\n## 直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n## 私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n## 刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n-",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1.1",
           "date": "2026-12-06T18:53:29Z",
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
@@ -1370,14 +1376,6 @@
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
           "size": 22087393,
           "localizedDescription": "# 抖多 2.1.0 · DouDuo 正式更名抖多 · 删除聊天更稳 · 右侧栏恢复整齐\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 更名\n- DouDuo 现在叫「抖多」：桌面名称、设置、关于页和各类提示里的名字都已更新。\n- 包名、软件源和更新地址不变，直接覆盖安装即可，登录状态、缓存和设置都保留。\n\n## 播放\n- 撤掉默认模式右侧栏的沉浸按钮（2.0.9 加的），它会让右侧栏按钮错位。沉浸模式仍可从「更多」里进入。\n\n## 私信\n- 删除聊天好友改走抖音官方的会话删除接口，之前在消息列表里经常弹「操作未完成」，现在能直接删掉；官方接口没成功时仍会退回原来的方式。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.0.9",
-          "date": "2026-12-05T16:44:16Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
-          "size": 22084386,
-          "localizedDescription": "# DouDuo 2.0.9 · 沉浸按钮 · 弹幕调节 · 震动反馈\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 播放\n- 长按视频面板即可进入设置，入口位置固定，不用再到处找。\n- 默认模式的右侧栏新增沉浸按钮，一键进入沉浸播放。\n- 自动连播开关现在打开或关闭后立即生效。\n- 滑回已经播完的上一条视频时，会先回到开头再播放，不再卡住。\n- 从视频页切到消息页更流畅，不再卡顿掉帧。\n\n## 评论\n- 楼中楼回复会清楚显示回复的是谁。\n\n## 私信与消息\n- 聊天列表里可以删除聊天好友，删除后不会再被同步加回来。\n- 修复消息里的图文内容背景音乐不播放的问题。（#96，感谢 @TastSong）\n\n## 直播\n- 未拉伸模式下，直播间画面右侧不再出现黑条。\n\n## 下载与分享\n- 下载和分享完成时会有震动提示。\n- 分享时要等联系人列表加载完成后才能点击发送，避免误发给别人。\n\n## 设置\n- 弹幕设置新增字体大小和透明度滑块，可按喜好调节。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
           "minOSVersion": "26.0"
         }
       ],
@@ -1979,6 +1977,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.2.0",
+          "date": "2026-12-08T07:42:45Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.2.0/GuoDuo-1.2.0-unsigned.ipa",
+          "size": 10929187,
+          "localizedDescription": "# 果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n## 新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：[81199000/YinDuo](https://github.com/81199000/YinDuo)。\n- [▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户](https://v.douyin.com/f5C47rVQCFo/)\n\n## 播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n## 账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n## 关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
+          "minOSVersion": "18.4"
+        },
+        {
           "version": "1.1.8",
           "date": "2026-12-05T20:24:48Z",
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
@@ -1992,14 +1998,6 @@
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.7/GuoDuo-1.1.7-unsigned.ipa",
           "size": 8258168,
           "localizedDescription": "# GuoDuo 1.1.7 · 播放更稳 + 设置焕新\n\n## 播放\n- **播放时屏幕不再自动熄灭**，重新开始播放后也会保持常亮。\n- **本季播完自动接下一季**；如果下一季还没上线，会给出提示。\n\n## 详情\n- 还没有分集的季显示「待上线」，不能再点进去。\n\n## 设置\n- **设置页换成苹果设置的风格**：分组底色、灰色图标，开关用绿色。\n- 菜单里当前选中的值改为中性灰，只有开关保留强调色，界面更清爽。\n\n## 修复\n- 切到微信等其他 App 再切回来，看剧不会再黑屏。",
-          "minOSVersion": "18.4"
-        },
-        {
-          "version": "1.1.6",
-          "date": "2026-12-02T17:16:31Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
-          "size": 8225246,
-          "localizedDescription": "# GuoDuo 1.1.6 · 半折叠触控板 + 双指手势\n\n## 半折叠（iPhone Duo / 折叠屏桌面模式）\n- **下半屏改成触控板**：双指上下滑切集，双指左滑进剧集详情，双指右滑返回；单指左右滑快进快退，左半边上下调亮度、右半边调音量。\n- 常用按钮常驻在触控板上，不用再点「更多」。播放时按钮几秒后自动淡出，暂停时回来。\n\n## 手势\n- **双指右滑 = 返回上一层**：推荐页回首页，从别处进的播放页回原处，详情页里回视频。\n- **沉浸式默认打开**，只留一个开关按钮；沉浸式下也显示弹幕。\n- 每次打开 App 第一次看视频时，会弹一张手势提示卡，几秒后自动消失。\n\n## 修复\n- 白天模式下「更多」面板不再是浅字浅底，看得清了。\n- 静音保活只在连着蓝牙耳机时启用，用扬声器 / 有线耳机时不再多耗电。",
           "minOSVersion": "18.4"
         }
       ],
@@ -2071,34 +2069,34 @@
       "developerName": "drdon1234",
       "subtitle": "图集与视频聚合客户端",
       "localizedDescription": "跨平台内容聚合客户端，把图集、视频、音声、小说等资源集中到一处，支持聚合搜索、排行榜、订阅追更与离线下载。内容面向成年人，请自行确认所在地法律法规与年龄限制。",
-      "iconURL": "https://github.com/twobirdsfly.png?size=460",
+      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/v0.15.6/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#38AFD0",
       "category": "entertainment",
       "versions": [
-        {
-          "version": "0.16.1",
-          "date": "2026-12-07T17:03:44Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
-          "size": 15545295,
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- 每个站点都可以单独设置 User-Agent、添加 HTTPS 请求头和手动导入 Cookie。\n\n### 修复\n\n- 修复 iOS 打开 91 视频等站点时，完成原站验证后仍无法重新读取内容的问题。\n- 修复 SWAG 短视频在原生播放器中可能一直停在首帧或无法起播的问题。\n\n## English\n\n### New\n\n- Each site now has settings for a custom User-Agent, HTTPS request headers, and manual cookie import.\n\n### Fixes\n\n- Fixed an issue on iOS where content from sites such as 91porn could still fail to load after completing site verification.\n- Fixed SWAG short videos getting stuck on the first frame or failing to start in the native player.",
-          "minOSVersion": "15.0",
-          "buildVersion": "90",
-          "buildNumber": "90"
-        },
-        {
-          "version": "0.16.0",
-          "date": "2026-12-07T13:01:58Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.0/HentaiPark-0.16.0-89-ios-arm64-unsigned.ipa",
-          "size": 15463896,
-          "localizedDescription": "## 中文\n\n### 新功能\n- iPhone、iPad 与 macOS 提供原生客户端。可使用书库、收藏、阅读、播放与站点插件。\n\n### 改进\n- Android 手机和平板更新为原生界面，继续使用原应用的书库、进度及下载。\n- Windows 和 Web 更新书库、下载及备份界面。\n\n### 修复\n- 修复 Android 黑料网文章内的视频起播失败。\n- 修复 JMComic 在首页加载时未正确发送线路所需信息的问题。\n\n### 插件更新\n- JMComic 更新到 0.0.14，色文网更新到 0.0.12。\n\n### 注意事项\n- iPhone 和 iPad 的 unsigned IPA 需要侧载签名，覆盖安装时使用与原包一致的 Bundle ID 和签名身份。\n- macOS ZIP 是原型体验包，采用临时签名，尚未通过 Apple 公证。\n\n## English\n\n### New\n- Native clients are available for iPhone, iPad, and macOS, with access to the library, favorites, reading, playback, and site plugins.\n\n### Improvements\n- Android phones and tablets have a native ",
-          "minOSVersion": "15.0"
-        },
         {
           "version": "0.15.6",
           "date": "2026-12-05T19:42:57Z",
           "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
           "size": 18053575,
-          "localizedDescription": "## 中文\n\n### 新功能\n- Android 可以从 Pornhub 作者页按原站顺序播放全部视频，也可以从书架继续上次的队列和进度。无痕播放时，队列位置仅保留在当前会话中。\n\n### 修复\n- 修复查看开源许可证后界面意外变成英文的问题。跟随系统语言时，世界书术语也会随语言切换。\n- 修复应用检查更新时提示“软件版本信息无效”的问题。\n- 修复 Windows 上部分 AI 短剧无法获取播放地址，以及站点请求失败时看不到原始错误提示的问题。\n- 修复 Windows 打开站点后关闭窗口可能卡在“应用正在关闭”的问题。\n- Windows 快捷方式、任务栏、标题栏和安装程序现在显示应用图标。\n\n### 插件更新\n- Pornhub 0.0.14 支持逐页浏览作者的完整视频列表。\n\n### 注意事项\n- 如果旧版应用提示“软件版本信息无效”，请从本次 GitHub 发布页下载适合设备的安装包并覆盖安装。\n\n## English\n\n### New\n- On Android, play all videos from a Pornhub creator in their original order, or resume the queue and playback position from your library. In incognito mode, your queue p",
+          "localizedDescription": "## 中文\r\n\r\n### 新功能\r\n- Android 可以从 Pornhub 作者页按原站顺序播放全部视频，也可以从书架继续上次的队列和进度。无痕播放时，队列位置仅保留在当前会话中。\r\n\r\n### 修复\r\n- 修复查看开源许可证后界面意外变成英文的问题。跟随系统语言时，世界书术语也会随语言切换。\r\n- 修复应用检查更新时提示“软件版本信息无效”的问题。\r\n- 修复 Windows 上部分 AI 短剧无法获取播放地址，以及站点请求失败时看不到原始错误提示的问题。\r\n- 修复 Windows 打开站点后关闭窗口可能卡在“应用正在关闭”的问题。\r\n- Windows 快捷方式、任务栏、标题栏和安装程序现在显示应用图标。\r\n\r\n### 插件更新\r\n- Pornhub 0.0.14 支持逐页浏览作者的完整视频列表。\r\n\r\n### 注意事项\r\n- 如果旧版应用提示“软件版本信息无效”，请从本次 GitHub 发布页下载适合设备的安装包并覆盖安装。\r\n\r\n## English\r\n\r\n### New\r\n- On Android, play all videos from a Pornhub creator in their original order, or resume the queue and playback position from your library. In incogni",
+          "minOSVersion": "15.0",
+          "buildVersion": "87",
+          "buildNumber": "87"
+        },
+        {
+          "version": "0.15.5",
+          "date": "2026-11-29T00:11:59Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.5/HentaiPark-0.15.5-86-ios-arm64-unsigned.ipa",
+          "size": 18037274,
+          "localizedDescription": "## 中文\n\n### 新功能\n- 在作品详情选择多个标签后，可在支持的站点搜索同时包含这些标签的作品；订阅入口也会随站点支持的功能显示。\n\n### 改进\n- 折叠屏和分屏布局会按可用窗口、铰链及系统栏调整；从发现页返回时可继续浏览原来的位置。\n- Windows 可从文章详情阅读正文，从游戏详情进入在线游戏或资源渠道，从角色卡打开或开始本地酒馆会话。\n- Windows 与移动端可交换阅读标注、酒馆资源、编辑历史和会话；Web 与 Android 可交换收藏分类、进度、历史、标注、订阅、酒馆、共享设置和选择导出的站点登录状态。部分项目无法恢复时会显示提示。\n\n### 修复\n- 修复 Android 视频全屏后意外转回竖屏并重新加载，以及分屏、切到后台后播放和恢复进度异常的问题。\n- 修复部分网络下媒体无法连接，以及 iOS 中文字体回退与小说排版异常的问题。\n- 修复 Windows 分发包缺少界面资源导致的启动崩溃，以及备份恢复被中断后设置、站点会话与书库状态不一致的问题。\n- Web 导出的备份会排除酒馆模型连接、参数和 API 密钥；导入旧文件时会保留本机模型配置。\n\n### 插件更新\n- E-Hentai 0.0.23、nhentai 0.0.14、禁漫天堂 0.0.13、绅士漫画 0.0.9 支持按多个标签筛选作品。\n- 51吃瓜网、黑料网、每日大赛均更新至 0.0.11",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.15.4",
+          "date": "2026-11-20T02:09:37Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.4/HentaiPark-0.15.4-85-ios-arm64-unsigned.ipa",
+          "size": 18027346,
+          "localizedDescription": "## 中文\n\n### 改进\n- 酒馆会话进入主页“继续看”，可直接恢复对应对话，删除会话时同步移除历史条目。\n- 酒馆域页按创作与导入、管理分组显示操作入口。\n- Windows 安装程序和便携包随移动端版本同步发布。\n\n### 修复\n- 修复吃瓜域在线与离线图库中放大图片后横拖提前翻页、双指缩放受阻的问题。\n- 修复文章列表遗漏原站封面模糊效果，以及离线图片解码失败后重试反复读取坏缓存的问题。\n- 改善附件较多的离线文章的打开和续传性能。\n\n## English\n\n### Improvements\n- Resume individual Tavern conversations from Continue on the home page. Deleting a conversation also removes its history entry.\n- Tavern actions are grouped into creation and import tools and management tools.\n- Windows installers and portable packages now ship alongside mobile releases.\n\n### Fixes\n- Fixed premature page turns and interrupted p",
           "minOSVersion": "15.0"
         }
       ],
@@ -2157,27 +2155,27 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.6.5",
+          "date": "2026-12-08T10:25:59Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.5/HGhubX_3.6.5_ios.ipa",
+          "size": 7031722,
+          "localizedDescription": "# HGhubX v3.6.5\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），重点修复起播二次转圈与预热脱靶、iOS `v3.6.0`–`v3.6.4` 非静音起播自中断暂停及切后台/换源卡死、非 RFC1918 局域网段识别问题，大幅优化长列表渲染与首屏样式加载，并全面扩充视频源插件加密、并发请求与媒体解包通用能力（Android TV 同步发布 `tv-v3.6.4`）。\n\n## 新增与优化\n1. **视频源插件 `host.crypto` 扩充与并发 `host.fetchAsync`（#592）**：零新增依赖扩充 AES-128/192/256（CBC/ECB/CTR/GCM 及二进制 `aadB64`）、MD5/SHA-1/SHA-384/SHA-512 与对应 HMAC、PBKDF2/HKDF、带 8 MiB 防压缩炸弹上限的 gzip/zlib/raw deflate 及二进制安全编解码；新增单调用最多 8 路并发的 `host.fetchAsync`，完整复用 `host.fetch` 安全边界与取消机制。\n2. **媒体层封面解密、伪装分片解包与内联 HLS 通用性（#593）**：封面 `imageDecrypt` 扩展支持 AES-128/256 CBC/ECB、`xor`、固定去头与魔数扫描，并",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.6.4",
+          "date": "2026-12-08T04:00:33Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_ios.ipa",
+          "size": 6889641,
+          "localizedDescription": "# HGhubX v3.6.4\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），集中修复「局域网互联」在 Windows、Android 11+ 及虚拟网卡/桥接/VPN 环境下的 IP 识别问题、HarmonyOS 导出诊断日志插件未安装报错与 ShareKit 系统分享、Linux 开启播放诊断日志导致直链 MP4 时长锁死与首帧连跳问题，并支持桌面端预览包直接验签升级至正式版（Android TV 同步发布 `tv-v3.6.3`）。\n\n## 新增与优化\n1. **HarmonyOS NEXT 原生系统分享面板（#582）**：鸿蒙端「导出诊断日志」优先接入原生 `@kit.ShareKit` 弹出系统分享面板，并保留 `sendData` 与 `DocumentViewPicker.save` 另存为回退。\n2. **脱敏局域网检测诊断摘要（#584）**：开启诊断日志后，打开「局域网互联」或刷新设备会向导出日志写入不含 IP、MAC 或 Wi-Fi 名称的 `lan.detect` 过滤计数摘要，便于快速定位复杂网络环境问题。\n3. **桌面端 `test-pre` 预览包支持应用内验签升级正式版（#581）**：预览通道构建的 Windows、macOS、Linux 桌面安装包已内置同一公开更新公钥，后续可直接",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.6.3",
           "date": "2026-12-07T19:47:17Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.3/HGhubX_3.6.3_ios.ipa",
           "size": 6879812,
           "localizedDescription": "# HGhubX v3.6.3\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），全面细化接口与播放报错编号及排查指引，新增按视频源自适应封面比例、桌面三端「窗口置顶」与全端更新加速镜像回退，并集中修复小米 HyperOS 应用内更新安装冲突、Android 从第三方应用导入 JSON 卡深蓝屏、浏览器模式 Cloudflare 验证窗与视频源空列表误报正常问题（Android TV 同步发布 `tv-v3.6.2`）。\n\n## 新增与优化\n1. **报错类型细化、专业编号与排查建议（#580）**：本地媒体代理新增脱敏结构化错误码响应头透传（不含 URL 或凭据），将接口与播放器原先笼统的 `SEC_POLICY` 与 `MEDIA_NET` 细分为 `SEC_POLICY_HTTPS_DOWNGRADE`/`SEC_POLICY_HTTPS_ONLY`/`SEC_POLICY_PRIVATE_ADDR`/`SEC_POLICY_ALLOWLIST`、`HTTP_401`–`HTTP_504`、`MEDIA_PLAYLIST_HTML`/`MEDIA_PLAYLIST_INVALID`/`MEDIA_UNWRAP_FAILED`/`MEDIA_KEY_ERROR`/`MEDIA_SEG_NET`/`MEDIA_CODEC`",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.6.2",
-          "date": "2026-12-07T12:56:14Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.2/HGhubX_3.6.2_ios.ipa",
-          "size": 6852507,
-          "localizedDescription": "# HGhubX v3.6.2\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），新增视频源隔离 WebView 浏览器模式取页能力，大幅消除多源切源卡顿，并集中修复 Android 局域网互联误显回环/VPN 地址、Material 3 按钮配色与级联层覆盖、完整发布说明展示以及嵌入式视频源管理入口问题（Android TV 同步发布 `tv-v3.6.1`）。\n\n## 新增与优化\n1. **视频源浏览器模式取页能力（#568）**：支持插件声明 `manifest.network.mode: \"browser\"` 与调用 `host.browserFetch`，在桌面、Android、iOS 与 HarmonyOS 端通过零 IPC 隔离 WebView 静默取页并复用同源 `window.fetch()` 快路径，遇到人机验证页时自动弹出交互窗口由用户亲自完成验证，完成后立即隐藏并安全隔离会话。\n2. **多源切源、页签保活与按需分包提速（#563、#564、#565、#569）**：切源时即时中止旧活动源排队与在途调用、按源单飞去重冷编译字节码并直接复用状态快照，消除安装数十个视频源时切源卡顿数秒至二十余秒的问题；近期页签保持热态、抽离媒体加载预取编排并恢复局域网互联与跨屏接力的懒加载分包，进一步减轻切换重排与冷启动",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.6.1",
-          "date": "2026-12-07T07:06:38Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.1/HGhubX_3.6.1_ios.ipa",
-          "size": 6761737,
-          "localizedDescription": "# HGhubX v3.6.1\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），为 Android 标准版新增「界面风格」（Material 3 / 经典）实时切换，允许在原生 Material Design 3 与原版 iOS 视觉风格之间免重启自由切换（Android TV 维持 `tv-v3.6.0`，本次未发版）。\n\n## 新增与优化\n1. **Android 端新增「界面风格」（Material 3 / 经典）实时切换（#561）**：在「设置 → 通用 → 界面风格」中提供「Material 3」（默认）与「经典」两档即时切换，无需重启应用；切至「经典」后立即退回纯原版 iOS 视觉、配色、玻璃底栏、返回箭头、开关与加载动画，并自动收起 Material You 动态取色相关选项（原有动态取色、色彩风格与色彩标准偏好保留不删，切回「Material 3」时自动恢复）；选择「经典」后冷启动跳过 MD3 样式表、水波纹与壁纸取色加载，其他平台与 Android TV 不受影响。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的精装 NSIS 安装包与便携包（`x64`），保留既有应用内自动更新与本机数据；macOS 提供定制背景的 Universal DMG；Linux 提供 `amd64.de",
           "minOSVersion": "15.0"
         }
       ],
@@ -2604,6 +2602,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.1.9",
+          "date": "2026-12-08T09:08:42Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
+          "size": 21430046,
+          "localizedDescription": "### 新增\n\n- 新增多声道输出：片源带 5.1 / 7.1 声轨时保留原始声道布局，不再混成双声道。证书签名安装时把 bundle id（标识符）改为证书 id，或者直接用 AltStore 等自签，才能够使用耳机的空间音频\n\n### 优化\n\n- 超分辨率改用计算着色器，线条修复在相同档位下开销更低；效率档与质量档的含义不变\n- 重新分配解复用缓存：常规档前向缓存从 1500 MiB 降到 192 MiB，另给 64 MiB 后向缓存；低内存档前向缓存从 2 MiB 升到 16 MiB，后向 4 MiB。慢速源不再一停一停，也不容易撞 iOS 内存上限\n- 弹幕解析与渲染移出主线程，弹幕量大时拖动进度条和切换菜单不再卡顿；登录后注入 Cookie 改为并发写入，站点多时等待明显变短\n- 推荐页轮播卡片的尺寸在封面全部解码完之前按占位比例计算，不再随每张图加载完跳一次；占位比例调整为 3:4，定形时几乎看不出位移\n\n### 修复\n\n- 修复横屏退出全屏时先转竖屏再转回横屏的抖动：改为按退出那一刻的设备方向判断，设备竖着才转竖屏，横着或平放保持横屏；全屏期间开关方向锁定也能正确处理\n- 修复快速切集后被历史续播改回原来那一集\n- 修复弹幕在切换播放倍速时回跳抽搐\n- 修复结尾 5 秒内退出时历史进度被清零：历史页进度条和「已看完」状态恢复准确，下次起播仍从头开始\n\n### 已知问题",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "3.1.8",
           "date": "2026-12-07T16:28:35Z",
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa",
@@ -2617,14 +2623,6 @@
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
           "size": 21460605,
           "localizedDescription": "### 优化\n\n- 改追番状态时界面立即生效，不再等 Bangumi 返回；「自动同步追番」开着时改为后台推送，推送期间切到后台也会继续完成\n- 推送失败时自动把状态改回修改前的样子，并提示具体原因；收藏页同步期间那颗按钮会变淡\n- 推荐页「开始观看」按钮改为进入番剧详情页并自动弹出选源面板，以减少轮播封面尺寸变化；不再按观看历史直接跳到播放器\n- 推荐页轮播优先加载当前页与左右相邻封面，其余封面按顺序加载，切页时不再先看到空图\n- 海报格子按自身显示尺寸解码，不再统一按较大尺寸处理\n\n### 修复\n\n- 修复 HLS 视频在分片较多时频繁新建连接导致的卡顿：恢复默认的持久连接，保留短超时与断线重连，并兼容后缀与实际格式不符的源\n- 修复播放器续播位置在总时长还没就绪时就跳转、导致续播失效的问题\n\n### 调整\n\n- 片尾不再弹出「下一集 / 取消」提示，与片头一致，统一走「跳过 + 撤销」倒计时；仍按播放设置里的「自动连播」决定播完是否切下一集\n- 图片磁盘缓存上限由 120MB 放宽到 300MB\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Side",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.1.6",
-          "date": "2026-12-05T11:38:27Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
-          "size": 21472249,
-          "localizedDescription": "**交流群：** <https://t.me/kazumiswift>\n\n### 优化\n\n- 播放器时间标签恢复按实际文字宽度排列，短视频不再在进度条旁留出大段空档；横屏进度条两侧仍按是否满一小时保留最小宽度\n- 第三方许可证页同步移除已不再随包分发的许可条目\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>",
           "minOSVersion": "26.0"
         }
       ],
@@ -3185,6 +3183,29 @@
       ]
     },
     {
+      "name": "MetricMeasurement",
+      "bundleIdentifier": "com.research.metricmeasurement-poc",
+      "developerName": "abooodix0",
+      "subtitle": "CocoaTop-inspired iOS process monitor",
+      "localizedDescription": "A CocoaTop-inspired process monitor for iPhone, showing live device-wide CPU and RAM usage alongside process snapshots from performance traces. Inspect memory, CPU time, thread states, and I/O counters, and share the latest trace; requires iOS 26.0 or later.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/icon.webp",
+      "tintColor": "#39CF8C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-06T01:48:29Z",
+          "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
+          "size": 1333733,
+          "localizedDescription": "## Changes\n\n- Show live device-wide used RAM and CPU usage in the process list.\n- Add an app icon and refine the process monitor interface.\n\nThe IPA targets iOS 26.0 or later and requires signing before installation.",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/images/main.webp"
+      ]
+    },
+    {
       "name": "MiniWatts",
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "developerName": "ResistanceTo",
@@ -3414,6 +3435,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.0",
+          "date": "2026-12-08T16:59:41Z",
+          "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.1.0/musly-ios.ipa",
+          "size": 14410784,
+          "localizedDescription": "## 🎉 Musly v2.1.0\n\n### 📦 Downloads\n\n**Android:**\n- `app-release.apk` (universal APK for all devices)\n\n**iOS:**\n- `musly-ios.ipa` (sideload with AltStore, Sideloadly, or similar — not signed, iOS 15.0+)\n\n**Windows:**\n- `musly-setup.exe` (setup installer, run to install Musly)\n- `musly-windows.zip` (portable version, extract and run)\n\n**macOS:**\n- `musly-macos.dmg` (drag Musly.app to Applications — not notarized)\n\n**Linux:**\n- `*.deb` (Debian, Ubuntu, Linux Mint)\n- `*.rpm` (Fedora, RHEL, openSUSE)\n- `*.pkg.tar.zst` (Arch Linux, Manjaro)\n- `*.AppImage` (Universal AppImage for any distro)\n- `*.fla",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.0.3",
           "date": "2026-10-18T18:19:33Z",
           "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.0.3/musly-ios.ipa",
@@ -3427,14 +3456,6 @@
           "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.0.2/musly-ios.ipa",
           "size": 13928367,
           "localizedDescription": "## 🎉 Musly v2.0.2\n\n### 📦 Downloads\n\n**Android:**\n- `app-release.apk` (universal APK for all devices)\n\n**iOS:**\n- `musly-ios.ipa` (sideload with AltStore, Sideloadly, or similar — not signed)\n\n**Windows:**\n- `musly-setup.exe` (setup installer, run to install Musly)\n- `musly-windows.zip` (portable version, extract and run)\n\n**macOS:**\n- `musly-macos.dmg` (drag Musly.app to Applications — not notarized)\n\n**Linux:**\n- `musly-linux-x64.tar.gz` (extract and run musly)\n\n### 📝 Changelog\nSee [CHANGELOG.md](https://github.com/dddevid/Musly/blob/master/CHANGELOG.md)\n\n### 🌍 Translations\nContribute transla",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-08-25T21:44:35Z",
-          "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.0.1/musly-ios.ipa",
-          "size": 13891321,
-          "localizedDescription": "## 🎉 Musly v2.0.1\n\n### 📦 Downloads\n\n**Android:**\n- `app-release.apk` (universal APK for all devices)\n\n**iOS:**\n- `musly-ios.ipa` (sideload with AltStore, Sideloadly, or similar — not signed)\n\n**Windows:**\n- `musly-setup.exe` (setup installer, run to install Musly)\n- `musly-windows.zip` (portable version, extract and run)\n\n**macOS:**\n- `musly-macos.dmg` (drag Musly.app to Applications — not notarized)\n\n**Linux:**\n- `musly-linux-x64.tar.gz` (extract and run musly)\n\n### 📝 Changelog\nSee [CHANGELOG.md](https://github.com/dddevid/Musly/blob/master/CHANGELOG.md)\n\n### 🌍 Translations\nContribute transla",
           "minOSVersion": "15.0"
         }
       ],
@@ -3734,27 +3755,27 @@
       "category": "developer",
       "versions": [
         {
+          "version": "0.1.10",
+          "date": "2026-12-08T17:12:32Z",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
+          "size": 15354937,
+          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.9...v0.1.10",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.9",
+          "date": "2026-12-08T11:45:03Z",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.9/Orca-iOS-v0.1.9-unsigned.ipa",
+          "size": 15351637,
+          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.8...v0.1.9",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1.8",
           "date": "2026-12-04T06:15:20Z",
           "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.8/Orca-iOS-v0.1.8-unsigned.ipa",
           "size": 15340743,
           "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.7...v0.1.8",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.7",
-          "date": "2026-12-03T09:22:54Z",
-          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.7/Orca-iOS-v0.1.7-unsigned.ipa",
-          "size": 15094322,
-          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.6...v0.1.7",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.6",
-          "date": "2026-12-03T08:27:26Z",
-          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.6/Orca-iOS-v0.1.6-unsigned.ipa",
-          "size": 15085383,
-          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.5...v0.1.6",
           "minOSVersion": "26.0"
         }
       ],
@@ -4094,6 +4115,48 @@
       ]
     },
     {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "developerName": "Provenance-Emu",
+      "subtitle": "游戏 · 上游 Provenance-Emu",
+      "localizedDescription": "开源多平台模拟器前端，覆盖 FC、SFC、N64、PS1、PSP、NDS、街机等大量核心，统一界面并支持手柄\n\n上游项目：https://github.com/Provenance-Emu/Provenance\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://github.com/Provenance-Emu.png?size=460",
+      "tintColor": "#D236C5",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-03-14T02:17:44Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+          "size": 1076407494,
+          "localizedDescription": "## What's New in 3.3.0\n\nThis is a big one. Four months of work since 3.2.1 covering iCloud sync, a completely revamped tvOS interface, video filters, and a ton of core and stability fixes.\n\n### ☁️ iCloud / CloudKit Sync\n- ROMs, save states, BIOS files, and artwork now sync across devices via iCloud\n- Real-time download progress indicators when loading cloud save states\n- Auto BIOS sync on game load when available in iCloud\n- ROM metadata syncs alongside files\n- Artwork syncs after library updates\n- CloudKit records management tab in Settings\n- iCloud upsell UI for new users with empty librarie",
+          "minOSVersion": "16.0",
+          "buildVersion": "2852",
+          "buildNumber": "2852"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2025-11-23T18:54:37Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.2.1/Provenance-3.2.1-iOS.ipa",
+          "size": 1068698720,
+          "localizedDescription": "**Full Changelog**: https://github.com/Provenance-Emu/Provenance/compare/3.2.0...3.2.1\r\n\r\nBug fixes:\r\n\r\n- iPad skins fixed\r\n- Joystick in default skin fixed in landscape\r\n- Atari Lynx Retroach controls fixed\r\n- RetroAchievements login fixed\r\n- Skin selection and import UIs fixed\r\n- Skin rotation issues fixed\r\n- Skin previews fixed",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2025-11-20T20:56:43Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.2.0/Provenance-3.2.0-iOS.ipa",
+          "size": 1067861327,
+          "localizedDescription": "# Release 3.2.0\r\n\r\nWe're excited to announce Provenance 3.2.0, a major update focused on performance, skins, and quality of life improvements. This release brings highly requested features and fixes that make Provenance faster and more enjoyable than ever.\r\n\r\n## 🎨 Skins: Now Free for Everyone!\r\n\r\nThe biggest news: **Full skin support is now available to all users—no Provenance Plus required!** We believe everyone should enjoy customizing their gaming experience. However, if you love what we're building, please consider supporting the project through [Provenance Plus](https://apps.apple.com/us/",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "PureLive",
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "developerName": "liuchuancong",
@@ -4228,27 +4291,27 @@
       "category": "games",
       "versions": [
         {
+          "version": "1.4.2",
+          "date": "2026-12-08T15:01:47Z",
+          "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.4.2/rich4-1.4.2-unsigned.ipa",
+          "size": 1544522042,
+          "localizedDescription": "## 1.4.2 改了什么\n- **先说声抱歉：今天下午的 1.4 更新得比较匆忙，没有仔细检查，出了不少 bug，所以当天临时连着更新了两个版本（1.4.1、1.4.2）。给大家添麻烦了。**\n- **盛世起航：所有船都在海上时，每月 1 号不再弹出银行结算。** 电脑的船不留存款，那张榜除了自己全是 0，没有意义；10% 利息照发，有存款时会有一行「钱庄结息」提示。\n- **修正（1.4.1）：大富翁城赌馆里，扑克牌是一片白，筹码、牌背和按钮的图也没显示。**\n- 这个页面的六个安装包都是 1.4.2，其他内容和 1.4.0 一样。\n- **已经装了 1.4.0、1.4.1 的不用重新下载**：打开游戏，在标题画面点「更新」就是 1.4.2（只下载几 MB）。\n- 1.4.2 可以和 1.4.0、1.4.1 一起玩派对模式。\n\n## 谢谢大家\n1.4 来了。谢谢每一位在玩、在报 bug、在评论区出主意的朋友。\n\n这一版两件大事：\n\n- **新地图「盛世起航」**：大明永乐年间，从南京出发下西洋。这次不买地，改跑船——34 个港口低买高卖，找村庄、当村长、闯关口，第一艘绕完一圈回到南京的船获胜。\n- **大富翁城重做**：整座城只剩赌。拉霸机、轮盘、骰宝、比大小，加上牛牛、21 点、百家乐、德州扑克、炸金花五种赌馆，馆主是真人时可以亲自坐庄。\n\n**这个游戏属于每一位喜欢大富翁4",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-12-08T08:47:39Z",
+          "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.4.0/rich4-1.4.0-unsigned.ipa",
+          "size": 1544521670,
+          "localizedDescription": "> **这一版的大富翁城赌馆里扑克牌是一片白，请改下 [v1.4.2](https://github.com/iam567/rich4-renew-app/releases/tag/v1.4.2) 的安装包；已经装了 1.4.0 的，在游戏里点「更新」就可以。**\n\n## 谢谢大家\n1.4 来了。谢谢每一位在玩、在报 bug、在评论区出主意的朋友。\n\n这一版两件大事：\n\n- **新地图「盛世起航」**：大明永乐年间，从南京出发下西洋。这次不买地，改跑船——34 个港口低买高卖，找村庄、当村长、闯关口，第一艘绕完一圈回到南京的船获胜。\n- **大富翁城重做**：整座城只剩赌。拉霸机、轮盘、骰宝、比大小，加上牛牛、21 点、百家乐、德州扑克、炸金花五种赌馆，馆主是真人时可以亲自坐庄。\n\n**这个游戏属于每一位喜欢大富翁4的玩家：永远不收任何费用，也不做任何商业用途，大家尽管拿去玩、拿去分享。**\n\n- **装好 1.4.0 后，请在标题画面点「更新」升到 1.4.2**（只下载几 MB）：1.4.0 的大富翁城赌馆里扑克牌是一片白，1.4.1 已修好。\n- **想玩「盛世起航」，请下载这个页面的 1.4.0 安装包覆盖安装**，存档会保留（保险起见，可以先在「游戏设置 → 存档备份」导出一份）。\n- **国内下载慢**：在国内提供下载需要备案，我个人没办法申请，建议挂梯子下载，或者等网",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.3.0",
           "date": "2026-11-25T06:52:08Z",
           "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.3.0/rich4-1.3.0-unsigned.ipa",
           "size": 1698625747,
           "localizedDescription": "## 谢谢大家\n说好的 1.3 来了。谢谢每一位在玩、在报 bug、在评论区出主意的朋友，这一版等得比较久，谢谢大家的耐心。\n\n1.3 最大的心血是两张古代大地图：大唐长安的「开元盛世」，和北宋汴京的「清明上河」——还有八百里水泊梁山。城墙、楼阁、路人、音乐、小报、小游戏，一样一样全是重新做的。\n\n**这个游戏属于每一位喜欢大富翁4的玩家：永远不收任何费用，也不做任何商业用途，大家尽管拿去玩、拿去分享。**\n\n- **想玩两张新地图，请下载这个页面的 1.3.0 安装包覆盖安装**，存档会保留（保险起见，可以先在「游戏设置 → 存档备份」导出一份）。游戏内更新到的是「1.3.0 simple」版：只有几 MB，不含这两张地图，其他功能（私服、联机等）跟完整版一样，可以和完整版的玩家一起玩。iPhone 要连私服，需要装 1.3.0 安装包。\n- **国内下载慢**：在国内提供下载需要备案，我个人没办法申请，建议挂梯子下载，或者等网盘版。\n- **遇到 bug 或小问题**：可以在 [Issues](https://github.com/iam567/rich4-renew-app/issues) 提交，也可以在 B 站 UP 主 **TrustBox**、**阿姆西_MC** 发布的大富翁4 重制版视频下面留言，各个评论区我都会看，能修的一定会修。\n\n祝大家玩得开心，梁山见！\n\n#",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.2.4",
-          "date": "2026-11-16T09:43:34Z",
-          "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.2.4/rich4-1.2.4-unsigned.ipa",
-          "size": 1445804612,
-          "localizedDescription": "## 谢谢大家\n谢谢每一位在玩、在报 bug、在评论区出主意的朋友，是大家的支持让这个重制版一路更新到现在。\n\n这个重制版一开始只是我用公司给的无限 token，自己做着自己玩的；没想到承蒙大家喜爱，被大家无私地越传越广。**这个游戏属于每一位喜欢大富翁4的玩家：永远不收任何费用，也不做任何商业用途，大家尽管拿去玩就好。**\n\n**1.3 的新地图正在制作中**，工作量比较大，下一个版本要隔比较长的一段时间才会发布。这段时间里，1.2.4 就是大家的主力版本：\n\n- **遇到 bug 或小问题**：可以直接在 [Issues](https://github.com/iam567/rich4-renew-app/issues) 提交，也可以在 B 站 UP 主 **TrustBox**、**阿姆西_MC** 发布的大富翁4 重制版视频下面留言。各个评论区我都会看，能修的一定会修。\n- **在线更新很慢或失败**：这个我暂时没办法解决。在国内提供下载需要办理备案，我个人没办法申请，所以国内的朋友在线更新时请先开代理；或者直接下载这个页面的安装包覆盖安装，效果一样，存档也会保留。\n\n再次感谢大家，我们 1.3 见！\n\n> **1.2.4 是 1.2 之后几个小版本的合集，这次最大的新功能是「排行榜」。** 已经装了 1.2.x 的玩家，在游戏里在线更新就能升到 1.2.4，不用重新下载；",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-11-13T04:14:57Z",
-          "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.2.0/rich4-1.2.0-unsigned.ipa",
-          "size": 1445698792,
-          "localizedDescription": "> **1.2 是「自建地图」和「局域网房间」的大更新。** 游戏内更新也能升到 1.2（自建地图、创作乐园都能用），但手机要加入局域网房间，必须重新下载 1.2 的安装包。直接覆盖安装，存档、设置都会保留；保险起见，可以先在「游戏设置 → 存档备份」导出一份。派对模式：1.2.x 之间可以互相联机，1.1 和 1.2 不能进同一个房间。\n\n## v1.2 更新内容\n\n- **全新「自建地图」：标题画面第五个按钮。在手机、平板、电脑上都能自己画一张大富翁地图——铺地面（草地、沙滩、海水、雪地……十几种）、画路（八个方向，七种样式）、放格子（银行、医院、监狱、新闻、命运、商店、点券……）、放地块和大型用地、种树、摆建筑和装饰（地标、房屋、植物、人物、车辆、小物分类挑选），横屏竖屏都能编辑。**\n- 自建地图的工具：「微调」可以拖动地块和建筑、转方向、调大小，拖动路上的格子时路会跟着弯，地块也跟着走；放地块时地图上会用绿色标出能放的位置；「随机创建」一键生成海岛、城市、沙漠、雪地、乡村主题的地图；「检查」会列出每一个问题并在地图上圈出位置，点一下就跳过去。\n- 自建地图还能改股票名字（从八套原版股票里选一套当底）、挑新闻和命运卡（卡库里有原版、五座城市和新做的共 200 张）、打开「特殊规则」（没有神仙、没有礼物宝箱、不能炒股、道具店不营业、周末银行不开门、银行不贷款、没有黑市）。\n-",
           "minOSVersion": "15.0"
         }
       ],
@@ -4495,6 +4558,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "6.2.0",
+          "date": "2026-12-08T03:28:41Z",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
+          "size": 47659467,
+          "localizedDescription": "# **Spotube 6.2.0 is out** 🎧\r\n\r\n## Highlights\r\n\r\n🎚 **Crossfade**: blend tracks into each other (2–12 s). Off by default, under Settings › Playback.\r\n⚡ **Smart transitions**: skips silence between tracks, follows a track's own fade-out and plays albums without gaps. On by default.\r\n🔊 **Loudness normalization**: Quiet, Normal or Loud, so tracks play at a similar volume. Off by default.\r\n🎛 **10-band equalizer** with presets, the same on every platform\r\n🔈 **Audio output picker**: choose where the sound goes, with a separate EQ curve per output\r\n📤 **Playlist import/export**: M3U8, JSPF and CSV\r\n🔌 *",
+          "minOSVersion": "18.2"
+        },
+        {
           "version": "6.1.0",
           "date": "2026-12-01T08:58:44Z",
           "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
@@ -4508,14 +4579,6 @@
           "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0/Spotube-ios.ipa",
           "size": 45020424,
           "localizedDescription": "## Spotube V6 is here 🎉🚀\r\n\r\n### 🔥Highlights\r\n\r\n- Migration from Flutter to Compose Multiplatform, [learn why we did it](https://spotube.cc/blog/compose-multiplatform-migration/)\r\n- UI redesign, introducing [Millennium](https://github.com/team-spotube/millennium/) UI. 2000s look and feel with 2026's modernity\r\n- Jam sessions, play music with friends and family in sync. Runs on a new dedicated room server, with host-only controls and device bans to keep rooms safe\r\n- Full Android Auto integration. Browse, Library, Search all are there now, not just queue\r\n- iOS now plays audio through VLC, so ev",
-          "minOSVersion": "18.2"
-        },
-        {
-          "version": "5.1.2",
-          "date": "2026-06-05T05:10:18Z",
-          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v5.1.2/Spotube-iOS.ipa",
-          "size": 34853093,
-          "localizedDescription": "### Bug Fixes\r\n\r\n- **newpipe**: Fallback to muxed streams if no audio stream is available\r\n- Dismiss search dropdown and keyboard on submission\r\n- Custom image helper null exception\r\n\r\n**Full Changelog**: https://github.com/KRTirtho/spotube/compare/v5.1.1...v5.1.2",
           "minOSVersion": "18.2"
         }
       ],
@@ -4821,6 +4884,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.3.4",
+          "date": "2026-12-08T04:06:06Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+          "size": 4414945,
+          "localizedDescription": "## TwinDesk 3.3.4: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\nTwinDesk 3.3 rebuilds **Multi-device** around what each device can do: drag any screen onto any monitor, jump the pointer to a monitor with a shortcut, let one computer manage the others, and unlock them with your phone's fingerprint. The **File Shelf** holds files on their way somewhere, the **Deck** turns into a desk dashboard with coding agents, usage and build status, and **controllers**, **photos** and the **phone's internet** can now be shared too. iPhones connect over a USB cable, and **TwinDesk TV**",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "3.3.3",
           "date": "2026-12-04T01:47:23Z",
           "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
@@ -4834,14 +4905,6 @@
           "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
           "size": 3706522,
           "localizedDescription": "## TwinDesk 3.2.1: TwinDesk pop-ups, a richer Messages, and Photos albums\r\n\r\n3.2.1 adds what's under **New in 3.2.1** below; everything after it is what 3.2 brought.\r\n\r\nhttps://twin-desk.vercel.app\r\n\r\n![TwinDesk 3.2](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v32-banner.jpg)\r\n\r\nThe first release since 3.0. Your phone becomes a **Deck** of buttons for the computer, with a window space that arranges your windows. **TwinDesk Drive** keeps one folder the same on all your computers, with no cloud. **Multi-device is out of beta**, with every device's monitors on **one ",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.0",
-          "date": "2026-11-09T18:13:14Z",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.0.0/TwinDesk.ipa",
-          "size": 2732258,
-          "localizedDescription": "## TwinDesk 3.0: now on iPhone, iPad and any browser\r\n\r\nhttps://twin-desk.vercel.app\r\n\r\n![TwinDesk 3.0](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v30-banner.jpg)\r\n\r\nThe biggest TwinDesk release so far, and the first new major version. TwinDesk now has **a native app for iPhone and iPad**, **TwinDesk Web** for any device with a browser (nothing to install), and **phones that pair with each other**: Android to Android, iPhone to iPhone, and Android to iPhone. The computers get a **Glass look**, **AirPlay on Windows and Linux**, **Tailscale**, and **five languages ",
           "minOSVersion": "16.0"
         }
       ],
@@ -5155,6 +5218,46 @@
       ]
     },
     {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "subtitle": "在 iPhone 上开关微信灰度实验",
+      "localizedDescription": "在 iPhone 上直接开关微信灰度实验，修改微信本地实验缓存，无需注入、重签微信或越狱。使用前请先退出微信并备份数据；修改实验缓存可能导致微信功能异常。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
+      "tintColor": "#C8273A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-07T12:02:59Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+          "size": 993354,
+          "localizedDescription": "- 新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置\n- 优化：换启动图时可以从相册或「文件」选图\n- 修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-12-06T16:31:06Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.3/WCLab_1.0.3.ipa",
+          "size": 835208,
+          "localizedDescription": "- 新增：首页加号菜单排序，拖动调整顺序，可以隐藏不用的项，也可以加入我的二维码、我的收藏、朋友圈、我的相册、支付、表情商店、写笔记、群发助手、面对面建群、雷达加朋友、摇一摇、附近的人、游戏\n- 新增：巨魔版 .tipa，直接读写微信容器、不受系统版本限制，最低 iOS 16\n- 新增：通知铃声替换，列出微信铃声，可试听、换成自选音频、一键还原\n- 新增：启动图替换，预览当前启动图，可换成自选图片、一键还原\n- 新增：首次启动的安装与兼容引导，按安装方式说明支持哪些系统",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-06T10:03:28Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.2/WCLab_1.0.2.ipa",
+          "size": 575001,
+          "localizedDescription": "- 修复：重装或更新过微信后定位不到账号",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/images/1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/images/2.webp"
+      ]
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
@@ -5245,6 +5348,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.7.0",
+          "date": "2026-12-08T09:50:08Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+          "size": 1343436,
+          "localizedDescription": "**全新 UI，备份与记录体验升级**\n\n- 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n- 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n- 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n**安装**\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.0.ipa` | 0.7.0 (build 9)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.0.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.0-dSYM.zip` | 调试符号 |\n\n```\n909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1  WQManager-0.7.0.ipa\n```",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.6.2",
           "date": "2026-12-01T15:15:00Z",
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
@@ -5258,14 +5369,6 @@
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
           "size": 1057835,
           "localizedDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.6.0",
-          "date": "2026-11-28T13:39:34Z",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.0/WQManager-0.6.0-build6-unsigned.ipa",
-          "size": 1022757,
-          "localizedDescription": "## 这次多了什么\n\n- **共享容器可以清理了**（issue #4 的后半）：应用工具 →「共享容器」，只有本构建拥有 App Group 的那个容器标「可清理」。选中文件或文件夹 →「移到回收站」→ 确认。项目进入 WQManager 自己的回收站（设置 → 回收站），随时还原；每次移动都记进「记录」。\n- **无法证明归属的容器仍然只读**：其他 App 的 Group 只给浏览和导出，不提供删除。这是刻意的——拆掉别人正在用的数据是找不回来的。\n- **空间变化折线更好读**：涨红、跌绿，右上直接给本次增量，左上给最新大小；长历史自动抽稀，容器变化处才断开。\n\n## 顺手修掉\n\n- 扫描历史里一条日期越界会让整份历史读不出来（无符号乘法回绕写坏了 plist）。现在记录时拒绝越界日期，加载时跳过坏行。\n\n## 安装\n\n未签名包，需要用自己的描述文件重签，**保留 App Group `group.mumu.wqmanager`**（App 与分享扩展都要）。构建号 6，比 5 大，覆盖安装是升级。\n\n## 验证\n\n- 26 个单元测试程序全过；20 个 UI 用例全过（新增清理全流程：可清理标记 → 选择 → 销毁按钮 → 确认 → 文件离开容器 → 空态）。\n- Release 构建主 App 与扩展均为 0.6.0 / 6。\n\n`WQManager-0.6.0-bui",
           "minOSVersion": "26.0"
         }
       ],
@@ -5368,48 +5471,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/list.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/play.webp"
       ]
-    },
-    {
-      "name": "微信实验室",
-      "bundleIdentifier": "com.huami.wclab",
-      "developerName": "huami",
-      "subtitle": "微信灰度实验开关",
-      "localizedDescription": "在 iPhone 上开关微信的灰度实验：不注入、不重签微信，也不需要越狱，改的是微信本地的实验缓存。支持精选实验分类开关、远程清单同步、灰度配置导入导出、键值查看与还原、备份（最多 15 份）、热更新管理，以及多开与多账号批量写入。\n\n开源协议：GPL-3.0　·　项目主页：https://github.com/huami1314/WCLab",
-      "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/v1.0.4/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "#C8273A",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.4",
-          "date": "2026-12-07T12:02:59Z",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
-          "size": 993354,
-          "localizedDescription": "- 新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置\n- 优化：换启动图时可以从相册或「文件」选图\n- 修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮",
-          "minOSVersion": "16.0",
-          "buildVersion": "12072001",
-          "buildNumber": "12072001"
-        },
-        {
-          "version": "1.0.3",
-          "date": "2026-12-06T16:31:06Z",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.3/WCLab_1.0.3.ipa",
-          "size": 835208,
-          "localizedDescription": "- 新增：首页加号菜单排序，拖动调整顺序，可以隐藏不用的项，也可以加入我的二维码、我的收藏、朋友圈、我的相册、支付、表情商店、写笔记、群发助手、面对面建群、雷达加朋友、摇一摇、附近的人、游戏\n- 新增：巨魔版 .tipa，直接读写微信容器、不受系统版本限制，最低 iOS 16\n- 新增：通知铃声替换，列出微信铃声，可试听、换成自选音频、一键还原\n- 新增：启动图替换，预览当前启动图，可换成自选图片、一键还原\n- 新增：首次启动的安装与兼容引导，按安装方式说明支持哪些系统",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.2",
-          "date": "2026-12-06T10:03:28Z",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.2/WCLab_1.0.2.ipa",
-          "size": 575001,
-          "localizedDescription": "- 修复：重装或更新过微信后定位不到账号",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
     },
     {
       "name": "真果鉴",
