@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，138 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，141 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -294,6 +294,48 @@
       ]
     },
     {
+      "name": "AniBee",
+      "bundleIdentifier": "com.toji.anibee",
+      "developerName": "sezkc16",
+      "subtitle": "影音娱乐 · 上游 sezkc16",
+      "localizedDescription": "基于 AniList 的动漫客户端，支持搜索、追番进度、字幕与配音切换、种子串流播放和离线下载\n\n上游项目：https://github.com/sezkc16/anibee\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://github.com/sezkc16.png?size=460",
+      "tintColor": "#CB552E",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-12-05T16:33:03Z",
+          "downloadURL": "https://github.com/sezkc16/anibee/releases/download/v2.4.0/AniBee-2.4.0-unsigned.ipa",
+          "size": 29105471,
+          "localizedDescription": "What's new since v0.2.32\n\n- Search now suggests titles as you type, and results are split into Series and Movies rows you can swipe through — movies are clearly badged, so you always find the film.\n- Torrent streaming is here: watch while it downloads, including movies in 4K, with a download button for offline watching.\n- Torrent search finds results more reliably, downloads run faster, and you can see live progress right on the anime page, plus how many seeders and leechers each torrent has.\n- Seasons always show on anime pages now, and switching seasons loads the right episodes.\n- The naviga",
+          "minOSVersion": "15.6",
+          "buildVersion": "46",
+          "buildNumber": "46"
+        },
+        {
+          "version": "0.2.32",
+          "date": "2026-12-02T19:24:28Z",
+          "downloadURL": "https://github.com/sezkc16/anibee/releases/download/v0.2.32/AniBee-0.2.32-unsigned.ipa",
+          "size": 22717439,
+          "localizedDescription": "What's new since v0.2.29\r\n\r\n- Picking a season now plays episodes from that season — earlier it always played Season 1.\r\n- Episode lists now show the real titles, posters and dates for the season you picked.\r\n- Hindi dubbed anime now plays in the app — choose Dub for Hindi audio, or Sub for the original audio.\r\n\r\n\r\nSideload the IPA with ESign, SideStore or AltStore.",
+          "minOSVersion": "15.6"
+        },
+        {
+          "version": "0.2.29",
+          "date": "2026-11-26T19:57:52Z",
+          "downloadURL": "https://github.com/sezkc16/anibee/releases/download/v0.2.29/AniBee-0.2.29-unsigned.ipa",
+          "size": 22697290,
+          "localizedDescription": "AniBee 0.2.29 — bundled provider config only (personal build).",
+          "minOSVersion": "15.6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "AniCh",
       "bundleIdentifier": "app.anich",
       "developerName": "Sle2p",
@@ -483,6 +525,48 @@
         "https://raw.githubusercontent.com/Apollo-Reborn/Apollo-Reborn/main/img/avatar-profile.jpg",
         "https://raw.githubusercontent.com/Apollo-Reborn/Apollo-Reborn/main/img/avatar-comments.jpg",
         "https://raw.githubusercontent.com/Apollo-Reborn/Apollo-Reborn/main/img/translation.jpg"
+      ]
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 应用下载与签名工具",
+      "localizedDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+      "tintColor": "#D32E2B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-08T18:20:22Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
+          "size": 68041200,
+          "localizedDescription": "```js\r\n\r\n1.改进：进入和弹出灵动岛UI效果\r\n2.改进：签名页-签名历史，多选\r\n\r\n```",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "3.0.9",
+          "date": "2026-12-06T21:53:18Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
+          "size": 67997673,
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.修改：下载页-下载任务-下载曲线UI\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"1241\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0157f5c9-a778-4122-84e4-03bae52b0d72\" />",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "3.0.8",
+          "date": "2026-12-06T10:06:00Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.8/APP_3.0.8.ipa",
+          "size": 67946056,
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.修改：ADIKit 工具链\r\n\r\n```",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/3.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/4.webp"
       ]
     },
     {
@@ -785,6 +869,52 @@
       ]
     },
     {
+      "name": "BiliSail",
+      "bundleIdentifier": "dev.bilisail.bilisail",
+      "developerName": "CKopoer",
+      "subtitle": "专注观看体验的跨平台 Bilibili 第三方客户端",
+      "localizedDescription": "支持视频、影视、直播和课程播放，提供多标签浏览、弹幕、云端观看历史、本地续播，以及下载队列和离线播放。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
+      "tintColor": "#27B968",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-12-08T17:42:34Z",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B8/BiliSail-1.3.2%2B8-ios-arm64-unsigned.ipa",
+          "size": 48747300,
+          "buildVersion": "8",
+          "buildNumber": "8",
+          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.2+8 · 投屏遥控与连续播放 ⛵**\n\n本次汇总自 1.3.2+7 以来的更新。投屏后可直接在播放页遥控电视、选集和切换画质，稍后再看、收藏等队列可以在电视上接着播。空降助手新增自定义服务器，App 推荐和 Android 音频输出也更新了默认值。\n\n**📺 投屏遥控与连播**\n\n- **播放页遥控**连接电视后，普通播放和全屏共用遥控界面，可查看电视上的节目和进度、暂停、继续或结束投屏。点播可拖动进度并选择分 P、合集条目、影视剧集或队列中的视频。支持弹幕控制的接收端还可直接开关电视弹幕。\n- **投屏连续播放**点播投屏沿用当前的播放模式、队列顺序和连播设置。云视听小电视临近片尾时会预取下一条，等当前节目播完再切换，保留完整片尾。\n- **云视听进",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-11-29T07:47:30Z",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.1%2B2/BiliSail-1.3.1%2B2-ios-arm64-unsigned.ipa",
+          "size": 48545663,
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **本次升级将默认界面字体从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n> \r\n> **1.3.0及以前旧版本升级后需要重新登录哔哩哔哩账号，才能正常使用APP推荐** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.1+2 · 新增精选视频流，改进播放与音频恢复 ⛵**\r\n\r\n本次汇总自 1.3.1+0 以来的更新。新增「精选」和「上下滑观看」，可按设备选择视频流来源。点播和直播在部分断流场景下可以自动恢复，Android、macOS 和 iOS 更新了音频输出，并修复部分 7.1 杜比全景声片源的识别或播放问题。\r\n\r\n**✨ 精选与推荐**\r\n\r\n- **精选视频流**从底栏或侧栏进入，一屏播放一条视频。手机可上下滑，桌面可用滚轮或 ↑／↓ 切换。当前视频播完后自动循环，切到其他页面再回来会保留当前视频、进度和暂停状态。在精选页再次点击「精选」可换一批。\r\n- **精选来源**在「设置 → 推荐流 → 精选视频流来源」选择跟随平台、桌面端精选接口或移",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-11-23T16:22:17Z",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.0%2B8/BiliSail-1.3.0%2B8-ios-arm64-unsigned.ipa",
+          "size": 39597042,
+          "buildVersion": "8",
+          "buildNumber": "8",
+          "localizedDescription": "**BiliSail 1.3.0+8 · 离线可选集，界面可缩放 ⛵**\r\n\r\n本次预览版汇总自 1.3.0+6 以来的更新。离线播放页可以按作品选集、切换本地版本，评论可以保存成图片。新增界面缩放和播放标签静音，改进 iOS 侧滑返回，并更新了各平台的播放后端。\r\n\r\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\r\n\r\n**📥 下载与离线播放**\r\n\r\n- **离线选集**在播放页即可浏览当前作品已下载的剧集、分 P 或合集，也可从「全部下载」展开其他作品并切换播放。新下载会保存可用的作品简介、合集归属和剧集分区，断网时也能查看。\r\n- **本地版本与续播**同一集或同一 P 的不同画质、编码或封装归在同一条目下，可以手动选版本。列表内切换时优先沿用当前版本的画质、编码和封装。上一项、下一项和自动连播按当前作品的本地顺序进行。\r\n- **下载中心**「已完成」新增「全部」「视频」「番剧」「国创」「影视」分类，可与搜索一起使用。\r\n\r\n**🎬 播放与直播**\r\n\r\n- **原生播放器**切换至 Predidit 的 media-kit。Windows 改用 D3D11／gpu-next 渲染，更新窗口缩放、暂停时拖动进度和退出时的视频纹理处理。Android 继续支持 MediaCodec 直出，并更新首帧确认逻辑。\r\n- **播",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/2.webp"
+      ]
+    },
+    {
       "name": "BiliSponsorBlock",
       "bundleIdentifier": "tv.danmaku.bilianime",
       "developerName": "lcmovie",
@@ -928,12 +1058,20 @@
       "name": "CarWithin",
       "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
       "developerName": "xmz28",
-      "subtitle": "在 iPhone 上直接运行 CarPlay，可投屏到摩托车仪表",
-      "localizedDescription": "CarWithin 能在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife，并兼容春风、极核、九号等多款摩托车仪表，把 CarPlay 界面投到仪表上显示。开源项目，发布的是未签名 IPA，需自行签名安装。",
-      "iconURL": "https://raw.githubusercontent.com/xmz28/CarWithin/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "subtitle": "在 iPhone 上运行并操作 CarPlay",
+      "localizedDescription": "CarWithin 可在 iPhone 本机运行和操作 CarPlay，也可将画面投送到局域网内的车机、平板、电脑或其他手机。浏览器接收端支持触控回传。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
       "tintColor": "#53C633",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-09T07:53:49Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.1/CarWithin-1.1.1-unsigned.ipa",
+          "size": 6526550,
+          "localizedDescription": "# CarWithin iOS 1.1.1（构建 25）\n\n- **车型预设导入与更新**：可在「设置 → 车型预设」从本地 `.cwprofile` 文件、GitHub 链接或二维码添加车型。导入档位优先显示在「当前输出」顶部，支持单档与分组子菜单、左滑删除及 GitHub Release 自动检查更新（地址、端口或协议规则变更需手动确认）。\n- **声明式协议引擎**：扩展可导入协议能力，支持声明 TCP／UDP 控制报文模板、心跳、长度前缀与偏移应答匹配、UDP 视频分片（H.264／JPEG）及独立的 CarPlay 源画布尺寸。第三方预设开发规范与公开示例见 [`docs/vehicle-presets.md`](https://github.com/xmz28/CarWithin/blob/v1.1.1/docs/vehicle-presets.md) 与 [`Examples/VehiclePresets`](https://github.com/xmz28/CarWithin/tree/v1.1.1/Examples/VehiclePresets)。\n\n## 安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。\n\n已在九号 5 寸仪表上验证声明式协议预设实车出",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-08T03:29:35Z",
@@ -949,17 +1087,11 @@
           "size": 5580347,
           "localizedDescription": "# CarWithin iOS 1.0.11（23）\n\n- 新增台铃 7 寸、升仕 150D、极核 AE3／AE3i 5 寸实验档。台铃 7 寸和升仕 150D 已通过模拟仪表测试，仍待实车确认出画。\n- 修正极核 AE5i Pro 与贝纳利 552X 24 款通用档的初始画布。\n- 改善九号 5／7 寸回连。首驱控制通道断开后，如果画面仍能发送，会继续投屏。春风及极核 6.2 寸回连超时后，开启自动启动的设备可在重新检测到仪表时再次启动。\n- 灵动岛与实时活动在全新安装时默认关闭，保留已有设置。\n\n下载 IPA 后用原来的工具签名，覆盖更新时沿用原先的 Bundle ID 和签名配置。IPA 内置本机 CarPlay 所需的 MFi 配件身份。源码构建与开发测试见 [SOURCE-BUILD.md](https://github.com/xmz28/CarWithin/blob/v1.0.11/SOURCE-BUILD.md)。",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.10",
-          "date": "2026-12-04T08:31:43Z",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.10/CarWithin-1.0.10-unsigned.ipa",
-          "size": 4659063,
-          "localizedDescription": "## CarWithin iOS 1.0.10\r\n\r\n- **新增仪表档位**：张雪 820R、极核 AE6 Pro、五羊本田 NWG150（实验）和豪爵 UFR150 VVL（实验）。后两款本轮已通过手机兼容性检查，仍待实车长测。\r\n- **仪表回连**：改善凯越 450RR 曼岛Ⅱ H.264 档、极核 6.2 寸和春风 5／6.2 寸断线后的恢复。\r\n- **快捷指令与实时活动**：可用快捷指令打开 App 或启停投屏。可分别选择在悬浮窗和实时活动显示电池数据。\r\n- **车把按键**：极核 AE6 Pro 支持仪表按键透传。音量键兼容模式可用经典、Siri＋主页预设，也可自定义单击和双击映射。\r\n- **BMS**：扫描中的设备按首次发现顺序排列。新增部分蚂蚁保护板的蓝牙通道及旧版数据帧读取。\r\n\r\n最低安装目标为 iOS/iPadOS 16.0。下载未签名 IPA 后自行签名，覆盖安装时沿用原有 Bundle ID 和兼容的签名方式。\r\n\r\n感谢 [Kisscor](https://github.com/xmz28/CarWithin/pull/181)、[evansFang](https://github.com/xmz28/CarWithin/pull/138) 和 [chang797](https://github.com/xmz28/CarWithin/pull/",
-          "minOSVersion": "16.0",
-          "buildVersion": "22",
-          "buildNumber": "22"
         }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/images/main.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/images/settings.webp"
       ]
     },
     {
@@ -1079,6 +1211,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "1.51.1",
+          "date": "2026-12-09T01:28:30Z",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.1/coolapk-v1.51.1-ios-arm64-unsigned.ipa",
+          "size": 9374442,
+          "localizedDescription": "## v1.51.1 更新日志\r\n\r\n比较范围 `v1.51.0 → v1.51.1`\r\n\r\n### 新增\r\n\r\n- 移动端新增震动反馈，覆盖点赞、收藏、关注、投票等互动，以及下拉达到刷新阈值时。可在外观设置中开启「按钮震动反馈」，默认关闭。\r\n\r\n### 修复\r\n\r\n- 修复 Android 从动态详情返回首页时闪白的问题。\r\n- 修复评论菜单的复制行为。选中文字时只复制当前评论的选中内容，未选中时复制整条评论的纯文本并保留换行。",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.51.0",
           "date": "2026-12-07T07:23:34Z",
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0/coolapk-v1.51.0-ios-arm64-unsigned.ipa",
@@ -1092,14 +1232,6 @@
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0/coolapk-v1.50.0-ios-arm64-unsigned.ipa",
           "size": 9337118,
           "localizedDescription": "## v1.50.0 更新日志\r\n\r\n范围：`v1.49.0 → v1.50.0`\r\n\r\n### 新增\r\n\r\n#### 发帖与创作\r\n- 支持发布提问，并在输入时实时查找相似问题。\r\n- 支持发起投票及查看投票选项详情。\r\n- 支持发布二手商品并管理在售交易（改价、状态管理及按配置查看回收参考价）。\r\n- 支持创建并提交正式话题。\r\n\r\n#### 动态与评论\r\n- 动态详情新增「相关阅读」，并缓存已获取的推荐内容。\r\n- 支持查看动态修改历史版本详情。\r\n- 支持管理单条动态的可见范围与评论权限。\r\n- 支持回复转发、单独查看评论会话页及举报单条评论。\r\n\r\n#### 私信与通知\r\n- 私信支持云端置顶会话、批量管理会话及删除单条消息。\r\n- 私信收件箱支持按联系人、未读和草稿筛选。\r\n- 私信支持会话内及跨会话搜索定位消息，并汇总会话内的图片与链接。\r\n- 私信支持分享动态、回复和应用卡片。\r\n- 通知支持查看收到的回复并直达楼中楼，支持单条通知管理。\r\n- Android 端支持在系统通知栏直接快捷回复私信和评论。\r\n\r\n#### 社区探索与个人内容\r\n- 新增点评广场，并支持搜索点评对象。\r\n- 支持查看话题、应用、问题和数码产品的关注者列表。\r\n- 支持邀请酷友推荐好物榜单及调整好物清单商品顺序。\r\n- 应用详情支持加入应用集、调整应用集顺序及对比两个历史版本。\r\n- 新增",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.49.0",
-          "date": "2026-11-30T04:33:25Z",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
-          "size": 8953801,
-          "localizedDescription": "# v1.49.0 更新日志\r\n\r\n比较范围：`v1.48.0 → v1.49.0`\r\n\r\n## 新增\r\n- 支持 HDR 图片显示，默认开启，可在内容偏好中关闭。\r\n- 支持用 `Ctrl+Shift+T` 恢复最近关闭的标签页。\r\n\r\n## 优化\r\n- 调整桌面图片查看器顶栏，看图时可以直接拖动和控制窗口。\r\n\r\n## 修复\r\n- 修复选中动态用户名时误跳转的问题，个人主页支持右键复制用户名。\r\n- 修复装备页保存或移除装备时提示「请求不合法」，以及 Android 装备缩略图破图的问题。",
           "minOSVersion": "14.0"
         }
       ],
@@ -1753,6 +1885,13 @@
       "category": "other",
       "versions": [
         {
+          "version": "2.10.1",
+          "date": "2026-12-09T05:49:34Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added app update checker inside of library.\r\n* Added option to merge entitlements inside of signing options.\r\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\r\n* Added Korean localization by @seomin0610 in #674\r\n* Added an alert before initiating a download via URL scheme.\r\n* Added minimum iO"
+        },
+        {
           "version": "2.9.0",
           "date": "2026-07-05T02:11:53Z",
           "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
@@ -1765,13 +1904,6 @@
           "downloadURL": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
           "size": 14242031,
           "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for Catalyst targets.\r\n* Added ability to rename existing certificates.\r\n* Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\r\n\r\n## New Contributors\r\n* @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624\r\n\r\n**Full Changelog**: https://gith"
-        },
-        {
-          "version": "2.7.0",
-          "date": "2026-04-05T16:01:10Z",
-          "downloadURL": "https://github.com/claration/feather/releases/download/v2.7.0/Feather.ipa",
-          "size": 14154834,
-          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for using remote pairing on 17.4+, for 17.3 and below, use a standard pairing file.\r\n* Added more recommended sources by @CelloSerenity in https://github.com/CLARATION/Feather/pull/585\r\n* Added option to inject into all available extensions within an app by @waruhachi in https://github.com/CLARATION/Feather/pull/592\r\n\r"
         }
       ]
     },
@@ -2155,6 +2287,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.7.0",
+          "date": "2026-12-08T18:58:15Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.7.0/HGhubX_3.7.0_ios.ipa",
+          "size": 6956906,
+          "localizedDescription": "# HGhubX v3.7.0\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），新增 `hghubx://import` 深链导入预览卡片、统一流级媒体解密管线 `PlayInfo.decrypt`、HTTP 源按需人机验证与分源 Cookie 导入、跨平台深链导入与标签页/作者目录服务端排序，并完成覆盖前端合成、播放管线、本地媒体代理、QuickJS 运行时与多端原生壳的全栈降温降耗与性能优化，同时集中修复 Linux 桌面深链丢参数与 Wayland 窗口切前、Android 12 进设置闪退、Android 9/10 应用内更新签名校验、HarmonyOS 与桌面端浏览器模式验证窗及鸿蒙发布编译问题（Android TV 独立版同步发布 `tv-v3.7.0`）。\n\n## 新增与优化\n1. **`hghubx://import` 深链导入预览卡片与单次拉取暂存（#613）**：通过深链导入视频源时，桌面端居中弹窗、移动端底部抽屉先静默拉取并完成静态清单校验与 Ed25519 验签（不执行插件初始化脚本），清晰呈现源名、版本、已装/可升级状态、作者、签名指纹、能力标签、访问域名与原始链接；多源分享包支持勾选筛选与「仅选新增与更新」，确认导入直接复用内存暂存包，避免重复请求远端地址。\n2. **统一流级声明式媒体解密管线",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.6.5",
           "date": "2026-12-08T10:25:59Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.5/HGhubX_3.6.5_ios.ipa",
@@ -2168,14 +2308,6 @@
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_ios.ipa",
           "size": 6889641,
           "localizedDescription": "# HGhubX v3.6.4\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），集中修复「局域网互联」在 Windows、Android 11+ 及虚拟网卡/桥接/VPN 环境下的 IP 识别问题、HarmonyOS 导出诊断日志插件未安装报错与 ShareKit 系统分享、Linux 开启播放诊断日志导致直链 MP4 时长锁死与首帧连跳问题，并支持桌面端预览包直接验签升级至正式版（Android TV 同步发布 `tv-v3.6.3`）。\n\n## 新增与优化\n1. **HarmonyOS NEXT 原生系统分享面板（#582）**：鸿蒙端「导出诊断日志」优先接入原生 `@kit.ShareKit` 弹出系统分享面板，并保留 `sendData` 与 `DocumentViewPicker.save` 另存为回退。\n2. **脱敏局域网检测诊断摘要（#584）**：开启诊断日志后，打开「局域网互联」或刷新设备会向导出日志写入不含 IP、MAC 或 Wi-Fi 名称的 `lan.detect` 过滤计数摘要，便于快速定位复杂网络环境问题。\n3. **桌面端 `test-pre` 预览包支持应用内验签升级正式版（#581）**：预览通道构建的 Windows、macOS、Linux 桌面安装包已内置同一公开更新公钥，后续可直接",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.6.3",
-          "date": "2026-12-07T19:47:17Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.3/HGhubX_3.6.3_ios.ipa",
-          "size": 6879812,
-          "localizedDescription": "# HGhubX v3.6.3\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），全面细化接口与播放报错编号及排查指引，新增按视频源自适应封面比例、桌面三端「窗口置顶」与全端更新加速镜像回退，并集中修复小米 HyperOS 应用内更新安装冲突、Android 从第三方应用导入 JSON 卡深蓝屏、浏览器模式 Cloudflare 验证窗与视频源空列表误报正常问题（Android TV 同步发布 `tv-v3.6.2`）。\n\n## 新增与优化\n1. **报错类型细化、专业编号与排查建议（#580）**：本地媒体代理新增脱敏结构化错误码响应头透传（不含 URL 或凭据），将接口与播放器原先笼统的 `SEC_POLICY` 与 `MEDIA_NET` 细分为 `SEC_POLICY_HTTPS_DOWNGRADE`/`SEC_POLICY_HTTPS_ONLY`/`SEC_POLICY_PRIVATE_ADDR`/`SEC_POLICY_ALLOWLIST`、`HTTP_401`–`HTTP_504`、`MEDIA_PLAYLIST_HTML`/`MEDIA_PLAYLIST_INVALID`/`MEDIA_UNWRAP_FAILED`/`MEDIA_KEY_ERROR`/`MEDIA_SEG_NET`/`MEDIA_CODEC`",
           "minOSVersion": "15.0"
         }
       ],
@@ -2256,6 +2388,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "0.2.0",
+          "date": "2026-12-08T21:41:15Z",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.0/iBuilder-0.2.0.ipa",
+          "size": 72644378,
+          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **iBuilderNX 0.2.0 replaces iBuilder 0.1.x.** Same bundle id `dev.ibuilder.app`, so SideStore offers it as an update and Documents (saves, `prod.keys`) is kept. **Games built by 0.1.x come from another engine and must be rebuilt once**: the app shows a banner on each of them.\n\n**New**\n- **New app and compiler architecture**: a native SwiftUI app driving the Rust core, the engine host at",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1.8",
           "date": "2026-11-23T14:31:19Z",
           "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.1.8/GameApp-rust-20261123-142811-rustcf3c2f55.ipa",
@@ -2269,14 +2409,6 @@
           "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.1.7/GameApp-rust-20261122-195251-rust2353f307.ipa",
           "size": 40973312,
           "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n**New**\n- **No rebuild after an app update** that does not change what a built game is made of (a new *framework id*: host, rewriter, assembler, signer, profiles, game tables). The first update to 0.1.7 still rebuilds each game once.\n- **Beach Buggy Racing 2**: shaders read from Vector Unit's `.apf` archives (0 → 496), and the game no longer quits at start (engine: the friends notification queue opens o",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.4",
-          "date": "2026-11-22T16:28:12Z",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.1.4/GameApp-rust-20261122-162610-rust7d81008a.ipa",
-          "size": 40938569,
-          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n**New: iPhone 12 and later**\n- **GPUs without BC textures** (A14–A16, e.g. iPhone 12–15 non-Pro, A14–A16 iPads) now take the engine path ported from the community fork [mianmuhammadse/nxnative `no-bc`](https://github.com/mianmuhammadse/nxnative/tree/no-bc) (MIT): BC1–5 decoded on the GPU at upload, BC1/2/3 stored as ASTC 4x4 (a quarter of the memory), CPU only for BC6H/BC7/3D. Automatic. `DM_NO_BC_GPU=0",
           "minOSVersion": "26.0"
         }
       ],
@@ -2514,6 +2646,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.19",
+          "date": "2026-12-09T04:03:51Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
+          "size": 60729074,
+          "localizedDescription": "### i短剧 v1.0.19\n\n本版本新增全端应用更新检测与自动检测开关，重点修复 PC 桌面端播放流代理偶发打开失败问题，并加固跨端同步与 Windows 便携包分发完整性。\n\n#### 全端新增：应用更新检测与自动检测开关\n- **iOS / iPadOS**：在「我的 → 版本与更新」新增应用更新检测、**自动检测更新**开关及可选 GitHub 更新加速镜像；支持发现新版本弹窗查看更新说明、下载 `.ipa` 安装包、前往发布页或忽略当前版本。\n- **Android（手机 / 平板 / 电视）**：在「我的」与电视端「片源与更新」新增**自动检测更新**开关（关闭后启动零请求，仍可随时手动检查），并补齐 Android TV 启动自动检测与更新弹窗。\n- **PC 桌面端（macOS / Windows）**：在「设置与同步 → 软件更新」新增更新检测、**启动时自动检测更新**开关与更新加速镜像配置，自动匹配 macOS `.dmg` / Windows `.zip` 安装包并支持一键打开下载。\n\n#### PC 桌面端播放与分发修复\n- **本地流代理稳定性修复**：将流令牌表与图片令牌表彻底隔离并改用有序 LRU，消除浏览封面/预载分集时随机淘汰当前播放流令牌导致的 `Failed to open http://127.0.0.1:<port>/stream/..",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.18",
           "date": "2026-12-07T08:37:50Z",
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
@@ -2527,14 +2667,6 @@
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/STV-1.0.17b18-unsigned.ipa",
           "size": 60658759,
           "localizedDescription": "### i短剧 v1.0.17\n\n本版本为紧急稳定性与界面修复版本，修复了 **iOS 详情页右滑返回必现闪退** 与 **音乐发现页「每日推荐 / 私人 FM」卡片大小不一致（#99）** 问题。\n\n#### iOS 紧急修复\n- **修复详情页右滑返回闪退回桌面**：修复 v1.0.16 新增的 `NavRootLifecycleObserver` 在 `transitionCoordinator.animate(alongsideTransition:completion:)` 回调中把转场上下文 `ctx` 捕获到 `DispatchQueue.main.async` 后再访问 `ctx.isCancelled` 导致的 Use-After-Free（`EXC_BAD_ACCESS / SIGSEGV`）崩溃，改为同步提取转场取消状态并延后主队列同步导航深度；补充详情页左边缘右滑返回、取消右滑及点击返回的 UI 回归测试。\n\n#### Android / iOS 体验修复\n- **修复音乐页「每日推荐」与「私人 FM」卡片高度不一致（#99）**：\n  - Android 端为双卡并排 `Row` 补充 `IntrinsicSize.Min` + `.fillMaxHeight()` 等高约束，优化「每日推荐」卡片内部垂直排布与标题单行截断。\n  - iOS 端为双卡 `H",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.16",
-          "date": "2026-12-07T03:50:27Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.16-release/STV-1.0.16b17-unsigned.ipa",
-          "size": 60661994,
-          "localizedDescription": "### i短剧 v1.0.16\n\n本版本汇总修复了 **HyperOS 3 / Android 16 冷启动闪退加固、汽水音乐扫码登录、长视频进度条拖动回跳、安卓自动旋转来回翻转、iOS 全屏状态栏异常（#97）与导航栏偶发消失、以及详情页换源片源上限（#98）** 等问题。\n\n#### Android 稳定性与体验修复\n- **HyperOS 3 / Android 16 冷启动防闪退加固**：\n  - 修复自研 AGSL 液态玻璃管线中的嵌套 `RenderNode.beginRecording()` 与极小缩放矩阵绘制，并为所有 `RuntimeShader`、`RenderEffect`、`Haze` 模糊及弹窗 `FLAG_BLUR_BEHIND` 补充异常熔断与即时降级保护。\n  - 新增冷启动首帧渲染看门狗（`GlassRenderSafety`）：若特定系统/GPU 驱动在首帧发生原生 `RenderThread` 崩溃，下次启动将自动切换为安全渲染模式（纯 Compose 半透明样式，跳过全部离屏 `RenderNode` / AGSL / Haze 模糊），并在系统或应用更新后自动重新探测；同时支持未捕获异常落盘至 `files/last_crash.txt`。\n- **自动旋转防来回翻转**：统一非播放态手机竖屏锁定逻辑与全屏切换期方向过渡锁，修复开启系统自动",
           "minOSVersion": "16.0"
         }
       ],
@@ -2725,6 +2857,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.3.9",
+          "date": "2026-12-09T04:26:14Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.9/LaunchShield-0.3.9-unsigned.ipa",
+          "size": 3202482,
+          "localizedDescription": "LaunchShield 0.3.9 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.3.9 正式版：备份占的空间，现在能清干净了\r\n本版重点：\r\n备份删光了、系统却还报 LaunchShield 占着一大块地方：一是老版本留下的备份文件夹没了记录也没人清，二是底层通道的写前快照库只进不出（真机实测积压到 5.52 GB）\r\n现在备份为空时，备份页最上面多了一个「清理残留备份文件」：点下去两处一起清，进度条按腾出的大小走，删完弹窗告诉你删了几个、腾出多少；带冻结标志、普通删法删不掉的，会先清标志再删\r\n清理带内存闸门：逐个删、可用内存不够时自己停下报数，不会被系统杀掉；启动时也会顺手清一次过期的快照\r\n有备份的时候这个按钮不显示，现存的备份一份都不会动\r\n0.3.8 的内容都在：列表里找不到应用的三条路、日志页「导出日志」、版本号新样式\r\n-->\r\n\r\n\r\n- 新增「清理残留备份文件」：备份为空时，备份页顶部出现这个按钮，一次清两处。一是老版本留下的备份文件夹——记录删掉之后还留在磁盘上一直占地方；二是底层通道的写前快照库（Documents/Backups）：每次改文件前拍的快照本该写完就回收，但快照副本带着原件的冻结标志，回收和清理都删不动、错误还被吞掉，库只进不出，真机实测积压 5.52 GB、六万多个文件。点按钮就把两处逐个删掉：删之前先清标志，进度",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.8",
           "date": "2026-12-07T16:33:12Z",
           "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.8/LaunchShield-0.3.8-unsigned.ipa",
@@ -2738,16 +2878,6 @@
           "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.7/LaunchShield-0.3.7-unsigned.ipa",
           "size": 3165910,
           "localizedDescription": "LaunchShield 0.3.7 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.3.7 正式版：备份校验三处误报修好，应用内更新更稳\r\n本版重点：\r\n之前有三处拿备份做校验的地方算错了，会误报失败：LaunchHack 精确同步、「重新去除」、还有「复发重冻」——重冻那处更麻烦，校验失败前就把旧备份换掉了，现在改成先验好新备份、确认无误才换旧的\r\n更新下载更稳了：服务器给错文件会当场认出来、自动换下一个地址；下完还会核对大小和指纹，对不上不装；能翻的发行历史也从最近 10 个放宽到 100 个，免得明明有新版却说没更新\r\n别的小修：备份索引读不出来时不再误删备份文件；应用路径查不到的结果不再缓存五分钟\r\n-->\r\n\r\n\r\n- 备份校验三处误报修好：LaunchHack 精确同步、「重新去除」、「复发重冻」以前都会拿一份真实指纹去和备份记录里故意留空的指纹比，永远对不上、永远报失败。最麻烦的是「复发重冻」：它在校验之前就把旧备份记录删了、新备份登记了，校验再一失败，原始备份就被复发后的文件悄悄换掉。现在改成：先算好新备份的指纹、验过没问题，最后才换旧记录。\r\n- 应用内更新下载加固：下载时先看服务器状态，给错文件（比如 404）立刻认出来换下一个地址，不再把错误页面当安装包；下载完按发行页登记的大小和 SHA-256 指纹核对，对不上就删掉换地址；更新检",
-          "minOSVersion": "17.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
-        },
-        {
-          "version": "0.3.6",
-          "date": "2026-12-03T11:51:29Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.6/LaunchShield-0.3.6-unsigned.ipa",
-          "size": 3158875,
-          "localizedDescription": "LaunchShield 0.3.6 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.3.6 正式版：版本号更新，内容与 0.3.5 一致\r\n本版重点：\r\n三条线一起升版本号，正式版升到 0.3.6\r\n应用功能和界面与 0.3.5 相同，没有其他改动\r\n-->\r\n\r\n\r\n- 本版只是升版本号，应用内容与 0.3.5 完全一致。\r\n- 主页顶部「关于作者」卡片照旧：作者 soci-art；「开源仓库」一行点开就是本项目的 GitHub 仓库页；卡里写明「此APP为开源项目，永久免费」。\r\n- 全盘扫描确认提示的文案照旧：中途把应用关掉，下次打开能接着扫；要是点了「停止」，下次得从头扫。",
           "minOSVersion": "17.0",
           "buildVersion": "1",
           "buildNumber": "1"
@@ -2805,6 +2935,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.69",
+          "date": "2026-12-09T05:42:10Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa",
+          "size": 37302136,
+          "localizedDescription": "### 新功能\n\n- 画中画小窗显示字幕：选了人工 / AI 字幕（含双语和导入的字幕）后，mpv 和系统播放器两个内核的小窗里都会跟着显示，切字幕、拖动、倍速都同步。\n- 杜比全景声：mpv 内核自己解 E-AC-3 / AC-3 音轨，不再悄悄换成系统播放器。连着蓝牙耳机时按 5.1 多声道输出，AirPods 等耳机可以打开空间音频（还没在 AirPods 上实测，欢迎反馈）；用扬声器时照旧混成立体声，并做了归一化，不再爆音。系统播放器只给多声道音轨开空间音频，普通立体声不再被空间化。\n- 竖屏刷视频：\n  - 新增「竖屏播完自动翻页」开关。\n  - 新增「单双击」设置：默认单击暂停、双击点赞；也可以改成双击暂停、单击进入沉浸（清屏）。在竖屏右上角 ⋯ 菜单和播放设置里都能改。\n  - 评论区会记住看到的楼层，关掉再打开还在原处。\n- 竖屏视频点标题打开的面板照官方客户端重做：\n  - 「简介 / 评论」两个标签，可点也可横滑。\n  - 简介里有标题、播放 / 弹幕 / 日期 / BV 号和合集入口，下面是两列相关视频，点一个就在竖屏里接着播。\n  - 面板默认占屏幕约三分之二，右上角按钮展开或收起，下滑关闭。\n  - iPad 和折叠屏内屏上放在右侧栏。\n\n### 改进\n\n- 动态页：\n  - 手机头像栏里的直播收进一格，点一下展开或收起。\n  - 有更新的 UP 主排在前",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.68",
           "date": "2026-12-08T01:49:12Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
@@ -2818,14 +2956,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.67/LiLite-1.0.67-unsigned.ipa",
           "size": 37003036,
           "localizedDescription": "### 新功能\n\n- 接力（Handoff）：在 iPhone 上看的视频、番剧、竖屏视频或直播间，可以在 iPad 等另一台设备上从程序坞接着打开，视频从同一进度继续。另一台设备没装轻哩时会打开 bilibili.com 的同一页面。两台设备上的轻哩需要用同一个签名团队签名，接力才能互通。\n- 竖屏视频：点标题会打开简介，有完整标题、播放数、弹幕数、发布日期、BV 号和简介，下面接着是评论，视频照常播放。iPad 上仍是原地展开标题。\n- 设置 › 详情与播放控制 里加了两个开关：\n  - 「离开视频页时恢复亮度」：默认打开，和以前一样。关掉后，在画面上滑动调的亮度离开视频页后保持不变。\n  - 「界面保持竖屏」：默认关闭，只在手机上有。打开后侧躺时首页等页面不跟着转，全屏播放照常横过来。\n\n### 改进\n\n- 合集面板：正在播放的多 P 视频会把分 P 铺成网格，当前这一 P 高亮并滚到中间。标题里本来就带 P 号的，不再显示成「P1 【P1】…」。\n- 听视频：从视频切到听视频几乎立刻出声，从视频当前的位置接着播。\n- 顶栏渐变模糊：参照系统导航栏的柔和边缘重做。浅色下不再像盖了一层灰，深色下不再发黑。\n\n### 修复\n\n- 投币不再弹「非法访问」。投币需要账号完成过「我的 › 移动端授权」，没授权时会提示先去授权。\n- 非全屏播放时，选了字幕却不显示。\n- 扫一扫：扫电视、",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.66",
-          "date": "2026-12-06T15:00:56Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
-          "size": 35999434,
-          "localizedDescription": "### 新功能\n\n- 竖屏视频和视频详情页之间连贯播放：从详情页点「竖屏」、在竖屏里点「详情」或返回，播放器都不停、不重新加载、不黑屏。在竖屏里滑到别的视频再返回，详情页会接着放那一条。\n- 导航布局：主栏目可以加「消息」和「搜索」。加了「消息」后未读数标在消息上，「搜索」固定在底栏最后。主题包也可以给消息栏目配图标。\n- iPad 和 Duo：设置 › 内容与推荐 › 推荐过滤 里可以选「首页列数」（自动或 2–6 列，窗口变窄时自动减少）。\n\n### 改进\n\n- iPad 默认首页 4 列、动态瀑布流 2 列，原来是 5 列和 3 列。\n- 设置 › 外观与布局 里加回「顶栏渐变模糊」开关。打开后，首页和动态顶栏上的各个按钮各自悬浮，后面的列表渐变模糊。没手动设置过时，iPad 和 Duo 内屏默认打开，手机默认关闭（保持整条磨砂）。\n\n### 修复\n\n- iPad 上顶栏和系统标签栏在同一排时，频道条等横排标签的字不再发糊。\n- 视频页开「播放画面延伸到屏幕边缘」时，顶部阴影从画面最上沿开始画，状态栏下沿不再留一条硬线；返回键和右上角按钮回到同一行。\n- iPad 开「改用侧边栏」后，横屏显示左下角竖栏时，系统顶部标签栏不再一起出现；在视频页上转屏，顶栏也不会盖到视频页上。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltSto",
           "minOSVersion": "17.0"
         }
       ],
@@ -4736,7 +4866,7 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-07T10:51:27Z",
+          "date": "2026-12-09T03:49:12Z",
           "localizedDescription": "* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dyn",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
           "size": 65661138,
@@ -4844,6 +4974,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.7.0",
+          "date": "2026-12-09T05:08:14Z",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
+          "size": 17464944,
+          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added in-app updates to Android APKs from GitHub releases (@aaronbamblett)\n- Added in-app updates to Windows builds from GitHub releases (@aaronbamblett)\n- Added in-app updates to Linux AppImages from GitHub releases (@aaronbamblett)\n- Added **E-ink mode** under **Appearance** with a flat black and white theme, no animations, periodic screen refreshes and automatic e-ink display detection (@aaronbamblett)\n- Added paged lists and a **Go to page** dialog for Library, Browse and Updates in **E-ink",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.6.6",
           "date": "2026-12-02T17:52:32Z",
           "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
@@ -4857,14 +4995,6 @@
           "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.5/tsumiru-v1.6.5-ios.ipa",
           "size": 17346615,
           "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added **Per-category settings for sort and filters** to the Library, including changes made offline (@aaronbamblett)\n- Added notifications when a new Tsumiru or server version is out, with **Remind later** and **Ignore** (@aaronbamblett)\n- Added **Offset double spreads** to the paged reader for spreads that start on an odd page (@PainTownblue)\n\n### ⚙️ Changes\n\n- Made long strip taps and keys scroll by **Scroll distance** instead of a whole page (@aaronbamblett)\n- Changed **Keep screen on** to o",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.6.4",
-          "date": "2026-11-02T05:46:16Z",
-          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.4/tsumiru-v1.6.4-ios.ipa",
-          "size": 17154795,
-          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added MangaBaka tracking for servers that support it (@aaronbamblett)\n- Let Linux windows shrink to phone size, switching to the phone layout (@aaronbamblett)\n\n### 🚀 Improvements\n\n- Showed the number of extension updates on the **Extensions** tab (@aaronbamblett)\n- Gave desktop pages one consistent layout, with a single row top bar and content clear of the scrollbar (@aaronbamblett)\n- Gave Linux windows rounded corners and GNOME style window buttons (@aaronbamblett)\n- Showed the full sidebar fr",
           "minOSVersion": "14.0"
         }
       ],
@@ -4927,11 +5057,11 @@
       "category": "social",
       "versions": [
         {
-          "version": "355.0_1.13.1",
+          "version": "355.0_1.13.2",
           "date": "2026-11-26T19:39:30Z",
           "localizedDescription": "The most recent stable loader, currently discord-355.0-ios and discord-355.10-android-loader-1.13.0.",
           "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
-          "size": 85569830,
+          "size": 85561973,
           "minOSVersion": "16.0"
         }
       ],

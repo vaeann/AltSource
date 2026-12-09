@@ -1,19 +1,143 @@
 {
   "name": "热门应用源③",
   "subtitle": "第 3 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 138 个，按更新频率分成 3 个源，这里是第 3 个（38 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 141 个，按更新频率分成 3 个源，这里是第 3 个（41 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.3",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "dev.playport.app",
+    "org.provenance-emu.provenance",
+    "com.mystyle.purelive.liu",
     "com.wm0104.RepoPocket",
-    "com.neogamelab.neostation",
-    "pro.areu.rich4",
-    "com.sean.roamcontrol",
-    "ryuk2.anoxclan.com"
+    "com.neogamelab.neostation"
   ],
   "apps": [
+    {
+      "name": "Playport",
+      "bundleIdentifier": "dev.playport.app",
+      "developerName": "playportdev",
+      "subtitle": "未越狱跑 Windows 游戏",
+      "localizedDescription": "在未越狱的 iPhone 上运行 64 位与 32 位 Windows 游戏：从库里挑一个装到手机，接上手柄就能玩，游戏跑在手机自己的 CPU 与 GPU 上，不需要 PC 也不需要云。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/icon.webp",
+      "tintColor": "#C94135",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "date": "2026-11-02T10:13:17Z",
+          "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
+          "size": 413322913,
+          "localizedDescription": "# Playport 0.5.0: World of Warcraft, Red Dead Redemption 2, The Witcher 3: Wild Hunt – Remastered and touch controls\n<!-- date: 2026-11-02 -->\n\n**This is the big one. World of Warcraft is on your iPhone.** Install it straight from\nBlizzard through Playport's new **Battle.net** store, sign in and step into Azeroth. **Red\nDead Redemption 2** rides out of Arthur's cabin, **The Witcher 3: Wild Hunt – Remastered**\nplays in Kaer Morhen, and **no controller is needed any more**: on-screen touch controls\nwith three layouts, a full layout editor, a touch keyboard, controller mapping and gyro\naim. Add a",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2026-10-08T13:34:57Z",
+          "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.4.0/Playport-0.4.0.ipa",
+          "size": 672450129,
+          "localizedDescription": "# Playport 0.4.0: GOG, Epic Games and your own games\r\n\r\n**Playport is no longer only for Steam.** Sign in to **GOG** or **Epic Games** and\r\ninstall your games from there, or bring any DRM-free PC game from Files. Games now\r\nsign in to their store as they would on a PC.\r\n\r\n## Highlights\r\n\r\n### 🛒 GOG and Epic Games\r\nIn **Settings › Accounts**, next to Steam, you can now sign in to **GOG** and\r\n**Epic Games** (the setup checklist's Accounts step offers all three). Your Windows\r\ngames from each store show up in the Library, with their own filter and the store's\r\nartwork.\r\n\r\n- **Install, Update, Ve",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.3",
+          "date": "2026-10-05T20:29:19Z",
+          "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.3.3/Playport-0.3.3.ipa",
+          "size": 662021812,
+          "localizedDescription": "# Playport 0.3.3: JIT your way\r\n\r\n**Playport now works with the JIT tools you already use.** Its built-in JIT helper\r\nis still the easiest way to play. But if you already enable JIT with\r\n**StikDebug**, or run your apps inside **LiveContainer**, Playport now takes JIT\r\nfrom them too. You no longer need Playport's own pairing.\r\n\r\n## Highlights\r\n\r\n### 🔌 Choose where JIT comes from\r\nA new **JIT method** setting in **Settings › Setup check** (or press **X** on the\r\nsetup checklist's first step) offers three ways:\r\n\r\n| Method | What happens when you press Play |\r\n| --- | --- |\r\n| **Built-in** (defa",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/library.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/game-page.webp"
+      ]
+    },
+    {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "developerName": "Provenance-Emu",
+      "subtitle": "游戏 · 上游 Provenance-Emu",
+      "localizedDescription": "开源多平台模拟器前端，覆盖 FC、SFC、N64、PS1、PSP、NDS、街机等大量核心，统一界面并支持手柄\n\n上游项目：https://github.com/Provenance-Emu/Provenance\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://github.com/Provenance-Emu.png?size=460",
+      "tintColor": "#D236C5",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-03-14T02:17:44Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+          "size": 1076407494,
+          "localizedDescription": "## What's New in 3.3.0\n\nThis is a big one. Four months of work since 3.2.1 covering iCloud sync, a completely revamped tvOS interface, video filters, and a ton of core and stability fixes.\n\n### ☁️ iCloud / CloudKit Sync\n- ROMs, save states, BIOS files, and artwork now sync across devices via iCloud\n- Real-time download progress indicators when loading cloud save states\n- Auto BIOS sync on game load when available in iCloud\n- ROM metadata syncs alongside files\n- Artwork syncs after library updates\n- CloudKit records management tab in Settings\n- iCloud upsell UI for new users with empty librarie",
+          "minOSVersion": "16.0",
+          "buildVersion": "2852",
+          "buildNumber": "2852"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2025-11-23T18:54:37Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.2.1/Provenance-3.2.1-iOS.ipa",
+          "size": 1068698720,
+          "localizedDescription": "**Full Changelog**: https://github.com/Provenance-Emu/Provenance/compare/3.2.0...3.2.1\r\n\r\nBug fixes:\r\n\r\n- iPad skins fixed\r\n- Joystick in default skin fixed in landscape\r\n- Atari Lynx Retroach controls fixed\r\n- RetroAchievements login fixed\r\n- Skin selection and import UIs fixed\r\n- Skin rotation issues fixed\r\n- Skin previews fixed",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2025-11-20T20:56:43Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.2.0/Provenance-3.2.0-iOS.ipa",
+          "size": 1067861327,
+          "localizedDescription": "# Release 3.2.0\r\n\r\nWe're excited to announce Provenance 3.2.0, a major update focused on performance, skins, and quality of life improvements. This release brings highly requested features and fixes that make Provenance faster and more enjoyable than ever.\r\n\r\n## 🎨 Skins: Now Free for Everyone!\r\n\r\nThe biggest news: **Full skin support is now available to all users—no Provenance Plus required!** We believe everyone should enjoy customizing their gaming experience. However, if you love what we're building, please consider supporting the project through [Provenance Plus](https://apps.apple.com/us/",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "PureLive",
+      "bundleIdentifier": "com.mystyle.purelive.liu",
+      "developerName": "liuchuancong",
+      "subtitle": "多平台直播聚合",
+      "localizedDescription": "基于 Flutter 的开源直播聚合播放器，支持哔哩哔哩、虎牙、斗鱼、快手、抖音、网易 CC、Twitch 等平台，并可自定义 M3U 与 M3U8 直播源。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp",
+      "tintColor": "#BF2B6B",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.1.19",
+          "date": "2026-10-10T04:32:55Z",
+          "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
+          "size": 66858114,
+          "localizedDescription": "# 纯粹直播 v3.1.19\n|版本|下载地址|\n|---|---|\n|TV版|[pure_live_TV](https://github.com/liuchuancong/pure_live_TV/releases/latest)|\n|Windows/macOS/Android/iOS版|[pure_live](https://github.com/liuchuancong/pure_live/releases/latest)|\n### 🖥️ Windows 版\n- **Portable ZIP**：解压即用，无需安装\n- **EXE 安装包**：适合所有用户\n- **MSIX 包**：现代应用格式，支持干净卸载\n- 适配：Windows 10/11 x64\n### 🍎 macOS 版\n- macOS 桌面版\n- Universal：Apple Silicon + Intel\n- ZIP / DMG\n### 📱 Android 版\n- Android 8.0+（API 26，FFmpegKit 录制依赖要求）\n- ARM64-v8a\n- ARMv7\n- x86_64\n- 统一 SHA256 校验文件：[**ANDROID_SHA256SUM.txt**](https://github.com/liuchuancong/pure_live/releases/download/v3.",
+          "minOSVersion": "15.6"
+        },
+        {
+          "version": "3.1.18",
+          "date": "2026-10-08T06:21:08Z",
+          "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.18/PureLive-3.1.18-4107-ios-arm64-trollstore.ipa",
+          "size": 66861211,
+          "localizedDescription": "# 纯粹直播 v3.1.18\n|版本|下载地址|\n|---|---|\n|TV版|[pure_live_TV](https://github.com/liuchuancong/pure_live_TV/releases/latest)|\n|Windows/macOS/Android/iOS版|[pure_live](https://github.com/liuchuancong/pure_live/releases/latest)|\n### 🖥️ Windows 版\n- **Portable ZIP**：解压即用，无需安装\n- **EXE 安装包**：适合所有用户\n- **MSIX 包**：现代应用格式，支持干净卸载\n- 适配：Windows 10/11 x64\n### 🍎 macOS 版\n- macOS 桌面版\n- Universal：Apple Silicon + Intel\n- ZIP / DMG\n### 📱 Android 版\n- Android 8.0+（API 26，FFmpegKit 录制依赖要求）\n- ARM64-v8a\n- ARMv7\n- x86_64\n- 统一 SHA256 校验文件：[**ANDROID_SHA256SUM.txt**](https://github.com/liuchuancong/pure_live/releases/download/v3.",
+          "minOSVersion": "15.6"
+        },
+        {
+          "version": "3.1.17",
+          "date": "2026-09-27T13:09:49Z",
+          "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.17/PureLive-3.1.17-4106-ios-arm64-trollstore.ipa",
+          "size": 65187928,
+          "localizedDescription": "# 纯粹直播 v3.1.17\n|版本|下载地址|\n|---|---|\n|TV版|[pure_live_TV](https://github.com/liuchuancong/pure_live_TV/releases/latest)|\n|Windows/macOS/Android/iOS版|[pure_live](https://github.com/liuchuancong/pure_live/releases/latest)|\n### 🖥️ Windows 版\n- **Portable ZIP**：解压即用，无需安装\n- **EXE 安装包**：适合所有用户\n- **MSIX 包**：现代应用格式，支持干净卸载\n- 适配：Windows 10/11 x64\n### 🍎 macOS 版\n- macOS 桌面版\n- Universal：Apple Silicon + Intel\n- ZIP / DMG\n### 📱 Android 版\n- Android 8.0+（API 26，FFmpegKit 录制依赖要求）\n- ARM64-v8a\n- ARMv7\n- x86_64\n- 统一 SHA256 校验文件：[**ANDROID_SHA256SUM.txt**](https://github.com/liuchuancong/pure_live/releases/download/v3.",
+          "minOSVersion": "15.6"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/list.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/area.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/auth.webp"
+      ]
+    },
     {
       "name": "RepoPocket",
       "bundleIdentifier": "com.wm0104.RepoPocket",
@@ -553,7 +677,7 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-07T10:51:27Z",
+          "date": "2026-12-09T03:49:12Z",
           "localizedDescription": "* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dyn",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
           "size": 65661138,
@@ -661,6 +785,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.7.0",
+          "date": "2026-12-09T05:08:14Z",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
+          "size": 17464944,
+          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added in-app updates to Android APKs from GitHub releases (@aaronbamblett)\n- Added in-app updates to Windows builds from GitHub releases (@aaronbamblett)\n- Added in-app updates to Linux AppImages from GitHub releases (@aaronbamblett)\n- Added **E-ink mode** under **Appearance** with a flat black and white theme, no animations, periodic screen refreshes and automatic e-ink display detection (@aaronbamblett)\n- Added paged lists and a **Go to page** dialog for Library, Browse and Updates in **E-ink",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.6.6",
           "date": "2026-12-02T17:52:32Z",
           "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
@@ -674,14 +806,6 @@
           "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.5/tsumiru-v1.6.5-ios.ipa",
           "size": 17346615,
           "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added **Per-category settings for sort and filters** to the Library, including changes made offline (@aaronbamblett)\n- Added notifications when a new Tsumiru or server version is out, with **Remind later** and **Ignore** (@aaronbamblett)\n- Added **Offset double spreads** to the paged reader for spreads that start on an odd page (@PainTownblue)\n\n### ⚙️ Changes\n\n- Made long strip taps and keys scroll by **Scroll distance** instead of a whole page (@aaronbamblett)\n- Changed **Keep screen on** to o",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.6.4",
-          "date": "2026-11-02T05:46:16Z",
-          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.4/tsumiru-v1.6.4-ios.ipa",
-          "size": 17154795,
-          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added MangaBaka tracking for servers that support it (@aaronbamblett)\n- Let Linux windows shrink to phone size, switching to the phone layout (@aaronbamblett)\n\n### 🚀 Improvements\n\n- Showed the number of extension updates on the **Extensions** tab (@aaronbamblett)\n- Gave desktop pages one consistent layout, with a single row top bar and content clear of the scrollbar (@aaronbamblett)\n- Gave Linux windows rounded corners and GNOME style window buttons (@aaronbamblett)\n- Showed the full sidebar fr",
           "minOSVersion": "14.0"
         }
       ],
@@ -744,11 +868,11 @@
       "category": "social",
       "versions": [
         {
-          "version": "355.0_1.13.1",
+          "version": "355.0_1.13.2",
           "date": "2026-11-26T19:39:30Z",
           "localizedDescription": "The most recent stable loader, currently discord-355.0-ios and discord-355.10-android-loader-1.13.0.",
           "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
-          "size": 85569830,
+          "size": 85561973,
           "minOSVersion": "16.0"
         }
       ],
