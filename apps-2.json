@@ -1,19 +1,102 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 145 个，按更新频率分成 3 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 150 个，按更新频率分成 3 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.huami.gestultx",
+    "wiki.qaq.GhostRemote",
     "com.yoroin.globalrefresh",
     "me.rrmm.hongguo",
-    "com.henge.app",
-    "com.hentaipark.hentaiPark",
-    "com.example.HermesEnabler"
+    "com.henge.app"
   ],
   "apps": [
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huamidev",
+      "subtitle": "MobileGestalt 设备参数编辑器",
+      "localizedDescription": "可修改设备区域码、应用设备预设、备份与还原配置，支持 7 种语言。需要 iOS 26.0 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
+      "tintColor": "#2888B8",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-11-13T16:46:05Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "size": 6774794,
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview sn",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-11-12T17:14:29Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.7/GestaltX_1.0.7.ipa",
+          "size": 3563948,
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.0.7/CHANGELOG_ZH-CN.md)\r\n\r\nBuild `11130112`.\r\n\r\n### Fixed\r\n\r\n- Fix container discovery on iOS 27.3 so wallpaper and App Launch Images can locate their containers again.",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-11-11T03:45:16Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.5/GestaltX_1.0.5.ipa",
+          "size": 2942882,
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/144c0c44a762db616089faddfbc0581929ae1a0a/CHANGELOG_ZH-CN.md#105---2026-11-11)\n\nBuild `11111140`.\n\n### Added\n\n- Spanish localization, bringing the app to nine supported locales ([#97](https://github.com/huamidev/GestaltX/pull/97)).\n- iPhone Air model presets ([#92](https://github.com/huamidev/GestaltX/pull/92)) and a Japanese README ([#83](https://github.com/huamidev/GestaltX/pull/83)).\n\n### Changed\n\n- About now lists the supported OS as iOS / iPadOS 27.x. Installation remains\n  available on 26.x, where on-device MobileGestalt access is",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/images/home.webp"
+      ]
+    },
+    {
+      "name": "Ghost Remote",
+      "bundleIdentifier": "wiki.qaq.GhostRemote",
+      "developerName": "OwnGoal Studio",
+      "subtitle": "手机上的真终端",
+      "localizedDescription": "iGhostVT 是 iPhone、iPad 与 Mac 上的真实终端，渲染引擎与桌面版 Ghostty 同源。命令可以后台继续跑，切回来还能接着用，支持连接其他设备。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
+      "tintColor": "#36D2D0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.6.44",
+          "date": "2026-12-09T18:18:46Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-460/GhostRemote-1.6.44-460.ipa",
+          "size": 7364651,
+          "buildVersion": "460",
+          "buildNumber": "460",
+          "localizedDescription": "iGhostVT 1.6.44-460 rolls the latest 1.6.43 fixes into 1.6.44 — independent per-window sidebar state, refined Mac Settings sheets, and balanced Live Activity row widths; it connects to devices on any 1.6 release.\n\n- Sidebar visibility, width, and collapsed device groups are kept per window instead of shared across every open window, while newly opened windows inherit your last-used layout.\n- In Settings on the Mac, the MCP Server sheet aligns its Address label with the first address and places Forget All on the bottom-left footer opposite Done; Accessible Devices drops the duplicate aggregate ",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.6.43",
+          "date": "2026-12-09T16:43:56Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.43-459/GhostRemote-1.6.43-459.ipa",
+          "size": 7364653,
+          "buildVersion": "459",
+          "buildNumber": "459",
+          "localizedDescription": "iGhostVT 1.6.43-459 makes each window's sidebar state independent and refines two Mac Settings sheet footers; it connects to devices on any 1.6 release.\n\n- Sidebar visibility, width, and collapsed device groups are now kept per window instead of shared across every open window — toggling the sidebar, resizing it, or folding a device group only affects the active window, while each newly opened window inherits your last-used layout.\n- In Settings ▸ Advanced ▸ MCP Server on the Mac, Forget All now sits on the bottom-left side of the footer opposite Done, keeping the Authorized Apps row focused o",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.6.42",
+          "date": "2026-11-29T06:10:30Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.42/GhostRemote-1.6.42.ipa",
+          "size": 7316184,
+          "localizedDescription": "iGhostVT 1.6.42 lets Ghost Remote's bottom edge sit just above the Home indicator on an iPad and an iPhone Duo; it connects to devices on any 1.6 release.\n\n- In the sidebar layout, the terminal's last row and the settings gear now end as far above the Home indicator as the tab bar's capsule stands below the status bar, 16 pt on an iPad, instead of leaving a wider empty band at the bottom. The part of a row the terminal cannot fill now goes above the first row instead of below the last.\n- On an iPhone Duo's inner display held sideways, where there is no Home indicator, the terminal and sidebar ",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/images/main.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/images/settings.webp"
+      ]
+    },
     {
       "name": "GlobalRefresh",
       "bundleIdentifier": "com.yoroin.globalrefresh",
@@ -604,6 +687,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.20",
+          "date": "2026-12-10T07:38:32Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa",
+          "size": 60749124,
+          "localizedDescription": "### i短剧 v1.0.20\n\n本版本新增 PC 桌面端网络代理设置与 Intel（x86_64）Mac 安装包，修复桌面与 iOS 播放体验问题，并为插件短剧补齐「播完连刷下一季」。\n\n#### PC 桌面端：网络与代理\n- 设置页新增「网络与代理」：跟随系统代理 / 手动 HTTP·SOCKS5 / 强制直连三种模式，内置 Clash、Clash Verge、v2rayN 常用端口预设与连通性测试。\n- 插件、MacCMS、音乐、小说、WebDAV、应用内更新与本地流媒体代理统一走代理策略；手动 SOCKS5 使用 `socks5h` 远程 DNS，避免本地 DNS 污染。\n- 本机回环与局域网地址始终直连，NAS（Navidrome / Emby / Jellyfin / 飞牛 fnOS）与本地播放代理不会被上游代理劫持。\n- 修复代理软件未开全局 / TUN 时 PC 端挂不上 VPN 的问题（#111）。\n\n#### PC 桌面端：Intel Mac 与更新器\n- 发版同时产出 Apple Silicon（arm64）与 Intel（x86_64）macOS DMG；构建脚本用 `lipo` 校验 dylib 与 `.framework` 原生二进制，避免混入单架构库（PR #107）。\n- 应用内更新按当前 CPU 架构选择 DMG：Intel 用户不会误下 arm6",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.19",
           "date": "2026-12-09T04:03:51Z",
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
@@ -617,14 +708,6 @@
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
           "size": 60656020,
           "localizedDescription": "### i短剧 v1.0.18\n\n本版本为 iOS 界面细节修复版本。\n\n#### iOS 体验修复\n- **移除首页底部 36pt 渐变遮罩层**：去掉 `HomeView` 底部跟随翻页容器宽度的 36pt `LinearGradient` 叠层，消除底部悬浮胶囊导航栏左右两侧露出底色残余的视觉问题，同时保留 `.padding(.bottom, indicator)` 与安全区约束不变。\n\n---\n- **iOS**：包内版本 1.0.18 build 19（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：e2097ad77d8461e6736b6ce77dbe406c5ba1d8da",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.17",
-          "date": "2026-12-07T05:43:01Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/STV-1.0.17b18-unsigned.ipa",
-          "size": 60658759,
-          "localizedDescription": "### i短剧 v1.0.17\n\n本版本为紧急稳定性与界面修复版本，修复了 **iOS 详情页右滑返回必现闪退** 与 **音乐发现页「每日推荐 / 私人 FM」卡片大小不一致（#99）** 问题。\n\n#### iOS 紧急修复\n- **修复详情页右滑返回闪退回桌面**：修复 v1.0.16 新增的 `NavRootLifecycleObserver` 在 `transitionCoordinator.animate(alongsideTransition:completion:)` 回调中把转场上下文 `ctx` 捕获到 `DispatchQueue.main.async` 后再访问 `ctx.isCancelled` 导致的 Use-After-Free（`EXC_BAD_ACCESS / SIGSEGV`）崩溃，改为同步提取转场取消状态并延后主队列同步导航深度；补充详情页左边缘右滑返回、取消右滑及点击返回的 UI 回归测试。\n\n#### Android / iOS 体验修复\n- **修复音乐页「每日推荐」与「私人 FM」卡片高度不一致（#99）**：\n  - Android 端为双卡并排 `Row` 补充 `IntrinsicSize.Min` + `.fillMaxHeight()` 等高约束，优化「每日推荐」卡片内部垂直排布与标题单行截断。\n  - iOS 端为双卡 `H",
           "minOSVersion": "16.0"
         }
       ],
@@ -2016,84 +2099,6 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/images/activity.webp"
-      ]
-    },
-    {
-      "name": "PicaComic",
-      "bundleIdentifier": "com.github.pacalini.picaComic",
-      "developerName": "ccbkv",
-      "subtitle": "Flutter 多源漫画阅读器",
-      "localizedDescription": "多源漫画阅读器，内置 picacg、E-Hentai、JM、hitomi、nhentai 等图源，支持在线阅读、离线下载、本地与网络收藏、阅读历史，以及 WebDAV 数据同步。",
-      "iconURL": "https://raw.githubusercontent.com/ccbkv/PicaComic/5.1.3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
-      "tintColor": "#D63128",
-      "category": "books",
-      "versions": [
-        {
-          "version": "5.1.3",
-          "date": "2026-11-22T18:19:56Z",
-          "downloadURL": "https://github.com/ccbkv/PicaComic/releases/download/5.1.3/PicaComic-5.1.3-app-ios-build_no_sign.ipa",
-          "size": 31853757,
-          "localizedDescription": "# 5.1.3 (2026-11-22)\r\n**更新说明**\r\n- 有Linux版 !!\r\n-  新增加圖片增強功能,在app 的设置和阅读 的设置\r\n- 改善日志UI ,改善已下载搜索 ,\r\n- [优化设置UI,优化ai翻译 ]\r\n- 在app 的设置底下→关于里有tg群 \r\n- 欢迎提issues\r\n- ios用livecontainer装的这app想用本地导入外部漫画，要在livecontainer里长按你装的app，点设置，下滑看见（旧方法) 修复文件导入，打开它，然后就可以了\r\n**安装&更新**\r\n1.  (Android) 安装时不会覆盖 4.2.81 及之前的版本。用户数据通用，请在设置中手动迁移。用户数据通用,请先备份\r\nIOS、MacOS 版本未经任何实机测试，Linux  版本未经任何测试，不受任何支持.\r\n\r\n**Full Changelog**: https://github.com/ccbkv/PicaComic/compare/5.1.2...5.1.3",
-          "minOSVersion": "15.1",
-          "buildVersion": "46208",
-          "buildNumber": "46208"
-        },
-        {
-          "version": "5.1.2",
-          "date": "2026-11-18T18:18:36Z",
-          "downloadURL": "https://github.com/ccbkv/PicaComic/releases/download/5.1.2/PicaComic-5.1.2-app-ios-build_no_sign.ipa",
-          "size": 31711081,
-          "localizedDescription": "# 5.1.2 (2026-11-18)\r\n**更新说明**\r\n- !! 由于微软onnxruntime仓库目前突发 404,目前无linux版 !!\r\n- 在app 的设置→关于里有tg群 \r\n- 修复下载闪退\r\n- 修复导出导入,\r\n- 欢迎提issues\r\n- ios用livecontainer装的这app想用本地导入外部漫画，要在livecontainer里长按你装的app，点设置，下滑看见（旧方法) 修复文件导入，打开它，然后就可以了\r\n**安装&更新**\r\n1.  (Android) 安装时不会覆盖 4.2.81 及之前的版本。用户数据通用，请在设置中手动迁移。用户数据通用,请先备份\r\nIOS、MacOS 版本未经任何实机测试，Linux  版本未经任何测试，不受任何支持.\r\n**Full Changelog**: https://github.com/ccbkv/PicaComic/compare/5.1.1...5.1.2",
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "5.1.1",
-          "date": "2026-11-15T05:45:19Z",
-          "downloadURL": "https://github.com/ccbkv/PicaComic/releases/download/5.1.1/PicaComic-5.1.1-app-ios-build_no_sign.ipa",
-          "size": 31706166,
-          "localizedDescription": "# 5.1.1 (2026-11-15)\r\n**更新说明**\r\n- 与5.1.0无差別，但5.1.1修复了翻页\r\n- 修复导出所有数据\r\n- 修复特定 soc 开启ai翻译后闪退, \r\n- 修复hitomi本地收藏 \r\n- 修复ios 27\r\n- 欢迎提issues\r\n- ios用livecontainer装的这app想用本地导入外部漫画，要在livecontainer里长按你装的app，点设置，下滑看见（旧方法) 修复文件导入，打开它，然后就可以了\r\n**安装&更新**\r\n1.  (Android) 安装时不会覆盖 4.2.81 及之前的版本。用户数据通用，请在设置中手动迁移。用户数据通用,请先备份\r\nIOS、MacOS 版本未经任何实机测试，Linux  版本未经任何测试，不受任何支持.\r\n**Full Changelog**: https://github.com/ccbkv/PicaComic/compare/5.0.7...5.1.1",
-          "minOSVersion": "15.1"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
-      "name": "pikapika",
-      "bundleIdentifier": "opensource.pikapika",
-      "developerName": "ComicSparks",
-      "subtitle": "哔咔漫画全平台客户端",
-      "localizedDescription": "pikapika 是哔咔漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、分类、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。",
-      "iconURL": "https://raw.githubusercontent.com/ComicSparks/pikapika/master/images/ic.png",
-      "tintColor": "#2C8AC8",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.8.30",
-          "date": "2026-12-07T13:27:12Z",
-          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.30/pikapika-v1.8.30-ios_nosign-flutter_3.38.4.ipa",
-          "size": 19320721,
-          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车\r\n\r\n更新内容: 增加了一些功能, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided sol",
-          "minOSVersion": "13.0",
-          "buildVersion": "53",
-          "buildNumber": "53"
-        },
-        {
-          "version": "1.8.29",
-          "date": "2026-12-07T03:12:05Z",
-          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.29/pikapika-v1.8.29-ios_nosign-flutter_3.38.4.ipa",
-          "size": 19291344,
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.8.28",
-          "date": "2026-12-01T01:32:44Z",
-          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.28/pikapika-v1.8.28-ios_nosign-flutter_3.38.4.ipa",
-          "size": 19252803,
-          "minOSVersion": "13.0"
-        }
       ]
     }
   ],

@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 145 个，按更新频率分成 3 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 150 个，按更新频率分成 3 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1515,6 +1515,28 @@
       ]
     },
     {
+      "name": "DolphiniOS",
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "developerName": "OatmealDome",
+      "subtitle": "NGC/Wii 模拟器",
+      "localizedDescription": "GameCube 与 Wii 模拟器（Dolphin 的 iOS 移植），免越狱版。稳定版已停更，现为 beta 通道版本。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DolphiniOS/icon.webp",
+      "tintColor": "#D5BF2E",
+      "category": "games",
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "buildVersion": "26",
+          "date": "2026-06-20T07:09:18Z",
+          "localizedDescription": "beta 通道 5.0.0b6。",
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+          "size": 17963367,
+          "minOSVersion": "14.0",
+          "buildNumber": "26"
+        }
+      ]
+    },
+    {
       "name": "DouDuo",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
@@ -1713,6 +1735,38 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/artifacts.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/git.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/settings.webp"
+      ]
+    },
+    {
+      "name": "EeveeSpotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "EeveeSpotify 社区",
+      "subtitle": "Spotify 改版客户端",
+      "localizedDescription": "Spotify 改版客户端（EeveeSpotify 插件注入版）：让 Spotify 以为你是 Premium 会员，免费听歌、自定义歌词。原仓库已被 DMCA 下架，现为社区接力维护的第三方编译包；下载、超高音质等服务器端会员功能不可用。",
+      "iconURL": "https://i.ibb.co/ZWtsW0w/Spotify-icon-svg.png",
+      "tintColor": "#339CD5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "9.2.2",
+          "date": "2026-12-07T19:43:16Z",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/1.0.0-beta.20-LG-2026-12-07-19-35-04/EeveeSpotify-9.2.2-ESR-1.0.0-beta.20-LG-patched.ipa",
+          "size": 135664793,
+          "buildVersion": "04",
+          "buildNumber": "04",
+          "localizedDescription": "**Vitrine 1.0.0-beta.20** on **Spotify 9.2.2**\n\n- `EeveeSpotify-9.2.2-ESR-1.0.0-beta.20-LG.ipa`: for SideStore\n- `EeveeSpotify-9.2.2-ESR-1.0.0-beta.20-LG-patched.ipa`: patched for signing with a certificate, so things like widgets and notifications work\n\nThe AltStore source reads these by name: `-LG.ipa` feeds Spotify Liquid Glass and\n`-LG-patched.ipa` feeds Spotify Liquid Glass patched.\n\nBuilt from 446525edefa5fad0ead37b3a7f0353b21f13bedb.\n\nhi vitrine beta 20",
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "9.1.90",
+          "date": "2026-11-24T03:29:26Z",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/1.0.0-beta.17-LG-2026-11-24-03-23-02/EeveeSpotify-9.1.90-ESR-1.0.0-beta.17-LG-patched.ipa",
+          "size": 137419047,
+          "buildVersion": "02",
+          "buildNumber": "02",
+          "localizedDescription": "**Vitrine 1.0.0-beta.17** on **Spotify 9.1.90**\n\n- `EeveeSpotify-9.1.90-ESR-1.0.0-beta.17-LG.ipa`: for SideStore\n- `EeveeSpotify-9.1.90-ESR-1.0.0-beta.17-LG-patched.ipa`: patched for signing with a certificate, so things like widgets and notifications work\n\nThe AltStore source reads these by name: `-LG.ipa` feeds Spotify Liquid Glass and\n`-LG-patched.ipa` feeds Spotify Liquid Glass patched.\n\nBuilt from e24b6192aa60b5907093fe4f63e2cb1bec1b6edf.\n\nhi vitrine beta 17",
+          "minOSVersion": "16.1"
+        }
       ]
     },
     {
@@ -2012,89 +2066,6 @@
         "entitlements": [],
         "privacy": {}
       }
-    },
-    {
-      "name": "GestaltX",
-      "bundleIdentifier": "com.huami.gestultx",
-      "developerName": "huamidev",
-      "subtitle": "MobileGestalt 设备参数编辑器",
-      "localizedDescription": "可修改设备区域码、应用设备预设、备份与还原配置，支持 7 种语言。需要 iOS 26.0 及以上。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
-      "tintColor": "#2888B8",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.1.1",
-          "date": "2026-11-13T16:46:05Z",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-          "size": 6774794,
-          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview sn",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.7",
-          "date": "2026-11-12T17:14:29Z",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.7/GestaltX_1.0.7.ipa",
-          "size": 3563948,
-          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.0.7/CHANGELOG_ZH-CN.md)\r\n\r\nBuild `11130112`.\r\n\r\n### Fixed\r\n\r\n- Fix container discovery on iOS 27.3 so wallpaper and App Launch Images can locate their containers again.",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.5",
-          "date": "2026-11-11T03:45:16Z",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.5/GestaltX_1.0.5.ipa",
-          "size": 2942882,
-          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/144c0c44a762db616089faddfbc0581929ae1a0a/CHANGELOG_ZH-CN.md#105---2026-11-11)\n\nBuild `11111140`.\n\n### Added\n\n- Spanish localization, bringing the app to nine supported locales ([#97](https://github.com/huamidev/GestaltX/pull/97)).\n- iPhone Air model presets ([#92](https://github.com/huamidev/GestaltX/pull/92)) and a Japanese README ([#83](https://github.com/huamidev/GestaltX/pull/83)).\n\n### Changed\n\n- About now lists the supported OS as iOS / iPadOS 27.x. Installation remains\n  available on 26.x, where on-device MobileGestalt access is",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/images/home.webp"
-      ]
-    },
-    {
-      "name": "Ghost Remote",
-      "bundleIdentifier": "wiki.qaq.GhostRemote",
-      "developerName": "OwnGoal Studio",
-      "subtitle": "手机上的真终端",
-      "localizedDescription": "iGhostVT 是 iPhone、iPad 与 Mac 上的真实终端，渲染引擎与桌面版 Ghostty 同源。命令可以后台继续跑，切回来还能接着用，支持连接其他设备。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
-      "tintColor": "#36D2D0",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.6.44",
-          "date": "2026-12-09T18:18:46Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-460/GhostRemote-1.6.44-460.ipa",
-          "size": 7364651,
-          "buildVersion": "460",
-          "buildNumber": "460",
-          "localizedDescription": "iGhostVT 1.6.44-460 rolls the latest 1.6.43 fixes into 1.6.44 — independent per-window sidebar state, refined Mac Settings sheets, and balanced Live Activity row widths; it connects to devices on any 1.6 release.\n\n- Sidebar visibility, width, and collapsed device groups are kept per window instead of shared across every open window, while newly opened windows inherit your last-used layout.\n- In Settings on the Mac, the MCP Server sheet aligns its Address label with the first address and places Forget All on the bottom-left footer opposite Done; Accessible Devices drops the duplicate aggregate ",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.6.43",
-          "date": "2026-12-09T16:43:56Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.43-459/GhostRemote-1.6.43-459.ipa",
-          "size": 7364653,
-          "buildVersion": "459",
-          "buildNumber": "459",
-          "localizedDescription": "iGhostVT 1.6.43-459 makes each window's sidebar state independent and refines two Mac Settings sheet footers; it connects to devices on any 1.6 release.\n\n- Sidebar visibility, width, and collapsed device groups are now kept per window instead of shared across every open window — toggling the sidebar, resizing it, or folding a device group only affects the active window, while each newly opened window inherits your last-used layout.\n- In Settings ▸ Advanced ▸ MCP Server on the Mac, Forget All now sits on the bottom-left side of the footer opposite Done, keeping the Authorized Apps row focused o",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.6.42",
-          "date": "2026-11-29T06:10:30Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.42/GhostRemote-1.6.42.ipa",
-          "size": 7316184,
-          "localizedDescription": "iGhostVT 1.6.42 lets Ghost Remote's bottom edge sit just above the Home indicator on an iPad and an iPhone Duo; it connects to devices on any 1.6 release.\n\n- In the sidebar layout, the terminal's last row and the settings gear now end as far above the Home indicator as the tab bar's capsule stands below the status bar, 16 pt on an iPad, instead of leaving a wider empty band at the bottom. The part of a row the terminal cannot fill now goes above the first row instead of below the last.\n- On an iPhone Duo's inner display held sideways, where there is no Home indicator, the terminal and sidebar ",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/images/main.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/images/settings.webp"
-      ]
     }
   ],
   "news": []
