@@ -21,7 +21,6 @@ exclude = [
   "software.iridium",                # Iridium：Windows 运行时已有 4 个
   "app.fathom.emulator",             # Fathom：x86 模拟器，UTM/Orchard 可覆盖
   "com.leviidev.podium",             # Podium：iPod Touch 模拟器，玩票性质
-  "com.silverphase.editor",          # Silverphase：胶片模拟，很小众
   "com.rushhours.app",               # Rush Hours：小游戏
   "org.moviepilot.app",              # MoviePilot：已有 MoviePilotLite
   # 2026-11-22：知乎作者改过包名，官方源里是 com.huamurui，旧包名 com.huamu013 排除
@@ -32,9 +31,10 @@ exclude = [
   "com.kdt.livecontainer",           # LiveContainer+SideStore：已经在用，不需要装在容器里
   # 上面几个应用在上游还有 beta 通道的独立条目，稳定版删掉后会顶上来，一并排除
   "com.rileytestut.Clip.Beta",
-  "me.oatmealdome.DolphiniOS-njb-patreon-beta",
   # 2026-12-02：SideInstaller 官方源捎带的影视应用，本次只收 SideInstaller
   "FrizzleM.NightFlix",
+  # 2026-12-10 下包实测：TiebaPure 真实包名 dev.infinityf4p.tiebapure，排除错误包名条目
+  "com.infinityf4p.TiebaPure",
 ]
 
 # 源信息

@@ -277,6 +277,106 @@
           "localizedDescription": "适配 iOS 26，支持批量安装、注入路径自定义与应用扩展注入。"
         }
       ]
+    },
+    {
+      "name": "RyukGram",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "faroukbmiled",
+      "subtitle": "Instagram 改版",
+      "localizedDescription": "Instagram 第三方改版客户端（RyukGram 插件注入版）：去广告、下载媒体、隐藏已读与在线状态等增强功能。原仓库只发插件不发 IPA，本包为第三方编译版，体积约 326MB。",
+      "iconURL": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "457.0.0",
+          "buildVersion": "1120547232",
+          "date": "2026-11-24T00:00:00Z",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/cdc385ef-d61a-4d94-baee-67768fd7057R.ipa",
+          "size": 326244511,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Instagram 457.0.0 + RyukGram 1.6.0，第三方编译版。"
+        }
+      ]
+    },
+    {
+      "name": "YT Music Ultimate",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "dayanch96",
+      "subtitle": "YT Music 改版客户端",
+      "localizedDescription": "YouTube Music 改版客户端（YTMusicUltimate 插件注入版）：去广告、后台播放、歌词与下载增强。原仓库只发插件不发 IPA，本包为第三方编译版。",
+      "iconURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YTMusicUltimate/icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "9.49.2",
+          "buildVersion": "9.49.2",
+          "date": "2026-12-07T10:35:00Z",
+          "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.49.2_2.4.1.ipa",
+          "size": 108787405,
+          "minOSVersion": "17.0",
+          "localizedDescription": "YouTube Music 9.49.2 + YTMusicUltimate 2.4.1，第三方编译版。"
+        }
+      ]
+    },
+    {
+      "name": "EeveeSpotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "EeveeSpotify 社区",
+      "subtitle": "Spotify 改版客户端",
+      "localizedDescription": "Spotify 改版客户端（EeveeSpotify 插件注入版）：让 Spotify 以为你是 Premium 会员，免费听歌、自定义歌词。原仓库已被 DMCA 下架，现为社区接力维护的第三方编译包；下载、超高音质等服务器端会员功能不可用。",
+      "iconURL": "https://i.ibb.co/ZWtsW0w/Spotify-icon-svg.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "9.2.2",
+          "buildVersion": "920202587",
+          "date": "2026-12-07T19:43:16Z",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/1.0.0-beta.20-LG-2026-12-07-19-35-04/EeveeSpotify-9.2.2-ESR-1.0.0-beta.20-LG.ipa",
+          "size": 125670144,
+          "minOSVersion": "16.1",
+          "localizedDescription": "Spotify 9.2.2 + EeveeSpotify 接力版，第三方编译包。"
+        }
+      ]
+    },
+    {
+      "name": "Silverphase",
+      "bundleIdentifier": "com.silverphase.editor",
+      "developerName": "akinal5765-byte",
+      "subtitle": "胶片与印相模拟器",
+      "localizedDescription": "面向 iPhone 与 iPad 的原生胶片与印相模拟器：光谱级胶片、冲洗与印相模拟，给照片上真实的胶片味。中文界面。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "3",
+          "date": "2026-11-02T16:14:09Z",
+          "downloadURL": "https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa",
+          "size": 92284015,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "DolphiniOS",
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "developerName": "OatmealDome",
+      "subtitle": "NGC/Wii 模拟器",
+      "localizedDescription": "GameCube 与 Wii 模拟器（Dolphin 的 iOS 移植），免越狱版。稳定版已停更，现为 beta 通道版本。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DolphiniOS/icon.webp",
+      "category": "games",
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "buildVersion": "26",
+          "date": "2026-06-20T07:09:18Z",
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+          "size": 17963367,
+          "minOSVersion": "14.0",
+          "localizedDescription": "beta 通道 5.0.0b6。"
+        }
+      ]
     }
   ],
   "news": []

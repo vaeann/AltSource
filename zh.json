@@ -148,8 +148,8 @@
     "description": "Linux.do 论坛的原生 iOS 客户端，UIKit 与 Swift 编写，主应用不使用 SwiftUI。"
   },
   "me.oatmealdome.DolphiniOS-njb-patreon-beta": {
-    "subtitle": "GameCube 与 Wii 模拟器",
-    "description": "Dolphin 的 iOS 版本，可在 iPhone 与 iPad 上运行 GameCube 与 Wii 游戏。这是非越狱环境的 Patreon 测试版。"
+    "subtitle": "NGC/Wii 模拟器",
+    "description": "GameCube 与 Wii 模拟器（Dolphin 的 iOS 移植），免越狱版。稳定版已停更，现为 beta 通道版本。"
   },
   "com.mafty.dukex": {
     "subtitle": "Xbox 模拟器前端",
@@ -308,8 +308,8 @@
     "description": "社区维护的替代应用商店，无需越狱也无需电脑：用你自己的 Apple ID 重签并安装 IPA，并在后台自动刷新签名。"
   },
   "com.silverphase.editor": {
-    "subtitle": "胶片摄影模拟器",
-    "description": "把一张照片走完相机输入、胶片、显影、放印到扫描的全流程：选胶片与相纸，再用曝光、显影反差、滤镜与画幅尺寸塑造影像，颗粒、光晕与片边都在同一条成像管线里生成。"
+    "subtitle": "胶片与印相模拟器",
+    "description": "面向 iPhone 与 iPad 的原生胶片与印相模拟器：光谱级胶片、冲洗与印相模拟，给照片上真实的胶片味。中文界面。"
   },
   "com.ishtiaqsyed.StatsForIOS": {
     "subtitle": "手机上查看 Mac 状态",
@@ -598,5 +598,17 @@
   "nya.asami.ksign": {
     "subtitle": "证书签名安装工具",
     "description": "Ksign 是 ESign 的干净版签名工具：导入开发者证书后在本机签名并安装 IPA，支持注入插件、批量安装与应用扩展注入。证书签名路线，需自备证书，免费 Apple ID 不能用。"
+  },
+  "com.burbn.instagram": {
+    "subtitle": "Instagram 改版",
+    "description": "Instagram 第三方改版客户端（RyukGram 插件注入版）：去广告、下载媒体、隐藏已读与在线状态等增强功能。原仓库只发插件不发 IPA，本包为第三方编译版，体积约 326MB。"
+  },
+  "com.google.ios.youtubemusic": {
+    "subtitle": "YT Music 改版客户端",
+    "description": "YouTube Music 改版客户端（YTMusicUltimate 插件注入版）：去广告、后台播放、歌词与下载增强。原仓库只发插件不发 IPA，本包为第三方编译版。"
+  },
+  "com.spotify.client": {
+    "subtitle": "Spotify 改版客户端",
+    "description": "Spotify 改版客户端（EeveeSpotify 插件注入版）：让 Spotify 以为你是 Premium 会员，免费听歌、自定义歌词。原仓库已被 DMCA 下架，现为社区接力维护的第三方编译包；下载、超高音质等服务器端会员功能不可用。"
   }
 }
