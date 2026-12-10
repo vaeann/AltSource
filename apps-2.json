@@ -1,19 +1,61 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 141 个，按更新频率分成 3 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 145 个，按更新频率分成 3 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.yoroin.globalrefresh",
     "me.rrmm.hongguo",
     "com.henge.app",
     "com.hentaipark.hentaiPark",
-    "com.example.HermesEnabler",
-    "com.hghubx.app"
+    "com.example.HermesEnabler"
   ],
   "apps": [
+    {
+      "name": "GlobalRefresh",
+      "bundleIdentifier": "com.yoroin.globalrefresh",
+      "developerName": "Yoroin",
+      "subtitle": "画中画悬浮窗高刷",
+      "localizedDescription": "全局高刷悬浮窗工具，利用 iOS 画中画机制在屏幕上挂一个悬浮窗，把刷新率拉到高刷，适合给不支持高刷的场景兜底。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/icon.webp",
+      "tintColor": "#C9822A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2026-11-20T10:21:33Z",
+          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
+          "size": 7878284,
+          "localizedDescription": "# 全局高刷 1.1.2（26.11.20）\n\n本版本提供正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n构建号：`2026112101`\n\nIPA 文件：`GlobalRefresh_1.1.2_2026112101_unsigned.ipa`\n\nSHA-256：`776b590301dc70314323d8f5b0d3055d6d04e7b093b184d8c8d05eb363537e74`\n\n## 重新打包说明（26.11.21）\n\n构建号更新为 `2026112101`，恢复 iPhone 和 iPad 的图标文件索引，解决部分签名工具导入 IPA 后不显示应用图标的问题。主包 `Info.plist` 仍为 XML；程序、悬浮窗逻辑及图标资源均未改动。\n\n遇到签名工具内图标空白的用户，请下载新版附件后重新导入。已正常安装使用的用户无需仅为此重新安装。\n\n## 更新内容\n\n- \\* 修复 iOS 16 及以上悬浮窗关闭按钮偶尔重新出现的问题（即屏幕中间的水滴图标）\n- \\* 修复部分 iOS 15 设备无法启动悬浮窗的问题，恢复原生启动流程\n- 优化画中画并存，增加当前会话内的检查和有限补试；系统暂时挂起悬浮窗时，不再误判为关闭\n- 默认 VideoCall 与仅 PiP 保活组合的内容更新由 60fps 调整为 3",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.1",
+          "date": "2026-10-08T17:02:16Z",
+          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.1/GlobalRefresh_1.1.1_2026100902_unsigned.ipa",
+          "size": 7763893,
+          "localizedDescription": "# 全局高刷 1.1.1（26.10.9）\n\n本版本提供正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n构建号：`2026100902`\n\nIPA 文件：`GlobalRefresh_1.1.1_2026100902_unsigned.ipa`\n\nSHA-256：`b2f364ee9e059b091ae1cd84faa1b837276d233f56ed98b94aa4c34139bf4cf8`\n\n## 重新打包说明（26.10.9）\n\n构建号更新为 `2026100902`，修复部分签名工具无法导入 IPA 的问题：主包 `Info.plist` 改回 XML 格式。除构建号与打包格式外，程序代码及悬浮窗逻辑未变。\n\n此前下载 `2026100901` 且无法导入的用户，请重新下载下方 `2026100902` 附件后自行签名。已经成功安装的用户无需因本次重新打包再次安装。\n\n## 更新内容\n\n- \\* 优化默认悬浮窗VideoCall方案，修复部分锁60的游戏和B站弹幕卡顿的问题\n- \\* 新增悬浮窗共存保护，与其他画中画同时运行，避免被其他悬浮窗挤掉或打断\n- \\* 修复 悬浮窗未拖至侧面而导致的无法熄屏\n- 适配iPhone Duo\n- 优化一键0.1pt：未开启时点击可直接启动隐藏悬浮窗，已开启时则调整高度；首页、快",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-08-29T02:38:02Z",
+          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.0fix/GlobalRefresh_1.1.0fix_2026082901_unsigned.ipa",
+          "size": 7587004,
+          "localizedDescription": "# 全局高刷 1.1.0fix（26.8.29）\n\n这是 1.1.0fix 正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n构建号为 `2026082901`。IPA 文件名为 `GlobalRefresh_1.1.0fix_2026082901_unsigned.ipa`，SHA-256 为 `e6f5b8cb9e310ef085dc05023e199e2d1dc9d75751767846394347db43a6c95e`。\n\n## 更新内容\n\n- 修复 iOS 15-iOS 18 悬浮窗被其他画中画应用挤掉后可能收不到通知的问题\n- 优化 上次关闭时间 显示逻辑\n\n## 来源与署名\n\n本项目基于 CaiWanFeng/PiP 修改开发，原作者为 CaiWanFeng。当前修改版由 Yoroin 继续维护。\n\n原项目：https://github.com/CaiWanFeng/PiP\n\n当前项目：https://github.com/Yoroin/GlobalRefresh-PiP\n\n## 自签说明\n\n该 IPA 未绑定个人证书，不包含 `embedded.mobileprovision` 和 `_CodeSignature`。用户需要使用自己的证书或 Apple ID 自行签名安装。",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/frame_rate.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/tutorial-step-1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/tutorial-step-2.webp"
+      ]
+    },
     {
       "name": "GuoDuo",
       "bundleIdentifier": "me.rrmm.hongguo",
@@ -596,6 +638,42 @@
       ]
     },
     {
+      "name": "Jasmine",
+      "bundleIdentifier": "opensource.jasmine",
+      "developerName": "ComicSparks",
+      "subtitle": "JM 漫画全平台客户端",
+      "localizedDescription": "Jasmine 是 JM 漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。",
+      "iconURL": "https://raw.githubusercontent.com/ComicSparks/jasmine/master/images/ic.png",
+      "tintColor": "#A1B530",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.27",
+          "date": "2026-11-30T10:51:33Z",
+          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.7.27/jasmine-v1.7.27-nosign.ipa",
+          "size": 15453046,
+          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车, 显示不出来图片 分流用cdnhth 之后换别的漫画重试\r\n\r\n更新内容: 升级了通信协议, 增加了若干功能, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nMany new features have been added; please find them in Settings. / 追加了诸多新特性，需要从设置中找到。 / 多くの新機能を追加しました。設定から見つけてください。 / 많은 신규 ",
+          "minOSVersion": "13.0",
+          "buildVersion": "54",
+          "buildNumber": "54"
+        },
+        {
+          "version": "1.7.26",
+          "date": "2026-11-25T02:37:51Z",
+          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.7.26/jasmine-v1.7.26-nosign.ipa",
+          "size": 15434967,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.7.25",
+          "date": "2026-11-18T23:08:30Z",
+          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.7.25/jasmine-v1.7.25-nosign.ipa",
+          "size": 15383758,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Kazumi",
       "bundleIdentifier": "com.example.kazumi",
       "developerName": "Predidit",
@@ -719,6 +797,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/recommendation.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/playlist.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/play.webp"
+      ]
+    },
+    {
+      "name": "Ksign",
+      "bundleIdentifier": "nya.asami.ksign",
+      "developerName": "Nagata Asami",
+      "subtitle": "证书签名安装工具",
+      "localizedDescription": "Ksign 是 ESign 的干净版签名工具：导入开发者证书后在本机签名并安装 IPA，支持注入插件、批量安装与应用扩展注入。证书签名路线，需自备证书，免费 Apple ID 不能用。",
+      "iconURL": "https://raw.githubusercontent.com/Nyasami/Ksign/v1.5/Ksign/Resources/Assets.xcassets/AppIcon.appiconset/Ksign-default.png",
+      "tintColor": "#C63346",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-05-24T22:10:32Z",
+          "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa",
+          "size": 16394645,
+          "localizedDescription": "Hawoo everywan its been half a year since the last release I'm really sorry because ever since beta build I got lazy from release a new version, anyways \r\n\r\n## What's Changed\r\n* fix: handle empty display name in info.plist\r\n* fix: url scheme for ksign\r\n* fix: signing on a few apps with weird bundles\r\n* feat: injection path & inject into extensions\r\n* feat: optimized for iOS 26 by @Nyasami in https://github.com/Nyasami/Ksign/pull/87\r\n* feat: bulk install by @Nyasami in https://github.com/Nyasami/Ksign/pull/88\r\n* feat: idevice installation method by @Nyasami in https://github.com/Nyasami/Ksign/p",
+          "minOSVersion": "16.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "1.5.1",
+          "date": "2025-12-18T06:21:59Z",
+          "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/v1.5.1/Ksign.ipa",
+          "size": 14029179,
+          "localizedDescription": "Hawwo everywan its been a while since last update so here's a small update for this time !\r\n\r\n## What's Changed\r\n* Notification when finished downloading in background (you can enable in App Features settings) \r\n* Button that filled bundle ID with certificate's App ID\r\n* add share button to export in logs tab by @Am1nCmd in https://github.com/Nyasami/Ksign/pull/59\r\n* remove support of ksign certificate file\r\n* prefix / suffix for app name in signing config\r\n* refactored the IPA Downloader to just Downloads and new features\r\n* some UI changes and better UX\r\n\r\n## New Contributors\r\n* @Am1nCmd mad",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.5",
+          "date": "2025-10-11T20:16:06Z",
+          "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/v1.5/Ksign.ipa",
+          "size": 14045394,
+          "localizedDescription": "Hawwo everywan! The next big update is here, thank you for all your feature request!\r\n\r\n## What's Changed\r\n* Bulk Signing (select multiple apps and click on the sign icon)\r\n* Ksign can be run in background now finally! (helpful with downloading ipas and installing them) \r\n* Logs tab so you can see what's going on under the hood!\r\n* Added experiments signing option from Feather\r\n* Reset cache and storage in reset tab\r\n* Ability to bundle default certificate with app\r\n* Ability to edit text files and make a new one in file manager\r\n* A few small UI changes\r\n##\r\n> [!TIP]\r\n> If you ever wanted to ",
+          "minOSVersion": "16.0"
+        }
       ]
     },
     {
@@ -1522,27 +1638,27 @@
       "category": "social",
       "versions": [
         {
+          "version": "6.11.1",
+          "date": "2026-12-10T04:11:02Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-Twitter_6.11.1_12.51.ipa",
+          "size": 295310976,
+          "localizedDescription": "# Version 6.11.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on the Dim theme\r\n- Fixed the “Lock Twitter” option permanently locking users out of the app\r\n- Fixed the web reply option not workin",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.4.1",
+          "date": "2026-12-10T04:09:31Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-Twitter_7.4.1_12.51.ipa",
+          "size": 295331780,
+          "localizedDescription": "# Version 7.4.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Added a manual login button (click this once you’ve finished logging in through the web view but are stuck at the home timeline)\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "7.4.0",
           "date": "2026-11-30T17:48:50Z",
           "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-Twitter_7.4.0_12.46.1.ipa",
           "size": 322963218,
           "localizedDescription": "# Version 7.4.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the “Calls” button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated “Block Link Tracking” to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the “Videos” and “Articles” tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental “Undo refresh” option for all users\r\n- Added a vertical tab bar option for iPhone Duo by @SeahDev in https://git",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "6.11.0",
-          "date": "2026-11-30T17:48:33Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.0/NeoFreeBird-sideloaded-Twitter_6.11.0_12.46.1.ipa",
-          "size": 322942351,
-          "localizedDescription": "# Version 6.11.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the “Calls” button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated “Block Link Tracking” to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the “Videos” and “Articles” tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental “Undo refresh” option for all users\r\n- Added a vertical tab bar option for iPhone Duo by @SeahDev in https://gi",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "7.3.1",
-          "date": "2026-11-06T21:49:13Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.1/NeoFreeBird-sideloaded-Twitter_7.3.1_12.39.ipa",
-          "size": 273601732,
-          "localizedDescription": "# Version 7.3.1\r\n\r\n## New Features\r\n- Add a toggle for the Split View on iPad\r\n- Add support for the Split View on macOS (tested) and iPhone Duo (untested)\r\n- Added a toggle to hide the “Made on X” footer\r\n- Added a section in settings to thank all translators for NeoFreeBird!\r\n- Updated X to 12.39\r\n\r\n## Fixes\r\n- Fixed the sharing domain not working\r\n- Fixed issues with custom tints and the classic tab bar\r\n- Fixed tab labels not showing on the old design\r\n- Fixed the legacy tab selector not respecting the profile button\r\n- Fixed the blur when scrolling from not being dim when dim theme was en",
           "minOSVersion": "15.0"
         }
       ],
@@ -1945,179 +2061,40 @@
       }
     },
     {
-      "name": "PiliPlus",
-      "bundleIdentifier": "com.example.piliplus",
-      "developerName": "bggRGjQaUbCoE",
-      "subtitle": "哔哩哔哩第三方客户端",
-      "localizedDescription": "PiliPlus 的 iOS 客户端，跟随上游 GitHub Releases 自动同步，这里是国内镜像加速版。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/icon.webp",
-      "tintColor": "#92BA26",
+      "name": "pikapika",
+      "bundleIdentifier": "opensource.pikapika",
+      "developerName": "ComicSparks",
+      "subtitle": "哔咔漫画全平台客户端",
+      "localizedDescription": "pikapika 是哔咔漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、分类、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。",
+      "iconURL": "https://raw.githubusercontent.com/ComicSparks/pikapika/master/images/ic.png",
+      "tintColor": "#2C8AC8",
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.2.1",
-          "date": "2026-11-14T08:11:53Z",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
-          "size": 25053075,
-          "buildVersion": "5655",
-          "buildNumber": "5655",
-          "localizedDescription": "支持管理粉丝勋章\r\n支持进入直播间自动佩戴对应粉丝牌，默认关\r\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\r\n支持更新已缓存视频的合集信息\r\n支持缓存/更新视频字幕、分段信息、音量均衡信息\r\n支持桌面端推荐 #3463 by @liaolon\r\n直播画中画、媒体通知添加刷新、弹幕显示按钮\r\n直播支持上报心跳、观看直播增加亲密度 #2073\r\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\r\n\r\n修复 bug\r\n修复音视频音频焦点问题 #2702\r\n修复部分视频评论显示不全 #3504\r\n修复私信失效卡片显示 #3481 by @HChaZZY\r\n修复动态详情页刷新指示器 #3477 by @PYH0809\r\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\r\n修复 iOS 直播全屏底部边距 #3499 by @freejool\r\n修复 #3553 by @Tobiichi-Origuchi\r\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\r\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\r\n修复播放器音量超过 1",
-          "minOSVersion": "14.0"
+          "version": "1.8.30",
+          "date": "2026-12-07T13:27:12Z",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.30/pikapika-v1.8.30-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19320721,
+          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车\r\n\r\n更新内容: 增加了一些功能, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided sol",
+          "minOSVersion": "13.0",
+          "buildVersion": "53",
+          "buildNumber": "53"
         },
         {
-          "version": "2.2.0",
-          "date": "2026-11-03T07:43:02Z",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_ios_2.2.0%2B5598.ipa",
-          "size": 24933082,
-          "buildVersion": "5598",
-          "buildNumber": "5598",
-          "localizedDescription": "更新投屏依赖 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2680#issuecomment-6597938908\r\n修复部分视频评论显示不全 #3458\r\n修复播放课堂视频 #3454 by @ucxn\r\n修复 macOS 关闭系统标题栏后无法拖动 #3453 by @NalCol\r\n修复点赞弹幕跳转未留提前量，导致跳转到弹幕时无法加载 #3459 by @Rim-World\r\nChromeOS(ARC) 上不再主动请求屏幕方向，由系统决定窗口方向 #3406 co-by @selcarpa",
-          "minOSVersion": "14.0"
+          "version": "1.8.29",
+          "date": "2026-12-07T03:12:05Z",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.29/pikapika-v1.8.29-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19291344,
+          "minOSVersion": "13.0"
         },
         {
-          "version": "2.1.6",
-          "date": "2026-10-10T13:07:12Z",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.6.2/PiliPlus_ios_2.1.6%2B5472.ipa",
-          "size": 24353925,
-          "buildVersion": "5472",
-          "buildNumber": "5472",
-          "localizedDescription": "专栏支持跳转至评论 #3213\r\n其他调整 #3208 by @My-Responsitories\r\n\r\n修复 bug\r\n修复搜索风控验证 #3106\r\n修复窗口大小变化时图片闪烁 #2685\r\n修复安卓视频暂停时画面裁切问题 #3034 by @Hdy08",
-          "minOSVersion": "14.0"
+          "version": "1.8.28",
+          "date": "2026-12-01T01:32:44Z",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.28/pikapika-v1.8.28-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19252803,
+          "minOSVersion": "13.0"
         }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/bangumi.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/dynamic.webp"
       ]
-    },
-    {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端",
-      "localizedDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
-      "tintColor": "#B94C31",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.3.5",
-          "date": "2026-12-07T15:57:58Z",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.5/PixAP-iOS.ipa",
-          "size": 14114656,
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- 优化小说翻页稳定性与已译章节缓存，改善特辑正文翻译体验。\n- 修复大图手势关闭、评论区键盘适配、iPad 布局间距与统计页切后台锁定问题。\n- 补全登录、历史、下载与设置页多语言文案，统一液态玻璃外观切换与外链图标。\n- 用户可以选择参与完全匿名地将用户总数+1\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.4",
-          "date": "2026-12-07T04:20:16Z",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.4/PixAP-iOS.ipa",
-          "size": 13942050,
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容 / What's New\n\n- **支持 iOS / iPadOS / macOS 26+**：最低系统要求降至 26.0，iOS 26 设备可直接安装使用。\n- **软件源规范升级**：补全 AltStore 2.0 与 SideStore 源元信息、权限说明及 iPhone / iPad 独立截图。\n- **界面与多语言修复**：修复小说内嵌插画卡片圆角贴合问题，修正英文界面下搜索排序、排行榜分类、小说页码与插画卡文案。\n- **演示模式更新**：翻新演示模式的画师、作品、评论与小说双语数据。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.3",
-          "date": "2026-12-06T12:46:37Z",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.3/PixAP-iOS.ipa",
-          "size": 11315503,
-          "localizedDescription": "> **现已支持 SideStore 订阅更新！**\n> 在 SideStore / AltStore / Feather 中前往 **浏览 → 源 → +**，添加永久订阅源即可持续接收正式版更新并支持回退历史版本：\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **网络连接更简单**：移除已失效的旧连接方式，仅保留「直接连接（推荐）」与「免代理连接（实验性功能）」，在「偏好设置」中可直接下拉切换。\n- **更新更省心**：检测到新版本时，如已安装 SideStore / AltStore / Feather 可一键跳转更新，也支持一键复制订阅源地址。\n- **连接体验优化**：提升免代理连接与账号登录的稳定性。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad（需 iOS / iPadOS 27 及以上），签名后即可安装；可用 `PixAP-iOS.sha256` 校验文件。",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-01-home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-02-detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-03-search.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-04-ranking.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-05-profile.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-06-novel-bilingual.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-07-stats.webp"
-      ]
-    },
-    {
-      "name": "Pixiv-SwiftUI",
-      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
-      "developerName": "Eslzzyl",
-      "subtitle": "Pixiv 第三方客户端",
-      "localizedDescription": "SwiftUI 开发的 Pixiv 第三方客户端，支持 iOS、iPadOS 与 macOS。提供插画、漫画与小说的推荐、排行榜、搜索与收藏，内置评论、批量下载、数据导入导出与主题自定义。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
-      "tintColor": "#9B25CA",
-      "category": "social",
-      "versions": [
-        {
-          "version": "0.16.3",
-          "date": "2026-10-19T14:07:18Z",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa",
-          "size": 10379203,
-          "localizedDescription": "pixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.16.2...v0.16.3\r\n\r\n这是一个专为 iPad 优化的版本，iOS 和 macOS 用户可以直接跳过此版本。\r\n\r\n## 问题修复\r\n\r\n- 修复 iPad 竖屏插画详情页宽度未随布局更新的问题。\r\n- 修复 iPad 网格列数设置未生效的问题。\r\n- 优化 iPad 新手引导页面的底部安全区域适配。\r\n- 修复 iPad 新手引导底部背景宽度显示异常的问题。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.16.2",
-          "date": "2026-10-11T10:00:59Z",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.2/Pixiv-SwiftUI.ipa",
-          "size": 10343925,
-          "localizedDescription": "## 新功能\r\n\r\n- App 更新弹窗新增“跳过此版本”选项，支持忽略指定版本的自动更新提醒\r\n- （v0.16.1 的新功能）HTTP/3 直连模式，修正此前版本的 403 问题\r\n\r\n## 优化\r\n\r\n- 优化了一系列图片的加载逻辑，改善了 v0.16.1 的高发热问题。\r\n\r\n> 性能优化还有很大空间，但暂时推不动了。有想法的朋友期待你的 PR\r\n\r\n## 问题修复\r\n\r\n- 修复手动提交搜索后未清空搜索栏输入内容的问题\r\n- 修复全屏查看图片失败时的降级回退逻辑，优先展示已加载的预览图\r\n- 修复 iOS 端在页面切换或应用切入后台后再返回时，登录弹窗意外关闭的问题\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.16.1...v0.16.2",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.16.0",
-          "date": "2026-09-16T14:30:25Z",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.0/Pixiv-SwiftUI.ipa",
-          "size": 10165131,
-          "localizedDescription": "## 新功能\r\n\r\n- 插画详情页支持水平滑动切换插画\r\n- 插画与小说列表到详情页的过渡改为卡片式缩放展开与收起转场\r\n- 多页插画详情页支持条式阅读（垂直连续滚动）模式，可在设置中与默认翻页模式切换\r\n- 多页插画新增瀑布流浏览页\r\n- 插画详情页简介下方新增作者最新作品横向预览\r\n- 支持自定义代理配置\r\n- macOS 端新增网页登录凭据导出功能面板\r\n- 新增多页插画预取深度设置\r\n- 为详情页的标签区域引入一种根据宽度重排的优化布局，缓解标签区域出现的空白\r\n\r\n此版本对插画详情页的交互和导航做了较大重构，如有问题可通过 issue 反馈。\r\n\r\n## 优化\r\n\r\n- 优化了插画全屏预览的交互\r\n- 优化画质降级与图片预取策略，优先加载当前视口可见图片\r\n- 优化插画与小说的评论区排版与时间展示，为表情包图片设置较长的缓存时间\r\n- 参考 macOS 27 原生 App 优化了 macOS 侧边栏\r\n- 优化 iOS 设置等页面的视觉表现\r\n- 插画详情页的相关推荐卡片支持直接点击收藏\r\n- 优化直连模式连接调度与保活机制，提升网络稳定性，减少假死与无响应现象\r\n- 优化 macOS 下播放动图时的系统资源占用\r\n- 统一各页面的加载骨架屏尺寸与过渡效果，消除加载完成时的页面跳动\r\n- 增大 iOS 个人中心顶部用户卡片的可点击面积\r\n- 优化底层依赖，减小应用安装包体",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/recommend.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/search.webp"
-      ]
-    },
-    {
-      "name": "Placard",
-      "bundleIdentifier": "me.ssus.placard",
-      "developerName": "frs0n",
-      "subtitle": "PosterBoard 壁纸管理器",
-      "localizedDescription": "Placard 用来浏览、创建、安装和管理 iOS 的 PosterBoard 壁纸。可以导入现成的壁纸包，也能自己拼装图集与字体样式，直接应用到锁屏。",
-      "iconURL": "https://raw.githubusercontent.com/frs0n/placard/v2.0.3/docs/images/app-icon.png",
-      "tintColor": "#B53077",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.0.3",
-          "date": "2026-11-14T07:47:09Z",
-          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa",
-          "size": 6699817,
-          "localizedDescription": "- 修复发布 IPA 未嵌入 App Group 权限声明的问题，便于重签工具识别所需权限。\n- 打包时验证实际签名和最终 IPA 中的 App Group 配置。\n\n本地编译，附带 ad-hoc 临时签名，仍需自行重签安装。",
-          "minOSVersion": "26.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-11-13T15:59:56Z",
-          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.2/placard-v2.0.2-unsigned.ipa",
-          "size": 6695549,
-          "localizedDescription": "- 加快首次打开 Library 时的壁纸容器定位，找到目标后立即停止扫描。\n- 合并重复扫描，减少权限请求和签名信息读取。\n\n本地编译的未签名 Release IPA。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-11-13T15:35:54Z",
-          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.1/placard-v2.0.1-unsigned.ipa",
-          "size": 6697410,
-          "localizedDescription": "- 改进壁纸容器定位与缓存失效后的重新检测。\n- 兼容多 App Group 签名，保留并恢复原有缓存目录。\n- 自动识别壁纸存储版本，改善读取、安装和删除的兼容性。\n\n本地编译的未签名 Release IPA。",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
     }
   ],
   "news": []

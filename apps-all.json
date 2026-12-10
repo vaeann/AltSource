@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，141 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，145 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -621,11 +621,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.6.1-nightly.20261208.0830",
-          "date": "2026-12-08T09:04:14Z",
+          "version": "2.6.1-nightly.20261210.0410",
+          "date": "2026-12-10T04:46:08Z",
           "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261208/ARMSX2-nightly-20261208-fbecbf74de-iOS-arm64.ipa",
-          "size": 41423407,
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261210/ARMSX2-nightly-20261210-0a9a34bac5-iOS-arm64.ipa",
+          "size": 41576863,
           "minOSVersion": "17.0"
         }
       ],
@@ -743,6 +743,44 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "Bangumi",
+      "bundleIdentifier": "tv.bangumi.czy0729",
+      "developerName": "czy0729",
+      "subtitle": "番组计划第三方客户端",
+      "localizedDescription": "Bangumi（番组计划 bgm.tv）的第三方 iOS 客户端：追番、收藏、评分、吐槽，动画、书籍、音乐、游戏条目一站管理，中文界面。未签名 IPA，需自签安装。",
+      "iconURL": "https://raw.githubusercontent.com/czy0729/Bangumi/master/src/assets/images/foreground.png",
+      "tintColor": "#7A2DD1",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "8.42.4",
+          "date": "2026-12-02T13:24:49Z",
+          "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa",
+          "size": 30154735,
+          "localizedDescription": "[图文说明](https://www.yuque.com/chenzhenyu-k0epm/znygb4/osqdpz?singleDoc)\r\n\r\n[蓝奏云 v8a APK](https://czy0729.lanzoub.com/iF4Ib4i6duah)（要切换到电脑 UA 访问才能支持不登录下载）\r\n\r\n[v8a APK、IPA] 手动点击下方 Assets\r\n\r\n## 8.42.4 - 2026/12/02\r\n\r\n### 修复\r\n- [x] [进度] 修复了非动画类型的条目，列表项星星收藏按钮难以点击的问题\r\n- [x] [进度] 修复了条目收藏管理框非非动画类型的条目，状态切换难以点击的问题\r\n\r\n## 8.42.3 - 2026/11/27\r\n\r\n### 修复\r\n- [x] [安卓] 修复 11/26 之后登录无法成功的问题（Passkey 登录在这个版本之后未验证是否还可行，iOS 版仍在想办法修复，所以暂时不要随便登出，进度页下拉刷新通常就能重新授权）",
+          "minOSVersion": "16.4",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "8.42.3",
+          "date": "2026-11-22T17:22:01Z",
+          "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.3/bangumi_v8.42.2.ipa",
+          "size": 31340480,
+          "localizedDescription": "[图文说明](https://www.yuque.com/chenzhenyu-k0epm/znygb4/osqdpz?singleDoc)\r\n\r\n[蓝奏云 v8a APK](https://czy0729.lanzoub.com/i6PFK4hi8q5e)（只能电脑UA访问） |  [123pan v8a APK](https://1819463884.share.123pan.cn/123pan/K0fQjv-0piH3)（需登录，zip 请自行解压） \r\n\r\n[v8a APK、IPA] 手动点击下方 Assets\r\n\r\n## 8.42.3 - 2026/11/27\r\n\r\n### 修复\r\n- [x] [安卓] 修复 11/26 之后登录无法成功的问题（Passkey 登录在这个版本之后未验证是否还可行，iOS 版仍在想办法修复，所以暂时不要随便登出，进度页下拉刷新通常就能重新授权）\r\n\r\n## 8.42.2 - 2026/11/23\r\n\r\n### 优化\r\n- [x] [目录详情] 工具栏收纳为设置菜单\r\n- [x] [安卓] 系统长按文字菜单入口，可在设置里关闭\r\n- [x] 统一全客户端文案叫法与标点，破坏性操作补齐危险确认\r\n- [x] 大量内部重构、类型收敛与补充单测，不详细说明\r\n\r\n### 修复\r\n- [x] 因官方备用 api 域名故障，临时换回去原本不能直连的 a",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "8.42.0",
+          "date": "2026-11-16T15:50:27Z",
+          "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/upstream-8.42.0/bangumi_v8.42.0.ipa",
+          "size": 32031310,
+          "localizedDescription": "Automated unsigned IPA build for Bangumi tag `8.42.0`.\r\n\r\nSource: https://github.com/czy0729/Bangumi/tree/8.42.0\r\n\r\nSource archive: https://github.com/czy0729/Bangumi/archive/refs/tags/8.42.0.zip\r\n\r\nThe IPA is intentionally unsigned and should be signed by your sideloading tool or a later signing workflow.\r\n\r\nBuild run: https://github.com/czy0729/Bangumi/actions/runs/43896232150",
+          "minOSVersion": "16.4"
+        }
+      ]
     },
     {
       "name": "BCD",
@@ -2682,6 +2720,42 @@
       ]
     },
     {
+      "name": "Jasmine",
+      "bundleIdentifier": "opensource.jasmine",
+      "developerName": "ComicSparks",
+      "subtitle": "JM 漫画全平台客户端",
+      "localizedDescription": "Jasmine 是 JM 漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。",
+      "iconURL": "https://raw.githubusercontent.com/ComicSparks/jasmine/master/images/ic.png",
+      "tintColor": "#A1B530",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.27",
+          "date": "2026-11-30T10:51:33Z",
+          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.7.27/jasmine-v1.7.27-nosign.ipa",
+          "size": 15453046,
+          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车, 显示不出来图片 分流用cdnhth 之后换别的漫画重试\r\n\r\n更新内容: 升级了通信协议, 增加了若干功能, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nMany new features have been added; please find them in Settings. / 追加了诸多新特性，需要从设置中找到。 / 多くの新機能を追加しました。設定から見つけてください。 / 많은 신규 ",
+          "minOSVersion": "13.0",
+          "buildVersion": "54",
+          "buildNumber": "54"
+        },
+        {
+          "version": "1.7.26",
+          "date": "2026-11-25T02:37:51Z",
+          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.7.26/jasmine-v1.7.26-nosign.ipa",
+          "size": 15434967,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.7.25",
+          "date": "2026-11-18T23:08:30Z",
+          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.7.25/jasmine-v1.7.25-nosign.ipa",
+          "size": 15383758,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Kazumi",
       "bundleIdentifier": "com.example.kazumi",
       "developerName": "Predidit",
@@ -2805,6 +2879,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/recommendation.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/playlist.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/play.webp"
+      ]
+    },
+    {
+      "name": "Ksign",
+      "bundleIdentifier": "nya.asami.ksign",
+      "developerName": "Nagata Asami",
+      "subtitle": "证书签名安装工具",
+      "localizedDescription": "Ksign 是 ESign 的干净版签名工具：导入开发者证书后在本机签名并安装 IPA，支持注入插件、批量安装与应用扩展注入。证书签名路线，需自备证书，免费 Apple ID 不能用。",
+      "iconURL": "https://raw.githubusercontent.com/Nyasami/Ksign/v1.5/Ksign/Resources/Assets.xcassets/AppIcon.appiconset/Ksign-default.png",
+      "tintColor": "#C63346",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-05-24T22:10:32Z",
+          "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa",
+          "size": 16394645,
+          "localizedDescription": "Hawoo everywan its been half a year since the last release I'm really sorry because ever since beta build I got lazy from release a new version, anyways \r\n\r\n## What's Changed\r\n* fix: handle empty display name in info.plist\r\n* fix: url scheme for ksign\r\n* fix: signing on a few apps with weird bundles\r\n* feat: injection path & inject into extensions\r\n* feat: optimized for iOS 26 by @Nyasami in https://github.com/Nyasami/Ksign/pull/87\r\n* feat: bulk install by @Nyasami in https://github.com/Nyasami/Ksign/pull/88\r\n* feat: idevice installation method by @Nyasami in https://github.com/Nyasami/Ksign/p",
+          "minOSVersion": "16.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "1.5.1",
+          "date": "2025-12-18T06:21:59Z",
+          "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/v1.5.1/Ksign.ipa",
+          "size": 14029179,
+          "localizedDescription": "Hawwo everywan its been a while since last update so here's a small update for this time !\r\n\r\n## What's Changed\r\n* Notification when finished downloading in background (you can enable in App Features settings) \r\n* Button that filled bundle ID with certificate's App ID\r\n* add share button to export in logs tab by @Am1nCmd in https://github.com/Nyasami/Ksign/pull/59\r\n* remove support of ksign certificate file\r\n* prefix / suffix for app name in signing config\r\n* refactored the IPA Downloader to just Downloads and new features\r\n* some UI changes and better UX\r\n\r\n## New Contributors\r\n* @Am1nCmd mad",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.5",
+          "date": "2025-10-11T20:16:06Z",
+          "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/v1.5/Ksign.ipa",
+          "size": 14045394,
+          "localizedDescription": "Hawwo everywan! The next big update is here, thank you for all your feature request!\r\n\r\n## What's Changed\r\n* Bulk Signing (select multiple apps and click on the sign icon)\r\n* Ksign can be run in background now finally! (helpful with downloading ipas and installing them) \r\n* Logs tab so you can see what's going on under the hood!\r\n* Added experiments signing option from Feather\r\n* Reset cache and storage in reset tab\r\n* Ability to bundle default certificate with app\r\n* Ability to edit text files and make a new one in file manager\r\n* A few small UI changes\r\n##\r\n> [!TIP]\r\n> If you ever wanted to ",
+          "minOSVersion": "16.0"
+        }
       ]
     },
     {
@@ -3608,27 +3720,27 @@
       "category": "social",
       "versions": [
         {
+          "version": "6.11.1",
+          "date": "2026-12-10T04:11:02Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-Twitter_6.11.1_12.51.ipa",
+          "size": 295310976,
+          "localizedDescription": "# Version 6.11.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on the Dim theme\r\n- Fixed the “Lock Twitter” option permanently locking users out of the app\r\n- Fixed the web reply option not workin",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.4.1",
+          "date": "2026-12-10T04:09:31Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-Twitter_7.4.1_12.51.ipa",
+          "size": 295331780,
+          "localizedDescription": "# Version 7.4.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Added a manual login button (click this once you’ve finished logging in through the web view but are stuck at the home timeline)\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "7.4.0",
           "date": "2026-11-30T17:48:50Z",
           "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-Twitter_7.4.0_12.46.1.ipa",
           "size": 322963218,
           "localizedDescription": "# Version 7.4.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the “Calls” button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated “Block Link Tracking” to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the “Videos” and “Articles” tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental “Undo refresh” option for all users\r\n- Added a vertical tab bar option for iPhone Duo by @SeahDev in https://git",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "6.11.0",
-          "date": "2026-11-30T17:48:33Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.0/NeoFreeBird-sideloaded-Twitter_6.11.0_12.46.1.ipa",
-          "size": 322942351,
-          "localizedDescription": "# Version 6.11.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the “Calls” button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated “Block Link Tracking” to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the “Videos” and “Articles” tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental “Undo refresh” option for all users\r\n- Added a vertical tab bar option for iPhone Duo by @SeahDev in https://gi",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "7.3.1",
-          "date": "2026-11-06T21:49:13Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.1/NeoFreeBird-sideloaded-Twitter_7.3.1_12.39.ipa",
-          "size": 273601732,
-          "localizedDescription": "# Version 7.3.1\r\n\r\n## New Features\r\n- Add a toggle for the Split View on iPad\r\n- Add support for the Split View on macOS (tested) and iPhone Duo (untested)\r\n- Added a toggle to hide the “Made on X” footer\r\n- Added a section in settings to thank all translators for NeoFreeBird!\r\n- Updated X to 12.39\r\n\r\n## Fixes\r\n- Fixed the sharing domain not working\r\n- Fixed issues with custom tints and the classic tab bar\r\n- Fixed tab labels not showing on the old design\r\n- Fixed the legacy tab selector not respecting the profile button\r\n- Fixed the blur when scrolling from not being dim when dim theme was en",
           "minOSVersion": "15.0"
         }
       ],
@@ -4029,6 +4141,42 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "pikapika",
+      "bundleIdentifier": "opensource.pikapika",
+      "developerName": "ComicSparks",
+      "subtitle": "哔咔漫画全平台客户端",
+      "localizedDescription": "pikapika 是哔咔漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、分类、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。",
+      "iconURL": "https://raw.githubusercontent.com/ComicSparks/pikapika/master/images/ic.png",
+      "tintColor": "#2C8AC8",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.30",
+          "date": "2026-12-07T13:27:12Z",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.30/pikapika-v1.8.30-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19320721,
+          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车\r\n\r\n更新内容: 增加了一些功能, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided sol",
+          "minOSVersion": "13.0",
+          "buildVersion": "53",
+          "buildNumber": "53"
+        },
+        {
+          "version": "1.8.29",
+          "date": "2026-12-07T03:12:05Z",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.29/pikapika-v1.8.29-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19291344,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.8.28",
+          "date": "2026-12-01T01:32:44Z",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.28/pikapika-v1.8.28-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19252803,
+          "minOSVersion": "13.0"
+        }
+      ]
     },
     {
       "name": "PiliPlus",
@@ -5709,6 +5857,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.2.1",
+          "date": "2026-12-10T05:01:44Z",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
+          "size": 3727769,
+          "localizedDescription": "### 新增\n- 新增横屏「左 / 中 / 右」三分区手势设置与可视化分区示意图（默认左亮度、中切集、右音量），并支持横屏跟手上下拖拽切集。\n- 新增竖屏横向滑动调节播放进度手势，避让屏幕边缘系统手势区并兼容切集操作。\n- 新增应用内「参与 Beta 版本更新」开关与 gh.monlor 国内加速线路，支持检查预发布测试版与四线路自动切换。\n- 新增「新剧上新」日历「今日上新」筛选与公开「官方预约榜」，支持分页查看及直接预约待上线新剧。\n- 新增搜索页「热门搜剧榜」横滑海报条与更多热搜剧名推荐。\n\n### 优化\n- 优化整体视觉与交互风格，重绘 4 枚圆角矢量底部导航图标，统一发现、搜索、热门榜单（短剧榜与演员榜新增 Top 3 领奖台）及新剧日历的影院编辑风格界面。\n- 优化弹幕设置面板为「样式 / 屏蔽词」双页签布局，新增 5 格可视化屏占比选择、步进滑块与文字效果实时预览。\n- 优化冷启动速度与「猜你喜欢」推荐体验，新增匿名播放/推荐设备身份本地持久化、首页未看推荐缓存秒开、首集直接起播（后台并行补全详情）、延迟启动更新检查，以及推荐会话跨启动续接与曝光过滤上报。\n- 优化播放器自动画质选流策略（最高分辨率优先、同档优先 H.264，并按设备 HEVC 硬解能力智能调度）、右侧栏展示真实收藏数与本集评论数，以及「我的」页继续观看卡片直接续播。\n- 优化短信登录的设备身份加密持",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.0",
           "date": "2026-12-06T07:13:33Z",
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.0/Hongguo-iOS-0.2.0-unsigned.ipa",
@@ -5722,14 +5878,6 @@
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.37/Hongguo-iOS-0.1.37-unsigned.ipa",
           "size": 2704780,
           "localizedDescription": "### 新增\n- 横屏播放时，默认在左侧上下滑动调亮度、右侧调音量，左右滑动调进度。可在播放设置中将任一侧改为上下滑动切集，或关闭对应手势。\n- 横屏播放时轻点画面，顶部可查看系统时间和电量。\n- 弹幕支持官方表情包，文字和表情可在同一条弹幕中显示。\n\n### 优化\n- 统一本机和云端收藏入口，登录后可在同一处查看和管理收藏。\n- 调整沉浸暗场首页布局、底栏名称和预览进度显示。\n- 减少切换标签和滚动片单时的重复计算，复用已绘制的弹幕文字，降低播放时的绘制开销。\n\n### 修复\n- 修复剧集详情加载失败、选集列表为空导致无法开始播放的问题。\n- 修复搜索翻页失败时已获取的结果丢失的问题。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.36",
-          "date": "2026-12-02T14:58:12Z",
-          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.36/Hongguo-iOS-0.1.36-unsigned.ipa",
-          "size": 2604323,
-          "localizedDescription": "### 优化\n- 优化分集播放，优先使用单集接口，并校验返回的片源是否属于所选分集。\n- 统一播放和推荐请求中的设备信息，减少不同接口之间的参数差异。\n\n### 修复\n- 修复部分短剧在首集或切换到后续分集时提示未返回片源、无法播放的问题。\n- 修复片源为空时重复注册设备、掩盖原始错误的问题。遇到限流时按服务端要求等待。",
           "minOSVersion": "17.0"
         }
       ],

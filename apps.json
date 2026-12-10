@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 141 个，按更新频率分成 3 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 145 个，按更新频率分成 3 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -621,11 +621,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.6.1-nightly.20261208.0830",
-          "date": "2026-12-08T09:04:14Z",
+          "version": "2.6.1-nightly.20261210.0410",
+          "date": "2026-12-10T04:46:08Z",
           "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261208/ARMSX2-nightly-20261208-fbecbf74de-iOS-arm64.ipa",
-          "size": 41423407,
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261210/ARMSX2-nightly-20261210-0a9a34bac5-iOS-arm64.ipa",
+          "size": 41576863,
           "minOSVersion": "17.0"
         }
       ],
@@ -743,6 +743,44 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "Bangumi",
+      "bundleIdentifier": "tv.bangumi.czy0729",
+      "developerName": "czy0729",
+      "subtitle": "番组计划第三方客户端",
+      "localizedDescription": "Bangumi（番组计划 bgm.tv）的第三方 iOS 客户端：追番、收藏、评分、吐槽，动画、书籍、音乐、游戏条目一站管理，中文界面。未签名 IPA，需自签安装。",
+      "iconURL": "https://raw.githubusercontent.com/czy0729/Bangumi/master/src/assets/images/foreground.png",
+      "tintColor": "#7A2DD1",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "8.42.4",
+          "date": "2026-12-02T13:24:49Z",
+          "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa",
+          "size": 30154735,
+          "localizedDescription": "[图文说明](https://www.yuque.com/chenzhenyu-k0epm/znygb4/osqdpz?singleDoc)\r\n\r\n[蓝奏云 v8a APK](https://czy0729.lanzoub.com/iF4Ib4i6duah)（要切换到电脑 UA 访问才能支持不登录下载）\r\n\r\n[v8a APK、IPA] 手动点击下方 Assets\r\n\r\n## 8.42.4 - 2026/12/02\r\n\r\n### 修复\r\n- [x] [进度] 修复了非动画类型的条目，列表项星星收藏按钮难以点击的问题\r\n- [x] [进度] 修复了条目收藏管理框非非动画类型的条目，状态切换难以点击的问题\r\n\r\n## 8.42.3 - 2026/11/27\r\n\r\n### 修复\r\n- [x] [安卓] 修复 11/26 之后登录无法成功的问题（Passkey 登录在这个版本之后未验证是否还可行，iOS 版仍在想办法修复，所以暂时不要随便登出，进度页下拉刷新通常就能重新授权）",
+          "minOSVersion": "16.4",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "8.42.3",
+          "date": "2026-11-22T17:22:01Z",
+          "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.3/bangumi_v8.42.2.ipa",
+          "size": 31340480,
+          "localizedDescription": "[图文说明](https://www.yuque.com/chenzhenyu-k0epm/znygb4/osqdpz?singleDoc)\r\n\r\n[蓝奏云 v8a APK](https://czy0729.lanzoub.com/i6PFK4hi8q5e)（只能电脑UA访问） |  [123pan v8a APK](https://1819463884.share.123pan.cn/123pan/K0fQjv-0piH3)（需登录，zip 请自行解压） \r\n\r\n[v8a APK、IPA] 手动点击下方 Assets\r\n\r\n## 8.42.3 - 2026/11/27\r\n\r\n### 修复\r\n- [x] [安卓] 修复 11/26 之后登录无法成功的问题（Passkey 登录在这个版本之后未验证是否还可行，iOS 版仍在想办法修复，所以暂时不要随便登出，进度页下拉刷新通常就能重新授权）\r\n\r\n## 8.42.2 - 2026/11/23\r\n\r\n### 优化\r\n- [x] [目录详情] 工具栏收纳为设置菜单\r\n- [x] [安卓] 系统长按文字菜单入口，可在设置里关闭\r\n- [x] 统一全客户端文案叫法与标点，破坏性操作补齐危险确认\r\n- [x] 大量内部重构、类型收敛与补充单测，不详细说明\r\n\r\n### 修复\r\n- [x] 因官方备用 api 域名故障，临时换回去原本不能直连的 a",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "8.42.0",
+          "date": "2026-11-16T15:50:27Z",
+          "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/upstream-8.42.0/bangumi_v8.42.0.ipa",
+          "size": 32031310,
+          "localizedDescription": "Automated unsigned IPA build for Bangumi tag `8.42.0`.\r\n\r\nSource: https://github.com/czy0729/Bangumi/tree/8.42.0\r\n\r\nSource archive: https://github.com/czy0729/Bangumi/archive/refs/tags/8.42.0.zip\r\n\r\nThe IPA is intentionally unsigned and should be signed by your sideloading tool or a later signing workflow.\r\n\r\nBuild run: https://github.com/czy0729/Bangumi/actions/runs/43896232150",
+          "minOSVersion": "16.4"
+        }
+      ]
     },
     {
       "name": "BCD",
@@ -2056,48 +2094,6 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/images/settings.webp"
-      ]
-    },
-    {
-      "name": "GlobalRefresh",
-      "bundleIdentifier": "com.yoroin.globalrefresh",
-      "developerName": "Yoroin",
-      "subtitle": "画中画悬浮窗高刷",
-      "localizedDescription": "全局高刷悬浮窗工具，利用 iOS 画中画机制在屏幕上挂一个悬浮窗，把刷新率拉到高刷，适合给不支持高刷的场景兜底。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/icon.webp",
-      "tintColor": "#C9822A",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.1.2",
-          "date": "2026-11-20T10:21:33Z",
-          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
-          "size": 7878284,
-          "localizedDescription": "# 全局高刷 1.1.2（26.11.20）\n\n本版本提供正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n构建号：`2026112101`\n\nIPA 文件：`GlobalRefresh_1.1.2_2026112101_unsigned.ipa`\n\nSHA-256：`776b590301dc70314323d8f5b0d3055d6d04e7b093b184d8c8d05eb363537e74`\n\n## 重新打包说明（26.11.21）\n\n构建号更新为 `2026112101`，恢复 iPhone 和 iPad 的图标文件索引，解决部分签名工具导入 IPA 后不显示应用图标的问题。主包 `Info.plist` 仍为 XML；程序、悬浮窗逻辑及图标资源均未改动。\n\n遇到签名工具内图标空白的用户，请下载新版附件后重新导入。已正常安装使用的用户无需仅为此重新安装。\n\n## 更新内容\n\n- \\* 修复 iOS 16 及以上悬浮窗关闭按钮偶尔重新出现的问题（即屏幕中间的水滴图标）\n- \\* 修复部分 iOS 15 设备无法启动悬浮窗的问题，恢复原生启动流程\n- 优化画中画并存，增加当前会话内的检查和有限补试；系统暂时挂起悬浮窗时，不再误判为关闭\n- 默认 VideoCall 与仅 PiP 保活组合的内容更新由 60fps 调整为 3",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.1.1",
-          "date": "2026-10-08T17:02:16Z",
-          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.1/GlobalRefresh_1.1.1_2026100902_unsigned.ipa",
-          "size": 7763893,
-          "localizedDescription": "# 全局高刷 1.1.1（26.10.9）\n\n本版本提供正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n构建号：`2026100902`\n\nIPA 文件：`GlobalRefresh_1.1.1_2026100902_unsigned.ipa`\n\nSHA-256：`b2f364ee9e059b091ae1cd84faa1b837276d233f56ed98b94aa4c34139bf4cf8`\n\n## 重新打包说明（26.10.9）\n\n构建号更新为 `2026100902`，修复部分签名工具无法导入 IPA 的问题：主包 `Info.plist` 改回 XML 格式。除构建号与打包格式外，程序代码及悬浮窗逻辑未变。\n\n此前下载 `2026100901` 且无法导入的用户，请重新下载下方 `2026100902` 附件后自行签名。已经成功安装的用户无需因本次重新打包再次安装。\n\n## 更新内容\n\n- \\* 优化默认悬浮窗VideoCall方案，修复部分锁60的游戏和B站弹幕卡顿的问题\n- \\* 新增悬浮窗共存保护，与其他画中画同时运行，避免被其他悬浮窗挤掉或打断\n- \\* 修复 悬浮窗未拖至侧面而导致的无法熄屏\n- 适配iPhone Duo\n- 优化一键0.1pt：未开启时点击可直接启动隐藏悬浮窗，已开启时则调整高度；首页、快",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-08-29T02:38:02Z",
-          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.0fix/GlobalRefresh_1.1.0fix_2026082901_unsigned.ipa",
-          "size": 7587004,
-          "localizedDescription": "# 全局高刷 1.1.0fix（26.8.29）\n\n这是 1.1.0fix 正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n构建号为 `2026082901`。IPA 文件名为 `GlobalRefresh_1.1.0fix_2026082901_unsigned.ipa`，SHA-256 为 `e6f5b8cb9e310ef085dc05023e199e2d1dc9d75751767846394347db43a6c95e`。\n\n## 更新内容\n\n- 修复 iOS 15-iOS 18 悬浮窗被其他画中画应用挤掉后可能收不到通知的问题\n- 优化 上次关闭时间 显示逻辑\n\n## 来源与署名\n\n本项目基于 CaiWanFeng/PiP 修改开发，原作者为 CaiWanFeng。当前修改版由 Yoroin 继续维护。\n\n原项目：https://github.com/CaiWanFeng/PiP\n\n当前项目：https://github.com/Yoroin/GlobalRefresh-PiP\n\n## 自签说明\n\n该 IPA 未绑定个人证书，不包含 `embedded.mobileprovision` 和 `_CodeSignature`。用户需要使用自己的证书或 Apple ID 自行签名安装。",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/frame_rate.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/tutorial-step-1.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/tutorial-step-2.webp"
       ]
     }
   ],
