@@ -582,5 +582,21 @@
   "com.frizzlem.sideinstaller": {
     "subtitle": "免电脑装 SideStore",
     "description": "在 iPhone 上直接安装 SideStore 与 LiveContainer，全程不用电脑：配对文件、证书配置等整个安装流程都在设备上完成。面向 iOS 27 的侧载安装工具。"
+  },
+  "opensource.pikapika": {
+    "subtitle": "哔咔漫画全平台客户端",
+    "description": "pikapika 是哔咔漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、分类、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。"
+  },
+  "opensource.jasmine": {
+    "subtitle": "JM 漫画全平台客户端",
+    "description": "Jasmine 是 JM 漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。"
+  },
+  "tv.bangumi.czy0729": {
+    "subtitle": "番组计划第三方客户端",
+    "description": "Bangumi（番组计划 bgm.tv）的第三方 iOS 客户端：追番、收藏、评分、吐槽，动画、书籍、音乐、游戏条目一站管理，中文界面。未签名 IPA，需自签安装。"
+  },
+  "nya.asami.ksign": {
+    "subtitle": "证书签名安装工具",
+    "description": "Ksign 是 ESign 的干净版签名工具：导入开发者证书后在本机签名并安装 IPA，支持注入插件、批量安装与应用扩展注入。证书签名路线，需自备证书，免费 Apple ID 不能用。"
   }
 }
