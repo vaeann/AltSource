@@ -150,11 +150,19 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.3.7",
+          "date": "2026-12-11T02:49:16Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.7/PixAP-iOS.ipa",
+          "size": 15831948,
+          "localizedDescription": "## 简体中文\n\n> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### 更新内容\n\n- **图片翻译正式版**：从实验性全面升级为正式版本——大幅提升文字识别定位与画面重绘还原度，支持倾斜文字与局部彩色字样，点击译文即可随时对照原图；新增**滑图自动翻译**与 **1–5 页后台预翻译**（可在 AI 翻译设置中自由开关与调节页数），连续看漫画流畅不等待；特定内容自动切换本机离线翻译，兼顾隐私与可用性。\n- **多语言更新日志与近期历史**：更新内容支持按当前应用语言自动呈现（简体中文、繁體中文、English、日本語、한국어），切换语言即刻生效；「关于」页新增「更新日志」入口，更新弹窗下方也同步展示最近 5 个版本记录。\n- **轻小说单段落菜单**：长按单个段落即可呼出原生操作菜单，顺滑跟手，不再误触翻页或切换顶栏。\n- **小组件与界面打磨**：修复桌面小组件在透明 / 色调主屏幕模式下的遮罩显示与图片内存占用；稳定画师主页在 iPhone / iPad 上的布局宽度，优化评论翻译展开动效，并精简多处设置文案。\n\n### 近期回顾（含 v2.3.6）",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.3.6",
           "date": "2026-12-10T10:54:14Z",
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.6/PixAP-iOS.ipa",
           "size": 15585762,
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **图片翻译（实验性）**：配置支持识图的自定义 AI 后，可在大图右上角菜单翻译漫画与图片文字，点击译文可查看原图。\n- **启动页与搜索体验**：「启动时打开」支持直接指定首页或速览的具体分栏（#2）；在搜索页再点底部「搜索」可直接呼出键盘（#4）。\n- **下载进度修复**：修复小说字体与离线翻译语言包一直加载的问题，显示下载进度并支持后台继续下载（#3）。\n- **显示与交互修复**：修复桌面小组件文字颜色异常、作品卡片文字区过宽，以及小说字体选项大小不一和长按菜单动画问题。\n- **更多控制**：新增桌面小组件敏感内容过滤、小说关键词屏蔽与自定义图片缓存上限。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
+          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **图片翻译（实验性）**：配置支持识图的自定义 AI 后，可在大图右上角菜单翻译漫画与图片文字，点击译文可查看原图。\n- **启动页与搜索体验**：「启动时打开」支持直接指定首页或速览的具体分栏（#2）；在搜索页再点底部「搜索」可直接呼出键盘（#4）。\n- **下载进度修复**：修复小说字体与离线翻译语言包一直加载的问题，显示下载进度并支持后台继续下载（#3）。\n- **显示与交互修复**：修复桌面小组件文字颜色异常、作品卡片文字区过宽，以及小说字体选项大小不一和长按菜单动画问题。\n- **更多控制**：新增桌面小组件内容过滤、小说关键词屏蔽与自定义图片缓存上限。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
           "minOSVersion": "26.0"
         },
         {
@@ -163,14 +171,6 @@
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.5/PixAP-iOS.ipa",
           "size": 14114656,
           "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- 优化小说翻页稳定性与已译章节缓存，改善特辑正文翻译体验。\n- 修复大图手势关闭、评论区键盘适配、iPad 布局间距与统计页切后台锁定问题。\n- 补全登录、历史、下载与设置页多语言文案，统一液态玻璃外观切换与外链图标。\n- 用户可以选择参与完全匿名地将用户总数+1\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.4",
-          "date": "2026-12-07T04:20:16Z",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.4/PixAP-iOS.ipa",
-          "size": 13942050,
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容 / What's New\n\n- **支持 iOS / iPadOS / macOS 26+**：最低系统要求降至 26.0，iOS 26 设备可直接安装使用。\n- **软件源规范升级**：补全 AltStore 2.0 与 SideStore 源元信息、权限说明及 iPhone / iPad 独立截图。\n- **界面与多语言修复**：修复小说内嵌插画卡片圆角贴合问题，修正英文界面下搜索排序、排行榜分类、小说页码与插画卡文案。\n- **演示模式更新**：翻新演示模式的画师、作品、评论与小说双语数据。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
           "minOSVersion": "26.0"
         }
       ],
@@ -1337,10 +1337,20 @@
       "developerName": "CyrilPeng",
       "subtitle": "Venera 分支，跨平台漫画",
       "localizedDescription": "Venera 的 fork，Flutter 跨平台漫画阅读器，覆盖 iOS、Android、Windows、Linux 与 macOS。长篇作品可用瀑布流跨章节连续阅读，支持收藏、追更、离线下载与 WebDAV 多设备同步。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/CyrilPeng/Venera-Next/v1.20.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "#257ABF",
-      "category": "entertainment",
+      "category": "books",
       "versions": [
+        {
+          "version": "1.20.0",
+          "date": "2026-12-11T13:01:07Z",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0%2B257.ipa",
+          "size": 22098051,
+          "buildVersion": "257",
+          "buildNumber": "257",
+          "localizedDescription": "### 新增\n\n- 升级后新增「更新完成」提示，可查看本次更新、进入赞助页、打开 GitHub 或反馈问题。跳转返回后保留提示，主动关闭后本版本不再自动显示；首次安装和同版本重装不会提示。\n- 评论支持源定义的图文顺序、折叠剧透和图片放大，详情评论与阅读器章节评论使用相同的展示方式（#232）。\n- 漫画源可为缩略图提供加载失败恢复配置，在下载失败或空响应时切换地址进行有限重试（#220）。\n- 单源搜索结果支持多选已加载且未被屏蔽的漫画，并一次加入同一本地收藏夹。分页模式下可选择当前页的作品（#163）。\n- 应用、官网和项目说明同时提供爱发电、Ko-fi 赞助入口。\n- 单独鸣谢合并当前与历史记录，用分隔线区分置顶与普通名单；各组按最近赞助时间排序，续费后更新顺序，保留已有鸣谢权益。\n\n### 改进\n\n- 从升级提示打开更新日志时直接选中当前安装版本，离线也能查看；若该版本没有附带说明，会明确提示。\n- 安装包与分发信息中的作者统一显示为「Cyril Peng」；Windows 升级继续沿用原来的数据和缓存目录。\n- 支持源提供有序章节列表，保留章节与分组顺序（#232）。\n- 归档列表可先显示最近获取的名单并后台刷新，刷新失败时保留已有列表，减少反复进入大目录时的等待（#238）。\n- 探索和分类支持「下拉列表／横向标签」两种切换方式，分别记住本机选择；可按页面名或源名快速查",
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.19.0",
           "date": "2026-12-03T05:31:37Z",
@@ -1360,23 +1370,12 @@
           "buildNumber": "255",
           "localizedDescription": "- 章节升序和降序统一在漫画详情页切换，应用记住最近一次选择，适用于所有漫画。升级沿用已保存的顺序。\n- 探索页面、分类页面、网络收藏页面和搜索源改从各自的功能页面管理。设置列表末尾的「赞助项目」横幅取代「关于」里的赞助者入口。\n- 公开鸣谢直接使用爱发电账号昵称，订单备注可留空。同名赞助者可以同时显示，达到金额门槛的一次性赞助在本人同意后列入历史鸣谢。\n- 首页默认在同一行显示「赞助项目」和「首页布局」。关闭布局入口后，赞助按钮紧接最后一个可见模块，随首页内容滚动。设置列表末尾提供「赞助项目」横幅，和赞助页一同说明项目免费开源、靠自愿赞助维持更新。赞助页主推 ¥30/月档，爱发电按钮可在赞助名单加载中或加载失败时使用。\n- 「当前赞助者」和「历史赞助者」之间新增「¥10/月爱心赞助」入口，打开后按需渲染名单，停止赞助后仍保留昵称。公开数据兼容旧版应用，GitHub 赞助名单也提供独立的爱心档区块。\n- 四种语言的 README 移除版本沿革，按当前功能和安装要求编写，简化鸿蒙下载说明。\n- 网络漫画详情、追更检查和历史信息刷新只记录待校验的封面地址，等新图解码并缓存后再更新收藏和历史；新版首次遇到乱码、错误页或下载失败时，重开仍可使用旧版已有的封面缓存。\n- 网络漫画封面按独立的 24 小时校验期限更新，仅对当前可见作品发起有并发限制的后台请求；复用源的请求配置和 HTTP 条件",
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.18.5",
-          "date": "2026-11-25T04:24:33Z",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.5/VeneraNext-ios-1.18.5%2B254.ipa",
-          "size": 21685908,
-          "buildVersion": "254",
-          "buildNumber": "254",
-          "localizedDescription": "### 正式发布与鸿蒙下载\n\n- 发布 `1.18.5+254`，鸿蒙与 Android 手机／TV、Windows、macOS、iOS、Linux 从同一正式标签重新构建，统一在 GitHub Releases 提供安装包；鸿蒙取消 Beta 分类，用户可从公开发布页直接取得 HAP，应用内稳定更新检查可识别同版本的 HAP 和 manifest。\n- 鸿蒙采用 `distribution: bundled`、`channel: harmonyos` 与可选真机报告，HAP、来源 manifest 和 SHA-256 随 Release 长期提供，四种语言 README 与安装指南同步统一下载入口。保持现有包名、桌面名称及递增构建号，覆盖升级仍需沿用用户原签名密钥。\n- 构建、源码、版本、原生库及原始包摘要核验仍为发布前置条件；HAP 继续如实记录 `signed: false`、`runtime_verified: false` 和已知平台能力限制。缺少真机报告不阻止发布，主动提供的无效或失败报告仍会被拒绝；历史标签读取原提交的分发、渠道和验收策略。\n\n### 新增语言\n\n- 新增德语和日语各 1067 条界面翻译，覆盖设置、阅读器、收藏、导入导出、备份恢复和错误提示；语言设置、系统语言匹配、Flutter 组件及 JS `APP.locale` 同步支持 `de_DE`、`j",
-          "minOSVersion": "14.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/explorer.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/search.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "VeneraX",
@@ -1511,7 +1510,7 @@
       "developerName": "kolbicz",
       "subtitle": "文件浏览器与 App 数据管理器",
       "localizedDescription": "面向 iOS 26 与 27 的文件浏览器、应用数据管理器与缓存清理工具，基于 worse_query 沙盒技术实现，无需越狱也无需内核漏洞。可浏览每个应用的数据容器、App Group、扩展与守护进程目录。",
-      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "tintColor": "#27D7D7",
       "category": "utilities",
       "versions": [
@@ -1521,9 +1520,7 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
           "size": 3678660,
           "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.51\n\nPick the right icon for sideloaded apps, replace files from Wi-Fi Sharing, App Store icons from your language's store, a",
-          "minOSVersion": "26.0",
-          "buildVersion": "125",
-          "buildNumber": "125"
+          "minOSVersion": "26.0"
         },
         {
           "version": "0.9.50",
@@ -1531,9 +1528,7 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
           "size": 3618141,
           "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that rea",
-          "minOSVersion": "26.0",
-          "buildVersion": "124",
-          "buildNumber": "124"
+          "minOSVersion": "26.0"
         },
         {
           "version": "0.9.32",
@@ -1544,12 +1539,9 @@
           "minOSVersion": "26.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/images/home.webp"
+      ]
     },
     {
       "name": "WQGuard",
