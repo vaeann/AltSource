@@ -1,19 +1,52 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 155 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 156 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "thewonderofyou.Feather",
     "nl.jknaapen.fladder",
     "me.ssus.gestaltedit",
     "com.huami.gestultx",
-    "wiki.qaq.GhostRemote",
-    "com.yoroin.globalrefresh"
+    "wiki.qaq.GhostRemote"
   ],
   "apps": [
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "Samara",
+      "subtitle": "设备内签名安装器",
+      "localizedDescription": "免费的设备内应用管理与安装器。用 Apple 开发者证书在未越狱系统上签名安装 IPA，并内置应用管理功能。",
+      "iconURL": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
+      "tintColor": "#5DD033",
+      "category": "other",
+      "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-09T05:49:34Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added app update checker inside of library.\r\n* Added option to merge entitlements inside of signing options.\r\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\r\n* Added Korean localization by @seomin0610 in #674\r\n* Added an alert before initiating a download via URL scheme.\r\n* Added minimum iO"
+        },
+        {
+          "version": "2.9.0",
+          "date": "2026-07-05T02:11:53Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "size": 14241853,
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added tweak options in default signing options.\r\n* Added ability to search for identifier's in Library @ismailcarlik in https://github.com/claration/Feather/pull/652\r\n* Fixed issue in the file enumeration logic, by using the path property instead of method.\r\n* Fixed credit links.\r\n* Fixed duplicate repository in recommended reposito"
+        },
+        {
+          "version": "2.8.2",
+          "date": "2026-04-22T09:18:46Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
+          "size": 14242031,
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for Catalyst targets.\r\n* Added ability to rename existing certificates.\r\n* Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\r\n\r\n## New Contributors\r\n* @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624\r\n\r\n**Full Changelog**: https://gith"
+        }
+      ]
+    },
     {
       "name": "Fladder",
       "bundleIdentifier": "nl.jknaapen.fladder",
@@ -393,7 +426,7 @@
       "developerName": "zxsos",
       "subtitle": "沉浸式竖屏播放客户端",
       "localizedDescription": "HGhubX 是沉浸式竖屏视频播放客户端，为全屏刷视频场景优化，支持手势切换、自动连播与后台播放。",
-      "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/v3.8.2/src-tauri/icons/ios/AppIcon-512@2x.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
       "tintColor": "#B92746",
       "category": "entertainment",
       "versions": [
@@ -403,9 +436,7 @@
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
           "size": 8061957,
           "localizedDescription": "# HGhubX v3.8.2\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），提升长剧集视频源单次抓取节点上限，并修复诊断日志已用空间统计偏高问题。\n\n## 新增与优化\n1. **长剧集视频源单次查询上限提升至 5000（#685）**：提升视频源运行时单次页面节点匹配数量上限，数百至上千集的短剧或长剧视频源可直接完整加载全集目录，不再被截断在 200 集。\n\n## 修复\n1. **诊断日志已用空间统计超限（#686）**：日志容量统计不再重复计入临时私有导出副本，设置页已用空间与设定上限保持一致；启动、调整上限与清空日志时自动清理历史滞留导出，仅保留最新一份。\n\n## 安装与兼容提示\n- Windows 安装包支持覆盖升级，也可使用便携包；macOS 使用 Universal DMG；Linux 按发行版选择 amd64 DEB 或 x86_64 RPM。\n- Android 请按处理器架构选择签名 APK（`versionCode=3008002`），以相同签名覆盖安装可保留应用数据；iOS IPA 与 HarmonyOS HAP 如有提供，均需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.8.1`，不与标准版混装。\n\n## 验证\n- 主干最新代码已通过[标准版 CI #4882422",
-          "minOSVersion": "15.0",
-          "buildVersion": "3.8.2",
-          "buildNumber": "3.8.2"
+          "minOSVersion": "15.0"
         },
         {
           "version": "3.8.1",
@@ -424,10 +455,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/import.webp"
+      ]
     },
     {
       "name": "Husk",
@@ -780,27 +812,27 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.24",
+          "date": "2026-12-12T08:38:34Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.24-release/STV-1.0.24b25-unsigned.ipa",
+          "size": 61539155,
+          "localizedDescription": "### 更新内容\n\n- **iOS / iPadOS 音乐页面布局全面修复**：\n  - 修复全屏播放页中 `AVRoutePickerView` 未约束尺寸导致纵向撑开 336pt、下半屏大面积空白的问题，补齐系统胶囊音量条并重排封面、进度条、播控与底部工具栏比例。\n  - 重构「音乐库」（新增 2×2 分类网格、空态引导卡片与最近听过曲目列表）、「典藏 Cover Flow」（居中对称展开、加大主唱片尺寸并新增底部缩略图联动条）及「探索」（热门榜单横向方卡 + 精选歌单双列网格），消除各子页底部大段留白。\n  - 修复浅色模式下「听歌模式」黑盒违和感、顶部吸顶栏文字半裁切、底部渐变遮罩高度不足导致卡片穿透底栏/迷你条上肩的问题，以及 iPad 热歌榜重复副标题与右侧细边残留。\n- **iOS / iPadOS 音乐同心圆角体系升级**：\n  - 引入 `CodaConcentric` 几何约束（外圆角 = 内圆角 + 内边距）并接入 iOS 26 原生 `ConcentricRectangle` 与 `.containerShape`（低版本自动回退至连续曲率圆角）。\n  - 全量统一 iPhone 胶囊迷你播放条（圆形黑胶封面与 56pt 胶囊等距同心）、iPad 停靠条、听歌模式、精选大卡、排行榜、探索榜单/歌单、音乐库分类卡、日推详情与全屏大封面的嵌套圆角。\n- **An",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.23",
+          "date": "2026-12-12T06:49:46Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.23-release/STV-1.0.23b24-unsigned.ipa",
+          "size": 61310730,
+          "localizedDescription": "### 更新内容\n\n- **音乐板块界面与多端布局升级**：融合极简动效设计与 iDuanJu 全局调色板，重构 iOS / iPadOS 与 PC 桌面端音乐首页、顶栏胶囊导航、心情分类网格及迷你/全屏播放器布局，消除 iPad / macOS 双侧边栏拥挤问题。\n- **在线歌单搜索全端接入（#130）**：在插件规范新增可选 `searchPlaylists` 能力，iOS、Android 与 PC 桌面端同步支持在线歌单搜索与歌单详情浏览。\n- **PC 桌面端 HEIC / HEIF 封面转码兼容**：本地媒体代理自动识别 HEIC / HEIF 及字节动态封面并转为 PNG 输出，解决不支持 HEIC 解码的电脑系统封面无法显示的问题。\n- **弹幕大字号、7 档速度与移动端防掉帧优化**：\n  - 全端扩展弹幕字号上限与快捷预设（iOS / iPadOS 最高 `240% / 38pt`，Android 手机/平板/TV 最高 `250% / 40sp`，PC 桌面端 `12–52px` 且解除 `280px` 弹幕区域高度硬上限），统一提供 7 档滚动速度（超慢至飞速）。\n  - Android TV 新增遥控器专属「弹幕设置」侧边面板（支持实时预览）与「我的 → 电视弹幕偏好」全局入口。\n  - iOS 重构为原生 `CADisplayLink`（60/120Hz",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.22",
           "date": "2026-12-11T08:14:49Z",
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa",
           "size": 60982156,
           "localizedDescription": "### 更新内容\n\n- **Telegram 三端增强**：新增 `t.me` 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n- **Android TV 端重构与优化**：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n- **视频后台 / 息屏播放（#123）**：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n- **iOS 听书后台持续播放（#121）**：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n- **iOS 顶栏/底栏双击回顶（#122）**：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。\n- **音乐音量记忆与专辑/歌单搜索（#117）**：修复 Windows/Desktop 音乐音量重启重置为 100% 的问题；Desktop 音乐页新增专辑歌单视图与歌单内搜索，iOS 歌单详情新增歌曲搜索。\n- **Android 导航修复**：修复从「我的」进入",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.21",
-          "date": "2026-12-10T11:03:27Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
-          "size": 60809009,
-          "localizedDescription": "### 更新内容\n\n- **全平台统一发版**：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n- **Windows 安装版 EXE & 自动更新**：新增 Inno Setup 安装版（`*-windows-x64-setup.exe`），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n- **自动更新策略与版本列表**：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n- **首页源分组文件夹修复（iOS / Android）**：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。\n- **iOS 播放器底部小白条自动隐藏**：改为由顶层 `StatusBarHostVC` 与根视图双保险接管，退出播放器自动恢复。\n- **iOS 有声书/听书入架与进度续播（#116）**：修复插件听书与内置有声书不加入书架、不记录播放进",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.20",
-          "date": "2026-12-10T07:38:32Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa",
-          "size": 60749124,
-          "localizedDescription": "### i短剧 v1.0.20\n\n本版本新增 PC 桌面端网络代理设置与 Intel（x86_64）Mac 安装包，修复桌面与 iOS 播放体验问题，并为插件短剧补齐「播完连刷下一季」。\n\n#### PC 桌面端：网络与代理\n- 设置页新增「网络与代理」：跟随系统代理 / 手动 HTTP·SOCKS5 / 强制直连三种模式，内置 Clash、Clash Verge、v2rayN 常用端口预设与连通性测试。\n- 插件、MacCMS、音乐、小说、WebDAV、应用内更新与本地流媒体代理统一走代理策略；手动 SOCKS5 使用 `socks5h` 远程 DNS，避免本地 DNS 污染。\n- 本机回环与局域网地址始终直连，NAS（Navidrome / Emby / Jellyfin / 飞牛 fnOS）与本地播放代理不会被上游代理劫持。\n- 修复代理软件未开全局 / TUN 时 PC 端挂不上 VPN 的问题（#111）。\n\n#### PC 桌面端：Intel Mac 与更新器\n- 发版同时产出 Apple Silicon（arm64）与 Intel（x86_64）macOS DMG；构建脚本用 `lipo` 校验 dylib 与 `.framework` 原生二进制，避免混入单架构库（PR #107）。\n- 应用内更新按当前 CPU 架构选择 DMG：Intel 用户不会误下 arm6",
           "minOSVersion": "16.0"
         }
       ],
@@ -904,6 +936,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.1.10",
+          "date": "2026-12-12T07:24:26Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
+          "size": 21486513,
+          "localizedDescription": "### 新增\n\n- 播放设置新增「手势设置」分组：双击快进/快退时长、双击播放/暂停、长按倍速播放、横向滑动调整进度、竖向滑动调音量和亮度都能单独开关，快进与倍速还多一个「关闭」档。默认行为不变，这些开关一并进入设置备份\n- 支持用 POST 等方式取播放列表的站点：这类 m3u8 拿不到可重放的地址，改为把内容存成临时列表再播放，起播和下载都能走通；规则 API 级别提升到 10\n- 下载分片改走后台会话：退到后台或锁屏时下载继续，单片停滞 60 秒才判超时重试\n\n### 优化\n\n- 播放页的弹幕设置、弹幕检索、投屏、一起看、播放信息改成右侧滑入的深色玻璃抽屉，与选集面板同一套观感；关闭按钮统一成右上角的 X，打开弹幕设置和弹幕检索不再自动暂停\n- 播放信息里的媒体地址移到顶部，点击即可复制\n- 弹幕输入改到键盘上方的附件栏，键盘弹起时画面不再缩小、不再被挤矮\n- 定时关闭到点后暂停并退出播放页，不再留在页面上\n- 推荐页刷新改成跟随季度和事件：热门番组每次冷启动拉一次最新清单，本季新番、综合排名与收藏榜进入新季度才重拉，不再按固定天数过期\n- 骨架屏只呼吸一次，并响应「减弱动态效果」，不再无限循环\n- 加载提示整块加阴影，纯白画面上也看得清\n- 轮播卡片的占位比例改回 2:3，与货架瓷砖一致\n- 横屏进出全屏改为点下立刻按目标尺寸重建一次，画面跟着转场连续放大，不再等转场落定后",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "3.1.9",
           "date": "2026-12-08T09:08:42Z",
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
@@ -917,14 +957,6 @@
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa",
           "size": 21469654,
           "localizedDescription": "### 优化\n\n- 番剧条目加速设为「镜像」时，详情、关联、角色、制作人员、剧集与日历等公开接口也改走镜像，不再只有热门与季度榜单走镜像；带登录状态的请求和镜像端要求应用签名的搜索、评论接口保持直连（[#52](https://github.com/LinkPass888/Kazumi-Swift/issues/52)）\n- 详情页保存封面时跟随「图片加速」设置，与列表、详情页的封面加载走同一条网络设置\n- 播放器进度条新增已缓冲区间，显示在轨道底色和已播放部分之间\n- 全屏顶栏在标题上方显示当前时间；标题过长时先截断，集数始终保留\n\n### 修复\n\n- 修复点击时容易误触拖动：点按不再被拖动抢走，拖动松手也不再补一次点击；加 24pt 方向锁定，斜向拖动不触发调节，起手那段距离不计入进度、亮度与音量，不足 1 秒的调整不提交\n- 修复拖动进度时进度条与时间标签不同步，以及进度条两端和 AniSkip 标记露角的问题\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 ",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.1.7",
-          "date": "2026-12-06T14:49:48Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
-          "size": 21460605,
-          "localizedDescription": "### 优化\n\n- 改追番状态时界面立即生效，不再等 Bangumi 返回；「自动同步追番」开着时改为后台推送，推送期间切到后台也会继续完成\n- 推送失败时自动把状态改回修改前的样子，并提示具体原因；收藏页同步期间那颗按钮会变淡\n- 推荐页「开始观看」按钮改为进入番剧详情页并自动弹出选源面板，以减少轮播封面尺寸变化；不再按观看历史直接跳到播放器\n- 推荐页轮播优先加载当前页与左右相邻封面，其余封面按顺序加载，切页时不再先看到空图\n- 海报格子按自身显示尺寸解码，不再统一按较大尺寸处理\n\n### 修复\n\n- 修复 HLS 视频在分片较多时频繁新建连接导致的卡顿：恢复默认的持久连接，保留短超时与断线重连，并兼容后缀与实际格式不符的源\n- 修复播放器续播位置在总时长还没就绪时就跳转、导致续播失效的问题\n\n### 调整\n\n- 片尾不再弹出「下一集 / 取消」提示，与片头一致，统一走「跳过 + 撤销」倒计时；仍按播放设置里的「自动连播」决定播完是否切下一集\n- 图片磁盘缓存上限由 120MB 放宽到 300MB\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Side",
           "minOSVersion": "26.0"
         }
       ],
@@ -1024,14 +1056,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.4.2",
+          "date": "2026-12-12T09:20:32Z",
+          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
+          "size": 4772249,
+          "localizedDescription": "### Fixed\n\n- **AutoMix**: with smart transitions on, back-to-back tracks from the same album played in order hand over gapless instead of being crossfaded, so albums made to flow from one track into the next play as intended (#263).\n\n---\n\n### 修复\n\n- **AutoMix**：开着智能过渡时，同一张专辑里按顺序相邻的两首歌改为无缝衔接，不再交叉淡入，前后连成一体的专辑能按原样听完（#263）。",
+          "minOSVersion": "16.0",
+          "buildVersion": "501",
+          "buildNumber": "501"
+        },
+        {
           "version": "0.4.1",
           "date": "2026-12-11T14:03:53Z",
           "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.1/Kumone-iOS-0.4.1.ipa",
           "size": 4771288,
           "localizedDescription": "### Added\n\n- **Downloads**: a separate download quality (by default the playback quality), and songs NetEase won't let you download can come from your enabled audio sources, checked before they are kept (#260, #256).\n- **Downloads**: export downloaded songs as “Artist - Title” files — to a folder on macOS, through the share sheet on iOS (#260, #256).\n\n### Fixed\n\n- **Lyrics**: after relaunching, lyrics appear right away instead of after 4–5 seconds (#254).\n- **macOS**: switches in Settings use the app's red instead of the system blue, and the Spatial Audio description uses the full row width (#",
-          "minOSVersion": "16.0",
-          "buildVersion": "498",
-          "buildNumber": "498"
+          "minOSVersion": "16.0"
         },
         {
           "version": "0.4.0",
@@ -1039,14 +1079,6 @@
           "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.0/Kumone-iOS-0.4.0.ipa",
           "size": 4738627,
           "localizedDescription": "### Added\n\n- **App**: the whole interface is rebuilt in native AppKit on macOS and UIKit on iOS/iPadOS, with Liquid Glass on macOS 26 / iOS 26 and the previous look on earlier systems; scrolling, page transitions and Now Playing are smoother (#248).\n- **Podcasts**: a Podcasts page with your subscribed shows plus featured and popular ones, podcast pages with subscribe, play all, oldest/newest order and paged episodes, and a Podcasts tab in search (#133).\n- **Custom sources**: import LX Music–style custom source scripts from a file, link or pasted text; they join the built-in sources in one orde",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.3.38",
-          "date": "2026-11-22T15:28:06Z",
-          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.3.38/Kumone-iOS-0.3.38.ipa",
-          "size": 4420454,
-          "localizedDescription": "### Added\n\n- **macOS**: an Add to Playlist button next to the heart in the player bar saves the playing song to one of your playlists in one click (#232, thanks @WillowBranch127).\n- **iOS**: a Swipe Left from Lyrics for Comments switch in Settings turns the swipe off for anyone who triggers it by accident; View Comments stays in the now-playing menu (#225).\n\n### Fixed\n\n- **iOS**: skipping to another song now stops the previous one straight away, instead of letting it play on for a few seconds under the new song's title and lyrics (#221).\n- **Now playing**: after a relaunch, the restored song's",
           "minOSVersion": "16.0"
         }
       ],
@@ -1149,6 +1181,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.74",
+          "date": "2026-12-12T07:43:58Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+          "size": 38807774,
+          "localizedDescription": "### 新功能\n\n- Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n  - 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n  - 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n  - 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n  - 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n  - 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n  - 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n- 消息提醒（设置 › 通知 › 消息推送）：\n  - iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。\n  - 提醒可能延迟，低电量模式下可能暂停；从后台划掉轻哩后要重新打开才能继续。\n  - 为了锁屏时也能查询，当前账号的 SESSDATA 会单独存一份在本机钥匙串，关闭后删除。\n\n### 改进\n\n-",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.73",
           "date": "2026-12-11T23:51:31Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
@@ -1162,14 +1202,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
           "size": 38264595,
           "localizedDescription": "### 新功能\n\n- CarPlay 可以听视频（#34）：\n  - 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n  - 离线缓存在车上没网也能听，进度会记回缓存。\n  - 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n- 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n  - 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n  - 只换封装、不重新编码，画质不变；有进度、可取消。\n  - 可以存到相册，也可以分享或存到「文件」。\n- 视频页返回键旁加了「回首页」按钮：\n  - 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n  - 从首页直接点开的视频不显示。\n- 内置「哔哩哔哩」应用图标，带深色和着色版本。\n- 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n- 主题商店：\n  - 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。\n  - 旧版本不认这个限制。\n\n### 改进\n\n- 进度条拖动改成官方手感：\n  - 按手指移动的距离拖，按下时进度不会跳到手指处。\n  - 半屏和全屏可以点按跳转。\n",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.71",
-          "date": "2026-12-11T01:26:00Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
-          "size": 37794235,
-          "localizedDescription": "### 新功能\n\n- 主题商店的预览改成展示主题的「我的」页：\n  - 卡片上能看到这个主题的「我的」页头图。\n  - 详情页把「我的」页和首页并排摆出来。\n  - 没有「我的」页头图的主题照旧显示首页。\n- 主题可以给「我的」页头部放一段循环视频：\n  - 视频没有声音，叠在同一位置的头图上播放。\n  - 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n  - 和头图一样只在 iPhone 上显示。\n- 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n  - 在设置 › 播放器 › 字幕样式里调。\n  - 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n- 「我的」加了大会员入口：\n  - 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n  - 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n### 改进\n\n- 主题商店更快了：\n  - 主题列表压缩后再传，没有变化时不再整份重新下载。\n  - 预览图会缓存，翻回来不用重新加载。\n  - 卡片不再画看不见的阴影和图标。\n  - 主题装扮页的已安装列表、搜索和预览也更流畅。\n- iPhone Duo 展开竖着拿时，首页和动态的顶栏升到状态栏那一行，卡片往上多出约 107 pt。\n- iPad 和 iPhone Duo 上，主",
           "minOSVersion": "17.0"
         }
       ],
@@ -1495,6 +1527,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.6.1",
+          "date": "2026-12-12T07:52:42Z",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-no-watch-unsigned.ipa",
+          "size": 29975508,
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.1`\n- Commit: `0b5ee73a9d0adfc4e35620059c90db033efa0460`\n- Build: `199`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.6.0",
           "date": "2026-12-05T12:37:23Z",
           "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-no-watch-unsigned.ipa",
@@ -1508,14 +1548,6 @@
           "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.5.0/MeloX-iOS-unsigned.ipa",
           "size": 31272636,
           "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Download\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n\n### Installation\n\nThe IPA is unsigned and must be signed before installation.\n\n### Build Information\n\n- Version: `v1.5.0`\n- Commit: `4934cc9e7d1fff4961278070e6ac4eb3b6b91e55`\n- Build: `178`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melo",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.4.1",
-          "date": "2026-10-30T13:43:14Z",
-          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.4.1/MeloX-iOS-unsigned.ipa",
-          "size": 30440912,
-          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Download\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n\n### Installation\n\nThe IPA is unsigned and must be signed before installation.\n\n### Build Information\n\n- Version: `v1.4.1`\n- Commit: `09713edb847a0f0a3515a34f779cc630d4fe5985`\n- Build: `148`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melo",
           "minOSVersion": "26.0"
         }
       ],
@@ -2055,37 +2087,6 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/images/session.webp"
-      ]
-    },
-    {
-      "name": "OpenParsec",
-      "bundleIdentifier": "com.aigch.OpenParsec",
-      "developerName": "hugeBlack",
-      "subtitle": "开源 Parsec 客户端",
-      "localizedDescription": "面向 iOS 与 iPadOS 的开源 Parsec 客户端，支持鼠标、键盘与触屏操作。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
-      "tintColor": "#872AC9",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.0.0",
-          "date": "2026-11-13T07:02:53Z",
-          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
-          "size": 4445097,
-          "localizedDescription": "## Welcome to OpenParsec v2.0.0!\r\n\r\nThis is the release promised back in 1.4.0, with everything that's been on the nightly since october.\r\n\r\nWe now have a Metal renderer, streams that hold and reconnect by themselves, new connecting screens,reworked settings, and other control-related improvements.\r\n\r\n---\r\n\r\nBefore you update:\r\n- auto reconnect is now switched on by default, see settings > developer for additional settings\r\n- everyone is now on the new Metal renderer. OpenGL is remains optional as a fallback\\\r\n- this is the last release for ios 14. it runs with some rough edges but remains fun",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.4.0",
-          "date": "2026-10-08T16:07:29Z",
-          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/1.4.0/OpenParsec.ipa",
-          "size": 4358332,
-          "localizedDescription": "Welcome! This is the first versioned release of everything thats been on our nightly since 1.3.0 in may, future releases will be tagged and published this way going forward:\r\n\r\nstreaming\r\n- pauses in the background instead of disconnecting, and reconnects on its own after a drop or a lock (#66, #80, #109)\r\n- pip recovers when its display layer fails, thanks @alantangok (#108)\r\n- audio buffer and race fixes, memcpy clamp from #70 thanks @2extndd (#85, #110)\r\n- connecting no longer kills music thats playing, it mixes instead, plus a status overlay (#86)\r\n\r\ninput\r\n- touchpad style cursor and cris",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/images/login.webp"
       ]
     }
   ],

@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 155 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 156 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -382,7 +382,7 @@
       "developerName": "openAnimeFlow",
       "subtitle": "带弹幕的跨平台追番",
       "localizedDescription": "跨平台追番应用，支持 Bangumi 收藏同步与弹幕播放，可离线缓存。AGPL-3.0 开源。",
-      "iconURL": "https://raw.githubusercontent.com/openAnimeFlow/AnimeFlow/v2.8.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/icon.webp",
       "tintColor": "#2D6EB7",
       "category": "entertainment",
       "versions": [
@@ -392,9 +392,7 @@
           "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
           "size": 40010764,
           "localizedDescription": "## 更新内容\n\n# 2.8.0 更新\n\n## 新增\n\n- 新增弹幕人物避让，通过ai识别人物位置实现避让(不支持mdk播放器内核)\n- android需要连续返回两次才会退出应用\n- 番剧详情页标题、简介、详情信息可以选择复制 #140\n\n## 优化\n\n- 重构播放器的实时网速展示通过让dart直接调用原生平台api方式获取数据优化性能\n- 统一应用缓存文件存放位置，更新后自动迁移 #141\n- 移除android设备使用经典导航的背景色\n- 缩小壁纸页面局部刷新范围避免滑动加载更多时返回顶部按钮闪烁\n\n## 修复\n\n- 修复番剧详情页未登录时的收藏按钮样式问题\n- 修复多个页面安全边距问题，避免页面内容被刘海或导航遮挡\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
-          "minOSVersion": "15.0",
-          "buildVersion": "2.8.0",
-          "buildNumber": "2.8.0"
+          "minOSVersion": "15.0"
         },
         {
           "version": "2.7.1",
@@ -413,10 +411,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/images/detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/images/comment.webp"
+      ]
     },
     {
       "name": "Animeko",
@@ -918,6 +917,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.3.3",
+          "date": "2026-12-12T08:35:47Z",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B0/BiliSail-1.3.3%2B0-ios-arm64-unsigned.ipa",
+          "size": 48794934,
+          "buildVersion": "0",
+          "buildNumber": "0",
+          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+0 · 合集批量下载与点播恢复 ⛵**\n\n本次汇总自 1.3.2+9 以来的更新。下载时可以跨同一合集选择多个视频和分 P，下载完成后可以按作品浏览。点播新增过期地址刷新，并改善反复卡在缓冲时的换线。\n\n**⬇️ 下载与离线播放**\n\n- **合集批量下载** 在下载弹窗中可一次勾选同一合集的多个投稿，也可以展开多 P 投稿逐项选择。弹窗定位到当前分 P，默认只选中这一 P。其他投稿缺少分 P 信息时，可点「加载分 P」后继续选择。\n- **已完成按作品归组** 下载中心的「已完成」按合集、剧集季和多 P 投稿归组。打开作品即可按原顺序查看已下载的内容，也可以按合集名、投稿标题或分集名搜索。\n- **在线观看入口** 每个已下载版本都可以离线播放，也",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.3.2",
           "date": "2026-12-10T17:38:04Z",
           "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B9/BiliSail-1.3.2%2B9-ios-arm64-unsigned.ipa",
@@ -935,16 +944,6 @@
           "buildVersion": "2",
           "buildNumber": "2",
           "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **本次升级将默认界面字体从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n> \r\n> **1.3.0及以前旧版本升级后需要重新登录哔哩哔哩账号，才能正常使用APP推荐** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.1+2 · 新增精选视频流，改进播放与音频恢复 ⛵**\r\n\r\n本次汇总自 1.3.1+0 以来的更新。新增「精选」和「上下滑观看」，可按设备选择视频流来源。点播和直播在部分断流场景下可以自动恢复，Android、macOS 和 iOS 更新了音频输出，并修复部分 7.1 杜比全景声片源的识别或播放问题。\r\n\r\n**✨ 精选与推荐**\r\n\r\n- **精选视频流**从底栏或侧栏进入，一屏播放一条视频。手机可上下滑，桌面可用滚轮或 ↑／↓ 切换。当前视频播完后自动循环，切到其他页面再回来会保留当前视频、进度和暂停状态。在精选页再次点击「精选」可换一批。\r\n- **精选来源**在「设置 → 推荐流 → 精选视频流来源」选择跟随平台、桌面端精选接口或移",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-11-23T16:22:17Z",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.0%2B8/BiliSail-1.3.0%2B8-ios-arm64-unsigned.ipa",
-          "size": 39597042,
-          "buildVersion": "8",
-          "buildNumber": "8",
-          "localizedDescription": "**BiliSail 1.3.0+8 · 离线可选集，界面可缩放 ⛵**\r\n\r\n本次预览版汇总自 1.3.0+6 以来的更新。离线播放页可以按作品选集、切换本地版本，评论可以保存成图片。新增界面缩放和播放标签静音，改进 iOS 侧滑返回，并更新了各平台的播放后端。\r\n\r\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\r\n\r\n**📥 下载与离线播放**\r\n\r\n- **离线选集**在播放页即可浏览当前作品已下载的剧集、分 P 或合集，也可从「全部下载」展开其他作品并切换播放。新下载会保存可用的作品简介、合集归属和剧集分区，断网时也能查看。\r\n- **本地版本与续播**同一集或同一 P 的不同画质、编码或封装归在同一条目下，可以手动选版本。列表内切换时优先沿用当前版本的画质、编码和封装。上一项、下一项和自动连播按当前作品的本地顺序进行。\r\n- **下载中心**「已完成」新增「全部」「视频」「番剧」「国创」「影视」分类，可与搜索一起使用。\r\n\r\n**🎬 播放与直播**\r\n\r\n- **原生播放器**切换至 Predidit 的 media-kit。Windows 改用 D3D11／gpu-next 渲染，更新窗口缩放、暂停时拖动进度和退出时的视频纹理处理。Android 继续支持 MediaCodec 直出，并更新首帧确认逻辑。\r\n- **播",
           "minOSVersion": "15.0"
         }
       ],
@@ -1311,29 +1310,27 @@
       "category": "social",
       "versions": [
         {
-          "version": "1.1.0",
-          "date": "2026-12-12T02:08:34Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.0/Coop-1.1.0-unsigned.ipa",
-          "size": 14719481,
-          "localizedDescription": "### 新增\n\n- 改签名：在「设置」→「签名」→「我的签名」里编辑 NodeSeek 资料里的签名，支持 Markdown，保存前可以预览。签名显示在你每一楼的正文下面。\n- 小尾巴：在「设置」→「签名」里打开后，你在 Coop 里发的新帖和回复末尾加一行字，默认是「—— 来自 Coop 🐤舍」，可以改。发帖和回复的编辑页里能关掉这一次的；私信和编辑不加。默认关。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 fe56ea0。",
-          "minOSVersion": "27.0",
-          "buildVersion": "7",
-          "buildNumber": "7"
-        },
-        {
-          "version": "1.0.2",
-          "date": "2026-12-12T00:47:52Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.0.2/Coop-1.0.2-unsigned.ipa",
-          "size": 14688264,
-          "localizedDescription": "### 修复\n\n- 帖子里的表格放不下时，长的格子按屏幕宽度换行，所有列都在屏内；列太多时仍可横着划。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 3ce9bb0。",
+          "version": "1.1.4",
+          "date": "2026-12-12T07:58:33Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.4/Coop-1.1.4-unsigned.ipa",
+          "size": 14724997,
+          "localizedDescription": "### 新增\n\n- 首页的板块、「消息」里的「通知」「私信」等胶囊，选中的字加粗一点，和橙色一起跟着胶囊滑动。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 8c4cf40。",
           "minOSVersion": "27.0"
         },
         {
-          "version": "1.0.1",
-          "date": "2026-12-11T23:24:42Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.0.1/Coop-1.0.1-unsigned.ipa",
-          "size": 14682634,
-          "localizedDescription": "### 新增\n\n- 支持其他 iPhone：在模拟器上把非 iPhone Duo 的机型完整走查了一遍。「首页」「消息」「搜索」的顶栏不再压在状态栏上，横屏时帖子标题不再被右上角的按钮盖住，发帖和回复的格式栏放得下所有按钮。\n\n### 修复\n\n- 帖子页往回翻、经过带图的楼时，画面不再突然跳一下；转屏或切到后台再回来，仍停在原来的地方。\n- 从通知打开帖子时直接落到那一楼，不再黑屏几秒。\n- 回复里展开的代码块、折叠块和标签页，滑远再滑回来还是原样；投票不再重新加载；动图滚回来接着动。\n- 登录页的标题在深色模式下看得清。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 a0be92f。",
+          "version": "1.1.3",
+          "date": "2026-12-12T06:47:20Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.3/Coop-1.1.3-unsigned.ipa",
+          "size": 14737038,
+          "localizedDescription": "### 新增\n\n- 帖子里的表格放不下时，整张表横着划，表格下面常显一条滚动条，右边还有内容时渐渐隐去；每列有最窄和最宽，长的格子不再压得很高。\n\n### 修复\n\n- iPhone Duo 外屏竖拿时，有的表格比屏幕宽一点，右边框藏在屏外，看不出还能划。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 71f2882。",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.1.2",
+          "date": "2026-12-12T05:53:16Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.2/Coop-1.1.2-unsigned.ipa",
+          "size": 14718490,
+          "localizedDescription": "### 修复\n\n- 在其他 iPhone 上，打开帖子或私信再返回后，首页的板块和「消息」里的「通知」「私信」马上点得动，不用先切一次 Tab。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 2db9b9e。",
           "minOSVersion": "27.0"
         }
       ]
@@ -1938,6 +1935,46 @@
       }
     },
     {
+      "name": "EmuPC",
+      "bundleIdentifier": "io.github.emupc.EmuPC",
+      "developerName": "EmuPC",
+      "subtitle": "Play the Windows games you own",
+      "localizedDescription": "Run Windows games from Steam, GOG, Epic, EA, itch.io, or Amazon Games on iPhone and iPad through FEX-Emu, Wine, and Metal. Play with a controller, touch controls, or keyboard and mouse; JIT is required.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
+      "tintColor": "#2D66C2",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.0.9",
+          "date": "2026-12-08T04:19:51Z",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.9/EmuPC-2.0.9.ipa",
+          "size": 181372560,
+          "localizedDescription": "## New in 2.0.9\n\n- **Mods:** a new **Mods** tab finds mods for the games in your library on Thunderstore, the Hollow Knight community's mod list and Steam Workshop. **Get** adds a mod and everything it needs, such as BepInEx. Turn mods on and off or remove them, and the game's own files come back. Adult and outdated mods are hidden, and Hollow Knight files are checked against the list's checksums.\n- **Your own mod files:** add a .zip, .7z, .dll or folder to any game (Game details › Mods, or the Mods tab). EmuPC puts it in the right folder and keeps any file it replaces.\n- **Play with friends:*",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.0.8",
+          "date": "2026-12-07T21:33:01Z",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.8/EmuPC-2.0.8.ipa",
+          "size": 180713213,
+          "localizedDescription": "## New in 2.0.8\n\n- **Amazon Games (Prime Gaming):** sign in with your Amazon account in Settings › Amazon Games, then download, update, repair and start your Amazon games, including Prime Gaming claims. EmuPC gives each game what the Amazon Games app normally would, so there's no Amazon launcher to install. This is new: if a game doesn't download or start, please open an issue with the log.\n- **Controllers in SDL games (such as Hades):** SDL2 and SDL3 games now see your controller. SDL's raw-input mode was skipping EmuPC's pads (#3). If a game needs the old behaviour, add `env.SDL_JOYSTICK_RAW",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.0.7",
+          "date": "2026-12-06T03:04:52Z",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.7/EmuPC-2.0.7.ipa",
+          "size": 180406763,
+          "localizedDescription": "32-bit controller fix and Steam Families labels.\n\n### New\n- **Steam Families labels** in **Download games**: games lent by a family member show a **Family** badge on their card, and their page explains Steam's family rules (one person plays a shared game at a time).\n\n### Fixed\n- **Controllers missing in 32-bit `XInput1_4` games such as Hades (#3)**: rebuilt the 32-bit `XInput` DLLs (`xinput1_4.dll`, `xinput1_1.dll`, `xinput1_2.dll`, `xinputuap.dll`) and `arm64ec` `xinputuap.dll` with EmuPC's iOS controller bridge. 32-bit games that load `XInput1_4.dll` now detect controllers out of the box wit",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/home-phone-r.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/game-card-phone-r.webp"
+      ]
+    },
+    {
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
@@ -2023,39 +2060,6 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/images/pair.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/images/settings.webp"
-      ]
-    },
-    {
-      "name": "Feather",
-      "bundleIdentifier": "thewonderofyou.Feather",
-      "developerName": "Samara",
-      "subtitle": "设备内签名安装器",
-      "localizedDescription": "免费的设备内应用管理与安装器。用 Apple 开发者证书在未越狱系统上签名安装 IPA，并内置应用管理功能。",
-      "iconURL": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
-      "tintColor": "#5DD033",
-      "category": "other",
-      "versions": [
-        {
-          "version": "2.10.1",
-          "date": "2026-12-09T05:49:34Z",
-          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
-          "size": 14207944,
-          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added app update checker inside of library.\r\n* Added option to merge entitlements inside of signing options.\r\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\r\n* Added Korean localization by @seomin0610 in #674\r\n* Added an alert before initiating a download via URL scheme.\r\n* Added minimum iO"
-        },
-        {
-          "version": "2.9.0",
-          "date": "2026-07-05T02:11:53Z",
-          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
-          "size": 14241853,
-          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added tweak options in default signing options.\r\n* Added ability to search for identifier's in Library @ismailcarlik in https://github.com/claration/Feather/pull/652\r\n* Fixed issue in the file enumeration logic, by using the path property instead of method.\r\n* Fixed credit links.\r\n* Fixed duplicate repository in recommended reposito"
-        },
-        {
-          "version": "2.8.2",
-          "date": "2026-04-22T09:18:46Z",
-          "downloadURL": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
-          "size": 14242031,
-          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for Catalyst targets.\r\n* Added ability to rename existing certificates.\r\n* Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\r\n\r\n## New Contributors\r\n* @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624\r\n\r\n**Full Changelog**: https://gith"
-        }
       ]
     }
   ],

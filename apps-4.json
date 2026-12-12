@@ -1,19 +1,41 @@
 {
   "name": "热门应用源④",
   "subtitle": "第 4 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 155 个，按更新频率分成 4 个源，这里是第 4 个（5 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 156 个，按更新频率分成 4 个源，这里是第 4 个（6 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.4",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.google.ios.youtubemusic",
     "com.mcxen.ZFeed",
     "com.yingshib.xg",
     "com.huamurui.ZhihuMinusMinus",
-    "com.ooiua.hongguo.ios",
-    "com.douban.frodo.dddd"
+    "com.ooiua.hongguo.ios"
   ],
   "apps": [
+    {
+      "name": "YT Music Ultimate",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "dayanch96",
+      "subtitle": "YT Music 改版客户端",
+      "localizedDescription": "YouTube Music 改版客户端（YTMusicUltimate 插件注入版）：去广告、后台播放、歌词与下载增强。原仓库只发插件不发 IPA，本包为第三方编译版。",
+      "iconURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YTMusicUltimate/icon.png",
+      "tintColor": "#2561CE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "9.49.2",
+          "buildVersion": "9.49.2",
+          "date": "2026-12-07T10:35:00Z",
+          "localizedDescription": "YouTube Music 9.49.2 + YTMusicUltimate 2.4.1，第三方编译版。",
+          "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.49.2_2.4.1.ipa",
+          "size": 108787405,
+          "minOSVersion": "17.0",
+          "buildNumber": "9.49.2"
+        }
+      ]
+    },
     {
       "name": "ZFeed",
       "bundleIdentifier": "com.mcxen.ZFeed",
