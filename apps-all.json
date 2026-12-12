@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，154 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，155 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -5922,6 +5922,28 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/walking-active.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/settings.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/privacy.webp"
+      ]
+    },
+    {
+      "name": "XMGO",
+      "bundleIdentifier": "com.xmgo.player",
+      "developerName": "juzinailao",
+      "subtitle": "喜马拉雅听书客户端",
+      "localizedDescription": "第三方喜马拉雅听书客户端：推荐、榜单、分类、搜索专辑与主播，书架收藏与收听历史，跳过广告直接听书。Flutter 独立客户端，中文界面。",
+      "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/assets/branding/xmgo.png",
+      "tintColor": "#D45C35",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-08T01:51:22Z",
+          "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
+          "size": 27988910,
+          "localizedDescription": "# XMGO 0.1.0（Build 7）\n\nXMGO 是一个独立的 iOS 音频客户端，基于 XMPlus 开源源码。提供内容发现、搜索、书架、收听历史和离线下载。\n\n- iOS 26 支持原生 Liquid Glass，较早系统使用兼容材质。支持亮色、暗色及跟随系统。\n- 底部导航保留首页、搜索和书架。点击首页头像可打开个人侧栏，页面随横向拖动联动。\n- 统一榜单、分类、播放器、下载、偏好设置和弹层的视觉样式。\n\n## 下载与安装\n\n下载 **XMGO.ipa**。此为 arm64 真机版，最低支持 iOS 15.0。IPA 未包含开发者签名，安装时请使用支持 IPA 自签的工具及你自己的签名。**XMGO.ipa.sha256** 用于核对下载完整性。\n\n源码采用 AGPL-3.0-or-later，第三方内容保留各自的许可。应用内可通过「关于 → 开源许可证」查看署名。",
+          "minOSVersion": "15.0",
+          "buildVersion": "7",
+          "buildNumber": "7"
+        }
       ]
     },
     {
