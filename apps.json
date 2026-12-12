@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 152 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 153 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1134,6 +1134,26 @@
       ]
     },
     {
+      "name": "CatLoc",
+      "bundleIdentifier": "dev.catloc.ios",
+      "developerName": "iiranlin",
+      "subtitle": "定位三合一工具",
+      "localizedDescription": "iPhone 本机定位三合一工具：外设定位（Reloc）、虚拟定位（Locus）、内置回环隧道（LocalDevVPN）合一。地图选点、摇杆、路线播放、GPX 导入导出，中文界面。需 iOS 18+。",
+      "iconURL": "https://raw.githubusercontent.com/iiranlin/CatLoc/main/Resources/Assets.xcassets/AppIcon.appiconset/CatLoc.png",
+      "tintColor": "#27CDBC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-02T03:48:31Z",
+          "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
+          "size": 3606183,
+          "localizedDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n\n- 支持外设直连和虚拟定位。\n- 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n- 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Chance",
       "bundleIdentifier": "com.moffatman.chan",
       "developerName": "Callum Moffat",
@@ -2025,48 +2045,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Player.webp"
       ]
-    },
-    {
-      "name": "GestaltEdit",
-      "bundleIdentifier": "me.ssus.gestaltedit",
-      "developerName": "frs0n",
-      "subtitle": "MobileGestalt 参数编辑器",
-      "localizedDescription": "GestaltEdit 是直接运行在 iPhone 与 iPad 上的 MobileGestalt 工具，可以查看和修改系统设备参数（如机型标识、功能开关），改前自动备份，支持一键恢复原厂值。",
-      "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/v2.3.1/GestaltEdit/PlacardIcon.png",
-      "tintColor": "#2643D3",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.3.1",
-          "date": "2026-11-16T16:03:54Z",
-          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
-          "size": 7261456,
-          "localizedDescription": "## What’s new\n\n- Fixed the Watch setup sheet dismissing immediately on its first presentation.\n- Added a native unsupported-system screen on iOS / iPadOS 26 and blocked on-device MobileGestalt access on unsupported systems. On-device editing requires iOS / iPadOS 27 or later.\n\n## Download and signing\n\n`GestaltEdit-v2.3.1-unsigned.ipa` is a local Release build, version **2.3.1 (14)**, containing the iPhone app and Watch helper.\n\nBoth apps carry **ad-hoc placeholder signatures with their App Group entitlements**. Re-sign both with suitable App Group-enabled profiles and preserve the embedded Wat",
-          "minOSVersion": "26.0",
-          "buildVersion": "14",
-          "buildNumber": "14"
-        },
-        {
-          "version": "2.3",
-          "date": "2026-11-16T15:07:32Z",
-          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3/GestaltEdit-v2.3-unsigned.ipa",
-          "size": 7287092,
-          "localizedDescription": "## What’s new\n\n- Reorganized MG presets and added two-stage Siri AI setup for iOS 27, including recovery of the original device identity after model setup.\n- Added backup change details and clearer restore confirmation.\n- Simplified the expandable device selector and updated the connection status color.\n- Added an unsupported-system message for watchOS 26.\n\n## Download and signing\n\n`GestaltEdit-v2.3-unsigned.ipa` is a local Release build, version **2.3 (13)**, containing the iPhone app and Watch helper.\n\nBoth apps carry **ad-hoc placeholder signatures with their App Group entitlements**. Re-si",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.2.1",
-          "date": "2026-11-15T16:16:21Z",
-          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.2.1/GestaltEdit-v2.2.1-unsigned.ipa",
-          "size": 7218552,
-          "localizedDescription": "## What's new\n\n- Apple Watch now automatically requests a NeoSpring interface restart after Apply, field saves, and backup restores, once writing and readback verification have succeeded.\n- Removed the separate Restart Watch Interface button.\n- If the restart request cannot be confirmed, the successful MG save remains recorded and is not retried automatically.\n\n## Download and signing\n\n`GestaltEdit-v2.2.1-unsigned.ipa` is a local Release build, version **2.2.1 (12)**. It contains both the iPhone app and the Watch helper.\n\nBoth apps have **ad-hoc placeholder signatures with their App Group enti",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
     }
   ],
   "news": []

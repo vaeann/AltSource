@@ -1,19 +1,61 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 152 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 153 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "me.ssus.gestaltedit",
     "com.huami.gestultx",
     "wiki.qaq.GhostRemote",
     "com.yoroin.globalrefresh",
-    "me.rrmm.hongguo",
-    "com.henge.app"
+    "me.rrmm.hongguo"
   ],
   "apps": [
+    {
+      "name": "GestaltEdit",
+      "bundleIdentifier": "me.ssus.gestaltedit",
+      "developerName": "frs0n",
+      "subtitle": "MobileGestalt 参数编辑器",
+      "localizedDescription": "GestaltEdit 是直接运行在 iPhone 与 iPad 上的 MobileGestalt 工具，可以查看和修改系统设备参数（如机型标识、功能开关），改前自动备份，支持一键恢复原厂值。",
+      "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/v2.3.1/GestaltEdit/PlacardIcon.png",
+      "tintColor": "#2643D3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.1",
+          "date": "2026-11-16T16:03:54Z",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
+          "size": 7261456,
+          "localizedDescription": "## What’s new\n\n- Fixed the Watch setup sheet dismissing immediately on its first presentation.\n- Added a native unsupported-system screen on iOS / iPadOS 26 and blocked on-device MobileGestalt access on unsupported systems. On-device editing requires iOS / iPadOS 27 or later.\n\n## Download and signing\n\n`GestaltEdit-v2.3.1-unsigned.ipa` is a local Release build, version **2.3.1 (14)**, containing the iPhone app and Watch helper.\n\nBoth apps carry **ad-hoc placeholder signatures with their App Group entitlements**. Re-sign both with suitable App Group-enabled profiles and preserve the embedded Wat",
+          "minOSVersion": "26.0",
+          "buildVersion": "14",
+          "buildNumber": "14"
+        },
+        {
+          "version": "2.3",
+          "date": "2026-11-16T15:07:32Z",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3/GestaltEdit-v2.3-unsigned.ipa",
+          "size": 7287092,
+          "localizedDescription": "## What’s new\n\n- Reorganized MG presets and added two-stage Siri AI setup for iOS 27, including recovery of the original device identity after model setup.\n- Added backup change details and clearer restore confirmation.\n- Simplified the expandable device selector and updated the connection status color.\n- Added an unsupported-system message for watchOS 26.\n\n## Download and signing\n\n`GestaltEdit-v2.3-unsigned.ipa` is a local Release build, version **2.3 (13)**, containing the iPhone app and Watch helper.\n\nBoth apps carry **ad-hoc placeholder signatures with their App Group entitlements**. Re-si",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.2.1",
+          "date": "2026-11-15T16:16:21Z",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.2.1/GestaltEdit-v2.2.1-unsigned.ipa",
+          "size": 7218552,
+          "localizedDescription": "## What's new\n\n- Apple Watch now automatically requests a NeoSpring interface restart after Apply, field saves, and backup restores, once writing and readback verification have succeeded.\n- Removed the separate Restart Watch Interface button.\n- If the restart request cannot be confirmed, the successful MG save remains recorded and is not retried automatically.\n\n## Download and signing\n\n`GestaltEdit-v2.2.1-unsigned.ipa` is a local Release build, version **2.2.1 (12)**. It contains both the iPhone app and the Watch helper.\n\nBoth apps have **ad-hoc placeholder signatures with their App Group enti",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
     {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
@@ -2059,37 +2101,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/work.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/notification.webp"
-      ]
-    },
-    {
-      "name": "Orchard",
-      "bundleIdentifier": "com.makr.orchard",
-      "developerName": "MakrSas",
-      "subtitle": "在 iPhone 上跑 macOS",
-      "localizedDescription": "通过 Apple 自家的 AVPBooter、iBoot 与 XNU 链路，在 QEMU 的 apple-vm 机器上启动真正的 arm64 macOS Ventura 客户机，GPU 由 reims-vgpu 经 Metal 绘制。需要 JIT 与特定签名工具。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/icon.webp",
-      "tintColor": "#CC28AB",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.2",
-          "date": "2026-09-25T16:12:05Z",
-          "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.2/Orchard.ipa",
-          "size": 18477287,
-          "localizedDescription": "Orchard for iPhone 0.2: a faster emulator and a faster Metal path, plus a fix for guests that end up in Recovery.\n\nSetup and settings: [README](https://github.com/MakrSas/orchard-ios#readme).\n\n## Faster\n\nOn an iPhone 15 (A16), light scenes now reach 30–40 frames a second. Dragging a window runs at 10–15 frames a second (in 0.1 it dropped to around 7 once the Dock and menu bar were up).\n\n- **CPU (QEMU TCG)**\n  - The jump cache is bigger and better hashed, and keeps each process's blocks across context switches. Block-lookup misses fell from ~15% to ~3%.\n  - Changing ASID flushes only the user h",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1",
-          "date": "2026-09-23T14:08:39Z",
-          "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.1/Orchard.ipa",
-          "size": 18624790,
-          "localizedDescription": "Orchard for iPhone: an arm64 macOS Ventura guest on QEMU's `apple-vm` machine, inside an iOS app, with reims-vgpu drawing through the phone's Metal.\n\nSetup, requirements and settings: [README](https://github.com/MakrSas/orchard-ios#readme).\n\n## What works\n\n- Boots macOS Ventura to the desktop from a VM folder made from a UTM VM (`scripts/utm-to-orchard.py`), in the app's Documents or on a USB drive.\n- GPU through Metal: the guest's paravirtual GPU is rendered by reims-vgpu on the phone.\n- Around 15 frames a second at best on an iPhone 15 (A16) — it is slow.\n- Hardware keyboard, an on-screen ke",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/images/main.webp"
       ]
     }
   ],

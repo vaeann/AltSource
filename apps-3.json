@@ -1,19 +1,50 @@
 {
   "name": "热门应用源③",
   "subtitle": "第 3 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 152 个，按更新频率分成 4 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 153 个，按更新频率分成 4 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.3",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.makr.orchard",
     "com.g8row.photosbackup",
     "com.github.pacalini.picaComic",
     "opensource.pikapika",
-    "com.example.piliplus",
-    "com.duke486.pixez.ipad"
+    "com.example.piliplus"
   ],
   "apps": [
+    {
+      "name": "Orchard",
+      "bundleIdentifier": "com.makr.orchard",
+      "developerName": "MakrSas",
+      "subtitle": "在 iPhone 上跑 macOS",
+      "localizedDescription": "通过 Apple 自家的 AVPBooter、iBoot 与 XNU 链路，在 QEMU 的 apple-vm 机器上启动真正的 arm64 macOS Ventura 客户机，GPU 由 reims-vgpu 经 Metal 绘制。需要 JIT 与特定签名工具。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/icon.webp",
+      "tintColor": "#CC28AB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2",
+          "date": "2026-09-25T16:12:05Z",
+          "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.2/Orchard.ipa",
+          "size": 18477287,
+          "localizedDescription": "Orchard for iPhone 0.2: a faster emulator and a faster Metal path, plus a fix for guests that end up in Recovery.\n\nSetup and settings: [README](https://github.com/MakrSas/orchard-ios#readme).\n\n## Faster\n\nOn an iPhone 15 (A16), light scenes now reach 30–40 frames a second. Dragging a window runs at 10–15 frames a second (in 0.1 it dropped to around 7 once the Dock and menu bar were up).\n\n- **CPU (QEMU TCG)**\n  - The jump cache is bigger and better hashed, and keeps each process's blocks across context switches. Block-lookup misses fell from ~15% to ~3%.\n  - Changing ASID flushes only the user h",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.1",
+          "date": "2026-09-23T14:08:39Z",
+          "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.1/Orchard.ipa",
+          "size": 18624790,
+          "localizedDescription": "Orchard for iPhone: an arm64 macOS Ventura guest on QEMU's `apple-vm` machine, inside an iOS app, with reims-vgpu drawing through the phone's Metal.\n\nSetup, requirements and settings: [README](https://github.com/MakrSas/orchard-ios#readme).\n\n## What works\n\n- Boots macOS Ventura to the desktop from a VM folder made from a UTM VM (`scripts/utm-to-orchard.py`), in the app's Documents or on a USB drive.\n- GPU through Metal: the guest's paravirtual GPU is rendered by reims-vgpu on the phone.\n- Around 15 frames a second at best on an iPhone 15 (A16) — it is slow.\n- Hardware keyboard, an on-screen ke",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/images/main.webp"
+      ]
+    },
     {
       "name": "Photos Backup",
       "bundleIdentifier": "com.g8row.photosbackup",
@@ -1867,54 +1898,6 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      }
-    },
-    {
-      "name": "知乎--",
-      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
-      "developerName": "huamurui",
-      "subtitle": "轻量无广告的第三方知乎客户端",
-      "localizedDescription": "知乎--（zhihu-minus-minus）是一款轻量、简洁的第三方知乎客户端，去掉了广告与推荐干扰，只看问题和回答。用 React Native 开发，支持 iOS 与 Android，源码以 GPL 开源。",
-      "iconURL": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/a396c80b36f49ea6de138f273e23cfde2c03835e/src/assets/images/icon.png",
-      "tintColor": "#84D42F",
-      "category": "social",
-      "versions": [
-        {
-          "version": "0.10.1",
-          "date": "2026-11-25T07:00:41Z",
-          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
-          "size": 14916202,
-          "localizedDescription": "uiux小调整；安卓低版本登录修复与性能优化；安卓14+预测性返回（可关闭）；ios 换 xcode27 打包。\r\n\r\n### What's Changed\r\n\r\n* Android 单栏预测性返回与设备圆角（v0.10.1） by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/212\r\n* fix(android): 修复回答横滑误返回，让预览从起手侧露出 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/218\r\n* 增加可切换的信息流性能模式，并记录 Android 8.1 实测 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/223\r\n* 修复 Windows 本地 Release 包冷启动时的 Sentry 模块缺失 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/220\r\n* 修复 Android 8 平板冷启动后无法恢复登录的问题 by @huamurui in https://github.com/huamurui/zhihu-min",
-          "minOSVersion": "16.4",
-          "buildVersion": "1",
-          "buildNumber": "1"
-        },
-        {
-          "version": "0.10.0",
-          "date": "2026-11-21T03:09:18Z",
-          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.0/zhihu-minus-minus-v0.10.0-unsigned.ipa",
-          "size": 14901422,
-          "localizedDescription": "### What's Changed\r\n\r\n* 下拉刷新不清空已加载列表内容 by @duofuwang in https://github.com/huamurui/zhihu-minus-minus/pull/193\r\n* fix: 个人主页分页拼接时按 id 去重 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/198\r\n* 完善划线评论、选区操作与富文本阅读 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/200\r\n* 稳定折叠回答卡片的滚动位置，直接展示同题问题详情 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/201\r\n* fix: 预览列表模式下点回答卡片不发起标题过渡 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/202\r\n* 为「我的」页添加随滚动收起的头像和模糊封面 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/205\r\n* ",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.9.10",
-          "date": "2026-11-06T14:01:41Z",
-          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.9.10/zhihu-minus-minus-v0.9.10-unsigned.ipa",
-          "size": 14833319,
-          "localizedDescription": "### What's Changed\r\n* 统一首页导航与内容操作栏外观 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/187\r\n* 调整 Android 页面进入和返回转场 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/186\r\n* 优化文章与想法详情首屏和操作栏 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/188\r\n\r\n<img height=\"500\" alt=\"telegram-cloud-photo-size-5-6296309837490493137-w\" src=\"https://github.com/user-attachments/assets/bbed6e50-bf62-4205-a4ef-65cc71fd9174\" />\r\n\r\n<img height=\"500\" alt=\"telegram-cloud-photo-size-5-6298716015608665964-w\" src=\"https://github.com/user-attachments/assets/99226fd4-0af5-47",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSCameraUsageDescription": "Allow app to access your camera",
-          "NSFaceIDUsageDescription": "Allow app to access your Face ID biometric data.",
-          "NSMicrophoneUsageDescription": "Allow app to access your microphone",
-          "NSPhotoLibraryAddUsageDescription": "Allow app to save photos",
-          "NSPhotoLibraryUsageDescription": "允许知乎--访问你的照片，以便在评论和正文中上传图片。"
-        }
       }
     }
   ],
