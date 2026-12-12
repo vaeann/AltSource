@@ -614,5 +614,9 @@
   "com.ireloc.ios": {
     "subtitle": "虚拟外设定位模拟",
     "description": "iPhone 与 iPad 本机虚拟外设定位模拟工具：在本机创建虚拟外设连接，以标准外设 GPS 身份向系统下发坐标，实现外设级定位模拟。原项目 Reloc 已停更，本项目为其维护分支，中文界面，免费开源。"
+  },
+  "dev.catloc.ios": {
+    "subtitle": "定位三合一工具",
+    "description": "iPhone 本机定位三合一工具：外设定位（Reloc）、虚拟定位（Locus）、内置回环隧道（LocalDevVPN）合一。地图选点、摇杆、路线播放、GPX 导入导出，中文界面。需 iOS 18+。"
   }
 }

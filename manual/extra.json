@@ -397,6 +397,26 @@
           "localizedDescription": "界面与交互优化，定位防回弹与后台保活改进，凭据改为加密内嵌。"
         }
       ]
+    },
+    {
+      "name": "CatLoc",
+      "bundleIdentifier": "dev.catloc.ios",
+      "developerName": "iiranlin",
+      "subtitle": "定位三合一工具",
+      "localizedDescription": "iPhone 本机定位三合一工具：外设定位（Reloc）、虚拟定位（Locus）、内置回环隧道（LocalDevVPN）合一。地图选点、摇杆、路线播放、GPX 导入导出，中文界面。需 iOS 18+。",
+      "iconURL": "https://raw.githubusercontent.com/iiranlin/CatLoc/main/Resources/Assets.xcassets/AppIcon.appiconset/CatLoc.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "7",
+          "date": "2026-12-02T03:48:31Z",
+          "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
+          "size": 3606183,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []
