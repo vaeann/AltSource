@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 153 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 154 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1301,6 +1301,44 @@
       ]
     },
     {
+      "name": "Coop",
+      "bundleIdentifier": "io.github.zhdsmy.coop",
+      "developerName": "zhdsmy",
+      "subtitle": "NodeSeek 论坛客户端",
+      "localizedDescription": "非官方 NodeSeek 论坛 iPhone 客户端：板块浏览、发帖回复、投票、私信通知、搜索、每日签到。特别适配折叠屏双栏，普通 iPhone 也能用。alpha 测试版，源代码不公开，需 iOS 27+。",
+      "iconURL": "https://raw.githubusercontent.com/zhdsmy/Coop-release/main/Coop-icon.png",
+      "tintColor": "#CA39A6",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-12T02:08:34Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.0/Coop-1.1.0-unsigned.ipa",
+          "size": 14719481,
+          "localizedDescription": "### 新增\n\n- 改签名：在「设置」→「签名」→「我的签名」里编辑 NodeSeek 资料里的签名，支持 Markdown，保存前可以预览。签名显示在你每一楼的正文下面。\n- 小尾巴：在「设置」→「签名」里打开后，你在 Coop 里发的新帖和回复末尾加一行字，默认是「—— 来自 Coop 🐤舍」，可以改。发帖和回复的编辑页里能关掉这一次的；私信和编辑不加。默认关。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 fe56ea0。",
+          "minOSVersion": "27.0",
+          "buildVersion": "7",
+          "buildNumber": "7"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-12T00:47:52Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.0.2/Coop-1.0.2-unsigned.ipa",
+          "size": 14688264,
+          "localizedDescription": "### 修复\n\n- 帖子里的表格放不下时，长的格子按屏幕宽度换行，所有列都在屏内；列太多时仍可横着划。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 3ce9bb0。",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-11T23:24:42Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.0.1/Coop-1.0.1-unsigned.ipa",
+          "size": 14682634,
+          "localizedDescription": "### 新增\n\n- 支持其他 iPhone：在模拟器上把非 iPhone Duo 的机型完整走查了一遍。「首页」「消息」「搜索」的顶栏不再压在状态栏上，横屏时帖子标题不再被右上角的按钮盖住，发帖和回复的格式栏放得下所有按钮。\n\n### 修复\n\n- 帖子页往回翻、经过带图的楼时，画面不再突然跳一下；转屏或切到后台再回来，仍停在原来的地方。\n- 从通知打开帖子时直接落到那一楼，不再黑屏几秒。\n- 回复里展开的代码块、折叠块和标签页，滑远再滑回来还是原样；投票不再重新加载；动图滚回来接着动。\n- 登录页的标题在深色模式下看得清。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 a0be92f。",
+          "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
       "name": "D2R Mobile",
       "bundleIdentifier": "org.d2rmobile.app",
       "developerName": "d2r-mobile",
@@ -2018,32 +2056,6 @@
           "size": 14242031,
           "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for Catalyst targets.\r\n* Added ability to rename existing certificates.\r\n* Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\r\n\r\n## New Contributors\r\n* @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624\r\n\r\n**Full Changelog**: https://gith"
         }
-      ]
-    },
-    {
-      "name": "Fladder",
-      "bundleIdentifier": "nl.jknaapen.fladder",
-      "developerName": "DonutWare",
-      "subtitle": "Jellyfin 媒体库客户端",
-      "localizedDescription": "Fladder 是开源的 Jellyfin 客户端，连接你自建的 Jellyfin 服务器后可以浏览媒体库、看剧集与电影、管理播放进度。跨 iOS、Android 与桌面端，界面简洁，支持转码与字幕。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/icon.webp",
-      "tintColor": "#4FBC2D",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.12.1",
-          "date": "2026-11-20T18:51:46Z",
-          "localizedDescription": "## 📋 What's Changed\r\n\r\n>INFO\r\n0.12.1 is a hot-fix for Linux users, specifically those using Nvidia gpus. Flutter contained a bug causing the screen to render at 1/4 of the actual window size. Other platforms remain the same as 0.12.0\r\n\r\nThis was supposed to be a small release that improves performance for low-end devices I swear.\r\n\r\n## Performance Improvements\r\nFladder now checks the device available RAM and adjusts accordingly disabling things that might overfill the memory, all of this can be tweaked later on by the user in Settings -> Fladder.\r\nThere where also a lot of small performance im",
-          "downloadURL": "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-iOS-0.12.1.ipa",
-          "size": 36768050,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Dashboard.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Details.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Library.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Player.webp"
       ]
     }
   ],
