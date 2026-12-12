@@ -622,5 +622,9 @@
   "io.github.zhdsmy.coop": {
     "subtitle": "NodeSeek 论坛客户端",
     "description": "非官方 NodeSeek 论坛 iPhone 客户端：板块浏览、发帖回复、投票、私信通知、搜索、每日签到。特别适配折叠屏双栏，普通 iPhone 也能用。alpha 测试版，源代码不公开，需 iOS 27+。"
+  },
+  "com.xmgo.player": {
+    "subtitle": "喜马拉雅听书客户端",
+    "description": "第三方喜马拉雅听书客户端：推荐、榜单、分类、搜索专辑与主播，书架收藏与收听历史，跳过广告直接听书。Flutter 独立客户端，中文界面。"
   }
 }
