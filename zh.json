@@ -610,5 +610,9 @@
   "com.spotify.client": {
     "subtitle": "Spotify 改版客户端",
     "description": "Spotify 改版客户端（EeveeSpotify 插件注入版）：让 Spotify 以为你是 Premium 会员，免费听歌、自定义歌词。原仓库已被 DMCA 下架，现为社区接力维护的第三方编译包；下载、超高音质等服务器端会员功能不可用。"
+  },
+  "com.ireloc.ios": {
+    "subtitle": "虚拟外设定位模拟",
+    "description": "iPhone 与 iPad 本机虚拟外设定位模拟工具：在本机创建虚拟外设连接，以标准外设 GPS 身份向系统下发坐标，实现外设级定位模拟。原项目 Reloc 已停更，本项目为其维护分支，中文界面，免费开源。"
   }
 }

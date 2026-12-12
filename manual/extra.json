@@ -377,6 +377,26 @@
           "localizedDescription": "beta 通道 5.0.0b6。"
         }
       ]
+    },
+    {
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "developerName": "copymuse",
+      "subtitle": "虚拟外设定位模拟",
+      "localizedDescription": "iPhone 与 iPad 本机虚拟外设定位模拟工具：在本机创建虚拟外设连接，以标准外设 GPS 身份向系统下发坐标，实现外设级定位模拟。原项目 Reloc 已停更，本项目为其维护分支，中文界面，免费开源。",
+      "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "10",
+          "date": "2026-12-10T12:20:10Z",
+          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "size": 6845016,
+          "minOSVersion": "16.0",
+          "localizedDescription": "界面与交互优化，定位防回弹与后台保活改进，凭据改为加密内嵌。"
+        }
+      ]
     }
   ],
   "news": []
