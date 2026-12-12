@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，151 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，152 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1169,6 +1169,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.1",
+          "date": "2026-12-11T18:24:12Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
+          "size": 22859361,
+          "localizedDescription": "## v2.1.1 更新说明（Build 823）\n\n本版本在 `v2.1`（Build `797`）基础上累计推进 **25** 个提交，带来 **投屏与画面显示控制**、**视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 边缘效果恢复**、**四套自动深浅/着色应用图标家族与空间优化瘦身**，以及 **「我的 → 关于」Apple Design 图标精修**。\n\n---\n\n### 一、投屏与画面显示控制\n- **全屏沉浸式投屏控制台（AirPlay / DLNA）**：\n  - 全新设计 `overFullScreen` 独立投屏控制页，支持自适应纯色浅/深色表面与层次过渡阴影，进入投屏自动暂停本地播放并在原位展示 16:9 投屏占位卡片，退出投屏页面自动停止 DLNA 或回收 AirPlay 视频并带侧滑误触防护。\n  - 默认启用 AirPlay 直连流传输，支持全路径清晰度切换、DLNA 单集循环、无障碍对比度增强与 iPad 弹窗适配，并在锁屏状态下提供 AirPlay 状态保护。\n- **播放器画面比例、镜像与全屏锁屏**：\n  - 新增画幅填充/适应模式切换、水平镜像翻转与全屏方向锁屏开关；横屏进入投屏支持平滑返回竖屏并优化投屏按钮圆形锐度与图标光学居中。\n\n---\n\n### 二、视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 恢复\n- **",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "2.1",
           "date": "2026-12-10T10:05:42Z",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
@@ -1182,14 +1190,6 @@
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
           "size": 27994435,
           "localizedDescription": "## v2.0.3 更新说明（Build 569）\n\n本版本在 `v2.0.2`（Build `503`）基础上累计推进 31 个提交，带来了 **iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画** 等核心新特性与稳定性修复。\n\n---\n\n### 一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n\n- **三区同屏响应式双栏布局**：\n  - 横屏双栏下左栏（占 `63%–69%` 宽度）采用 **顶部固定吸顶播放器 + 下方独立滚动简介与推荐** 布局（播放器舞台受 `min(60% 屏高, 可用高 - 240pt)` 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 `≥ 660pt` 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。\n  - 右栏（`320–420pt`）全高独立承载评论区，常驻固定「评论 + 实时条数 + 排序切换」顶栏与 UIKit 评论列表，两栏以 `1px` 系统语义分割线分隔。\n  - 移除双栏模式下冗余的「简介 ",
-          "minOSVersion": "26.1"
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-12-06T13:50:03Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
-          "size": 27564242,
-          "localizedDescription": "## v2.0.2 更新说明（Build 503）\n\n本版本在 `v2.0.1` 基础上累计推进 **85 个提交**，带来了 **底部 TabBar 自由定制与全站底部返回导航**、**空降助手（SponsorBlock）服务迁移与本地多信号识别**、**弹幕防挡字幕与原生 UIKit 同步层渲染重构**、**零脱离全屏转场与原生 iOS 27 底部栏弹窗**、**评论区独立「屏蔽置顶抽奖动态」开关**、**iPhone Duo 折叠屏内外屏全宽与竖栏深度适配**、**设置脱敏 JSON 备份/恢复** 等核心新功能与全方位体验优化。\n\n---\n\n### 一、底部 TabBar 自由定制与单手导航体验升级\n\n- **可选一级 Tab 扩展与 5 个上限管理**：\n  - 在原有默认页面之外，新增 **「账号收藏」「消息」「稍后再看」「历史（观看记录）」** 4 个可选根级 Tab（其中「消息」Tab 支持原生未读计数红点徽标）。\n  - 底部 TabBar 统一限制最多显示 **5 个 Tab**；在「外观与显示 → 底部 Tab 显示」中支持独立开关与 **拖拽调整顺序**，首页右上角菜单仅保留被隐藏的默认一级页面。\n- **全站二级页面底部返回栏**：\n  - 将二级与深层推送页面的返回按钮统一移至底部工具栏左侧（支持长按调出导航历史菜单），配合优化后的系统边缘/内容右滑返回",
           "minOSVersion": "26.1"
         }
       ],
@@ -1250,6 +1250,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "1.51.2",
+          "date": "2026-12-12T03:08:55Z",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
+          "size": 9382083,
+          "localizedDescription": "## v1.51.2\r\n\r\n比较范围：`v1.51.1` → `v1.51.2`\r\n\r\n### 修复\r\n\r\n- 修复移动端长按评论时操作菜单遮挡选中文字的问题。\r\n- 修复个人主页的动态列表混入其他作者帖子的问题。\r\n- 修复返回浏览历史时列表不更新、刚看过的帖子未及时显示的问题。\r\n- 修复个人主页的有效等级被空值覆盖，导致等级徽标消失的问题。\r\n- 恢复用户屏蔽和取消屏蔽功能，屏蔽管理与官方名单同步。",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.51.1",
           "date": "2026-12-09T01:28:30Z",
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.1/coolapk-v1.51.1-ios-arm64-unsigned.ipa",
@@ -1263,14 +1271,6 @@
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0/coolapk-v1.51.0-ios-arm64-unsigned.ipa",
           "size": 9368319,
           "localizedDescription": "## v1.51.0 更新日志\r\n\r\n**比较范围**：`v1.50.0 → v1.51.0`\r\n\r\n### 新增\r\n\r\n- **应用评分明细与打星评分**：在应用详情页点击评分卡片可查看评分用户明细列表（支持分页加载与跳转用户主页），登录后可直接为应用进行 1–5 星打分、修改或撤回评分，并同步更新评分概览。\r\n- **游戏礼包中心与「我的礼包」**：新增全站「游戏礼包中心」与「我的礼包」页面，并在「我的」「更多」（支持检索）及「应用详情 › 礼包」提供入口；支持查看礼包剩余数量与使用说明、在客户端直接领取并复制兑换码，以及在「我的礼包」中查看、复制或移除已领取记录。\r\n- **自定义主题配色**：在外观设置「主题强调色」中新增「自定义」配色，支持分别自定义主色（按钮底色）与强调色（导航高亮、标签与链接），同时适配浅色与深色模式，提供实时预览与一键重置。\r\n- **二手搜索排序与同城筛选**：二手搜索页新增排序方式（综合排序、按发布时间、价格从低到高、价格从高到低、只看面议）以及「只看同城」筛选，支持自动识别当前城市并一键开关。\r\n- **酷友主页「应用评论」栏**：用户主页新增「应用评论」标签页，支持分页查看该用户的公开应用评论并跳转至对应应用详情页。\r\n- **图文发布前转换确认**：发布图文前自动预检内容，当内容较少会被转为普通动态时弹出确认提示，可选择返回修改或直接以普通",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.50.0",
-          "date": "2026-12-03T08:08:29Z",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0/coolapk-v1.50.0-ios-arm64-unsigned.ipa",
-          "size": 9337118,
-          "localizedDescription": "## v1.50.0 更新日志\r\n\r\n范围：`v1.49.0 → v1.50.0`\r\n\r\n### 新增\r\n\r\n#### 发帖与创作\r\n- 支持发布提问，并在输入时实时查找相似问题。\r\n- 支持发起投票及查看投票选项详情。\r\n- 支持发布二手商品并管理在售交易（改价、状态管理及按配置查看回收参考价）。\r\n- 支持创建并提交正式话题。\r\n\r\n#### 动态与评论\r\n- 动态详情新增「相关阅读」，并缓存已获取的推荐内容。\r\n- 支持查看动态修改历史版本详情。\r\n- 支持管理单条动态的可见范围与评论权限。\r\n- 支持回复转发、单独查看评论会话页及举报单条评论。\r\n\r\n#### 私信与通知\r\n- 私信支持云端置顶会话、批量管理会话及删除单条消息。\r\n- 私信收件箱支持按联系人、未读和草稿筛选。\r\n- 私信支持会话内及跨会话搜索定位消息，并汇总会话内的图片与链接。\r\n- 私信支持分享动态、回复和应用卡片。\r\n- 通知支持查看收到的回复并直达楼中楼，支持单条通知管理。\r\n- Android 端支持在系统通知栏直接快捷回复私信和评论。\r\n\r\n#### 社区探索与个人内容\r\n- 新增点评广场，并支持搜索点评对象。\r\n- 支持查看话题、应用、问题和数码产品的关注者列表。\r\n- 支持邀请酷友推荐好物榜单及调整好物清单商品顺序。\r\n- 应用详情支持加入应用集、调整应用集顺序及对比两个历史版本。\r\n- 新增",
           "minOSVersion": "14.0"
         }
       ],
@@ -2379,19 +2379,27 @@
       "developerName": "zxsos",
       "subtitle": "沉浸式竖屏播放客户端",
       "localizedDescription": "HGhubX 是沉浸式竖屏视频播放客户端，为全屏刷视频场景优化，支持手势切换、自动连播与后台播放。",
-      "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/v3.8.1/src-tauri/icons/ios/AppIcon-512@2x.png",
+      "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/v3.8.2/src-tauri/icons/ios/AppIcon-512@2x.png",
       "tintColor": "#B92746",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.8.2",
+          "date": "2026-12-11T17:11:25Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+          "size": 8061957,
+          "localizedDescription": "# HGhubX v3.8.2\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），提升长剧集视频源单次抓取节点上限，并修复诊断日志已用空间统计偏高问题。\n\n## 新增与优化\n1. **长剧集视频源单次查询上限提升至 5000（#685）**：提升视频源运行时单次页面节点匹配数量上限，数百至上千集的短剧或长剧视频源可直接完整加载全集目录，不再被截断在 200 集。\n\n## 修复\n1. **诊断日志已用空间统计超限（#686）**：日志容量统计不再重复计入临时私有导出副本，设置页已用空间与设定上限保持一致；启动、调整上限与清空日志时自动清理历史滞留导出，仅保留最新一份。\n\n## 安装与兼容提示\n- Windows 安装包支持覆盖升级，也可使用便携包；macOS 使用 Universal DMG；Linux 按发行版选择 amd64 DEB 或 x86_64 RPM。\n- Android 请按处理器架构选择签名 APK（`versionCode=3008002`），以相同签名覆盖安装可保留应用数据；iOS IPA 与 HarmonyOS HAP 如有提供，均需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.8.1`，不与标准版混装。\n\n## 验证\n- 主干最新代码已通过[标准版 CI #4882422",
+          "minOSVersion": "15.0",
+          "buildVersion": "3.8.2",
+          "buildNumber": "3.8.2"
+        },
         {
           "version": "3.8.1",
           "date": "2026-12-11T09:05:19Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.1/HGhubX_3.8.1_ios.ipa",
           "size": 8056993,
           "localizedDescription": "# HGhubX v3.8.1\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），改善站点验证后的恢复、连续播放与列表加载。\n\n## 新增与优化\n1. **详情和播放少等一次（#657、#674）**：同一视频同时读取详情和播放信息时，可合用一个页面请求。支持就绪提示的视频源，普通详情页在必要数据齐全后可提前返回。\n2. **列表按需加载，返回更快（#658、#659、#660、#668、#671）**：近期访问的排行、频道、专题、作者、图文和详情可复用已有结果。分类只加载临近可见的预览，搜索推荐不阻塞主动搜索，启用标签过滤时先检查当前视频。\n3. **下一集预热匹配播放设置（#661）**：配合跳过片头片尾、锁定清晰度、独立音轨和直链 MP4。\n4. **切源与更新减少打断（#664、#665、#673）**：快捷切源减少重复读取和连点；当前源更新后立即刷新，其他源更新不打断播放；局域网推送站点 Cookie 改用统一来源选择器。\n5. **统一播放诊断（#675）**：取页、起播、缓冲、传输和恢复统一写入有大小上限的脱敏日志，替换临时诊断探针。\n\n## 修复\n1. **站点验证减少重复提示（#654、#656、#662、#670、#679、#681）**：修复空白验证窗口。后台读取不主动弹窗，符合条件的同一次读取最",
-          "minOSVersion": "15.0",
-          "buildVersion": "3.8.1",
-          "buildNumber": "3.8.1"
+          "minOSVersion": "15.0"
         },
         {
           "version": "3.8.0",
@@ -2399,14 +2407,6 @@
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.0/HGhubX_3.8.0_ios.ipa",
           "size": 7563422,
           "localizedDescription": "# HGhubX v3.8.0\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），全面重构站点验证与 Cookie 管理（就地快捷浮层、软件内嵌式浏览器捕获、统一持久化、Netscape `cookies.txt` 导入与局域网加密同步），新增桌面端竖屏播放高度最大化贴边模式；同时修复 `hls.js` 播放独立音轨 HLS 流无声问题、补齐 `8K` 自适应清晰度识别并隔离不支持历史接口的账号同步失败（Android TV 独立版同步发布 `tv-v3.8.0`）。\n\n## 新增与优化\n1. **全新站点验证与 Cookie 全链路管理（#650）**：\n   - 播放或列表遇到需要 Cookie/人机验证的报错时，错误条高亮「站点验证与 Cookie」主按钮（支持源插件标准信号 `SRC_COOKIE_REQUIRED` / `SRC_SITE_VERIFY` 并兼容旧源 403 与关键词），点开在当前页面就地弹出浮层，完成验证或导入后自动关闭并重试当前播放。\n   - 移除冗余的「打开原站浏览器」，「浏览器登录 / 验证」升级为软件内嵌式隔离弹窗（Windows/macOS 使用主窗内嵌子 WebView，Linux/iOS/Android/HarmonyOS 统一软件卡片风格）；打开后停留至用户主动点「保存 Cook",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.7.3",
-          "date": "2026-12-10T10:48:56Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.7.3/HGhubX_3.7.3_ios.ipa",
-          "size": 7434351,
-          "localizedDescription": "# HGhubX v3.7.3\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），新增通用动态多档画质与多轨内联 HLS 子清单、横屏快捷切线路与亮度/音量手势调节、本地视频源备注名、8 分组精简设置页与按视频源独立记忆线路，并支持 `host.fetch` 二进制请求体 `bodyB64`；同时修复 Android 旧版 System WebView 点击切页闪退与渲染进程自愈、iOS/回环直链切倍速卡顿回跳以及受限 CDN 流式代理 `403` 问题（Android TV 独立版同步发布 `tv-v3.7.3`）。\n\n## 新增与优化\n1. **通用动态多档画质与多轨内联 HLS 子清单（#644）**：视频源现可声明任意档位 `PlayInfo.qualities[]`，并与多码率 HLS Master 统一平滑切换（开启「优先高清」自动取消视口限高并锁定最高可解档，关闭时沿用自动自适应码率，不可播档位自动按代次安全回退）；同时支持流作用域多轨内联 HLS 子清单，100% 向后兼容旧源。\n2. **横屏快捷切线路、左右上下滑调节亮度/音量与分级触觉震动（#644）**：横屏全屏与桌面端在多线路源下提供快捷切线路浮层，无需退出全屏即可切线；横屏视觉左侧上下滑动调亮度、右侧上下滑动调音量（完整兼容移动端旋转全屏），配备防",
           "minOSVersion": "15.0"
         }
       ],
@@ -2486,6 +2486,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "0.2.2",
+          "date": "2026-12-12T01:52:41Z",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.2/iBuilder-0.2.2.ipa",
+          "size": 82491718,
+          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **New engine and shader chain `1c374d88f11f`** (engine rebased on NX2Apple main): games built with 0.2.1 **must be rebuilt**.\n\n**Engine**\n- Engine patches rebased on NX2Apple main; Rust stage 3 shader chain and SPIRV-Cross ported to it.\n- Mario Kart World: no crash and no 20 s hang on quit.\n- Capture button takes a screenshot; many race and leak fixes (PSO, teardown, pads, LDN, nsz/romf",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.2.1",
           "date": "2026-12-09T18:20:18Z",
           "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
@@ -2499,14 +2507,6 @@
           "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.0/iBuilder-0.2.0.ipa",
           "size": 72644378,
           "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **iBuilderNX 0.2.0 replaces iBuilder 0.1.x.** Same bundle id `dev.ibuilder.app`, so SideStore offers it as an update and Documents (saves, `prod.keys`) is kept. **Games built by 0.1.x come from another engine and must be rebuilt once**: the app shows a banner on each of them.\n\n**New**\n- **New app and compiler architecture**: a native SwiftUI app driving the Rust core, the engine host at",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.8",
-          "date": "2026-11-23T14:31:19Z",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.1.8/GameApp-rust-20261123-142811-rustcf3c2f55.ipa",
-          "size": 42455597,
-          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **Every game rebuilds its shaders once** after this update: the shader chain moves to `6c53446391cc` (nxnative 033793f0), and a library is named by its chain. iOS's Metal shader cache also starts empty once, so the first play of each game stutters more.\n\n**New**\n- **Shader chain 6c53446391cc**, nxnative's current one: 37 upstream translator and host changes, including the Switch 2 mesh/",
           "minOSVersion": "26.0"
         }
       ],
@@ -2684,6 +2684,28 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/start.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/app.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/settings.webp"
+      ]
+    },
+    {
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "developerName": "copymuse",
+      "subtitle": "虚拟外设定位模拟",
+      "localizedDescription": "iPhone 与 iPad 本机虚拟外设定位模拟工具：在本机创建虚拟外设连接，以标准外设 GPS 身份向系统下发坐标，实现外设级定位模拟。原项目 Reloc 已停更，本项目为其维护分支，中文界面，免费开源。",
+      "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png",
+      "tintColor": "#2FCAAB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-10T12:20:10Z",
+          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "size": 6845016,
+          "localizedDescription": "- **Anti-Reselling & Disclaimer**: Added clear anti-reselling notices and legal disclaimers.\r\n- **Fixed Plaintext MFi-v3 Credential Exposure in IPA**: Removed plaintext `MFi/` files from the `.ipa` bundle and switched to encrypted embedded credential protection.\r\n- **Comprehensive AI-Assisted UI & UX Polish**: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\r\n- **Anti-Snapback & Background Keep-Alive Enhancements**: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority",
+          "minOSVersion": "16.0",
+          "buildVersion": "10",
+          "buildNumber": "10"
+        }
       ]
     },
     {
@@ -3113,6 +3135,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.73",
+          "date": "2026-12-11T23:51:31Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
+          "size": 38424180,
+          "localizedDescription": "### 新功能\n\n- 听视频页重做成音乐播放器的样子：\n  - 封面为主，底色取自封面；宽窗口分两栏。\n  - 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n  - 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n- 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n  - 双列卡片，正在播放的那条有标记，打开时停在它上面。\n  - 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n- 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n  - 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n  - 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n  - 竖屏和普通播放器都能用。\n- 换主题有了过渡动画：新主题从点的位置以圆形展开。\n- 主题商店：\n  - 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n  - 去掉了「只下载，先不使用」。\n- 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n### 改进\n\n- 竖屏视频上下滑动更灵敏：慢一点的竖滑不会再被吞掉。\n- 竖屏点评论，评论区立刻跟着升起，不再顿一下。\n- 主题页和主题商店滚动更流畅；商",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.72",
           "date": "2026-12-11T14:49:54Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
@@ -3126,14 +3156,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
           "size": 37794235,
           "localizedDescription": "### 新功能\n\n- 主题商店的预览改成展示主题的「我的」页：\n  - 卡片上能看到这个主题的「我的」页头图。\n  - 详情页把「我的」页和首页并排摆出来。\n  - 没有「我的」页头图的主题照旧显示首页。\n- 主题可以给「我的」页头部放一段循环视频：\n  - 视频没有声音，叠在同一位置的头图上播放。\n  - 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n  - 和头图一样只在 iPhone 上显示。\n- 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n  - 在设置 › 播放器 › 字幕样式里调。\n  - 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n- 「我的」加了大会员入口：\n  - 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n  - 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n### 改进\n\n- 主题商店更快了：\n  - 主题列表压缩后再传，没有变化时不再整份重新下载。\n  - 预览图会缓存，翻回来不用重新加载。\n  - 卡片不再画看不见的阴影和图标。\n  - 主题装扮页的已安装列表、搜索和预览也更流畅。\n- iPhone Duo 展开竖着拿时，首页和动态的顶栏升到状态栏那一行，卡片往上多出约 107 pt。\n- iPad 和 iPhone Duo 上，主",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.70",
-          "date": "2026-12-09T18:18:50Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
-          "size": 37697627,
-          "localizedDescription": "### 新功能\n\n- 主题商店（GitHub 版）：\n  - 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n  - 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n  - 主题存放在公开仓库 [LiLite-Themes](https://github.com/liuliuya2333/LiLite-Themes)，那里有制作文档，还有让 AI 帮你做主题的技能。\n- 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n- 主题能改的东西更多了：\n  - 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n  - 视频详情里简介和评论区的底色，列表页的壁纸。\n  - 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n  - 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n  - 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n  - 首页右上角竖屏和扫一扫按钮的图标。\n  - 可以导入只有配色的 theme.json，也能从剪贴板导入。\n- 竖屏刷",
           "minOSVersion": "17.0"
         }
       ],
@@ -5129,24 +5151,25 @@
       "developerName": "nekohasekai",
       "subtitle": "用 JS 自动化操作设备",
       "localizedDescription": "用 JavaScript 编写的 swiplet 脚本，自动化操作 iPhone 或 iPad。上游只提供 nightly 预发布构建，版本每日更新。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/laincat/AltStore/main/icons/Swipt-1024.png",
       "tintColor": "#2ED5B7",
       "category": "utilities",
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-09T23:21:53Z",
-          "localizedDescription": "* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on L",
+          "buildVersion": "113",
+          "date": "2026-12-12",
+          "localizedDescription": "🧪 预发布 nightly（2026-12-12）\n\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fi",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65667311,
-          "minOSVersion": "16.4"
+          "size": 65661856,
+          "minOSVersion": "16.4",
+          "buildNumber": "113"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/swiplets.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/developer.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/pair.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "TDrive",
