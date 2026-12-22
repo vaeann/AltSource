@@ -2697,6 +2697,326 @@
           "localizedDescription": "iPadn 2.5.4（Alex0510 分叉发布包）"
         }
       ]
+    },
+    {
+      "name": "RoyM音乐",
+      "bundleIdentifier": "com.roym.music",
+      "developerName": "roysion",
+      "subtitle": "多音源原生音乐播放器",
+      "localizedDescription": "面向 iOS 17+ 的原生 SwiftUI 音乐播放器，多音源自动选路、原生硬解。第三方开源项目，与各音乐平台官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/roysion/RoyM-Music/main/RoyMMusic/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.5.3",
+          "buildVersion": "22",
+          "date": "2026-12-22T02:30:49Z",
+          "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v1.5.3/RoyM-Music-1.5.3-unsigned.ipa",
+          "size": 13635786,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "GitHub 商店",
+      "bundleIdentifier": "com.dlyuanfen.githubstore",
+      "developerName": "dlyuanfen",
+      "subtitle": "浏览下载 GitHub IPA",
+      "localizedDescription": "原生 SwiftUI 的 GitHub 发行浏览器，在 iPhone 上浏览、下载 IPA 并关注星标仓库更新，下载后分享给签名工具安装。本身不签名、不卖证书。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-22T01:38:18Z",
+          "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.0.0/GitHubStore.ipa",
+          "size": 344529,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Hassle Kam CN",
+      "bundleIdentifier": "com.daijincy.hasslekamcn",
+      "developerName": "Daijincy",
+      "subtitle": "哈苏风格胶片相机",
+      "localizedDescription": "Hassle Kam 的非官方 iOS 重构版：XPAN 宽幅与 X2D II 机身界面、8 种拍摄模式、19 款胶片滤镜与相框水印。第三方项目，与哈苏官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Daijincy.png?size=256",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-21T23:07:07Z",
+          "downloadURL": "https://github.com/Daijincy/Hassle-Kam-CN-iOS/releases/download/v1.0.1/Hassle-Kam-CN-iOS-unsigned.ipa",
+          "size": 2790979,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Spektra Cam",
+      "bundleIdentifier": "io.github.hlyu3.spektracam",
+      "developerName": "HLyu3",
+      "subtitle": "胶片相机与暗房",
+      "localizedDescription": "iPhone / iPad 胶片相机与暗房，基于 SpektraLab 胶片物理引擎。开源第三方项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/HLyu3/SpektraCam/main/docs/icon.png",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "2.2.4",
+          "buildVersion": "24",
+          "date": "2026-12-21T14:46:51Z",
+          "downloadURL": "https://github.com/HLyu3/SpektraCam/releases/download/v2.2.4/SpektraCam-2.2.4-unsigned.ipa",
+          "size": 26889066,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "MTune",
+      "bundleIdentifier": "cn.mtune.ios.sideload",
+      "developerName": "WeiDongTang",
+      "subtitle": "NAS 与第三方音源播放",
+      "localizedDescription": "可自托管的 iOS 音乐播放器：连接群晖 / 飞牛 NAS 与 OpenSubsonic 服务，支持第三方音源、下载管理与 CarPlay。基于 Beans-Music 修改的第三方项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/WeiDongTang/MTune-iOS/main/Beans/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.1.1",
+          "buildVersion": "20",
+          "date": "2026-12-21T13:30:28Z",
+          "downloadURL": "https://github.com/WeiDongTang/MTune-iOS/releases/download/v2.1.1-build20/MTune-unsigned-v2.1.1-build20.ipa",
+          "size": 11013820,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "EchoKeep",
+      "bundleIdentifier": "com.personal.echokeep",
+      "developerName": "tony-wang1992",
+      "subtitle": "全天候后台录音转文字",
+      "localizedDescription": "极低功耗全天候 iOS 后台录音工具，支持只保留说话去空白、离线转文字与 AI 友好导出。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/tony-wang1992/EchoKeep/main/docs/assets/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-21T07:45:54Z",
+          "downloadURL": "https://github.com/tony-wang1992/EchoKeep/releases/download/v1.0.1/EchoKeep-v1.0.1.ipa",
+          "size": 1953072,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "SideKick",
+      "bundleIdentifier": "com.sidekick.app",
+      "developerName": "huzaifah1530-bot",
+      "subtitle": "本机签名安装侧载应用",
+      "localizedDescription": "原生 SwiftUI 侧载应用，基于 SideStore 开源签名安装引擎做新界面，支持签名、安装与自动刷新，早期版本、部分功能仍在测试。README 未见卖证书。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/huzaifah1530-bot/SideKick/main/SideKick/Assets.xcassets/AppIcon-Hue000.appiconset/AppIcon-Hue000-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.11.0",
+          "buildVersion": "225",
+          "date": "2026-12-21T23:38:00Z",
+          "downloadURL": "https://github.com/huzaifah1530-bot/SideKick/releases/download/v0.11.0/SideKick.ipa",
+          "size": 40523578,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "DF Download Manager",
+      "bundleIdentifier": "com.c12n.dfdm",
+      "developerName": "c12n",
+      "subtitle": "多连接下载管理器",
+      "localizedDescription": "AB Download Manager 的 iOS 分叉：多连接分段下载、队列分类、内置浏览器抓下载，支持 Telegram 等下载。第三方开源项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/c12n/DFDownloadManager-iOS/main/DFDM/AppIcon1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "buildVersion": "4",
+          "date": "2026-12-21T22:40:18Z",
+          "downloadURL": "https://github.com/c12n/DFDownloadManager-iOS/releases/download/v0.4.0/DFDM-0.4.0.ipa",
+          "size": 796341,
+          "minOSVersion": "18.4",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Proxly",
+      "bundleIdentifier": "top.canmoqiu.proxly",
+      "developerName": "CanMoqiu",
+      "subtitle": "软路由代理管理客户端",
+      "localizedDescription": "Android / iOS 软路由代理管理客户端：查看 OpenClash、Nikki、Mihomo 等控制器状态，切换代理、管理规则与连接。应用不含代理内核、不提供节点。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/CanMoqiu/Proxly/main/assets/app_icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "26.14.0",
+          "buildVersion": "43",
+          "date": "2026-12-21T17:04:25Z",
+          "downloadURL": "https://github.com/CanMoqiu/Proxly/releases/download/v26.14.0/Proxly-iOS-26.14.ipa",
+          "size": 22959297,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "NS Connect",
+      "bundleIdentifier": "com.mistj.nodeseek",
+      "developerName": "tyrad",
+      "subtitle": "NodeSeek 第三方客户端",
+      "localizedDescription": "NodeSeek 论坛的非官方 iOS 客户端。第三方项目，与 NodeSeek 官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/tyrad.png?size=256",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.10.0",
+          "buildVersion": "20261221222237",
+          "date": "2026-12-21T14:36:53Z",
+          "downloadURL": "https://github.com/tyrad/nodeseek/releases/download/ios%2Fv1.10.0-build.20261221222237/nodeseek.ipa",
+          "size": 16878611,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "奇瑞车控",
+      "bundleIdentifier": "com.chery.linker.ios",
+      "developerName": "Agricu",
+      "subtitle": "奇瑞车控非官方客户端",
+      "localizedDescription": "奇瑞车控的非官方 iOS 客户端，SwiftUI 原生重写。第三方项目，与奇瑞官方无关，登录账号前请自行确认包来源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Agricu/CheryLinker-iOS/main/CheryLinker-iOS/CheryLinker/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.3",
+          "buildVersion": "6",
+          "date": "2026-12-02T04:23:22Z",
+          "downloadURL": "https://github.com/Agricu/CheryLinker-iOS/releases/download/v1.2.3/CheryLinker-1.2.3-ios-unsigned.ipa",
+          "size": 23619248,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Elixor",
+      "bundleIdentifier": "com.elixor.ios",
+      "developerName": "ElixorApp",
+      "subtitle": "影视发现与播放",
+      "localizedDescription": "电影与剧集发现、收藏整理与播放的 iOS 影音应用，独立第三方项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ElixorApp.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "812",
+          "date": "2026-12-20T23:02:54Z",
+          "downloadURL": "https://github.com/ElixorApp/Elixor/releases/download/v1.1/Elixor-v1.1-build812-unsigned.ipa",
+          "size": 28229037,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Swiftlili",
+      "bundleIdentifier": "life.vae.Swiftlili",
+      "developerName": "un1dea",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "非官方开源哔哩哔哩原生客户端，液态玻璃风格，支持 iPhone / iPad。第三方项目，与哔哩哔哩官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/un1dea/Swiftlili/master/docs/icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.1.1",
+          "buildVersion": "211",
+          "date": "2026-12-21T04:39:30Z",
+          "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.1.1/Swiftlili-2.1.1-iOS.ipa",
+          "size": 7694770,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "拾光",
+      "bundleIdentifier": "io.github.hyc1743.shiguang",
+      "developerName": "hyc1743",
+      "subtitle": "照片整理与随机回顾",
+      "localizedDescription": "原生简洁的 iOS 照片整理与随机回顾应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/hyc1743/shiguang/main/Shiguang/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "3",
+          "date": "2026-12-21T15:03:37Z",
+          "downloadURL": "https://github.com/hyc1743/shiguang/releases/download/v1.0.2/Shiguang-v1.0.2.ipa",
+          "size": 1796292,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "MIOS Flasher",
+      "bundleIdentifier": "com.mios.flasher",
+      "developerName": "xmgzxmgz",
+      "subtitle": "九号仪表固件刷写",
+      "localizedDescription": "九号 TFT 仪表固件 / 主题刷写器的 iOS 重制版，同步上游 miosflasher。第三方工具，刷写前请确认车型与固件版本。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xmgzxmgz.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.6.2",
+          "buildVersion": "16",
+          "date": "2026-12-21T08:24:40Z",
+          "downloadURL": "https://github.com/xmgzxmgz/mios-flasher-ios/releases/download/v1.6.2/MiOSFlasher-1.6.2-unsigned.ipa",
+          "size": 9011116,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Pexiov",
+      "bundleIdentifier": "com.nexio.pixiv.ios",
+      "developerName": "Akina114",
+      "subtitle": "Pixiv 第三方客户端",
+      "localizedDescription": "非官方 Pixiv 排行 / 推荐 / 搜索 / 收藏 / 小说客户端，Pexiov 的原生 iOS 复刻版。第三方开源项目，与 Pixiv 官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Akina114/Pexiov-iOS/main/assets/app-icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.6.117",
+          "buildVersion": "287",
+          "date": "2026-12-21T15:14:43Z",
+          "downloadURL": "https://github.com/Akina114/Pexiov-iOS/releases/download/v1.6.117/Pexiov-1.6.117-unsigned.ipa",
+          "size": 3489963,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []

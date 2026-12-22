@@ -1082,5 +1082,69 @@
   "com.local.ipadn": {
     "subtitle": "下载已购应用与旧版本",
     "description": "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：支持历史版本、已下架应用、多地区比价与原生安装。此条目来自 Alex0510 分叉仓库的发布包（2.5.x），非作者 mengangs 官方渠道，登录 Apple ID 前请自行确认包来源可信。官方公开版停在 2.3.5，见源内 iPadn 条目。"
+  },
+  "com.roym.music": {
+    "subtitle": "多音源原生音乐播放器",
+    "description": "面向 iOS 17+ 的原生 SwiftUI 音乐播放器，多音源自动选路、原生硬解。第三方开源项目，与各音乐平台官方无关。未签名 IPA，需签名后安装。"
+  },
+  "com.dlyuanfen.githubstore": {
+    "subtitle": "浏览下载 GitHub IPA",
+    "description": "原生 SwiftUI 的 GitHub 发行浏览器，在 iPhone 上浏览、下载 IPA 并关注星标仓库更新，下载后分享给签名工具安装。本身不签名、不卖证书。未签名 IPA，需签名后安装。"
+  },
+  "com.daijincy.hasslekamcn": {
+    "subtitle": "哈苏风格胶片相机",
+    "description": "Hassle Kam 的非官方 iOS 重构版：XPAN 宽幅与 X2D II 机身界面、8 种拍摄模式、19 款胶片滤镜与相框水印。第三方项目，与哈苏官方无关。未签名 IPA，需签名后安装。"
+  },
+  "io.github.hlyu3.spektracam": {
+    "subtitle": "胶片相机与暗房",
+    "description": "iPhone / iPad 胶片相机与暗房，基于 SpektraLab 胶片物理引擎。开源第三方项目。未签名 IPA，需签名后安装。"
+  },
+  "cn.mtune.ios.sideload": {
+    "subtitle": "NAS 与第三方音源播放",
+    "description": "可自托管的 iOS 音乐播放器：连接群晖 / 飞牛 NAS 与 OpenSubsonic 服务，支持第三方音源、下载管理与 CarPlay。基于 Beans-Music 修改的第三方项目。未签名 IPA，需签名后安装。"
+  },
+  "com.personal.echokeep": {
+    "subtitle": "全天候后台录音转文字",
+    "description": "极低功耗全天候 iOS 后台录音工具，支持只保留说话去空白、离线转文字与 AI 友好导出。未签名 IPA，需签名后安装。"
+  },
+  "com.sidekick.app": {
+    "subtitle": "本机签名安装侧载应用",
+    "description": "原生 SwiftUI 侧载应用，基于 SideStore 开源签名安装引擎做新界面，支持签名、安装与自动刷新，早期版本、部分功能仍在测试。README 未见卖证书。未签名 IPA，需签名后安装。"
+  },
+  "com.c12n.dfdm": {
+    "subtitle": "多连接下载管理器",
+    "description": "AB Download Manager 的 iOS 分叉：多连接分段下载、队列分类、内置浏览器抓下载，支持 Telegram 等下载。第三方开源项目。未签名 IPA，需签名后安装。"
+  },
+  "top.canmoqiu.proxly": {
+    "subtitle": "软路由代理管理客户端",
+    "description": "Android / iOS 软路由代理管理客户端：查看 OpenClash、Nikki、Mihomo 等控制器状态，切换代理、管理规则与连接。应用不含代理内核、不提供节点。未签名 IPA，需签名后安装。"
+  },
+  "com.mistj.nodeseek": {
+    "subtitle": "NodeSeek 第三方客户端",
+    "description": "NodeSeek 论坛的非官方 iOS 客户端。第三方项目，与 NodeSeek 官方无关。未签名 IPA，需签名后安装。"
+  },
+  "com.chery.linker.ios": {
+    "subtitle": "奇瑞车控非官方客户端",
+    "description": "奇瑞车控的非官方 iOS 客户端，SwiftUI 原生重写。第三方项目，与奇瑞官方无关，登录账号前请自行确认包来源。未签名 IPA，需签名后安装。"
+  },
+  "com.elixor.ios": {
+    "subtitle": "影视发现与播放",
+    "description": "电影与剧集发现、收藏整理与播放的 iOS 影音应用，独立第三方项目。未签名 IPA，需签名后安装。"
+  },
+  "life.vae.Swiftlili": {
+    "subtitle": "哔哩哔哩第三方客户端",
+    "description": "非官方开源哔哩哔哩原生客户端，液态玻璃风格，支持 iPhone / iPad。第三方项目，与哔哩哔哩官方无关。未签名 IPA，需签名后安装。"
+  },
+  "io.github.hyc1743.shiguang": {
+    "subtitle": "照片整理与随机回顾",
+    "description": "原生简洁的 iOS 照片整理与随机回顾应用。未签名 IPA，需签名后安装。"
+  },
+  "com.mios.flasher": {
+    "subtitle": "九号仪表固件刷写",
+    "description": "九号 TFT 仪表固件 / 主题刷写器的 iOS 重制版，同步上游 miosflasher。第三方工具，刷写前请确认车型与固件版本。未签名 IPA，需签名后安装。"
+  },
+  "com.nexio.pixiv.ios": {
+    "subtitle": "Pixiv 第三方客户端",
+    "description": "非官方 Pixiv 排行 / 推荐 / 搜索 / 收藏 / 小说客户端，Pexiov 的原生 iOS 复刻版。第三方开源项目，与 Pixiv 官方无关。未签名 IPA，需签名后安装。"
   }
 }
