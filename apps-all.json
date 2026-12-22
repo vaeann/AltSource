@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，290 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，306 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -2263,6 +2263,44 @@
       ]
     },
     {
+      "name": "DF Download Manager",
+      "bundleIdentifier": "com.c12n.dfdm",
+      "developerName": "c12n",
+      "subtitle": "多连接下载管理器",
+      "localizedDescription": "AB Download Manager 的 iOS 分叉：多连接分段下载、队列分类、内置浏览器抓下载，支持 Telegram 等下载。第三方开源项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/c12n/DFDownloadManager-iOS/main/DFDM/AppIcon1024.png",
+      "tintColor": "#22BD8C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-21T22:40:18Z",
+          "downloadURL": "https://github.com/c12n/DFDownloadManager-iOS/releases/download/v0.4.0/DFDM-0.4.0.ipa",
+          "size": 796341,
+          "localizedDescription": "DF Download Manager is an iOS fork of AB Download Manager. This release renames the app and adds the built-in browser.\n\n## Renamed\n- New name: **DF Download Manager**\n- New bundle ID: `com.c12n.dfdm` (share extension `com.c12n.dfdm.ShareExtension`, App Group `group.com.c12n.dfdm`)\n- Because the bundle ID changed, 0.4.0 installs beside the old AB Download Manager build instead of replacing it. Queue, settings and debrid keys do not carry over; re-add your keys in Settings, then delete the old app.\n- Minimum iOS is now **18.4**.\n\n## Built-in browser with download capture\n- Globe button opens the",
+          "minOSVersion": "18.4",
+          "buildVersion": "4",
+          "buildNumber": "4"
+        },
+        {
+          "version": "0.3.0",
+          "date": "2026-12-21T22:26:36Z",
+          "downloadURL": "https://github.com/c12n/DFDownloadManager-iOS/releases/download/v0.3.0/ABDM-0.3.0.ipa",
+          "size": 614953,
+          "localizedDescription": "AB Download Manager for iOS 0.3.0 (build 3) | triple-model audit release\n\nThe full 0.2.0 source was audited independently by ChatGPT GPT-6.3 Astra Extra High (64 confirmed findings), Claude Opus 5.5 Extra (39) and Gemini Neon High (37), with heavy overlap. Every confirmed finding is fixed in this release.\n\nSecurity and credentials\n- Custom Cookie/Authorization/Referer headers are bound to the host they were entered for, stripped when a link resolves through debrid/Telegram, never sent over plain http, and stored in the Keychain instead of the queue file.\n- Debrid API keys no longer travel thro",
+          "minOSVersion": "18.4"
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-12-03T18:48:18Z",
+          "downloadURL": "https://github.com/c12n/DFDownloadManager-iOS/releases/download/v0.2.0/ABDM-0.2.0.ipa",
+          "size": 522602,
+          "localizedDescription": "Long-press menu, automatic debrid routing, fastest-speed profile\n\n- Long press any completed download: Open in Files | Open in VLC (video files only) | Share | Delete\n- Debrid links are now checked against your saved verified services when the download starts, with hoster lists refreshed first, so links added before a service was verified still route correctly | if one service fails, the next matching service is tried before a direct download\n- Fastest speed: 16 connections per download by default, plus a one-tap Fastest speed preset in Settings (16 connections, 3 at once, no limit, no Wi-Fi r",
+          "minOSVersion": "18.4"
+        }
+      ]
+    },
+    {
       "name": "DLiPA",
       "bundleIdentifier": "com.ahmedbafkir.dlipa",
       "developerName": "Ahmed Bafkir",
@@ -2708,6 +2746,28 @@
       ]
     },
     {
+      "name": "EchoKeep",
+      "bundleIdentifier": "com.personal.echokeep",
+      "developerName": "tony-wang1992",
+      "subtitle": "全天候后台录音转文字",
+      "localizedDescription": "极低功耗全天候 iOS 后台录音工具，支持只保留说话去空白、离线转文字与 AI 友好导出。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/tony-wang1992/EchoKeep/main/docs/assets/AppIcon.png",
+      "tintColor": "#CBA829",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-21T07:45:54Z",
+          "downloadURL": "https://github.com/tony-wang1992/EchoKeep/releases/download/v1.0.1/EchoKeep-v1.0.1.ipa",
+          "size": 1953072,
+          "localizedDescription": "﻿# EchoKeep v1.0.1 — 智能「仅保留说话片段」+ 极低内存防 Jetsam 优化\n\n> 🌐 **在线网页交互预览与下载**：https://tony-wang1992.github.io/EchoKeep/\n\n## ✨ 新增功能\n- **智能「仅保留说话片段 · 消除空白静音」引擎（SilenceTrimmerService）**：\n  - 使用 AVAssetReader 以 8 kHz 单声道流式提取 100ms RMS 能量包络，结合自适应环境底噪门限保留说话片段与自然停顿 padding。\n  - 支持 3 档灵敏度：高灵敏 (-44 dB) / 标准推荐 (-38 dB) / 严格去空 (-32 dB)。\n- **录制前可选开关**：录制页新增「仅保留说话片段（自动删除空白）」开关。录制期仍为纯硬件 AAC 零发热，切片封存时自动离线去空；整段纯静音切片直接删除且不上传云端。\n- **导出前编辑与预览去空白**：\n  - 时间轴页新增「导出前消除空白无说话部分」开关、「检测空白」按钮与实时统计；开启时点击「试听」将直接播放切除空白后的效果。\n  - 导出面板同步支持去空白，在人声增强 / MP3 编码 / 离线转文字之前优先执行，显著缩小体积并提速转写。\n- **开源项目规范与网页预览页**：补齐 MIT License、CHANGELOG.md、CON",
+          "minOSVersion": "17.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        }
+      ]
+    },
+    {
       "name": "EeveeSpotify",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "EeveeSpotify 社区",
@@ -2811,6 +2871,28 @@
           "size": 13298228,
           "localizedDescription": "## MangaBaka iOS v1.0.0 🎉\r\n\r\nFirst public release of MangaBaka iOS!\r\n\r\nTrack your library and progress, browse and search MangaBaka, import your lists, manage ratings and more — now with an iOS-focused experience.\r\n\r\nThe IPA below is unsigned and will need to be sideloaded using a compatible signing tool.\r\n\r\nFound a bug or have a suggestion? Feel free to open an issue here on GitHub or mention it in the MangaBaka Discord forum once it's live.\r\n\r\nFor security-related issues, please use GitHub's private vulnerability reporting instead of posting them publicly.\r\n\r\nThanks for checking it out ❤️",
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Elixor",
+      "bundleIdentifier": "com.elixor.ios",
+      "developerName": "ElixorApp",
+      "subtitle": "影视发现与播放",
+      "localizedDescription": "电影与剧集发现、收藏整理与播放的 iOS 影音应用，独立第三方项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ElixorApp.png?size=256",
+      "tintColor": "#35C99D",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-20T23:02:54Z",
+          "downloadURL": "https://github.com/ElixorApp/Elixor/releases/download/v1.1/Elixor-v1.1-build812-unsigned.ipa",
+          "size": 28229037,
+          "localizedDescription": "Elixor v1.1 — Build 812.\n\nBuilt from source commit e51d8c1f140aa3faab3b0291f4cab1736866ba1a (the successful Build 812 run). Includes the English-first torrent audio-language ranking changes.\n\nThis is an unsigned IPA for sideloading with AltStore, SideStore, or Sideloadly. The bundle version is set to 1.1 (812). See the attached SHA-256 checksum.",
+          "minOSVersion": "16.0",
+          "buildVersion": "812",
+          "buildNumber": "812"
         }
       ]
     },
@@ -3292,6 +3374,26 @@
       ]
     },
     {
+      "name": "GitHub 商店",
+      "bundleIdentifier": "com.dlyuanfen.githubstore",
+      "developerName": "dlyuanfen",
+      "subtitle": "浏览下载 GitHub IPA",
+      "localizedDescription": "原生 SwiftUI 的 GitHub 发行浏览器，在 iPhone 上浏览、下载 IPA 并关注星标仓库更新，下载后分享给签名工具安装。本身不签名、不卖证书。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#B32C3C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-22T01:38:18Z",
+          "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.0.0/GitHubStore.ipa",
+          "size": 344529,
+          "localizedDescription": "iOS 版 GitHub 商店首版：登录 GitHub（设备码授权）后自动拉取星标+关注仓库，有新版本地通知提醒；浏览/搜索仓库，详情页列 IPA 与 Gnoix 插件资产，下载后分享给签名工具。未经手机验证。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "GlassData",
       "bundleIdentifier": "com.tyty97299.glassdata",
       "developerName": "Tyty97299",
@@ -3450,6 +3552,36 @@
           "size": 34423237,
           "localizedDescription": "**This version has the name Pier and a new icon.** Your settings, sign-ins, library and history stay where they are.\n\n- Download **Pier-iOS.ipa** and install it the way you did before, or update in AltStore or SideStore. It goes over the old app, so don't delete that one first.\n- Your manga is one shelf with a switch: reading, plan to read, finished, favourites and saved.\n\n`Harbor-iOS.ipa` is the same file under its old name, for apps from before the new name.\n\nPier is based on [Harbor](https://github.com/HarborCommunity/Harbor) by HarborCommunity (MIT license). It is not the official Harbor.\n",
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Hassle Kam CN",
+      "bundleIdentifier": "com.daijincy.hasslekamcn",
+      "developerName": "Daijincy",
+      "subtitle": "哈苏风格胶片相机",
+      "localizedDescription": "Hassle Kam 的非官方 iOS 重构版：XPAN 宽幅与 X2D II 机身界面、8 种拍摄模式、19 款胶片滤镜与相框水印。第三方项目，与哈苏官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Daijincy.png?size=256",
+      "tintColor": "#AD29CB",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-21T23:07:07Z",
+          "downloadURL": "https://github.com/Daijincy/Hassle-Kam-CN-iOS/releases/download/v1.0.1/Hassle-Kam-CN-iOS-unsigned.ipa",
+          "size": 2790979,
+          "localizedDescription": "**Full Changelog**: https://github.com/Daijincy/Hassle-Kam-CN-iOS/compare/v1.0.0...v1.0.1",
+          "minOSVersion": "16.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21T15:46:59Z",
+          "downloadURL": "https://github.com/Daijincy/Hassle-Kam-CN-iOS/releases/download/v1.0.0/Hassle-Kam-CN-iOS-unsigned.ipa",
+          "size": 3292346,
+          "localizedDescription": "Hassle Kam CN iOS v1.0.0（未签名 IPA）\\n\\n- 与安卓汉化版一致的 XPAN 宽幅 / X2D II 机身两套界面\\n- 8 种拍摄模式：普通、LUNA 高质量、LUNA 高质量 RAW、LUNA UP、LUNA 夜景 ART、LUNA 动态照片、双重曝光、快速拍摄\\n- 19 款胶片滤镜、10 种相框水印、EV/变焦/对焦/网格/水平仪/定时器\\n- 未签名包，请使用 ESign / 爱思助手 / AltStore 等工具以自己的 Apple ID 重签后安装（iOS 16+）",
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -5642,6 +5774,27 @@
       ]
     },
     {
+      "name": "MIOS Flasher",
+      "bundleIdentifier": "com.mios.flasher",
+      "developerName": "xmgzxmgz",
+      "subtitle": "九号仪表固件刷写",
+      "localizedDescription": "九号 TFT 仪表固件 / 主题刷写器的 iOS 重制版，同步上游 miosflasher。第三方工具，刷写前请确认车型与固件版本。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xmgzxmgz.png?size=256",
+      "tintColor": "#2FCABA",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.6.2",
+          "date": "2026-12-21T08:24:40Z",
+          "downloadURL": "https://github.com/xmgzxmgz/mios-flasher-ios/releases/download/v1.6.2/MiOSFlasher-1.6.2-adhoc-hotspot.ipa",
+          "size": 9025876,
+          "minOSVersion": "15.0",
+          "buildVersion": "16",
+          "buildNumber": "16"
+        }
+      ]
+    },
+    {
       "name": "Mirarr",
       "bundleIdentifier": "com.example.Mirarr",
       "developerName": "Mirarr App",
@@ -5858,6 +6011,28 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/explorer.webp"
+      ]
+    },
+    {
+      "name": "MTune",
+      "bundleIdentifier": "cn.mtune.ios.sideload",
+      "developerName": "WeiDongTang",
+      "subtitle": "NAS 与第三方音源播放",
+      "localizedDescription": "可自托管的 iOS 音乐播放器：连接群晖 / 飞牛 NAS 与 OpenSubsonic 服务，支持第三方音源、下载管理与 CarPlay。基于 Beans-Music 修改的第三方项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/WeiDongTang/MTune-iOS/main/Beans/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#69D42F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2026-12-21T13:30:28Z",
+          "downloadURL": "https://github.com/WeiDongTang/MTune-iOS/releases/download/v2.1.1-build20/MTune-unsigned-v2.1.1-build20.ipa",
+          "size": 11013820,
+          "localizedDescription": "## 本次版本更新内容\n\n\n**本版主题**：根页面与文件夹子页完全同构，消除左右边距等所有视觉差异。\n\n### build 13 变更\n\n- 此前根页面用手写 ScrollView 卡片，行的左右内边距与原生 List(.insetGrouped) 不一致，文件夹名称贴边、位置与子页错位。\n- 现根页面改用与子文件夹页（NASFolderPage）完全相同的原生 `List(.insetGrouped)`，系统统一管理行的左右边距、分隔线、箭头位置，两页视觉完全一致。\n- 顶部控制区（搜索 + 分段 + 状态）作为列表第一个 Section 随内容一起滚动，下拉刷新整体联动保持不变。\n\n\n**本版主题**：修复根页面文件夹行的蓝色链接样式，与文件夹子页完全一致。\n\n### build 12 变更\n\n- 根页面在 ScrollView 里使用 NavigationLink，文件夹名称与箭头被默认染成链接蓝；文件夹子页在 List 里则显示主色，两页不一致。\n- 现给文件夹行显式指定主色（名称 + 箭头），根页面与子页视觉完全统一。\n\n\n**本版主题**：NAS 曲库根页面与文件夹子页 UI 统一 + 滚动卡顿优化。\n\n### build 11 变更\n\n- **UI 统一**：根页面的内容区改回与点进文件夹后的子页一致的 insetGrouped 分组卡片样式（圆角卡片 + 行分隔线",
+          "minOSVersion": "16.0",
+          "buildVersion": "20",
+          "buildNumber": "20"
+        }
       ]
     },
     {
@@ -6160,6 +6335,44 @@
           "size": 16657819,
           "minOSVersion": "15.0",
           "buildNumber": "259"
+        }
+      ]
+    },
+    {
+      "name": "NS Connect",
+      "bundleIdentifier": "com.mistj.nodeseek",
+      "developerName": "tyrad",
+      "subtitle": "NodeSeek 第三方客户端",
+      "localizedDescription": "NodeSeek 论坛的非官方 iOS 客户端。第三方项目，与 NodeSeek 官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/tyrad.png?size=256",
+      "tintColor": "#BD32B4",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.10.0",
+          "date": "2026-12-21T14:36:53Z",
+          "downloadURL": "https://github.com/tyrad/nodeseek/releases/download/ios/v1.10.0-build.20261221222237/nodeseek.ipa",
+          "size": 16878611,
+          "localizedDescription": "## Build\n\n- Version: 1.10.0\n- Build number: 20261221222237\n- Source ref: main (workflow_dispatch)\n- Previous tag: ios/v1.9.0-build.20261218204951\n- Commit: 7e2886f4b072353881dd301973681401ec98040e\n\n## Changes\n\n### 新功能\n- **评论**：发表评论后，页面会提示可一键前往最新评论，方便立即查看刚发布的内容。\n- **服务器探针**：支持展示 Komari 和 CF-Server-Monitor 的延迟数据，并可在小组件中选择要显示的线路。\n- **服务器小组件**：服务器总览新增按地区统计，并优先展示异常节点，便于快速发现异常。\n\n### 体验优化\n- **推送通知设置**：完善获取推送 Token 时的状态提示，优化超时反馈与失败展示，并防止重复触发；同时补全简体中文、繁体中文和英文界面文案。\n\n### 问题修复\n- **推送通知设置**：修复授权刷新时可能出现的崩溃问题。\n- **详情页**：修复双击大图放大后倍数不足、文字难以看清的问题。\n\n<details>\n<summary>完整提交记录（11 条）</summary>\n\n- `fix(detail)` 双击大图",
+          "minOSVersion": "15.0",
+          "buildVersion": "20261221222237",
+          "buildNumber": "20261221222237"
+        },
+        {
+          "version": "1.9.0",
+          "date": "2026-12-18T13:07:10Z",
+          "downloadURL": "https://github.com/tyrad/nodeseek/releases/download/ios/v1.9.0-build.20261218204951/nodeseek.ipa",
+          "size": 16628802,
+          "localizedDescription": "## Build\n\n- Version: 1.9.0\n- Build number: 20261218204951\n- Source ref: main (workflow_dispatch)\n- Previous tag: ios/v1.8.5-build.20261216183051\n- Commit: ab69176bd18428a505485562cf6e7e4a50ea9037\n\n## Changes\n\n### 新功能\n- **探针小组件**：新增三圆环资源总览小组件，可一眼查看资源占用情况；「需要关注」小组件逐台显示 CPU 和内存，机器较多时自动汇总其余机器。\n- **私信**：输入栏支持插入表情，表情面板与键盘切换时输入栏保持稳定；列表中用浅色「对方未读」提示对方尚未查看的消息，可在设置中关闭。\n\n### 体验优化\n- **私信**：点添加图片时不再收起键盘；请求超时由 20 秒缩短为 10 秒，等待反馈更快。\n- **详情页**：直接打开自己帖子的续页时不再等待首页请求，打开速度更快。\n\n### 问题修复\n- **探针**：同步小组件刷新，避免将缓存数据误报为全部离线。\n- **详情页**：修复点开楼层通知后立即切走时的偶发闪退、滚动中回复列表缩短时的闪退；回复只读帖子时直接提示无法回复，不再误报超时。\n- **图片**：修复加载 SVG 头像后的偶发前台闪退，S",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.8.5",
+          "date": "2026-12-16T10:44:07Z",
+          "downloadURL": "https://github.com/tyrad/nodeseek/releases/download/ios/v1.8.5-build.20261216183051/nodeseek.ipa",
+          "size": 14666852,
+          "localizedDescription": "## Build\n\n- Version: 1.8.5\n- Build number: 20261216183051\n- Source ref: main (workflow_dispatch)\n- Previous tag: ios/v1.8.4-build.20261214184141\n- Commit: b6fcbaf240a061c81304545572631d111c7592c9\n\n## Changes\n\n### 体验优化\n- **详情页**：相关对话没有直接回复时，改为只在底部提示一次，避免重复打扰\n- **详情页**：提升帖子内长篇终端报告的预览清晰度\n- **详情页**：改进 Markdown 分栏兼容性，减少帖子正文回退到网页解析的情况\n- **私信**：关闭已发消息的对方未读红点\n\n### 问题修复\n- **搜索**：游客搜索帖子时会提示登录，登录成功后自动继续搜索\n- **详情页**：修复回看含 GIF 表情的楼层时偶发闪退的问题\n\n<details>\n<summary>完整提交记录（8 条）</summary>\n\n- `ui(私信)` 关闭已发消息的对方未读红点 (`b6fcbaf`)\n- `fix(detail)` 提升 Markdown 分栏兼容性，减少帖子正文回退到网页解析 (`ad1fc57`)\n- `fix(detail)` 提高帖子内长篇终端报告的",
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -6498,6 +6711,36 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/images/main.webp"
+      ]
+    },
+    {
+      "name": "Pexiov",
+      "bundleIdentifier": "com.nexio.pixiv.ios",
+      "developerName": "Akina114",
+      "subtitle": "Pixiv 第三方客户端",
+      "localizedDescription": "非官方 Pixiv 排行 / 推荐 / 搜索 / 收藏 / 小说客户端，Pexiov 的原生 iOS 复刻版。第三方开源项目，与 Pixiv 官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Akina114/Pexiov-iOS/main/assets/app-icon.png",
+      "tintColor": "#AD2BB4",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.6.117",
+          "date": "2026-12-21T15:14:43Z",
+          "downloadURL": "https://github.com/Akina114/Pexiov-iOS/releases/download/v1.6.117/Pexiov-1.6.117-unsigned.ipa",
+          "size": 3489963,
+          "localizedDescription": "## Pexiov for iOS 1.6.117\n\n未签名 IPA（`Pexiov-1.6.117-unsigned.ipa`），需自行签名或使用 AltStore / Sideloadly / TrollStore 等工具侧载安装。\n\n### 本次更新\n- 修复「我的 → 关注的作者」页面作者卡片里的作品缩略图未按 1:1 正方形裁剪、整行溢出屏幕导致卡片内容错位的问题（[#1](https://github.com/Akina114/Pexiov-iOS/issues/1)）\n- 修复首次打开、切换「公开 / 匿名」或刷新关注列表时，在加载完成前短暂误显示「已屏蔽所有关注的作者」的问题\n\n### 附件\n- `Pexiov-1.6.117-unsigned.ipa`：Release 配置构建的未签名安装包（arm64）\n- `Pexiov-1.6.117-dSYM.zip`：调试符号",
+          "minOSVersion": "17.0",
+          "buildVersion": "287",
+          "buildNumber": "287"
+        },
+        {
+          "version": "1.6.116",
+          "date": "2026-12-21T13:22:55Z",
+          "downloadURL": "https://github.com/Akina114/Pexiov-iOS/releases/download/v1.6.116/Pexiov-1.6.116-unsigned.ipa",
+          "size": 3488982,
+          "localizedDescription": "## Pexiov for iOS 1.6.116\n\n未签名 IPA（`Pexiov-1.6.116-unsigned.ipa`），需自行签名或使用 AltStore / Sideloadly / TrollStore 等工具侧载安装。\n\n### 本次更新\n- 性能优化：主界面滚动不再触发整棵视图树重算，列表内容过滤与瀑布流分桶加入记忆化\n- 图片管线：卡片预览与倒影合成、图片解码改为后台并发处理，按显示尺寸下采样，内存缓存按解码字节计成本，磁盘缓存统一为 256MB 上限\n- 保存到相册改为归入系统新建的「Pexiov」相簿（相簿不存在时自动创建）\n\n### 附件\n- `Pexiov-1.6.116-unsigned.ipa`：Release 配置构建的未签名安装包（arm64）\n- `Pexiov-1.6.116-dSYM.zip`：调试符号",
+          "minOSVersion": "17.0"
+        }
       ]
     },
     {
@@ -7277,6 +7520,44 @@
       }
     },
     {
+      "name": "Proxly",
+      "bundleIdentifier": "top.canmoqiu.proxly",
+      "developerName": "CanMoqiu",
+      "subtitle": "软路由代理管理客户端",
+      "localizedDescription": "Android / iOS 软路由代理管理客户端：查看 OpenClash、Nikki、Mihomo 等控制器状态，切换代理、管理规则与连接。应用不含代理内核、不提供节点。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/CanMoqiu/Proxly/main/assets/app_icon.png",
+      "tintColor": "#C32CAC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "26.14.0",
+          "date": "2026-12-21T17:04:25Z",
+          "downloadURL": "https://github.com/CanMoqiu/Proxly/releases/download/v26.14.0/Proxly-iOS-26.14.ipa",
+          "size": 22959297,
+          "localizedDescription": "## 更新内容\n\n- 新增 OpenClash 离线演示，支持体验首页、代理和连接功能。\n- 新增应用配置备份与恢复，支持迁移设备档案、使用偏好和首页布局。\n- 初步支持 sing-box 和 PassWall，提供服务运行管理功能。\n- 代理与连接页面统一使用 Zashboard。\n- 新增应用缓存清理功能。\n- 支持选择接收正式版或测试版更新。\n- 优化 YAML 配置编辑与文件管理。\n- Android 新增分架构安装包，减小下载体积。\n- 修复了已知问题。\n\n## 重要说明\n\n- Android 提供通用包、ARM64 和 x86_64 三种安装包，任选其一即可。不确定设备架构时请选择通用包。\n\n## 版本信息\n\n- 版本：26.14\n- 平台：Android 7.0+、iOS 18+\n- Android APK（通用）SHA-256：`2c557fb6049646cb81f05ac113cfebc8c54019d2827efc87d18cf6bb103d9385`\n- Android APK（arm64-v8a）SHA-256：`ce3e968f903d9e49ff17c04504ee7dbb2f1e37281168b7ee7ed4c38ce6a403db`\n- Android APK（x86_64）SHA-256：`142a34265c87d81bc53cf795288",
+          "minOSVersion": "18.0",
+          "buildVersion": "43",
+          "buildNumber": "43"
+        },
+        {
+          "version": "26.13.0",
+          "date": "2026-12-03T00:31:29Z",
+          "downloadURL": "https://github.com/CanMoqiu/Proxly/releases/download/v26.13.0/Proxly-iOS-26.13.ipa",
+          "size": 22073049,
+          "localizedDescription": "## 更新内容\n\n- 在首次引导中新增免责声明。\n- 修复了已知问题。\n\n## 版本信息\n\n- 版本：26.13\n- 平台：Android 7.0+、iOS 18+\n- Android APK SHA-256：`0efe57590a37b03fc6cb206ab54c589fa7d8a6d665093c97da7d95c73340fb16`\n- iOS IPA SHA-256：`659dec57e561c0983f061953f547732bd324288ebfa5732212559cac7f0cb689`\n\n<details>\n<summary>English</summary>\n\n## Updates\n\n- Added a disclaimer to first-time setup.\n- Fixed known issues.\n\n## Version information\n\n- Version: 26.13\n- Platforms: Android 7.0+, iOS 18+\n- Android APK SHA-256: `0efe57590a37b03fc6cb206ab54c589fa7d8a6d665093c97da7d95c73340fb16`\n- iOS IPA SHA-256: `659dec57e561c0983f061953f547732bd324288eb",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "26.12.0",
+          "date": "2026-11-30T15:20:03Z",
+          "downloadURL": "https://github.com/CanMoqiu/Proxly/releases/download/v26.12.0/Proxly-iOS-26.12.ipa",
+          "size": 22036265,
+          "localizedDescription": "## 更新内容\n\n- 新增 iOS 应用内 IPA 下载。\n- 首页新增 Fake IP 缓存清理。\n- 优化首页自定义，对齐流量图的速率刻度与网格线。\n- 优化控制器引导与设置，改进地址和端口的默认值处理。\n- 保存后继续使用手动选择的代理后端。\n- 优化代理与连接面板的预热和后台恢复。\n- 提升 Android 加载大型连接列表时的响应速度。\n- 改进 iOS 启动时的主题衔接。\n- 改进更新检查对异常发布标签的兼容性。\n- 修复了已知问题。\n\n## 版本信息\n\n- 版本：26.12\n- 平台：Android 7.0+、iOS 18+\n- Android APK SHA-256：`7f54a1e02e345d32c86b89535dc347dbe462a9088113fac6bf45c2986455762a`\n- iOS IPA SHA-256：`9781463d177bd3e53f16ef7c2c18c49c7d6a2067763d278ead03fad639905517`\n\n<details>\n<summary>English</summary>\n\n## Updates\n\n- Added in-app IPA downloads on iOS.\n- Added Fake IP cache clearing to the dashboard.\n- Improved dashb",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "PureLive",
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "developerName": "liuchuancong",
@@ -7762,6 +8043,44 @@
       ]
     },
     {
+      "name": "RoyM音乐",
+      "bundleIdentifier": "com.roym.music",
+      "developerName": "roysion",
+      "subtitle": "多音源原生音乐播放器",
+      "localizedDescription": "面向 iOS 17+ 的原生 SwiftUI 音乐播放器，多音源自动选路、原生硬解。第三方开源项目，与各音乐平台官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/roysion/RoyM-Music/main/RoyMMusic/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#B427D7",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.5.3",
+          "date": "2026-12-22T02:30:49Z",
+          "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v1.5.3/RoyM-Music-1.5.3-unsigned.ipa",
+          "size": 13635786,
+          "localizedDescription": "## v1.5.3 更新\n\n- **彻底删除频谱**：移除封面频谱条、播放器中的音频可视化界面、设置里的「音频可视化」开关以及频谱分析器；不再运行 20Hz 频谱分析，也不分配频谱缓冲。底部频谱条和音量条保持删除。\n- **播放器标签直接点击**：封面下的音源、音质、音效标签仍可直接点击切换，删除标签后面的下拉小箭头，只保留原来的胶囊标签。\n  - 音源：在当前歌曲的候选来源之间切换。\n  - 音质：按所选档位重新解析当前歌曲。\n  - 音效：直接切换音效预设。\n- **交互与查修**：\n  - 继续保留前 3 首预解析 / 预准备队列，切换下一首优先使用缓存。\n  - 保留封面内浮动两行歌词（首句左、次句右，高亮在两句间交替）、上下滑切歌、搜索键盘自动收起、版本点击检查更新、下载分享导出等已有修复。\n  - 移除频谱相关状态后，播放器高频状态只保留时钟，局部视图刷新进一步减少；音频 Tap 中的频谱缓冲不再启用。\n  - 修复 `NowPlaying` 中已移除的频谱引用、设置迁移和项目文件残留。\n\n## 验证\n- `iOS CI Build` 通过。\n- `Release IPA` 归档、打包、扩展嵌入检查与发布通过。\n- `Lyrics Smoke` / `Chart Smoke` / `LX Registry Smoke` 已在 v1.5.2 的同一代码路径验证通过；v1.",
+          "minOSVersion": "17.0",
+          "buildVersion": "22",
+          "buildNumber": "22"
+        },
+        {
+          "version": "1.5.2",
+          "date": "2026-12-22T01:47:09Z",
+          "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v1.5.2/RoyM-Music-1.5.2-unsigned.ipa",
+          "size": 13651205,
+          "localizedDescription": "## v1.5.2 更新\n\n### 封面频谱（音条）\n- 频谱条不再放在播放器底部，改为叠加在封面上半部分，半透明显示。\n- 升级为 16 段 / 32 条镜像频谱：发光渐变、柔和倒影、中心线和顶部渐隐遮罩；点击进入全屏歌词时自动隐藏并停止频谱分析。\n- 底部频谱条和系统音量条已全部删除。\n\n### 悬浮卡拉OK歌词\n- 封面下方原来的歌词卡片改为直接浮在封面内的半透明歌词层。\n- 第一句左对齐，第二句右对齐。\n- 歌词高亮按两句成对推进：先亮第一句，再亮第二句，下一对出现后继续交替，不再永远只有第一行变色。\n- 仍支持逐字 / 逐行卡拉OK填充和翻译。\n\n### 封面信息快捷切换\n- 封面下面的音源、音质、音效标签现在可直接点击：\n  - 音源：在候选来源之间切换并重新解析当前歌曲。\n  - 音质：按所选档位（标准 / 高品质 / 无损 / Hi-Res）重新解析当前歌曲。\n  - 音效：直接切换标准 / 流行 / 摇滚 / 人声 / 重低音 / 现场 / 3D 环绕。\n- 保留音效强度、音源候选合并和当前音源 / 音质状态显示。\n\n### 后三首预缓存\n- 当前曲目开始时，后台自动解析、校验并准备队列接下来的 3 首。\n- 手动下一首、自动切歌会优先使用已准备好的条目，减少解析和缓冲等待。\n- 预缓存只存在内存中；队列、音源、音质或音效设置变化时会自动失效并按新设置重建。\n\n#",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.5.1",
+          "date": "2026-12-22T01:17:07Z",
+          "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v1.5.1/RoyM-Music-1.5.1-unsigned.ipa",
+          "size": 13629148,
+          "localizedDescription": "## v1.5.1 修复与优化\n\n### 播放体验\n- **音条 / 音量控制**：播放器底部新增系统音量条（与硬件音量键同步），保留原有音频可视化频谱。\n- **上下滑切歌**：在封面 / 标题区域上滑切到下一首、下滑切回上一首；全屏歌词中的纵向滑动仍用于滚动歌词。\n- **音效更明显**：增强 5 段 EQ 预设、混响和 3D 环绕的强度，新增「音效强度」滑杆（0.5–1.5×）和播放器菜单快捷档位，并在播放器标签中显示当前音效预设。\n- **性能优化**：把播放时间轴、时长和 16 段频谱从全局 `PlaybackController` 拆到独立的小型状态对象，播放器不再以 4/20 Hz 驱动整个应用和底部标签刷新；频谱只在播放器可见且正在播放时分析，暂停 / 后台时停止。\n- 播放器动态封面背景单独隔离并做等值缓存，入口模糊半径降低；首页极光背景从大面积实时模糊改为无模糊径向渐变；减少后台视图无效刷新。\n- 修复搜索自动聚焦的延迟任务在切换标签后仍重新弹出键盘的问题。\n\n### 已下载音乐\n- 下载列表（以及本地音乐歌曲菜单）新增「分享 / 导出」：使用系统分享面板，可发送到其他 App 或存储到「文件」。\n- 下载条目上下文菜单也提供分享；文件不存在时会提示。\n\n### 搜索\n- 点击搜索框外的标题 / 内容、滚动结果、按键盘 Return 或「完成」都会收起键盘。\n-",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "RyukGram",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "faroukbmiled",
@@ -8055,6 +8374,44 @@
       ]
     },
     {
+      "name": "SideKick",
+      "bundleIdentifier": "com.sidekick.app",
+      "developerName": "huzaifah1530-bot",
+      "subtitle": "本机签名安装侧载应用",
+      "localizedDescription": "原生 SwiftUI 侧载应用，基于 SideStore 开源签名安装引擎做新界面，支持签名、安装与自动刷新，早期版本、部分功能仍在测试。README 未见卖证书。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/huzaifah1530-bot/SideKick/main/SideKick/Assets.xcassets/AppIcon-Hue000.appiconset/AppIcon-Hue000-1024.png",
+      "tintColor": "#C133AE",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.11.0",
+          "date": "2026-12-21T23:38:00Z",
+          "downloadURL": "https://github.com/huzaifah1530-bot/SideKick/releases/download/v0.11.0/SideKick.ipa",
+          "size": 40523578,
+          "localizedDescription": "**Certificates fixed, plus per-app settings.** Imported certificates were broken in v0.10.0 because of App ID problems, and they now sign correctly. Wildcard profiles expand to the app's bundle ID, explicit profiles keep their own App ID, and re-signing SideKick with another team's certificate installs a separate copy so the Files picker keeps working. Each app now has a Details page with its version and build, plus per-app settings: Block Live Activities, Hide from Now Playing, Reopen This App from SideKick (experimental), and Change Bundle ID. Links meant for other apps, like `spotify:` taps",
+          "minOSVersion": "18.0",
+          "buildVersion": "225",
+          "buildNumber": "225"
+        },
+        {
+          "version": "0.10.0",
+          "date": "2026-10-20T19:50:45Z",
+          "downloadURL": "https://github.com/huzaifah1530-bot/SideKick/releases/download/v0.10.0/SideKick.ipa",
+          "size": 40200339,
+          "localizedDescription": "Adding imported certificate support, still buggy rn\r\n\r\ndropped vpn sidekick",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.9.2",
+          "date": "2026-10-19T20:33:04Z",
+          "downloadURL": "https://github.com/huzaifah1530-bot/SideKick/releases/download/v0.9.2/SideKick.ipa",
+          "size": 39937304,
+          "localizedDescription": "﻿**LiveContainer, Anisette and app icon update.**\r\n\r\n- **Shared LiveContainer apps** are found automatically, and SideKick works with LiveContainer 1, 2 and 3. Shared apps open in a free installation, and updates go straight to LiveContainer.\r\n- **Use Newest Anisette Server** in Settings → Advanced → Anisette switches to the currently recommended server if yours stops working.\r\n- **The app icon follows your accent colour.** Turn this off in Settings → Appearance.\r\n- **Update buttons** now sit in the page instead of floating over it.\r\n- **GitHub sources are kept** for apps you download from a r",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "SideStore",
       "bundleIdentifier": "com.SideStore.SideStore",
       "developerName": "SideStore Team",
@@ -8256,6 +8613,44 @@
       ]
     },
     {
+      "name": "Spektra Cam",
+      "bundleIdentifier": "io.github.hlyu3.spektracam",
+      "developerName": "HLyu3",
+      "subtitle": "胶片相机与暗房",
+      "localizedDescription": "iPhone / iPad 胶片相机与暗房，基于 SpektraLab 胶片物理引擎。开源第三方项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/HLyu3/SpektraCam/main/docs/icon.png",
+      "tintColor": "#33D594",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "2.2.4",
+          "date": "2026-12-21T14:46:51Z",
+          "downloadURL": "https://github.com/HLyu3/SpektraCam/releases/download/v2.2.4/SpektraCam-2.2.4-unsigned.ipa",
+          "size": 26889066,
+          "localizedDescription": "这一版换上了上游最新的开发版引擎，加了一批后期工具，还有一个默认关闭的「实验性功能」开关。\n- **引擎更新**：用上游 SpektraLab 最新开发版引擎（2.5.0 开发线，上游还没正式发布）。新增「颗粒柔化」（调整 › 效果），导出全尺寸时看得出来。\n- **LUT**（后期 › LUT）：导入 .cube 文件，可以调强度、选输入编码。\n- **后期预设**（后期 › 预设）：把光线、曲线、色彩、LUT 存成预设，套到别的照片时只换这几组。\n- **修复**（取景 › 修复）：点照片上的灰尘、污点，从旁边相似的地方补上，再过胶片；修复点跟着原图，改裁剪也不会跑；复制配方不带修复。开着片边或无胶片时不能用。\n- **局部调整**：新增「天空」选区；每个局部可以选作用在「底片」（曝光前，只调曝光，颗粒照常由胶片冲出来）。\n- **水印**：新增「冲印：底片」，水印在曝光前印进画面，带上颗粒、光晕和胶片的颜色。\n- **导出**：可以写入打印分辨率（150 / 240 / 300 / 360 ppi）；HDR 增益图改成原图一半大小，更细。\n- **实验性功能**（设置 › 通用，默认关闭）：打开后相机多出「照片 · 视频」切换，可选 4K / 1080p、24–60 fps、防抖、HEVC / H.264，录像带胶卷的颜色和曝光（没有颗粒），第一次录像会要麦克风权限；并显示新",
+          "minOSVersion": "18.0",
+          "buildVersion": "24",
+          "buildNumber": "24"
+        },
+        {
+          "version": "2.2.3",
+          "date": "2026-12-11T11:49:51Z",
+          "downloadURL": "https://github.com/HLyu3/SpektraCam/releases/download/v2.2.3/SpektraCam-2.2.3-unsigned.ipa",
+          "size": 23244915,
+          "localizedDescription": "这一版是全面检查后的修复，重点是不丢照片、不闪退。\n- **底片清理**：按「导出到“照片”的日期」算保留期（以前按拍摄日期算，导出一张旧照片后，回到 App 时底片可能马上被删掉）；导出后又改过配方的照片不再清理。\n- **编辑不再丢失**：编辑中切到别的 App 时先保存当前配方，系统在后台关掉 App 也不会丢；关编辑器前最后一下改动也会记进「编辑历史」。\n- **图库文件更安全**：图库、最近删除、配方库的文件读不出来时先另存一份，不再被空列表覆盖；缩略图丢了的照片用占位图显示，不再从图库消失。\n- **拍照**：相机被打断（来电、切出 App）时按快门不再闪退；不装胶卷拍照、存不进“照片”时，照片留在底片里，不再丢掉；连拍或删过照片后编号不再重复。\n- **备份**：在“文件”里删掉或清空备份文件夹后，下次备份会把缺的文件补回来。\n- **双拼、多重曝光**：重新编辑后，它的虚拟副本一起更新；编号不再重复。\n- 其他：已在「最近删除」的照片不会重复导入或重复关联；损坏的图片导入时直接提示，不再留下打不开的格子；带点的照片名导出时不再被截断；分享进来的照片保留原文件名；删掉装在相机里的配方后，相机换回它的胶卷；大小统一按“照片”的算法显示。\n- **拍摄页按系统相机重做**：顶栏改回闪光灯、格式、快门和 ISO 读数（背后是实时直方图）、张数、⋯；每个焦段可以拖动或双指捏合",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.2.2",
+          "date": "2026-12-10T23:15:21Z",
+          "downloadURL": "https://github.com/HLyu3/SpektraCam/releases/download/v2.2.2/SpektraCam-2.2.2-unsigned.ipa",
+          "size": 23069713,
+          "localizedDescription": "## Spektra Cam 2.2.2\n\n**新内容**\n- 局部调整：新增**画笔**（画 / 擦、大小、软硬、流量、撤销一笔）和**亮度范围**；一个局部的选区可以**相加、相减、取交集**（最多 4 部分）。比如「亮度 ∩ 渐变」就是天空选区。\n- 导出：预估大小更准；导出页、导出后的提示和设置里的大小都按“照片”/“文件”的算法（1 MB = 1,000,000 字节）显示。\n- 引擎更新到 SpektraLab 2.4.3：Portra 400 印在 Portra Endura 上暗部不再发灰。\n- 全部代码重写。\n\n**What's new**\n- Local adjustments: a **brush** (paint / erase, size, hardness, flow, undo stroke) and a **luminance range**; a selection's parts combine by **add, subtract and intersect** (up to 4). Luminance ∩ gradient makes a sky selection.\n- Export: closer size estimates; sizes everywhere are counted as Photos and Files count ",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Spotube 6",
       "bundleIdentifier": "org.spotube.spotube.Spotube",
       "developerName": "Spotube Team",
@@ -8424,6 +8819,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/partition.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/favorites.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/profile.webp"
+      ]
+    },
+    {
+      "name": "Swiftlili",
+      "bundleIdentifier": "life.vae.Swiftlili",
+      "developerName": "un1dea",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "非官方开源哔哩哔哩原生客户端，液态玻璃风格，支持 iPhone / iPad。第三方项目，与哔哩哔哩官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/un1dea/Swiftlili/master/docs/icon.png",
+      "tintColor": "#A3C529",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2026-12-21T04:39:30Z",
+          "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.1.1/Swiftlili-2.1.1-iOS.ipa",
+          "size": 7694770,
+          "localizedDescription": "非官方第三方哔哩哔哩原生客户端，支持 macOS、iPhone、iPad、Apple TV。\r\n\r\n## 新功能\r\n\r\n- **外挂字幕（三端）**：有外挂字幕的视频，播放器里可选字幕；有非 AI 的中文字幕时自动打开，AI 识别的字幕会标注「AI 识别」\r\n- **编辑个人资料（Mac / iOS）**：头像、昵称、签名、性别、生日\r\n- **Mac 界面全面打磨**：视频卡片封面显示播放 / 弹幕数、悬停轻微上浮；图片大图查看器支持缩略图缩放转场和相册式左右翻页（触控板双指滑动）；播放器菜单改为深色玻璃弹出样式，新增弹幕设置浮层\r\n- **番剧页重写（Mac / iOS）**：索引、排行、搜索结果改用原生列表，滚动更流畅，切换标签不再跳动；发现页轮播图改为露出下一张的新样式，支持手动滑动（Mac 触控板双指左右扫）\r\n- **iOS 播放器底栏重排**：进度条在上、按钮在下，画质 / 字幕 / 倍速 / 全屏拆成独立的玻璃按钮，中间的快退 / 播放 / 快进对准画面正中\r\n- **iOS 关注页**：窄屏顶部头像条加上毛玻璃背景，滚动内容不再和头像文字叠在一起\r\n- **iOS 视频列表长按**：只托起封面，圆角一致，不再带一块灰底\r\n- 未登录时搜索番剧，提示「登录后才能搜索番剧」（B 站在未登录时不返回番剧搜索结果）\r\n\r\n## BUG 修复\r\n\r\n- 修复 iOS 后台回",
+          "minOSVersion": "16.0",
+          "buildVersion": "211",
+          "buildNumber": "211"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-12-18T02:50:25Z",
+          "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.1.0/Swiftlili-2.1.0-iOS.ipa",
+          "size": 7558374,
+          "localizedDescription": "Swiftlili 2.1.0\r\n\r\n非官方第三方哔哩哔哩原生客户端，支持 macOS、iPhone、iPad、Apple TV，本版本起新增 iPhone Duo 适配。\r\n\r\n## 新功能\r\n- **iPhone Duo 适配**：展开时按 iPad 思路布局（视频页左右并排，首页搜索框靠左占一半宽度）；合上时适配侧边状态栏，返回、设置等工具栏移到右侧一列，视频页与直播间提供侧边播放 / 暂停和全屏按钮；半折叠“笔记本”形态下，上屏播放视频、下屏为常驻控制面板，面板上沿带随画面取色的微光（需要 iOS 27.1 的铰链 API，较低系统保持普通 iPhone 布局）\r\n- **“动态”与“关注”合并为“关注”页（Mac / iOS）**：宽屏为左侧 UP 主列表、右侧内容，窄屏为顶部可横向滑动的 UP 主头像条；默认显示该 UP 主的投稿视频，可切换为动态列表，也可左右滑动切换；列表首项“全部动态”显示全部关注的动态\r\n- iPhone 底部标签栏现在包含首页、热门、番剧、关注、我的\r\n- 展开状态下登录页只保留短信验证码登录，登录页与“我的”页在侧边状态栏下新增设置入口\r\n- README 新增 iPhone Duo 截图与适配说明\r\n\r\n## BUG 修复\r\n- 修复横屏未滑动、旋转为竖屏后列表起始位置与横屏不一致\r\n- 修复标签切换器在布局重建后丢失分页进度，导致点击标签",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.0.7",
+          "date": "2026-12-17T08:11:25Z",
+          "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.0.7/Swiftlili-2.0.7-iOS.ipa",
+          "size": 7481506,
+          "localizedDescription": "## Swiftlili 2.0.7\r\n\r\n非官方第三方哔哩哔哩原生客户端，支持 macOS、iPhone、iPad，本版本起新增 Apple TV。\r\n\r\n### 新功能\r\n\r\n- **Apple TV 版首发**：首页、热门、动态、关注、直播、番剧、资料库、搜索与账号，支持高级弹幕与续播\r\n- 进度条缩略图预览（Mac 悬浮 / 拖动，iOS 拖动）；Mac 拖动时触控板有震动反馈\r\n- iOS 播放器底栏重新设计；Mac 控制栏精简分组，按回车即可发弹幕\r\n- iPad / Mac 新增分栏式“关注”页\r\n- iOS 动态列表改为无卡片设计，“视频”标签使用紧凑列表；Mac 支持转发动态；动态显示 UP 主推荐商品\r\n- Mac 视频页新增点赞 / 投币 / 收藏 / 转发按钮（长按点赞一键三连）和“UP 主的更多视频”\r\n- iOS“听视频”唱机界面重做\r\n- 竖屏视频页“微光”氛围光，可在设置中关闭\r\n- 全屏看图支持从缩略图放大进入、长按保存图片\r\n- 新增“最佳画质”选项，按设备能力判断杜比视界 / HDR\r\n\r\n### BUG 修复\r\n\r\n- 修复 iOS 播放杜比视界提示“不支持的 URL”无法播放\r\n- 修复番剧标题后只显示分 P 编号，现在显示分集名\r\n- 修复观看历史进度丢失、不更新的问题，再次打开按上次位置续播\r\n- 修复 iOS 评论回复预览不显示表情、",
+          "minOSVersion": "16.0"
+        }
       ]
     },
     {
@@ -10106,6 +10539,28 @@
       ]
     },
     {
+      "name": "奇瑞车控",
+      "bundleIdentifier": "com.chery.linker.ios",
+      "developerName": "Agricu",
+      "subtitle": "奇瑞车控非官方客户端",
+      "localizedDescription": "奇瑞车控的非官方 iOS 客户端，SwiftUI 原生重写。第三方项目，与奇瑞官方无关，登录账号前请自行确认包来源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Agricu/CheryLinker-iOS/main/CheryLinker-iOS/CheryLinker/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#A130BA",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.3",
+          "date": "2026-12-02T04:23:22Z",
+          "downloadURL": "https://github.com/Agricu/CheryLinker-iOS/releases/download/v1.2.3/CheryLinker-1.2.3-ios-unsigned.ipa",
+          "size": 23619248,
+          "localizedDescription": "奇瑞车控的非官方 iOS 客户端（SwiftUI 原生重写，零第三方依赖）。\n\n## 功能\n\n- 手机号 + 短信验证码登录，自动绑定车辆\n- 实时车况：续航、油量/电量、胎压胎温、车锁、车门、车窗、天窗、里程、位置\n- 远程车控：解锁/闭锁、后备箱、车窗开关，经 `remoteResult/find` 轮询回执\n- 首页主卡为车辆插画，深色液态玻璃风格\n\n## 安装\n\n附件为**未签名 IPA**，需自行签名（TrollStore / AltStore / 自签工具）后安装，Bundle ID `com.chery.linker.ios`，需 iOS 17+。\n\n> 非官方客户端，接口协议由抓包分析还原，仅供个人学习研究，与奇瑞官方无关。示例报文中的车辆标识已脱敏。",
+          "minOSVersion": "16.0",
+          "buildVersion": "6",
+          "buildNumber": "6"
+        }
+      ]
+    },
+    {
       "name": "媒体魔盒",
       "bundleIdentifier": "com.local.phototofolder.app",
       "developerName": "zhu101111",
@@ -10373,6 +10828,44 @@
           "size": 4557275,
           "localizedDescription": "# 拾云 Shiyun 1.0.17 正式版\r\n\r\n三端同步更新：Android、iOS、Windows。\r\n\r\n## 本版更新\r\n\r\n- **Android 按钮与选中态颜色提示统一**：\r\n  - 下载页「下载中 / 已完成」切换改为自定义分段 Tab：选中态使用主题 Primary 填充 + 白字，未选中态使用中性底 + 描边，状态一眼可辨；\r\n  - 全局 `PrimaryTabRow` / `Tab`、筛选 `FilterChip`、分段按钮 `SegmentedButton` 的选中态统一使用主题 Primary 强调色；未选中态增加细描边；\r\n  - `OutlinedButton` 现在真正绘制主题色描边并带轻微主题色底，`FilledTonalButton` / `FilledTonalIconButton` 使用 `primaryContainer` 着色，`IconButton` / `FilledIconButton` 正确向图标传播内容色；\r\n  - 感谢页赞赏方式切换、123 登录页与社区页 Tab 同步使用统一配色；\r\n- 保留 1.0.16 的自动更新检查修复（启动检查、镜像回退、约 5 秒内弹出新版本提示）；\r\n- Android 保留四拼块慢速开屏与更通透的底部玻璃栏；\r\n- 三端版本同步升级到 1.0.17（Android versionCod",
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "拾光",
+      "bundleIdentifier": "io.github.hyc1743.shiguang",
+      "developerName": "hyc1743",
+      "subtitle": "照片整理与随机回顾",
+      "localizedDescription": "原生简洁的 iOS 照片整理与随机回顾应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/hyc1743/shiguang/main/Shiguang/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#98C935",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-21T15:03:37Z",
+          "downloadURL": "https://github.com/hyc1743/shiguang/releases/download/v1.0.2/Shiguang-v1.0.2.ipa",
+          "size": 1796292,
+          "localizedDescription": "## 拾光 Shiguang v1.0.2（未签名 IPA，供自签安装）\n\n一款原生、简洁、流畅的 iOS 照片整理与随机回顾应用，灵感源自「去留」。\n\n### 安装说明\n1. 下载下方 `v1.0.2` 对应的 `.ipa` 文件。\n2. 使用你常用的自签工具（AltStore / SideStore / Sideloadly / Feather / ESign 等）签名并安装到 iPhone。\n3. 系统要求：**iOS 16.0 及以上**（arm64）。\n4. 所有照片与视频处理、统计数据均在本地完成，无广告、无内购、无联网上传。\n\n### 核心功能\n- 🎴 **照片盲盒整理**：自适应氛围背景、卡片手势（上滑删除、左滑跳过、右滑上一张、下滑详情、双击收藏、长按播放实况、点击沉浸查看）\n- 🎬 **短视频式视频回顾**：竖滑切换、自动循环播放、不打断后台音乐（ambient 混音）、可拖拽进度条、右侧快捷操作栏\n- 📂 **分类筛选与每组数量**：照片 / 截屏 / 自拍 / 实况 / 动图，支持 `15 / 20 / 30 / 50 / 100` 每组数量配置\n- 🗺️ **照片详情与「回到那天」**：EXIF 相机参数、文件信息、Apple 地图定位与海拔，一键查看同一天拍摄的所有回忆\n- 🗑️ **安全回收站**：先标记后集中确认删除，支持单张挽回与撤销，最终移入系统",
+          "minOSVersion": "16.0",
+          "buildVersion": "3",
+          "buildNumber": "3"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-21T14:51:24Z",
+          "downloadURL": "https://github.com/hyc1743/shiguang/releases/download/v1.0.1/Shiguang-v1.0.1.ipa",
+          "size": 1712624,
+          "localizedDescription": "## 拾光 Shiguang v1.0.1（未签名 IPA，供自签安装）\n\n一款原生、简洁、流畅的 iOS 照片整理与随机回顾应用，灵感源自「去留」。\n\n### 安装说明\n1. 下载下方 `v1.0.1` 对应的 `.ipa` 文件。\n2. 使用你常用的自签工具（AltStore / SideStore / Sideloadly / Feather / ESign 等）签名并安装到 iPhone。\n3. 系统要求：**iOS 16.0 及以上**（arm64）。\n4. 所有照片与视频处理、统计数据均在本地完成，无广告、无内购、无联网上传。\n\n### 核心功能\n- 🎴 **照片盲盒整理**：自适应氛围背景、卡片手势（上滑删除、左滑跳过、右滑上一张、下滑详情、双击收藏、长按播放实况、点击沉浸查看）\n- 🎬 **短视频式视频回顾**：竖滑切换、自动循环播放、不打断后台音乐（ambient 混音）、可拖拽进度条、右侧快捷操作栏\n- 📂 **分类筛选与每组数量**：照片 / 截屏 / 自拍 / 实况 / 动图，支持 `15 / 20 / 30 / 50 / 100` 每组数量配置\n- 🗺️ **照片详情与「回到那天」**：EXIF 相机参数、文件信息、Apple 地图定位与海拔，一键查看同一天拍摄的所有回忆\n- 🗑️ **安全回收站**：先标记后集中确认删除，支持单张挽回与撤销，最终移入系统",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21T14:00:54Z",
+          "downloadURL": "https://github.com/hyc1743/shiguang/releases/download/v1.0.0/Shiguang-v1.0.0.ipa",
+          "size": 1712604,
+          "localizedDescription": "## 拾光 Shiguang v1.0.0（未签名 IPA，供自签安装）\n\n一款原生、简洁、流畅的 iOS 照片整理与随机回顾应用，灵感源自「去留」。\n\n### 安装说明\n1. 下载下方 `v1.0.0` 对应的 `.ipa` 文件。\n2. 使用你常用的自签工具（AltStore / SideStore / Sideloadly / Feather / ESign 等）签名并安装到 iPhone。\n3. 系统要求：**iOS 16.0 及以上**（arm64）。\n4. 所有照片与视频处理、统计数据均在本地完成，无广告、无内购、无联网上传。\n\n### 核心功能\n- 🎴 **照片盲盒整理**：自适应氛围背景、卡片手势（上滑删除、左滑跳过、右滑上一张、下滑详情、双击收藏、长按播放实况、点击沉浸查看）\n- 🎬 **短视频式视频回顾**：竖滑切换、自动循环播放、不打断后台音乐（ambient 混音）、可拖拽进度条、右侧快捷操作栏\n- 📂 **分类筛选与每组数量**：照片 / 截屏 / 自拍 / 实况 / 动图，支持 `15 / 20 / 30 / 50 / 100` 每组数量配置\n- 🗺️ **照片详情与「回到那天」**：EXIF 相机参数、文件信息、Apple 地图定位与海拔，一键查看同一天拍摄的所有回忆\n- 🗑️ **安全回收站**：先标记后集中确认删除，支持单张挽回与撤销，最终移入系统",
+          "minOSVersion": "16.0"
         }
       ]
     },
