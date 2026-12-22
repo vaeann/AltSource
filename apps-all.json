@@ -3581,10 +3581,10 @@
     {
       "name": "HentaiPark",
       "bundleIdentifier": "com.hentaipark.hentaiPark",
-      "developerName": "drdon1234",
+      "developerName": "twobirdsfly",
       "subtitle": "图集与视频聚合客户端",
       "localizedDescription": "跨平台内容聚合客户端，把图集、视频、音声、小说等资源集中到一处，支持聚合搜索、排行榜、订阅追更与离线下载。内容面向成年人，请自行确认所在地法律法规与年龄限制。",
-      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/v0.17.6/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/twobirdsfly/Hentai-Park@main/assets/branding/app_icon.png",
       "tintColor": "#38AFD0",
       "category": "entertainment",
       "versions": [
@@ -3592,16 +3592,39 @@
           "version": "0.17.6",
           "buildVersion": "97",
           "date": "2026-12-21",
-          "localizedDescription": "🧪 预发布 0.17.6（2026-12-21）\n\n中文\n新功能\n\n- Apple、Windows 和 Web 可只读导入漫画父文件夹，每个子文件夹作为一本书，重开时回到上次阅读的图片。\n- Windows、Linux 和 Web 支持按音声类型和语言筛选作品，合并多曲字幕时间轴并跨曲跳转。\n- Windows 支持工作区缩放、离线阅读小说和音声目录下载。Linux 支持直播录制、分卷回看和漫画白边裁剪。\n- Windows 和 Linux 可预览酒馆会话摘要，查看角色卡和世界书的历史文本。\n改进\n\n- Android、Apple、Windows 和 Linux 现在按目标地址跟随系统代理和绕过规则。Apple 和 Linux 新增备用 DNS 开关。\n- Android 优化首页加载和点播手势，手机 Web 调整发现页、站点主页和作品详情页的布局。\n- Web 回滚插件前显示当前版本和目标版本。确认期间版本发生变化时会停止回滚。\n修复\n\n- 修复 Android 从作品详情返回时可能打开其他发现页的问题。\n- 修复 Android 批量替换站点时可能误选内置或官方站点的问题。\n插件更新\n\n- 禁漫天堂 0.0.22、哔咔漫画 0.0.17 支持原站收藏。禁漫天堂优先使用缓存和最近可用线路加载首页。\n- E-Hentai 0.0.27 修正切换站点后的登录、收藏与详情请求。谷歌智能",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.6/HentaiPark-0.17.6-97-ios-arm64-unsigned.ipa",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- Apple、Windows 和 Web 可只读导入漫画父文件夹，每个子文件夹作为一本书，重开时回到上次阅读的图片。\n- Windows、Linux 和 Web 支持按音声类型和语言筛选作品，合并多曲字幕时间轴并跨曲跳转。\n- Windows 支持工作区缩放、离线阅读小说和音声目录下载。Linux 支持直播录制、分卷回看和漫画白边裁剪。\n- Windows 和 Linux 可预览酒馆会话摘要，查看角色卡和世界书的历史文本。\n\n### 改进\n\n- Android、Apple、Windows 和 Linux 现在按目标地址跟随系统代理和绕过规则。Apple 和 Linux 新增备用 DNS 开关。\n- Android 优化首页加载和点播手势，手机 Web 调整发现页、站点主页和作品详情页的布局。\n- Web 回滚插件前显示当前版本和目标版本。确认期间版本发生变化时会停止回滚。\n\n### 修复\n\n- 修复 Android 从作品详情返回时可能打开其他发现页的问题。\n- 修复 Android 批量替换站点时可能误选内置或官方站点的问题。\n\n### 插件更新\n\n- 禁漫天堂 0.0.22、哔咔漫画 0.0.17 支持原站收藏。禁漫天堂优先使用缓存和最近可用线路加载首页。\n- E-Hentai 0.0.27 修正切换站点后的登录、收藏与详情请求。谷歌智能镜头 ",
+          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.6/HentaiPark-0.17.6-97-ios-arm64-unsigned.ipa",
           "size": 20532342,
           "minOSVersion": "15.0",
           "buildNumber": "97"
+        },
+        {
+          "version": "0.17.5",
+          "buildVersion": "96",
+          "date": "2026-12-20",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- Android 可在谷歌翻译和自定义翻译 API 之间切换，并设置接口地址、模型和密钥。\n- Android 详情页可选择自动排列预览图，或固定每行显示 2 至 6 张。\n- Android 点播播放器支持快进或快退 5 秒、还原画面缩放与旋转，以及查看视频编码和缓冲信息。\n\n### 改进\n\n- 添加站点时可查看分类、类型和简介。Android 可在当前页面勾选多个站点，再逐个确认安装。\n- Apple 客户端恢复图文书架和站点网格，聚合搜索优先展示有作品预览的结果。\n- Android 切换剧集时保留播放倍速，播放失败后仍可切换线路。\n- 改进分段视频的播放和离线定位。无法合并为单个视频时，下载会保留可播放的本地清单和分片。\n- 改进部分站点的图片加载，翻译为简体中文时会转换译文中残留的繁体字。\n\n### 修复\n\n- 修复 Android 部分站点登录时验证码无法加载的问题，系统 WebView 不支持站点隔离时会提示更新。\n- 修复空编号规则干扰作品识别的问题，搜索时会按所选站点识别作品编号。\n- 修复使用代理时本地 DNS 结果可能导致连接失败或域名分流规则失效的问题。\n\n## English\n\n### New\n\n- On Android, switch between Google Translate and a custom trans",
+          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.5/HentaiPark-0.17.5-96-ios-arm64-unsigned.ipa",
+          "size": 20459956,
+          "minOSVersion": "15.0",
+          "buildNumber": "96"
+        },
+        {
+          "version": "0.17.4",
+          "buildVersion": "95",
+          "date": "2026-12-18",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- 反向搜图支持在隔离浏览器中完成上传和验证，并可继续加载更多候选结果。\n- Web、Windows、Linux 和 Apple 客户端完善站点浏览、动态筛选与反向搜图流程。\n\n### 改进\n\n- 支持按应用版本范围安装和运行站点插件，超出范围的插件会暂停运行并保留用户数据。\n- 应用更新检查可查看另一个候选版本，并在正式版低于当前版本时提示版本回退。\n- 改进站点验证、资源访问、翻译响应和 Web 文本处理，减少验证卡住及内容读取失败。\n- 动态筛选支持多选、选项搜索，并保留旧版本保存的筛选值。\n\n### 修复\n\n- 修复反向搜图上传后结果地址校验不严格、重复加载和分页续载异常。\n- 修复 E-Hentai 切换站点设置后列表项目可能打开错误画廊的问题。\n- 修复 PixiBB 标签请求重复和标签较多时加载缓慢的问题。\n- 修复百度验证码结果未被明确提示，以及 Google Lens 结果模式失效的问题。\n\n### 插件更新\n\n- 谷歌智能镜头 0.0.13 修复当前结果页参数。\n- 百度 0.0.9 增加验证码提示。\n- E-Hentai 0.0.26 保留原站画廊地址。\n- PixiBB 0.0.10 改进标签解析和并发加载。\n\n### 注意事项\n\n- 站点验证、反向搜图和部分翻译功能仍取决于第三方站点的可用性。\n- 超出当前应用版本范围的已安",
+          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.4/HentaiPark-0.17.4-95-ios-arm64-unsigned.ipa",
+          "size": 19921064,
+          "minOSVersion": "15.0",
+          "buildNumber": "95"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
+          "NSPhotoLibraryAddUsageDescription": "Save the selected page to your photo library."
+        }
       }
     },
     {
@@ -3888,6 +3911,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.7.5",
+          "date": "2026-12-21T22:31:38Z",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.5/iLoaderX.ipa",
+          "size": 25197182,
+          "localizedDescription": "**Quick refresh, a steadier Tools › Devices and the siboot X icon** (from siboot X)\n\n- **Quick refresh** (Settings › Refresh, on by default): a refresh renews only the provisioning profiles of the apps it can, in seconds, without signing and sending each app again, and says which apps were signed again in full and why.\n- **Tools › Devices, steadier**: the other iPhone is dialled at its address on this Wi-Fi, never at this iPhone’s; Look on this Wi-Fi also asks every address of the Wi-Fi one by one, finds the iPhone next to you again, and the log says who answered. A paired iPhone whose address",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "1.7.4",
           "date": "2026-12-18T18:25:05Z",
           "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.4/iLoaderX.ipa",
@@ -3903,14 +3934,6 @@
           "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.1/iLoaderX.ipa",
           "size": 20111806,
           "localizedDescription": "**Customize before signing, tweaks and entitlements** (SideInstaller 2.6.0)\n\n- **Customize** a custom IPA before it is signed: its name, icon and identifier, tweaks from a .deb, .dylib or .framework (ElleKit is added for those that hook with Substrate), entitlements, and the frameworks and extensions to leave out. Install › Advanced › **Customize** does the same for SideStore, LiveContainer + SideStore, Madeira and AltStore, and Side by Side has it for a custom IPA; installs and refreshes are signed with your changes until you tap Reset.\n- **ani2.iloader.app**, iLoader's second anisette server",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "1.7.0",
-          "date": "2026-12-10T19:05:06Z",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.ipa",
-          "size": 19519335,
-          "localizedDescription": "**Loopback in WireGuard, now that LocalDevVPN is gone** (SideInstaller 2.5.0)\n\n- LocalDevVPN was taken down from the App Store. iLoader X now works through [WireGuard](https://apps.apple.com/app/id1441195209) with Loopback.conf: iLoader X answers WireGuard itself, as its server at 127.0.0.1:51820, and hands every packet for 10.7.0.1 back to the iPhone, as SideStore's em_proxy does.\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, share Loopback.conf to it, then turn Loopback on. Settings › Loopback has the same steps, shows which app carries it, and keeps LocalDevVPN's contro",
           "minOSVersion": "17.4"
         }
       ]
@@ -5480,6 +5503,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "0.5.0",
+          "date": "2026-12-21T22:39:21Z",
+          "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.5.0/Melee-iOS-arm64.ipa",
+          "size": 10361784,
+          "localizedDescription": "**Beta, for testing only.** Expect crashes and missing features.\n\nYou need your own Super Smash Bros. Melee disc image. **No game data ships in\nthese artifacts** — the port reads everything, including its font atlases, from\nthe image you supply at runtime.\n\n**USA revision 2 (NTSC-U 1.02, GALE01)** is the supported disc. A Europe (PAL,\nGALP01) image boots experimentally, running the USA game code on PAL data with\nEnglish (UK) text.\n\n<!-- Published verbatim by the release job (gh release create --notes-file).\n     Per release: replace Highlights and Fixes, refresh Known issues and\n     Requireme",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.4.2",
           "date": "2026-10-21T00:08:51Z",
           "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.4.2/Melee-iOS-arm64.ipa",
@@ -5492,14 +5523,6 @@
           "date": "2026-10-20T07:01:46Z",
           "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.4.1/Melee-iOS-arm64.ipa",
           "size": 10181209,
-          "localizedDescription": "**Beta, for testing only.** Expect crashes and missing features.\r\n\r\nYou need your own Super Smash Bros. Melee disc image. **No game data ships in\r\nthese artifacts** — the port reads everything, including its font atlases, from\r\nthe image you supply at runtime.\r\n\r\n**USA revision 2 (NTSC-U 1.02, GALE01)** is the supported disc. A Europe (PAL,\r\nGALP01) image boots experimentally, running the USA game code on PAL data with\r\nEnglish (UK) text.\r\n\r\n<!-- Published verbatim by the release job (gh release create --notes-file).\r\n     Per release: replace Highlights and Fixes, refresh Known issues and\r\n  ",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.4.0",
-          "date": "2026-10-19T23:54:49Z",
-          "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.4.0-beta/Melee-iOS-arm64.ipa",
-          "size": 10171054,
           "localizedDescription": "**Beta, for testing only.** Expect crashes and missing features.\r\n\r\nYou need your own Super Smash Bros. Melee disc image. **No game data ships in\r\nthese artifacts** — the port reads everything, including its font atlases, from\r\nthe image you supply at runtime.\r\n\r\n**USA revision 2 (NTSC-U 1.02, GALE01)** is the supported disc. A Europe (PAL,\r\nGALP01) image boots experimentally, running the USA game code on PAL data with\r\nEnglish (UK) text.\r\n\r\n<!-- Published verbatim by the release job (gh release create --notes-file).\r\n     Per release: replace Highlights and Fixes, refresh Known issues and\r\n  ",
           "minOSVersion": "14.0"
         }
@@ -5850,9 +5873,9 @@
         {
           "version": "1.3.9",
           "date": "2026-12-06T11:37:02Z",
-          "downloadURL": "https://github.com/GHSaiMo/antigravity-mobile/releases/download/beta/Multigravity-v1.3.9-beta.1-unsigned.ipa",
-          "size": 22236562,
-          "localizedDescription": "> 🧪 **常驻测试版通道 / Rolling Beta Channel — `v1.3.9-beta.1`**\n>\n> - **永久测试通道地址**：[`releases/tag/beta`](https://github.com/GHSaiMo/antigravity-mobile/releases/tag/beta)（仅面向尝鲜与验证用户，**不会推送给正式版用户**；`mgy update`、正式版 Android 应用内检查更新、Homebrew 与 WinGet 均自动跳过测试版）。\n> - **桌面网关更新至 `v1.3.9-beta.1`**：\n>   - 已安装用户：`mgy update --beta`（后续发布 `v1.3.9` 正式版后运行 `mgy update` 即可无缝升回正式版）\n>   - 首次一键安装（macOS / Linux）：`MGY_CHANNEL=beta curl -fsSL https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/scripts/install.sh | bash`\n>   - 首次一键安装（Windows PowerShell）：`$env:MGY_CHANNEL=\"beta\"; irm https://raw.githubusercont",
+          "downloadURL": "https://github.com/GHSaiMo/antigravity-mobile/releases/download/beta/Multigravity-v1.3.9-beta.2-unsigned.ipa",
+          "size": 23158799,
+          "localizedDescription": "> 🧪 **常驻测试版通道 / Rolling Beta Channel — `v1.3.9-beta.2`**\n>\n> - **永久测试通道地址**：[`releases/tag/beta`](https://github.com/GHSaiMo/antigravity-mobile/releases/tag/beta)（仅面向尝鲜与验证用户，**不会推送给正式版用户**；`mgy update`、正式版 Android 应用内检查更新、Homebrew 与 WinGet 均自动跳过测试版）。\n> - **桌面网关更新至 `v1.3.9-beta.2`**：\n>   - 已安装用户：`mgy update --beta`（后续发布 `v1.3.9` 正式版后运行 `mgy update` 即可无缝升回正式版）\n>   - 首次一键安装（macOS / Linux）：`MGY_CHANNEL=beta curl -fsSL https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/scripts/install.sh | bash`\n>   - 首次一键安装（Windows PowerShell）：`$env:MGY_CHANNEL=\"beta\"; irm https://raw.githubusercont",
           "minOSVersion": "17.0"
         },
         {
@@ -7348,14 +7371,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.2",
-          "buildVersion": "20",
-          "date": "2026-12-21T02:31:35Z",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
-          "downloadURL": "https://github.com/xpeb/RaccoonBuddy/releases/download/v1.2/RaccoonBuddy-1.2-unsigned.ipa",
-          "size": 7350278,
-          "minOSVersion": "17.0",
-          "buildNumber": "20"
+          "version": "1.0.3",
+          "date": "2026-12-21T23:04:39Z",
+          "downloadURL": "https://github.com/xpeb/RaccoonBuddy/releases/download/v1.0.3/RaccoonBuddy.ipa",
+          "size": 5265692,
+          "localizedDescription": "Automated IPA build from 93e7e8098c6a73c8d4b5e051ee4102bce1404eeb",
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -8271,28 +8292,14 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.1.7",
-          "date": "2026-12-21T11:43:31Z",
-          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.1.7/StarScout-iOS-1.1.7.ipa",
-          "size": 4267166,
-          "localizedDescription": "StarScout 1.1.7（build 11）· 下载入口双按钮、平台图标修瑕、双端同步\r\n\r\n## 优化与修复\r\n- **下载入口统一「原链接 + 镜像」**：取消应用内自动探测跳转，详情卡片与更新弹窗均提供原链接、镜像两个独立按钮；镜像选择改为按清单顺序串行逐个探测，首个可用即返回，全失败回退首个预设。\r\n- **苹果图标随主题**：iOS / macOS 图标浅色黑、深色白，不再跟随分组标题的琥珀色着色。\r\n- **Windows 图标去残留白底**：改为内联矢量四格图，外围背景透明、主蓝 `#0095C5`，中间白色十字保留；弃用带白底的 `windows.png`。\r\n\r\n## 验证\r\n- `node tests/run-tests.mjs` → 76/76；`node tests/static-checks.mjs` → 19/19。\r\n- `data.js` = 1.1.7 / build 11；`Info.plist` = 1.1.7 / build 11；安卓 `build.gradle` versionCode 9 / versionName 1.1.7。\r\n\r\n## 安装\r\n免签名包，用你自己惯用的侧载方式覆盖安装即可；覆盖安装后本地收藏、偏好与已存译文保留。\r\n\r\nSHA256：`f7e8451acab162aa3889a24a8d7e51980dec2",
-          "minOSVersion": "15.6"
-        },
-        {
-          "version": "1.1.6",
-          "date": "2026-12-21T11:00:29Z",
-          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.1.6/StarScout-iOS-1.1.6.ipa",
-          "size": 4268425,
-          "localizedDescription": "StarScout 1.1.6（build 10）· 平台筛选行、定稿平台图标、双端同步\n\n## 优化与修复\n- **搜索页平台筛选**：底部旧筛选行替换为平台筛选，顺序 Windows / macOS / Android / iOS / Linux / 源码，外加「隐藏已看」开关；点同一平台再点一次取消回全部。「源码」指五个平台信号全为 0 的纯源码自建项目。\n- **平台信号持久化**：详情检测后把各平台安装包数写入本地缓存，平台过滤优先用检测结果，无记录时再按名称 / 简介 / 关键词启发式识别。\n- **定稿平台图标**：下载卡片与分组图标统一为定稿风格 —— iOS / macOS 用白色苹果（随主题自适应），Android 绿色机器人、Windows 纯色蓝四格、Linux Tux 保留原色；源码 `</>` 用蒙版字形，随主题变黑白。图标与文字垂直居中对齐，筛选标签为纯文字、不带图标。\n\n## 验证\n- `node tests/run-tests.mjs` → 75/75；`node tests/static-checks.mjs` → 19/19。\n- `data.js` = 1.1.6 / build 10；`Info.plist` = 1.1.6 / build 10；安卓 `build.gradle` versionCode 8 / versionName 1",
-          "minOSVersion": "15.6"
-        },
-        {
-          "version": "1.1.5",
-          "date": "2026-12-21T09:54:41Z",
-          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.1.5/StarScout-iOS-1.1.5.ipa",
-          "size": 4252671,
-          "localizedDescription": "StarScout 1.1.5（build 9）· 移除应用锁、README 镜像兜底、平台配色与图标提亮\n\n## 优化与修复\n- **移除生物应用锁**：下线 Face ID / Touch ID 生物锁与相关桥接、设置开关与启动校验，启动与回前台直接进入浏览，不再弹身份验证；同步移除 Face ID 用途说明。\n- **翻译在线优先、不通才回落**：Google 在线翻译返回非空译文即采用，不触碰离线通道；仅在线网络不通、超时或返回空译文时无缝切到设备端离线包，两层共用同一译文缓存。\n- **安装包平台配色**：本设备适用包标题保持绿色（iOS 机上 iOS 包绿、安卓机上安卓包绿），其它平台包标题改为黄色；「其它安装方式」提示框改为中性卡片样式，不再使用黄色强调。\n- **README 镜像兜底**：项目介绍拉取与 API 一致，直连 raw.githubusercontent.com 失败（网络不通 / 超时 / 5xx）时串行回落 gh-proxy、llkk 镜像；404 仍按确定性不存在处理，改善部分安卓网络下介绍加载不出来的问题。\n- **图标提亮**：启动图星空背景明度上调一档（介于原图与柔靛蓝之间），纯黑猫剪影与白色五官保持不变。\n\n## 验证\n- `node tests/run-tests.mjs` → 73/73；`node tests/static-chec",
-          "minOSVersion": "15.6"
+          "version": "1.0.1",
+          "date": "2026-12-22T00:22:42Z",
+          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.1/StarScout-iOS-1.0.1.ipa",
+          "size": 4269270,
+          "localizedDescription": "面向新手的 GitHub 开源应用浏览器：开箱即用地发现、搜索、查看项目详情与版本资产；内置镜像串行兜底，不必自备代理也能浏览。收藏与最近查看，三端独立适配。\r\n\r\n## 安装包\r\n\r\n| 平台 | 文件 |\r\n| --- | --- |\r\n| iOS（iPhone / iPad） | StarScout-iOS-1.0.1.ipa |\r\n| Android 手机 | StarScout-Android-1.0.1-universal.apk |\r\n| Android TV | StarScout-AndroidTV-1.0.1.apk |\r\n\r\n免签名包，用惯用的侧载方式安装即可；覆盖安装后本地收藏、偏好与已存译文保留。",
+          "minOSVersion": "15.6",
+          "buildVersion": "1",
+          "buildNumber": "1"
         }
       ]
     },
@@ -10344,27 +10351,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.0.7",
-          "date": "2026-12-21T21:46:35Z",
-          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.0.7/Shiyun-1.0.7-iOS-unsigned.ipa",
-          "size": 4541280,
-          "localizedDescription": "# 拾云 Shiyun 1.0.7 正式版\r\n\r\n三端同步更新：Android、iOS、Windows。\r\n\r\n## 本版更新\r\n\r\n- **修复 Windows 桌面 / 开始菜单快捷方式空白图标**：安装器此前把 `resources\\*.*` 直接平铺到安装根目录，而快捷方式、卸载项和应用运行时读取的是 `resources\\icon.ico` / `resources\\icon.png`，导致找不到图标；现在安装器会先创建 `$INSTDIR\\resources` 再释放资源文件；\r\n- **Windows 窗口与 EXE 图标**：保留 1.0.6 的 `go-winres` PE 资源嵌入（`RT_GROUP_ICON #1`、`RT_MANIFEST`、`RT_VERSION`）与启动时 `Window.SetIcon` 兜底；\r\n- **构建校验**：Windows CI 继续校验 `Shiyun.exe` 版本号与内嵌图标资源，安装后的快捷方式目标与图标路径保持一致；\r\n- 三端版本同步升级到 1.0.7（Android versionCode 9，iOS build 9）。\r\n\r\n## 下载说明\r\n\r\n- **Android**：`Shiyun-1.0.7-Android-arm64-v8a.apk`（arm64-v8a 单包，固定发布签名）\r\n- **Wind",
+          "version": "1.0.16",
+          "date": "2026-12-22T00:37:59Z",
+          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.0.16/Shiyun-1.0.16-iOS-unsigned.ipa",
+          "size": 4557279,
+          "localizedDescription": "# 拾云 Shiyun 1.0.16 正式版\r\n\r\n三端同步更新：Android、iOS、Windows。\r\n\r\n## 本版更新\r\n\r\n- **自动检测更新提速**：\r\n  - Android 更新检查使用更短的单次连接/读取超时（4s/8s），直连 `api.github.com` 被墙或超时后约 4 秒即回退 `cdn.gh-proxy.org` 镜像，不再等 12 秒以上；\r\n  - 修复 1.0.15 前 `ON_RESUME` 取消更新请求的问题（改用 `Channel` 触发），在设备上实测 1.0.15 打开即弹出 `v1.0.16` 更新弹窗；\r\n- GitHub API 直连失败时 Android / iOS / Windows 均自动走镜像回退；\r\n- 保留 Android 四拼块慢速开屏、直接切换 Tab、更通透的底部玻璃栏；\r\n- 三端版本同步升级到 1.0.16（Android versionCode 18，iOS build 18）。\r\n\r\n## 下载说明\r\n\r\n- **Android**：`Shiyun-1.0.16-Android-arm64-v8a.apk`（arm64-v8a 单包，固定发布签名）\r\n- **Windows 10/11 x64**：`Shiyun-1.0.16-Windows-x64-Setup.exe`（安装版）或 `Shiyu",
           "minOSVersion": "15.0"
         },
         {
-          "version": "1.0.6",
-          "date": "2026-12-21T21:28:53Z",
-          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.0.6/Shiyun-1.0.6-iOS-unsigned.ipa",
-          "size": 4541210,
-          "localizedDescription": "# 拾云 Shiyun 1.0.6 正式版\r\n\r\n三端同步更新：Android、iOS、Windows。\r\n\r\n## 本版更新\r\n\r\n- **修复 Windows 版无图标**：CI 构建 Windows 时通过 `go-winres` 生成并嵌入 `yunget_windows_amd64.syso`，将应用图标（`RT_GROUP_ICON #1`）、DPI/长路径清单与版本信息资源真正写入 `Shiyun.exe`；此前 CI 直接 `go build`，PE 中没有图标资源，Explorer、标题栏与任务栏只能显示空白默认图标；\r\n- **Windows 图标兜底**：启动时同时调用 `Window.SetIcon` 显式设置标题栏 / 任务栏图标，并继续把 `resources/icon.ico` + `icon.png` 随包分发，安装器快捷方式与卸载项使用同一图标；\r\n- **构建校验**：Windows CI 新增 PE 版本号校验与 `go-winres extract` 图标资源校验，防止后续改动再次丢失图标；\r\n- 三端版本同步升级到 1.0.6（Android versionCode 8，iOS build 8）。\r\n\r\n## 下载说明\r\n\r\n- **Android**：`Shiyun-1.0.6-Android-arm64-v8a.apk`（arm64-v",
+          "version": "1.0.15",
+          "date": "2026-12-22T00:24:32Z",
+          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.0.15/Shiyun-1.0.15-iOS-unsigned.ipa",
+          "size": 4557277,
+          "localizedDescription": "# 拾云 Shiyun 1.0.15 正式版\r\n\r\n三端同步更新：Android、iOS、Windows。\r\n\r\n## 本版更新\r\n\r\n- **修复 Android 自动检测更新弹窗不出现**：此前 `ON_RESUME` 会让 `LaunchedEffect` 的 key 变化，导致刚开始的更新请求被取消（`last_update_check_at_ms` 已写入，但网络请求中断，弹窗永不出现）；现在改用 `Channel` 触发检查，请求不会因生命周期事件被取消；\r\n- **自动检查策略**：除「仅手动检查」外，每次打开应用（含从后台恢复）都执行启动检查；GitHub API 直连失败时自动回退 `cdn.gh-proxy.org`，并在设备 1.0.14 → 测试版本上实测弹窗正常出现；\r\n- Windows 与 iOS 的自动检测更新及镜像回退保留；\r\n- Android 保留 2×2 四拼块慢速开屏（约 2.2 秒）、直接切换 Tab 与更通透的底部玻璃栏；\r\n- 三端版本同步升级到 1.0.15（Android versionCode 17，iOS build 17）。\r\n\r\n## 下载说明\r\n\r\n- **Android**：`Shiyun-1.0.15-Android-arm64-v8a.apk`（arm64-v8a 单包，固定发布签名）\r\n- **Windows 1",
           "minOSVersion": "15.0"
         },
         {
-          "version": "1.0.5",
-          "date": "2026-12-21T21:11:24Z",
-          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.0.5/Shiyun-1.0.5-iOS-unsigned.ipa",
-          "size": 4541274,
-          "localizedDescription": "# 拾云 Shiyun 1.0.5 正式版\r\n\r\n三端同步更新：Android、iOS、Windows。\r\n\r\n## 本版更新\r\n\r\n- **iOS 新增原生 HLS 下载引擎**：`HlsDownloader` 解析 m3u8（master / media），自动选择最高带宽子流，4 并发下载分片；支持相对地址、`EXT-X-MAP`（fMP4）、`EXT-X-BYTERANGE` 与 `EXT-X-KEY: AES-128`（显式或按序号推导 IV）；\r\n- **HLS 合并与播放**：分片按顺序合并；TS 流尝试用 `AVAssetExportSession` 重封装为 MP4，无法重封装时保留原始 `.ts`；下载完成保存在「文件」App 的 Downloads 目录；\r\n- **HLS 任务交互**：下载页新增 HLS 状态与不确定进度条，支持暂停/继续、失败重试、移除与分享；\r\n- **暂不支持类型明确提示**：iOS 上遇到磁力 / BT 链接会直接提示前往 Android / Windows 下载，不再出现 `URLSession` 下载失败的模糊报错；DASH / FTP / SFTP 仍待后续接入；\r\n- 三端版本同步升级到 1.0.5（Android versionCode 7，iOS build 7）。\r\n\r\n## 下载说明\r\n\r\n- **Android**",
+          "version": "1.0.14",
+          "date": "2026-12-22T00:09:39Z",
+          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.0.14/Shiyun-1.0.14-iOS-unsigned.ipa",
+          "size": 4557272,
+          "localizedDescription": "# 拾云 Shiyun 1.0.14 正式版\r\n\r\n三端同步更新：Android、iOS、Windows。\r\n\r\n## 本版更新\r\n\r\n- **修复打开应用自动检测更新没有弹窗的问题**：\r\n  - Android：除「仅手动检查」外，每次打开应用（含从后台恢复）都执行启动检查，不再被旧版保存的 `daily/weekly` 配置或当天检查时间戳拦截；\r\n  - Android 检测源新增 **GitHub 镜像回退**：`api.github.com` 直连失败（限流/不可达）时自动改用 `cdn.gh-proxy.org` 获取 Release 列表；iOS 同步增加镜像回退；\r\n  - Windows：GitHub API 检查增加镜像回退；启动发现新版本直接弹出更新弹窗；\r\n- **Android 四拼块慢速开屏**：图标按 2×2 拆成 4 块，从四角带旋转缩放错峰滑入拼合，拼合约 1.6 秒、整个开屏约 2.2 秒；\r\n- **Android 三端自动更新提示**：发现新版本弹窗后可直接下载安装；点「稍后」不会在同一次使用中反复弹出；\r\n- 三端版本同步升级到 1.0.14（Android versionCode 16，iOS build 16）。\r\n\r\n## 下载说明\r\n\r\n- **Android**：`Shiyun-1.0.14-Android-arm64-v8a.",
           "minOSVersion": "15.0"
         }
       ]
