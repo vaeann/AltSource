@@ -52,8 +52,8 @@
     "description": "可修改设备区域码、应用设备预设、备份与还原配置，支持 7 种语言。需要 iOS 26.0 及以上。"
   },
   "com.hghub.huangguo": {
-    "subtitle": "沉浸竖屏播放客户端",
-    "description": "第三方客户端，Rust 与 Tauri 2 构建，采用 Fluent 设计语言，支持沉浸式竖屏播放。上游只提供未签名包，TrollStore 可直接导入。"
+    "subtitle": "社区移植增强版",
+    "description": "HGhub 的社区跨平台移植增强版，由 Kepler16f 基于上游源码预编译打包，非上游官方发行。未签名 IPA，需签名后安装。"
   },
   "com.example.kazumi": {
     "subtitle": "自定义规则追番",
@@ -1146,5 +1146,89 @@
   "com.nexio.pixiv.ios": {
     "subtitle": "Pixiv 第三方客户端",
     "description": "非官方 Pixiv 排行 / 推荐 / 搜索 / 收藏 / 小说客户端，Pexiov 的原生 iOS 复刻版。第三方开源项目，与 Pixiv 官方无关。未签名 IPA，需签名后安装。"
+  },
+  "com.huami.mloc": {
+    "subtitle": "模拟本机定位",
+    "description": "huami1314 的本机定位模拟工具，走 gs-loc 中间人链路，支持固定位置、路线模拟与 GPX 路径。仅适用于未修复该漏洞的系统版本（iOS 26 起、27.3.1 之前等），需 iOS 26。未签名 IPA，需签名后安装。"
+  },
+  "com.starfall.app": {
+    "subtitle": "AI 看屏操作手机",
+    "description": "让 AI 助手看屏幕并操作 iPhone：点按、滑动、打字、打开应用，支持语音或文字指挥，需自备大模型 API 密钥或本地模型。仅发布包仓库，需 iOS 27。未签名 IPA，需签名后安装。"
+  },
+  "com.localtypeless.app": {
+    "subtitle": "本地语音输入整理",
+    "description": "全本地运行的语音输入与口语整理工具，基于 Qwen3 语音识别与文本整理模型在神经引擎离线推理，带自定义键盘。未签名 IPA，需签名后安装。"
+  },
+  "com.neonplayer.ios": {
+    "subtitle": "原生影音播放器",
+    "description": "NeonPlayer 的原生 iOS 移植版影音播放器。未签名 IPA，需签名后安装。"
+  },
+  "io.github.giulio177.sonalis": {
+    "subtitle": "Jellyfin 音乐客户端",
+    "description": "Sonalis 的 iOS 客户端，浏览、播放与离线下载自建 Jellyfin 音乐库。未签名 IPA，需签名后安装。"
+  },
+  "com.streamlink.client": {
+    "subtitle": "直播流播放工具",
+    "description": "StreamLink 的 iOS 版，解析并播放直播流。未签名 IPA，需签名后安装。"
+  },
+  "com.example.biliplus": {
+    "subtitle": "哔哩哔哩第三方客户端",
+    "description": "独立实现的哔哩哔哩第三方 iOS 客户端，液态玻璃界面。第三方开源项目，与哔哩哔哩官方无关。未签名 IPA，需签名后安装。"
+  },
+  "com.onestopmedia.osm.ios": {
+    "subtitle": "一站式媒体库客户端",
+    "description": "OneStop Media 原生 iOS 客户端，多账号多服务器媒体库，支持影音播放、弹幕、画中画与投屏，需自备服务端。未签名 IPA，需签名后安装。"
+  },
+  "io.awe0.skerry": {
+    "subtitle": "CF 第三方客户端",
+    "description": "Cloudflare 的第三方原生 iOS 客户端，液态玻璃界面。第三方开源项目，与 Cloudflare 官方无关。未签名 IPA，需签名后安装。"
+  },
+  "cc.forcequit.worse-query": {
+    "subtitle": "解锁隐藏系统功能",
+    "description": "MobileGestalt 系统定制工具，解锁灵动岛等隐藏功能，面向 iOS 18、26 与 27。修改系统配置有风险，使用前请备份。未签名 IPA，需签名后安装。"
+  },
+  "com.ummooyaa.speakertest": {
+    "subtitle": "扬声器测试与音调发生",
+    "description": "iOS 扬声器测试与音调发生工具，含低音测试、双耳节拍、白噪声与房间模式测试。未签名 IPA，需签名后安装。"
+  },
+  "com.xiaoqun.chenqun": {
+    "subtitle": "聚合内容原生客户端",
+    "description": "晨群聚合的 iOS 原生客户端，仅公开安装包发布仓、不含源码。未签名 IPA，需签名后安装。"
+  },
+  "app.eroko.reader": {
+    "subtitle": "成人多站点客户端",
+    "description": "原生多站点成人内容客户端，在同一书库里读漫画、看视频、听音声。仅限成年人，含露骨内容警告与应用锁。未签名 IPA，需签名后安装。"
+  },
+  "cn.crossdesk.mobile.ios": {
+    "subtitle": "远程桌面增强版",
+    "description": "CrossDesk 的五平台增强衍生版（第三方，非 CrossDesk 官方），原生 iOS 远程桌面与终端，液态玻璃界面。未签名 IPA，需签名后安装。"
+  },
+  "com.liuying.ios": {
+    "subtitle": "影音聚合与直播",
+    "description": "跨平台影音聚合客户端，基于 PandaTv 二次开发，含影视、短剧、电视直播与弹幕。未签名 IPA，需签名后安装。"
+  },
+  "dev.dragonfly.app": {
+    "subtitle": "影视与 IPTV 直播",
+    "description": "原生影视与 IPTV 直播客户端，兼容 TVBox / CatVod 订阅配置与 M3U 直播源，需自备订阅。未签名 IPA，需签名后安装。"
+  },
+  "com.hzs.mom": {
+    "subtitle": "115 云播客户端",
+    "description": "MOM 的 iOS 客户端公开更新版，面向 115 云播与直链播放，仅公开安装包。未签名 IPA，需签名后安装。"
+  },
+  "com.shenglang.music": {
+    "subtitle": "声浪音乐客户端",
+    "description": "Shenglang Music 的 iOS 版，仅公开未签名安装包下载。未签名 IPA，需签名后安装。"
+  },
+  "com.itsalec.ipaicons": {
+    "subtitle": "提取 IPA 应用图标",
+    "description": "从 IPA 文件中提取全质量应用图标并导出为 PNG 图片。未签名 IPA，需签名后安装。"
+  },
+  "com.yg.gaimingba": {
+    "subtitle": "新生儿与成人起名",
+    "description": "新生儿起名与成人改名工具。未签名 IPA，需签名后安装。"
+  },
+  "io.github.dragonemprorx90.omnidive": {
+    "subtitle": "语音控制手机",
+    "description": "用语音控制 iPhone，基于 Stardive 的修改版，面向 iOS 18。第三方改版。未签名 IPA，需签名后安装。"
   }
 }

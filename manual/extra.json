@@ -3017,6 +3017,446 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "MLoc",
+      "bundleIdentifier": "com.huami.mloc",
+      "developerName": "huami1314",
+      "subtitle": "模拟本机定位",
+      "localizedDescription": "huami1314 的本机定位模拟工具，走 gs-loc 中间人链路，支持固定位置、路线模拟与 GPX 路径。仅适用于未修复该漏洞的系统版本（iOS 26 起、27.3.1 之前等），需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/mloc/main/RoamControl/Resources/Assets.xcassets/AppIcon.appiconset/wloc-AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "43",
+          "date": "2026-12-22T22:00:34Z",
+          "downloadURL": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
+          "size": 4095886,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "HGhub",
+      "bundleIdentifier": "com.hghub.huangguo",
+      "developerName": "Kepler16f",
+      "subtitle": "社区移植增强版",
+      "localizedDescription": "HGhub 的社区跨平台移植增强版，由 Kepler16f 基于上游源码预编译打包，非上游官方发行。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Kepler16f/HGhub/main/app-icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "1.3.0",
+          "date": "2026-12-14T16:58:14Z",
+          "downloadURL": "https://github.com/Kepler16f/HGhub/releases/download/v1.3.0/HGhub_1.3.0_ios.ipa",
+          "size": 3922287,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "StarFall",
+      "bundleIdentifier": "com.starfall.app",
+      "developerName": "MyDawgLoki",
+      "subtitle": "AI 看屏操作手机",
+      "localizedDescription": "让 AI 助手看屏幕并操作 iPhone：点按、滑动、打字、打开应用，支持语音或文字指挥，需自备大模型 API 密钥或本地模型。仅发布包仓库，需 iOS 27。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/MyDawgLoki/StarFall-IPA/main/docs/icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-23T02:05:52Z",
+          "downloadURL": "https://github.com/MyDawgLoki/StarFall-IPA/releases/download/v1.0/StarFall.ipa",
+          "size": 27544705,
+          "minOSVersion": "27.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Local Typeless",
+      "bundleIdentifier": "com.localtypeless.app",
+      "developerName": "hyc1743",
+      "subtitle": "本地语音输入整理",
+      "localizedDescription": "全本地运行的语音输入与口语整理工具，基于 Qwen3 语音识别与文本整理模型在神经引擎离线推理，带自定义键盘。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/hyc1743/local-typeless/main/App/LocalTypeless/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "5",
+          "date": "2026-12-22T23:59:14Z",
+          "downloadURL": "https://github.com/hyc1743/local-typeless/releases/download/v0.1.0/LocalTypeless-0.1.0-unsigned.ipa",
+          "size": 1542968,
+          "minOSVersion": "27.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "NeonPlayer",
+      "bundleIdentifier": "com.neonplayer.ios",
+      "developerName": "kcijseries",
+      "subtitle": "原生影音播放器",
+      "localizedDescription": "NeonPlayer 的原生 iOS 移植版影音播放器。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/kcijseries.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-23T00:01:23Z",
+          "downloadURL": "https://github.com/kcijseries/NeonPlayer-iOS/releases/download/v2.1.0/NeonPlayer-unsigned.ipa",
+          "size": 1858929,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Sonalis",
+      "bundleIdentifier": "io.github.giulio177.sonalis",
+      "developerName": "giulio177",
+      "subtitle": "Jellyfin 音乐客户端",
+      "localizedDescription": "Sonalis 的 iOS 客户端，浏览、播放与离线下载自建 Jellyfin 音乐库。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/giulio177/sonalis-ios/main/assets/icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.14",
+          "buildVersion": "80",
+          "date": "2026-12-23T01:51:36Z",
+          "downloadURL": "https://github.com/giulio177/sonalis-ios/releases/download/v0.1.14/Sonalis.ipa",
+          "size": 18236434,
+          "minOSVersion": "16.4",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "StreamLink",
+      "bundleIdentifier": "com.streamlink.client",
+      "developerName": "nmautz",
+      "subtitle": "直播流播放工具",
+      "localizedDescription": "StreamLink 的 iOS 版，解析并播放直播流。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/nmautz/streamlink-ios/main/icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "20.82.10",
+          "buildVersion": "20.82.10",
+          "date": "2026-12-23T00:47:45Z",
+          "downloadURL": "https://github.com/nmautz/streamlink-ios/releases/download/v20.82.10/StreamLink.ipa",
+          "size": 6556403,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "BiliPlus",
+      "bundleIdentifier": "com.example.biliplus",
+      "developerName": "byteat",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "独立实现的哔哩哔哩第三方 iOS 客户端，液态玻璃界面。第三方开源项目，与哔哩哔哩官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/byteat/BiliPlus/main/BiliPlus/Assets.xcassets/AppIcon.appiconset/appicon-1024.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "5",
+          "date": "2026-12-22T16:02:24Z",
+          "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v1.4-unsigned/BiliPlus-unsigned.ipa",
+          "size": 4721435,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "OSM",
+      "bundleIdentifier": "com.onestopmedia.osm.ios",
+      "developerName": "hbq0405",
+      "subtitle": "一站式媒体库客户端",
+      "localizedDescription": "OneStop Media 原生 iOS 客户端，多账号多服务器媒体库，支持影音播放、弹幕、画中画与投屏，需自备服务端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/hbq0405/osm-ios/main/OSMApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "1",
+          "date": "2026-12-22T16:15:07Z",
+          "downloadURL": "https://github.com/hbq0405/osm-ios/releases/download/v0.2.0/OSM-0.2.0-unsigned.ipa",
+          "size": 21341155,
+          "minOSVersion": "17.4",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Skerry",
+      "bundleIdentifier": "io.awe0.skerry",
+      "developerName": "awe0io",
+      "subtitle": "CF 第三方客户端",
+      "localizedDescription": "Cloudflare 的第三方原生 iOS 客户端，液态玻璃界面。第三方开源项目，与 Cloudflare 官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/awe0io.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "7",
+          "date": "2026-12-22T11:07:00Z",
+          "downloadURL": "https://github.com/awe0io/Skerry/releases/download/v0.1.0/Skerry-0.1.0-unsigned.ipa",
+          "size": 894888,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "WorkTweaks",
+      "bundleIdentifier": "cc.forcequit.worse-query",
+      "developerName": "adnan120hz",
+      "subtitle": "解锁隐藏系统功能",
+      "localizedDescription": "MobileGestalt 系统定制工具，解锁灵动岛等隐藏功能，面向 iOS 18、26 与 27。修改系统配置有风险，使用前请备份。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/adnan120hz/WorkTweaks/main/icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "11.0",
+          "buildVersion": "1",
+          "date": "2026-12-23T01:55:01Z",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v11.0/WorkTweaks-1293bc8c.ipa",
+          "size": 51412194,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "测音响",
+      "bundleIdentifier": "com.ummooyaa.speakertest",
+      "developerName": "Ummooyaa",
+      "subtitle": "扬声器测试与音调发生",
+      "localizedDescription": "iOS 扬声器测试与音调发生工具，含低音测试、双耳节拍、白噪声与房间模式测试。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Ummooyaa.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-22T20:30:09Z",
+          "downloadURL": "https://github.com/Ummooyaa/SpeakerTest/releases/download/v20261222-2030/SpeakerTest.ipa",
+          "size": 917486,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "晨群聚合",
+      "bundleIdentifier": "com.xiaoqun.chenqun",
+      "developerName": "xiaoqun666",
+      "subtitle": "聚合内容原生客户端",
+      "localizedDescription": "晨群聚合的 iOS 原生客户端，仅公开安装包发布仓、不含源码。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.4.12",
+          "buildVersion": "17",
+          "date": "2026-12-22T18:19:26Z",
+          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.12-b17/Chenqun-unsigned.ipa",
+          "size": 3583773,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Eroko",
+      "bundleIdentifier": "app.eroko.reader",
+      "developerName": "RickyUKI",
+      "subtitle": "成人多站点客户端",
+      "localizedDescription": "原生多站点成人内容客户端，在同一书库里读漫画、看视频、听音声。仅限成年人，含露骨内容警告与应用锁。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/RickyUKI/Eroko/main/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.10.5",
+          "buildVersion": "102",
+          "date": "2026-12-22T18:37:35Z",
+          "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.10.5/Eroko-0.10.5.ipa",
+          "size": 19951708,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "CrossDesk Mobile",
+      "bundleIdentifier": "cn.crossdesk.mobile.ios",
+      "developerName": "DDSRem-Dev",
+      "subtitle": "远程桌面增强版",
+      "localizedDescription": "CrossDesk 的五平台增强衍生版（第三方，非 CrossDesk 官方），原生 iOS 远程桌面与终端，液态玻璃界面。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/DDSRem-Dev/crossdesk-mobile/main/apps/ios/CrossDeskMobile/Assets.xcassets/AppIcon.appiconset/CrossDeskAppIcon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.13",
+          "buildVersion": "23",
+          "date": "2026-12-22T21:40:31Z",
+          "downloadURL": "https://github.com/DDSRem-Dev/crossdesk-mobile/releases/download/v1.7.13.8/crossdesk-mobile-ios-arm64-unsigned-v1.7.13-8-20261223.ipa",
+          "size": 13365754,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "LumiTV",
+      "bundleIdentifier": "com.liuying.ios",
+      "developerName": "m17y",
+      "subtitle": "影音聚合与直播",
+      "localizedDescription": "跨平台影音聚合客户端，基于 PandaTv 二次开发，含影视、短剧、电视直播与弹幕。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/m17y/LumiTV/main/resources/app-icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.16",
+          "buildVersion": "60",
+          "date": "2026-12-22T17:29:35Z",
+          "downloadURL": "https://github.com/m17y/LumiTV/releases/download/v1.2.16/LumiTV-iOS-1.2.16-unsigned.ipa",
+          "size": 4747972,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Dragonfly 蜻蜓",
+      "bundleIdentifier": "dev.dragonfly.app",
+      "developerName": "EventHorizonXT",
+      "subtitle": "影视与 IPTV 直播",
+      "localizedDescription": "原生影视与 IPTV 直播客户端，兼容 TVBox / CatVod 订阅配置与 M3U 直播源，需自备订阅。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/EventHorizonXT/Dragonfly/main/docs/logo.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "26.12.23",
+          "buildVersion": "261223",
+          "date": "2026-12-22T16:33:07Z",
+          "downloadURL": "https://github.com/EventHorizonXT/Dragonfly/releases/download/v26.12.23/Dragonfly-v26.12.23-ios-arm64-unsigned.ipa",
+          "size": 17284440,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "MOM",
+      "bundleIdentifier": "com.hzs.mom",
+      "developerName": "daiyurong666",
+      "subtitle": "115 云播客户端",
+      "localizedDescription": "MOM 的 iOS 客户端公开更新版，面向 115 云播与直链播放，仅公开安装包。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/daiyurong666.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.9.3",
+          "buildVersion": "99",
+          "date": "2026-12-22T16:28:10Z",
+          "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.9.3/MOM-0.9.3.ipa",
+          "size": 14470288,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "声浪音乐",
+      "bundleIdentifier": "com.shenglang.music",
+      "developerName": "TY-hub8220",
+      "subtitle": "声浪音乐客户端",
+      "localizedDescription": "Shenglang Music 的 iOS 版，仅公开未签名安装包下载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/TY-hub8220.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "buildVersion": "7",
+          "date": "2026-12-23T00:46:44Z",
+          "downloadURL": "https://github.com/TY-hub8220/shenglang-ios-dist/releases/download/v1.0.6/ShenglangMusic-iOS-v1.0.6-unsigned.ipa",
+          "size": 2988622,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "IPA Icons",
+      "bundleIdentifier": "com.itsalec.ipaicons",
+      "developerName": "ItsA13c",
+      "subtitle": "提取 IPA 应用图标",
+      "localizedDescription": "从 IPA 文件中提取全质量应用图标并导出为 PNG 图片。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ItsA13c/ipa-icons-ios/main/IPAIcons/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-23T01:53:00Z",
+          "downloadURL": "https://github.com/ItsA13c/ipa-icons-ios/releases/download/v1.0.1/IPAIcons.ipa",
+          "size": 739982,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "改名吧",
+      "bundleIdentifier": "com.yg.gaimingba",
+      "developerName": "ianewkay-byte",
+      "subtitle": "新生儿与成人起名",
+      "localizedDescription": "新生儿起名与成人改名工具。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ianewkay-byte.png?size=256",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "3",
+          "date": "2026-12-22T23:15:54Z",
+          "downloadURL": "https://github.com/ianewkay-byte/gaimingba/releases/download/v1.0.21/Gaimingba.ipa",
+          "size": 646970,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "OmniDive",
+      "bundleIdentifier": "io.github.dragonemprorx90.omnidive",
+      "developerName": "dragonemprorx90",
+      "subtitle": "语音控制手机",
+      "localizedDescription": "用语音控制 iPhone，基于 Stardive 的修改版，面向 iOS 18。第三方改版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dragonemprorx90/omnidive/main/vendor/iCTRL/iCTRLApp/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "buildVersion": "16",
+          "date": "2026-12-23T02:25:27Z",
+          "downloadURL": "https://github.com/dragonemprorx90/omnidive/releases/download/v1.3.1/OmniDive.ipa",
+          "size": 5771998,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []
