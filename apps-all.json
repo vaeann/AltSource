@@ -1815,6 +1815,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.2.7",
+          "date": "2026-12-23T01:12:08Z",
+          "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.2.7/Chogumi-0.2.7-Release-unsigned.ipa",
+          "size": 46313184,
+          "localizedDescription": "### Dollars\n\n- 修复聊天室收到「Bangumi娘」的消息后，打开页面提示「数据解析异常」、整页消息都看不到的问题。现在这类消息会按原来的顺序显示。\n- 「Bangumi娘」的零号消息没有可访问的个人主页，头像不再响应点击和长按。其他用户仍可点头像查看主页，长按插入 @昵称。\n\n### 阅读与滚动\n\n- 改善话题里轻轻滑动时偶尔一顿的情况，尤其是回复中有动态表情时。表情播放和时间更新会减少对评论排版的影响。\n- 阅读日志时，滚动进度变化只更新进度条，减少正文重复刷新。\n\n### 安装与校验\n\n适用于 iOS 26.0 及以上版本的 iPhone。请下载附件中的未签名 IPA（构建 14），自行签名或通过侧载工具安装。\n\n**SHA-256**  \n`d096843fa580fb2a4b68e072442f908037ab5d889737a1bfc65d47beb2a3f7f6`\n\n[查看从 0.2.6 到 0.2.7 的全部改动](https://github.com/TouhouGO/Chogumi-iOS/compare/v0.2.6...v0.2.7)",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.2.6",
           "date": "2026-12-22T09:32:17Z",
           "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.2.6/Chogumi-0.2.6-Release-unsigned.ipa",
@@ -1828,14 +1836,6 @@
           "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.2.2/Chogumi-0.2.2-Release-unsigned.ipa",
           "size": 46201172,
           "localizedDescription": "从 0.2.0 可以直接升级到 0.2.2（构建 9）。本版已包含 0.2.1 预发布版的换行修复。\n\n### 好友动态里的大图\n\n修复了部分大图把整条动态撑出屏幕的问题。图片会按正文区域的宽度排版，右侧的文字和发布时间也能完整显示。\n\n### 回复预览与正文换行\n\n在文字之间按一次回车会换行，按两次会留出一行空白。连续输入更多回车时，预览和正文也会保留相应的空行。从其他编辑器粘贴文字时，不同系统的换行符也会统一处理。\n\n### 安装与校验\n\n适用于运行 iOS 26.0 及以上版本的 iPhone。[下载未签名 IPA](https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.2.2/Chogumi-0.2.2-Release-unsigned.ipa) 后，需要自行签名或通过侧载工具安装。\n\n**SHA-256**  \n`f1e17c3684c1dac480fd12adaf9b442bb406e5b48797bcd57253645c8da017b3`\n\n[查看 v0.2.0 到 v0.2.2 的全部改动](https://github.com/TouhouGO/Chogumi-iOS/compare/v0.2.0...v0.2.2)",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.2.0",
-          "date": "2026-12-18T15:26:32Z",
-          "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.2.0/Chogumi-0.2.0-Release-unsigned.ipa",
-          "size": 46200118,
-          "localizedDescription": "从 0.1.0 升级后，你可以为不同分类选择轮播样式，在收藏和进度页直接读短评，也可以在圈子里切换好友动态和全站动态。这次还改进了长帖回复、从通知定位楼层和登录输入的体验。\n\n**已安装 0.2.0 预发布版（构建 7）的用户无需重装。** 正式版沿用同一份安装包。\n\n### 探索页有了三种轮播样式\n\n打开 **探索 → 右上角「整理模块」→ 近期热门轮播**，可以用同一部作品预览三种样式。动画、书籍、游戏、音乐和三次元会分别记住你的选择。\n\n- **影院** 沿用默认的海报画廊。直接在主海报上左右滑动就能切换，只有两部作品时也能双向滑动。\n- **扉页** 轻轻倾斜手机，书封的视角和高光会随之变化。滑动翻页时暂停感应，开启系统「减弱动态效果」可关闭感应。\n- **流幕** 竖版封面铺满页首。按住下方刻度展开缩略图，拖动就能选片。下拉刷新时封面保持贴顶，点封面可从原位展开详情。修复了连续打开作品后，返回时可能再次看到上一部作品的问题。\n\n### 收藏、进度与角色\n\n- 自己和他人的收藏页都能切换网格和列表。列表中超过三行的短评可展开阅读，进度列表可显示一行摘录。两处网格都支持长按封面预览短评。\n- 在 **设置 → 首页与进度** 或页面右上角菜单中，可以开启或关闭「列表显示短评」。\n- 角色有多位声优时，点 **CV** 可查看完整名单。从作品页进入会优先显示该作的配音演员，也可",
           "minOSVersion": "26.0"
         }
       ]
@@ -3867,10 +3867,20 @@
       "developerName": "zxsos",
       "subtitle": "沉浸式竖屏播放客户端",
       "localizedDescription": "HGhubX 是沉浸式竖屏视频播放客户端，为全屏刷视频场景优化，支持手势切换、自动连播与后台播放。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/v3.9.3/src-tauri/icons/ios/AppIcon-512@2x.png",
       "tintColor": "#B92746",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.9.3",
+          "date": "2026-12-23T01:06:10Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+          "size": 8208212,
+          "localizedDescription": "# HGhubX v3.9.3\n\n标准版可以在「选集」里直接换季，切集时也能看到当前分集的标题。\n\n## 新增与优化\n1. **在选集面板换季（#730）**：打开「选集」，横向滑动季列表即可切换。各季分别记录观看进度。末集播完后，如果能确定紧接着的下一季，会出现「播放下一季」按钮，由你决定是否继续。\n2. **手动关联续作（#730）**：优先按视频源提供的系列编号识别。同名剧或没有明确季号的作品，可点选集面板的链条图标，在「管理关联」里搜索同一来源的作品，确认或解除关联。关联只保存在本机。\n3. **分集标题（#728）**：切集时，播放页和系统媒体控件跟随当前分集更新标题。视频源没有提供有效集名时保留作品名。\n4. **专题筛选与作者排序（#725、#726）**：专题详情可按连载、完结筛选；视频源提供排序选项时，在列表上方切换。作者主页不再同时显示两套排序菜单。\n\n## 修复\n1. **iOS 深色模式（#729）**：修复切换视频源时当前源名称与选中背景混在一起，以及深色背景上状态栏时间和图标看不清的问题。\n\n## 安装与兼容提示\n- Windows 可选安装包或便携包，Linux 可选 deb 或 rpm，macOS 请按 Apple 芯片或 Intel 芯片选择 dmg。\n- Android 请按设备架构选择签名 APK（`versionCode=3009003`），",
+          "minOSVersion": "15.0",
+          "buildVersion": "3.9.3",
+          "buildNumber": "3.9.3"
+        },
         {
           "version": "3.9.2",
           "date": "2026-12-21T13:01:23Z",
@@ -3886,21 +3896,12 @@
           "size": 8199404,
           "localizedDescription": "# HGhubX v3.9.0\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），带来全端弹幕、全端小窗播放、跨源收藏合并、多源聚合搜索与快切等新能力，切换 macOS 为分架构安装包，并修复暂停切后台恢复播放卡顿及代理认证等问题。\n\n## 新增与优化\n1. **自定义弹幕服务器与源原生弹幕（#716、#717）**：播放页新增弹幕叠加层与快捷设置面板（透明度、字号、显示区域、时间偏移与屏蔽过滤），兼容弹弹play v2、B 站 XML、DPlayer JSON 与视频源原生弹幕，支持按源记忆自动加载并优化首播弹幕预铺。\n2. **全端小窗播放 / 画中画（#712）**：Windows / macOS / Linux 桌面三端新增原生无边框悬浮迷你小窗（置顶、悬停播控、位置尺寸记忆与 `P` 快捷键）；iOS 与 HarmonyOS 支持手动画中画；Android 保留原生自动与手动画中画。\n3. **跨源收藏合并与自动切源播放（#713）**：支持合并展示多视频源收藏，点击收藏项时自动切换至所属视频源并直达播放。\n4. **视频源快切、归档与多源聚合搜索（#715）**：优化多源切换响应，新增快速切源、源归档隐藏与多源聚合搜索。\n5. **合集置顶与作者目录排序优化（#693、#703、#714）**：支持合集置顶",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.8.2",
-          "date": "2026-12-11T17:11:25Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
-          "size": 8061957,
-          "localizedDescription": "# HGhubX v3.8.2\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），提升长剧集视频源单次抓取节点上限，并修复诊断日志已用空间统计偏高问题。\n\n## 新增与优化\n1. **长剧集视频源单次查询上限提升至 5000（#685）**：提升视频源运行时单次页面节点匹配数量上限，数百至上千集的短剧或长剧视频源可直接完整加载全集目录，不再被截断在 200 集。\n\n## 修复\n1. **诊断日志已用空间统计超限（#686）**：日志容量统计不再重复计入临时私有导出副本，设置页已用空间与设定上限保持一致；启动、调整上限与清空日志时自动清理历史滞留导出，仅保留最新一份。\n\n## 安装与兼容提示\n- Windows 安装包支持覆盖升级，也可使用便携包；macOS 使用 Universal DMG；Linux 按发行版选择 amd64 DEB 或 x86_64 RPM。\n- Android 请按处理器架构选择签名 APK（`versionCode=3008002`），以相同签名覆盖安装可保留应用数据；iOS IPA 与 HarmonyOS HAP 如有提供，均需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.8.1`，不与标准版混装。\n\n## 验证\n- 主干最新代码已通过[标准版 CI #4882422",
-          "minOSVersion": "15.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/import.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "HuaSideload",
@@ -5849,6 +5850,13 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.6.4",
+          "date": "2026-12-23T02:29:52Z",
+          "downloadURL": "https://github.com/xmgzxmgz/mios-flasher-ios/releases/download/v1.6.4/MiOSFlasher-1.6.4-adhoc-hotspot.ipa",
+          "size": 9364903,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.6.2",
           "date": "2026-12-21T08:24:40Z",
           "downloadURL": "https://github.com/xmgzxmgz/mios-flasher-ios/releases/download/v1.6.2/MiOSFlasher-1.6.2-adhoc-hotspot.ipa",
@@ -6113,9 +6121,9 @@
         {
           "version": "1.3.9",
           "date": "2026-12-06T11:37:02Z",
-          "downloadURL": "https://github.com/GHSaiMo/antigravity-mobile/releases/download/beta/Multigravity-v1.3.9-beta.4-unsigned.ipa",
-          "size": 23913255,
-          "localizedDescription": "> 🧪 **常驻测试版通道 / Rolling Beta Channel — `v1.3.9-beta.4`**\n>\n> - **永久测试通道地址**：[`releases/tag/beta`](https://github.com/GHSaiMo/antigravity-mobile/releases/tag/beta)（仅面向尝鲜与验证用户，**不会推送给正式版用户**；`mgy update`、正式版 Android 应用内检查更新、Homebrew 与 WinGet 均自动跳过测试版）。\n> - **桌面网关更新至 `v1.3.9-beta.4`**：\n>   - 已安装用户：`mgy update --beta`（后续发布 `v1.3.9` 正式版后运行 `mgy update` 即可无缝升回正式版）\n>   - 首次一键安装（macOS / Linux）：`MGY_CHANNEL=beta curl -fsSL https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/scripts/install.sh | bash`\n>   - 首次一键安装（Windows PowerShell）：`$env:MGY_CHANNEL=\"beta\"; irm https://raw.githubusercont",
+          "downloadURL": "https://github.com/GHSaiMo/antigravity-mobile/releases/download/beta/Multigravity-v1.3.9-beta.5-unsigned.ipa",
+          "size": 24570125,
+          "localizedDescription": "> 🧪 **常驻测试版通道 / Rolling Beta Channel — `v1.3.9-beta.5`**\n>\n> - **永久测试通道地址**：[`releases/tag/beta`](https://github.com/GHSaiMo/antigravity-mobile/releases/tag/beta)（仅面向尝鲜与验证用户，**不会推送给正式版用户**；`mgy update`、正式版 Android 应用内检查更新、Homebrew 与 WinGet 均自动跳过测试版）。\n> - **桌面网关更新至 `v1.3.9-beta.5`**：\n>   - 已安装用户：`mgy update --beta`（后续发布 `v1.3.9` 正式版后运行 `mgy update` 即可无缝升回正式版）\n>   - 首次一键安装（macOS / Linux）：`MGY_CHANNEL=beta curl -fsSL https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/scripts/install.sh | bash`\n>   - 首次一键安装（Windows PowerShell）：`$env:MGY_CHANNEL=\"beta\"; irm https://raw.githubusercont",
           "minOSVersion": "17.0"
         },
         {
@@ -7566,13 +7574,13 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11761",
-          "date": "2026-12-22",
-          "localizedDescription": "🧪 预发布 alpha（2026-12-22）\n\nAlpha Build cbcdb13\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | cbcdb13 |\n| Built | 2026-12-22 09:07 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\ncbcdb13e9 [Agent] Fix controller-only skin alignment and DS stylus input (#4109)\n6d207d4e9 feat: fix DSP resampling and add live AUv3 effects, mixer output and spatial audio (#4110)\n57389ea7b [Agent] Fix Catalyst crash when displa",
+          "buildVersion": "11763",
+          "date": "2026-12-23",
+          "localizedDescription": "🧪 预发布 alpha（2026-12-23）\n\nAlpha Build 943e34e\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | 943e34e |\n| Built | 2026-12-23 00:41 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\n943e34e85 build(dolphin): advance iCube to develop at 449d71cea2\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the Provenance Alpha app (separate from stable) by adding the\nsideload fe",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827131559,
+          "size": 827215558,
           "minOSVersion": "17.0",
-          "buildNumber": "11761"
+          "buildNumber": "11763"
         }
       ],
       "appPermissions": {
@@ -7748,12 +7756,22 @@
       "name": "Recon Bolt Revived",
       "bundleIdentifier": "com.dtl21.Recon-Bolt",
       "developerName": "TMaume",
-      "subtitle": "Open-source Valorant companion for iOS",
-      "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
+      "subtitle": "实用工具 · 上游 TMaume",
+      "localizedDescription": "《无畏契约》的第三方 iOS 伴侣，提供战绩、段位历史和商店轮换查看。\n\n安装选项：订阅默认下载带主屏幕和锁屏小组件的版本，占用 2 个 App ID。想节省一个 App ID，可到上游发布页下载 NoWidgets IPA 手动侧载：https://github.com/TMaume/Recon-Bolt-Revived/releases\n两版使用相同的主应用 Bundle ID，不能作为两个独立应用并装；切换可能覆盖当前安装。此应用非 Riot 官方产品，登录前请自行核对 Riot 的第三方应用政策。\n\n上游项目：https://github.com/TMaume/Recon-Bolt-Revived\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Shared/BundledAssets/app%20icons/AppIconTacticalHeatmap.png",
       "tintColor": "#BE2789",
       "category": "utilities",
       "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-23T01:01:07Z",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.7/Recon_Bolt-v2.7-NoWidgets.ipa",
+          "size": 21111651,
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.7-Widgets.ipa`** *(uses 2 App IDs · 24.1 MiB)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.7-NoWidgets.ipa`** *(uses 1 App ID · 20.1 MiB)* — Main app only without the Widg",
+          "minOSVersion": "16.0",
+          "buildVersion": "270",
+          "buildNumber": "270"
+        },
         {
           "version": "2.6.1",
           "date": "2026-12-21T18:52:53Z",
@@ -7769,23 +7787,12 @@
           "size": 118769055,
           "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.6-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.6-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recomme",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.5.2",
-          "date": "2026-12-14T15:56:21Z",
-          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.5.2/Recon_Bolt-v2.5.2-NoWidgets.ipa",
-          "size": 108724322,
-          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.5.2-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets and Live Activities extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.5.2-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Wi",
-          "minOSVersion": "16.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/match-summary.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "ReelFlow",
@@ -7917,10 +7924,20 @@
       "developerName": "TarbleFR",
       "subtitle": "多内核游戏库",
       "localizedDescription": "NeoStation 的 iOS 与 iPadOS 独立维护分支，提供手柄友好的主机式游戏库，内嵌 Libretro 内核、MeloNX、Dolphin、ARMSX2 与 RPCS3 运行时，支持 JIT 流程与自备固件。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/TarbleFR/RewindBox/main/assets/images/rewindbox-logo.png",
       "tintColor": "#BC2957",
       "category": "games",
       "versions": [
+        {
+          "version": "0.0.12",
+          "date": "2026-12-23T00:07:43Z",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
+          "size": 373145082,
+          "localizedDescription": "# RewindBox 0.0.12 — Build 968\n\n> [!CAUTION]\n> **IMPORTANT — BACK UP YOUR SAVES FIRST!**\n> Before updating, please copy your save files outside the RewindBox app (via the Apple **Files** app → `On My iPhone` → `RewindBox`). Recent sideloading/certificate refresh issues can reset the iOS app container and wipe in-app saves or save states.\n\nEverything since RewindBox 0.0.11 (Build 721), brought together in one major update.\n\n## ✨ New Consoles & Native Apple Metal Engines\n\n- **Switch 2 (S2Arm+) *(experimental)*:** Embedded Switch 2 engine (iPhone 16 Pro Max and newer) with `.nup` import, automati",
+          "minOSVersion": "18.0",
+          "buildVersion": "968",
+          "buildNumber": "968"
+        },
         {
           "version": "0.0.11",
           "date": "2026-11-10T19:41:55Z",
@@ -7936,20 +7953,21 @@
           "size": 188063063,
           "localizedDescription": "## RewindBox 0.0.10 — Build 559\r\n\r\nEverything since 0.0.9-fix.1 (Build 530).\r\n\r\n### Interface\r\n- Refined Liquid Glass interface: one-line main header, a new \"NeoStation\" style (solid accent pill, matte surfaces, no blur), a working Interface preview with Apply/Revert, and floating side-menu bubbles in Settings and Scraper.\r\n- New options in 12 languages: status bar items, accent colour, controller focus style, LB/RB glyphs and side-menu panel.\r\n- ROM folder changes saved in quick succession no longer fail.\r\n\r\n### Nintendo Switch (embedded MeloNX)\r\n- Backend threading is now on by default, as i",
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.0.9",
-          "date": "2026-10-25T03:10:45Z",
-          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.9-fix.1/RewindBox-Build530.ipa",
-          "size": 186305438,
-          "localizedDescription": "## RewindBox iOS — fix 0.0.9 (Build 530)\n\nThis hotfix addresses the identified MeloNX crash path on iOS: Vulkan returned ErrorFeatureNotPresent during direct host-memory buffer import after a Nintendo Switch game began rendering. The embedded engine now avoids that unsupported import on iOS and uses its existing GPU buffer/readback fallback.\n\n- Rebuilt and source-verified embedded MeloNX NativeAOT engine.\n- Existing RPCS3 Core and other supported embedded emulators retained.\n- Ad-hoc signed for re-signing with SideStore/AltStore.\n- Automated native/iOS-simulator and packaging checks passed.\n\nP",
-          "minOSVersion": "18.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/images/settings.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.kernel.increased-debugging-memory-limit"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "NeoStation uses your local network to find NeoPlay and Chromecast screens and send game video and audio to the screen you select.",
+          "NSMotionUsageDescription": "RewindBox uses device motion to simulate Wii Remote shakes while you play.",
+          "NSPhotoLibraryAddUsageDescription": "Save the game recordings you choose to your photo library."
+        }
+      }
     },
     {
       "name": "Reynard Browser",
@@ -7962,14 +7980,22 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.26.0",
+          "date": "2026-12-23T00:21:01Z",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard-Jailbroken.ipa",
+          "size": 111399222,
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.26.0\r\n\r\n### New Features\r\n- You can now share any text to the browser from the share sheet, which opens it as a link or a search in a new tab.\r\n\r\n### Bug Fixes & Improvements\r\n- Significantly improved JIT performance on TXM-capable devices on iOS 26+ (by @maksym-chubatyuk).\r\n- The tab overview, tab bar, toolbar, and Homepage are now faster and smoother, with improved animations.\r\n- Swiping between pages and pulling to refresh are now easier.\r\n- Fixed an issue where pressing Enter or Backspace on a ",
+          "minOSVersion": "13.0",
+          "buildVersion": "a61e151",
+          "buildNumber": "a61e151"
+        },
+        {
           "version": "0.25.1",
           "date": "2026-12-15T15:21:21Z",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
           "size": 111193083,
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.25.1\r\n\r\nThis is a minor release that fixes issues found in 0.25.0. For the complete list of changes, see the [0.25.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0).\r\n\r\n### Bug Fixes\r\n\r\n- Fixed an issue where some iOS built-in fonts would appear blank or use the wrong glyphs on webpages.\r\n- Fixed an issue where iCloud Passwords autofill would enter the password twice on iOS 18 and earlier.",
-          "minOSVersion": "13.0",
-          "buildVersion": "b23e5be",
-          "buildNumber": "b23e5be"
+          "minOSVersion": "13.0"
         },
         {
           "version": "0.25.0",
@@ -7977,14 +8003,6 @@
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-Jailbroken.ipa",
           "size": 111195074,
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.3...0.25.0\r\n\r\n### New Features\r\n- You can now receive notifications from websites in active tabs.\r\n- You can now drag files from other apps, such as Files, and drop them onto webpages to upload them.\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the app would freeze when switching to another app on iOS 15 - 17.\r\n- Fixed an issue where tabs would occasionally disappear after closing the app on iPhone.\r\n- Fixed an issue where third-party keyboards would switch back to the system keyboard in text ",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "0.24.3",
-          "date": "2026-12-06T23:57:57Z",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard-Jailbroken.ipa",
-          "size": 115490665,
-          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.2...0.24.3\r\n\r\nThis is a minor release that fixes issues found in 0.24.2. For the complete list of changes, see the [0.24.2 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.24.2).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where background and Picture-in-Picture playback would stop when leaving the app or locking the screen on iOS 15 - 18.",
           "minOSVersion": "13.0"
         }
       ],
@@ -8746,6 +8764,22 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.3",
+          "date": "2026-12-23T00:52:06Z",
+          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.3/StarScout-iOS-1.0.3.ipa",
+          "size": 4327728,
+          "localizedDescription": "## 搜索全面改为 GitHub 实时联网搜索\r\n\r\n- 筛选（更新时间 / 星标数）不再在本机池子里筛，而是转成 GitHub 限定符（如 pushed:>=2026-12-16、stars:>=1000）直连 /search/repositories，结果标记为「GitHub 实时 · 已加载 N 个」。\r\n- 移除 Windows / Linux / iOS / 源码 这类本地猜测的平台筛选；平台能力保留在详情页按真实 release 资产判定。\r\n- 中文范围词会做概念扩展：如「影音」自动拆成 video / audio / media / player / music / stream / ffmpeg / subtitle / podcast 等多路查询，中英文项目都能搜到，再按名称/描述/主题命中度 + 星标人气 + 更新时间排序。\r\n- 排序默认改为相关度（相关度 / 星标最多 / 最近更新 / 按名称 循环切换）。\r\n- GitHub 未认证搜索限流（10 次/分钟）下改为串行请求 + 自动退避重试，命中部分结果会在提示里注明。\r\n\r\n安装：下载下方 IPA，用侧载工具（如 AltStore / Sideloadly）安装，未签名包需重签。",
+          "minOSVersion": "15.6"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-23T00:06:23Z",
+          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.2/StarScout-iOS-1.0.2.ipa",
+          "size": 4323313,
+          "localizedDescription": "## StarScout 1.0.2（build 2）\r\n\r\n### 发现\r\n- 「热门 / 最新 / 最近更新 / 新星」四个榜单各自独立拉取 GitHub，不再共用同一个池；每榜首屏 30 条，「加载更多」继续翻页（热门共 87 万+，不再只显示固定 30 个）。\r\n- 新增「更新」时间档：不限 / 天 / 周 / 月 / 年。\r\n- 星标门槛改为可选档位（不限 / 100+ / 1k+），默认不设硬门槛。\r\n- 修复「新星」原先把 50 星以下小仓库当新星的问题，现在是近半年内创建、已有真实星标的年轻项目。\r\n\r\n### 搜索\r\n- 删除「语言」筛选（对普通用户太专业），换成时间档 + 星标档 + 平台 + 隐藏已看。\r\n- 搜索不再把本地池当结果全量铺开（原先会显示 54 个、收藏后变 57 个的假结果），空输入时只给建议。\r\n- 支持模糊搜索：中文关键词自动扩英文别名（下载 → download/downloader），结果太少时再按 name/description/readme 兜底检索；拼错会给「你是不是要找」建议。\r\n- 结果计数改成「GitHub 实时 · 已加载 N 个」，支持「加载更多」翻页。\r\n- 最近搜索每条右侧有 ✕ 可单条删除，旁边「清空」一键清空；建议里还有基于收藏项目话题的「猜你想搜」。\r\n- 搜索结果与发现页的时间/星标筛选会写进 localS",
+          "minOSVersion": "15.6"
+        },
+        {
           "version": "1.0.1",
           "date": "2026-12-22T00:22:42Z",
           "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.1/StarScout-iOS-1.0.1.ipa",
@@ -9182,6 +9216,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "1.2.0",
+          "date": "2026-12-22T23:55:06Z",
+          "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.2.0/TiebaArc-1.2.0-adhoc.ipa",
+          "size": 9683251,
+          "localizedDescription": "# TiebaArc 1.2.0 Release Note\n\n本次更新新增官方软件源、隐藏通知页和吧内分类标签栏，补齐楼主与吧务标识，并修复分类空白与看图器前后台切换后可能卡死的问题。\n\n## 新功能\n\n### 软件源\n\n- 新增官方 SideStore / AltStore 软件源，可在“关于”页一键添加到 SideStore，或复制软件源地址后手动添加。\n\n### 通知页\n\n- 新增“隐藏通知页”开关。隐藏后，启动首选页与通知深链会落到仍可见的页面，原通知导航栈与角标数据继续保留。\n\n### 吧内分类\n\n- “最新 / 精华 / 分类”改为吧页内的紧凑标签栏，分类帖子直接在吧页加载。\n- 分类支持服务端排序、独立分页与刷新，各分类的列表状态互不干扰。\n\n### 楼主与吧务标识\n\n- 回复楼层、楼中楼预览和楼中楼详情页现在会显示“楼主”标识，不再只有首楼显示。\n- 回复与楼中楼会显示“吧主”“小吧主”标识，便于分辨吧务身份。\n\n## 优化\n\n### 吧内分类\n\n- 分类标签改为扁平紧凑样式，去掉投影并缩小尺寸，不再挤占帖子列表空间。\n\n### iPad\n\n- 移除 iPad 顶栏的侧栏展开按钮，四个主页面始终通过顶部标签栏直接切换。\n\n## 修复\n\n### 吧内分类\n\n- 修复吧内分类板块和通用标签入口点击后空白的问题。\n\n### 图片查看器\n\n- 修复打开或关闭图片时切换前后台",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.9",
           "date": "2026-12-10T03:52:02Z",
           "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.9/TiebaArc-1.1.9-adhoc.ipa",
@@ -9197,14 +9239,6 @@
           "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.8/TiebaArc-1.1.8-adhoc.ipa",
           "size": 9620643,
           "localizedDescription": "# TiebaArc 1.1.8 Release Note\n\n本次合并发布 1.1.6、1.1.7 与 1.1.8 的更新内容，重点改善楼层排版、更新日志可读性与列表浏览体验。\n\n## 新功能\n\n### 首页与阅读\n\n- 新增“吧名层级显示”开关，可在设置向导、设置页与首页菜单中控制；开启后使用吧图标、吧名和统计作为主视觉，不再显示作者与时间等次级信息。\n\n### 更新日志\n\n- 完整 Release Note 支持 Markdown 标题、列表、引用、分隔线、代码块与行内链接，长内容阅读更清晰。\n\n## 修复\n\n### 楼层与图片\n\n- 修复楼层作者用户名、等级和点赞信息与头像中轴不对齐的问题。\n- 压缩带楼中楼回复的楼层间距，减少正文、回复预览与楼层底栏之间的多余留白。\n- 修复紧凑缩略图和多图网格在窄宽度下被横向裁切，以及帖子滚动后图片异常缩小。\n\n### 吧内浏览与导航\n\n- 修复“按发帖时间”排序可能被旧帖插入的问题，列表时间现在与当前排序方式一致。\n- 恢复吧页系统原生下拉刷新，并在右下角提供可随滚动自动隐藏的 Liquid Glass 刷新按钮；点击后会先回到顶部再刷新。\n- 重按“发现”可从子页面返回首页；即使首页仍在惯性滚动，也会立即回顶或刷新。\n\n### iPad\n\n- 改善 iPadOS 17/18 和窄分屏下的导航与卡片宽度适配。\n\n## 构建与分发\n\n- ",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.7",
-          "date": "2026-12-10T01:39:17Z",
-          "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.7/TiebaArc-1.1.7-adhoc.ipa",
-          "size": 9608552,
-          "localizedDescription": "# TiebaArc 1.1.7 Release Note\n\n本次合并发布 1.1.6 与 1.1.7 的更新内容，重点改善吧内阅读密度、列表交互与大屏布局。\n\n## 新功能\n\n### 首页与阅读\n\n- 新增“吧名层级显示”开关，可在设置向导、设置页与首页菜单中控制；开启后使用吧图标、吧名和统计作为主视觉，不再显示作者与时间等次级信息。\n\n## 修复\n\n### 楼层与图片\n\n- 进一步压缩楼层间距，尤其是带楼中楼回复的楼层，减少正文、回复预览与楼层底栏之间的多余留白。\n- 修复紧凑缩略图和多图网格在窄宽度下被横向裁切，以及帖子滚动后图片异常缩小。\n- 修复带楼中楼回复时，正文、回复预览与楼层信息间距不一致的问题。\n\n### 吧内浏览与导航\n\n- 修复“按发帖时间”排序可能被旧帖插入的问题，列表时间现在与当前排序方式一致。\n- 恢复吧页系统原生下拉刷新，并在右下角提供可随滚动自动隐藏的 Liquid Glass 刷新按钮；点击后会先回到顶部再刷新。\n- 重按“发现”可从子页面返回首页；即使首页仍在惯性滚动，也会立即回顶或刷新。\n\n### iPad\n\n- 改善 iPadOS 17/18 和窄分屏下的导航与卡片宽度适配。",
           "minOSVersion": "17.0"
         }
       ]
@@ -9999,6 +10033,14 @@
       "tintColor": "#D45C35",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "0.1.2",
+          "date": "2026-12-23T02:31:24Z",
+          "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.2/XMGO.ipa",
+          "size": 29114638,
+          "localizedDescription": "本次更新修复了登录后选集或连续播放时仍提示导入登录信息的问题。\n\n### 播放与账号\n\n- 从游客状态登录后，选集、接播、历史续播和预加载会使用已登录账号。指定账号的队列保留原有归属。\n- 单次 HTTP 403 只提示本次访问受限。登录失效时，账号页和侧栏会及时更新状态，提供重新登录入口。\n- 重新登录原账号后，可继续播放被打断的章节，保留队列和进度。手动暂停或清空队列后不会自动播放。\n\n### 安装与校验\n\n适用于 iOS 15.0 及以上版本。请下载 `XMGO.ipa`。安装包由本机 Xcode 构建，未签名，安装前需自行签名。\n\n本地静态分析通过，265 项自动化测试全部通过。账号相关测试使用模拟数据，未进行真实账号的真机验证。\n\n`XMGO.ipa.sha256` 可用于核对下载文件。IPA 的 SHA-256 为\n\n```text\nfb106a46e8a3a6df11751d9110149209deb19d900c39df81e3fec7e2cb2233ae\n```",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.1",
           "date": "2026-12-19T12:01:39Z",
@@ -10847,27 +10889,27 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.3.1",
+          "date": "2026-12-23T01:30:42Z",
+          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.3.1/Shiyun-1.3.1-iOS-unsigned.ipa",
+          "size": 8787367,
+          "localizedDescription": "# 拾云 Shiyun 1.3.1 正式版\n\n三端同步更新：Android、iOS、Windows。\n\n## 本版更新\n\n- **修复 iOS 账号登录串号（迅雷登录后跳到百度并写入错误 CK）**：\n  - 网盘列表改用稳定身份并使用 value 导航，登录页提前捕获平台 key，不再因登录后列表重排把迅雷凭证写入百度；\n- **iOS 账号登录界面统一去掉手动粘贴 Cookie / Token**：\n  - 网盘统一走网页登录；没有网页登录的网盘走账号密码 / 短信登录；\n  - 新增小红书、哔哩哔哩网页登录配置（小红书补充桌面宽度视口适配）；\n  - 账号页只显示当前登录状态与退出登录；\n- **iOS 下载线程上限提升**：\n  - 自动模式按网盘安全上限并发（夸克/123/139 等 32，天翼/微云/沃盘 64，迅雷 8、百度 4）；\n  - 手动可选 16 / 32 / 64 / 128 / 256 线程，引擎总连接预算提升到 512（HLS/DASH 分片仍最多 16 路）；\n- **iOS 26 界面细节修复**：\n  - 去掉网盘列表右侧重复箭头；\n  - 粘贴/扫码与下载操作按钮使用 `GlassEffectContainer` 组合，减少液态玻璃边缘叠压；\n- **CI 缓存优化**：\n  - 缓存 gomobile / gobind 与编译好的 xcode",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-23T00:11:55Z",
+          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.3.0/Shiyun-1.3.0-iOS-unsigned.ipa",
+          "size": 8791152,
+          "localizedDescription": "# 拾云 Shiyun 1.3.0 正式版\r\n\r\n三端同步更新：Android、iOS、Windows。\r\n\r\n## 本版更新\r\n\r\n- **三端统一下载引擎（iOS 接入 TurboDL 完整协议）**：\r\n  - iOS 不再使用系统 URLSession，改为内置 TurboDL 0.7.0 原生 C++ 引擎（CI 从固定版本源码交叉编译 LibreSSL、curl、FFmpeg、libtorrent 等依赖并打包为 `CTurboDL.xcframework`）；\r\n  - 支持 HTTP/1.1-3、FTP、SFTP、HLS/DASH、Metalink、磁力/BT 与多连接分片下载；\r\n  - 修复 iOS 夸克等网盘下载只有 KB/s 的问题：分片并发强制 HTTP/1.1，不再被 HTTP/2 多路复用退化成单连接速度；\r\n  - 支持断点续传、分片级重试、直链过期自动重解析、暂停/继续；按网盘收敛安全并发（迅雷 8、百度 4 等）；\r\n  - iOS 移除旧的 URLSession 下载实现与 `HlsDownloader`，磁力链接不再被拦截。\r\n- **iOS 26 全面改用系统原生 Liquid Glass 组件**：\r\n  - 原生 TabView / 系统玻璃底部标签栏、NavigationStack、原生工具栏；\r\n  - 按钮使用系统 `.glass",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.2.13",
           "date": "2026-12-22T20:45:01Z",
           "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.2.13/Shiyun-1.2.13-iOS-unsigned.ipa",
           "size": 4706481,
           "localizedDescription": "# 拾云 Shiyun 1.2.13 正式版\r\n\r\n三端同步更新：Android、iOS、Windows。\r\n\r\n## 本版更新\r\n\r\n- **iOS 下载状态新增速度与剩余时间**：\r\n  - 下载中显示平滑后的实时速度（如 `3.2 MB/s`）和预计剩余时间（如 `剩余约 1 分 20 秒`）；\r\n  - 暂停、后台挂起或完成时自动清除速度与剩余时间；\r\n- **iOS 设置新增下载线程数选项**：\r\n  - 支持 `自动 / 4 / 8 / 16`，默认自动（最多 16 分片连接）；\r\n  - 修改只影响之后新添加的任务；已开始任务保留原分片数；\r\n- **iOS 设置页移除重复的网盘账号入口**：\r\n  - 网盘登录、切换、退出统一在「网盘」页面完成；\r\n  - 已登录网盘右侧新增「…」菜单，可进入账号管理 / 退出登录；\r\n  - 设置页只保留下载、视频与社交平台 Cookie、GitHub Token、诊断日志等；\r\n- **保留 1.2.12** 的流式写盘、Range 断点续传与切后台暂停/回前台恢复；\r\n- 三端版本同步升级到 1.2.13（Android versionCode 47，iOS build 47）。\r\n\r\n## 下载说明\r\n\r\n- **Android**：`Shiyun-1.2.13-Android-arm64-v8a.apk`（arm64-v8",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.2.12",
-          "date": "2026-12-22T20:24:38Z",
-          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.2.12/Shiyun-1.2.12-iOS-unsigned.ipa",
-          "size": 4691220,
-          "localizedDescription": "# 拾云 Shiyun 1.2.12 正式版\r\n\r\n三端同步更新：Android、iOS、Windows。\r\n\r\n## 本版更新\r\n\r\n- **iOS 下载支持真正断点续传与后台恢复**：\r\n  - 下载引擎从 `URLSessionDownloadTask` 改为 `URLSessionDataTask` 流式写入分片文件，收到数据即落盘，不再依赖临时文件；\r\n  - 切到后台时自动暂停挂起任务并保留已下载分片，回到前台自动继续；\r\n  - 失败、暂停后重试/继续按分片现有文件大小发送 HTTP Range 续传，不再清空进度从头下载；\r\n  - App 被系统终止后重启，任务恢复为「已暂停」并保留断点，点继续从上次进度恢复；\r\n  - 服务器忽略 Range 返回 200 时自动清空该连接重下，分片场景自动降级单连接；\r\n- **保留 1.2.11** 的「打开文件夹」按钮与 Downloads 目录跳转；\r\n- **保留 1.2.10/1.2.9/1.2.8** 的目录定位、16 分片并发提速、iOS 15 保存修复、删除按钮优化；\r\n- 三端版本同步升级到 1.2.12（Android versionCode 46，iOS build 46）。\r\n\r\n## 下载说明\r\n\r\n- **Android**：`Shiyun-1.2.12-Android-arm64-v8a.apk`",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.2.11",
-          "date": "2026-12-22T19:50:17Z",
-          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.2.11/Shiyun-1.2.11-iOS-unsigned.ipa",
-          "size": 4674099,
-          "localizedDescription": "# 拾云 Shiyun 1.2.11 正式版\r\n\r\n三端同步更新：Android、iOS、Windows。\r\n\r\n## 本版更新\r\n\r\n- **iOS 下载页主按钮文案调整为「打开文件夹」**：\r\n  - 已完成任务的主按钮由「打开文件」改为「打开文件夹」，点击打开系统「文件」App 并定位到下载文件所在的 `Documents/Downloads` 目录；\r\n  - 系统不支持跳转时仍自动回退为应用内 Quick Look 文件预览；\r\n  - 「保存到文件」与「分享」保留在右上角「…」菜单与长按菜单中；\r\n  - 现代 UI 与旧系统轻量 UI 同步更新；\r\n- **保留 1.2.10** 的目录定位跳转与主按钮改造；\r\n- **保留 1.2.9** 的 iOS 分片并发 16、每 host 连接上限 16、HLS 并发 8 提速；\r\n- **保留 1.2.8/1.2.7/1.2.6** 的 iOS 15 保存修复、删除按钮优化、旧失败自动重试、分片降级、诊断日志导出与三级保存兜底；\r\n- 三端版本同步升级到 1.2.11（Android versionCode 45，iOS build 45）。\r\n\r\n## 下载说明\r\n\r\n- **Android**：`Shiyun-1.2.11-Android-arm64-v8a.apk`（arm64-v8a 单包，固定发布签名）\r\n- *",
           "minOSVersion": "15.0"
         }
       ]
