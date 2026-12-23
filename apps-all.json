@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，306 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，328 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1340,6 +1340,44 @@
       ]
     },
     {
+      "name": "BiliPlus",
+      "bundleIdentifier": "com.example.biliplus",
+      "developerName": "byteat",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "独立实现的哔哩哔哩第三方 iOS 客户端，液态玻璃界面。第三方开源项目，与哔哩哔哩官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/byteat/BiliPlus/main/BiliPlus/Assets.xcassets/AppIcon.appiconset/appicon-1024.png",
+      "tintColor": "#2DB8BC",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-22T16:02:24Z",
+          "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v1.4-unsigned/BiliPlus-unsigned.ipa",
+          "size": 4721435,
+          "localizedDescription": "未签名真机 arm64 IPA，使用 AltStore / Sideloadly / TrollStore 等工具自签安装。\nUnsigned arm64 device IPA. Sign it yourself with AltStore / Sideloadly / TrollStore or similar.\n\n- Bundle ID: com.example.biliplus\n- 最低系统 / Minimum OS: iOS 26.0+\n- 版本 / Version: 1.4 (5)\n- 构建提交 / Build commit: c1aaa14\n- 不含任何签名证书，需自行签名。/ No signing certificate included; sign it yourself.\n- SHA256: 54583ec702f89eb076c9e1dadb59039875268489496e37815bf55f791a7ed020\n\n## 本次更新（中文）\n\n- 全屏图片查看器：评论配图、动态 1–9 图、动态直播/专栏封面、听视频封面均可点击全屏显示；支持捏合与双击缩放、按住滑动半个屏幕或点击关闭按钮关闭（关闭按钮位于状态栏下方）；图片未覆盖区域用当前图片高斯模糊铺满全屏（含底部安全区）；多图支持左右切换。\n- 详情页「详情/评论」两页及底部胶囊、操作栏共用封面模糊 + 视",
+          "minOSVersion": "26.0",
+          "buildVersion": "5",
+          "buildNumber": "5"
+        },
+        {
+          "version": "1.3",
+          "date": "2026-12-22T15:04:07Z",
+          "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v1.3-unsigned/BiliPlus-unsigned.ipa",
+          "size": 4678785,
+          "localizedDescription": "未签名真机 arm64 IPA，使用 AltStore / Sideloadly / TrollStore 等工具自签安装。\nUnsigned arm64 device IPA. Sign it yourself with AltStore / Sideloadly / TrollStore or similar.\n\n- Bundle ID: com.example.biliplus\n- 最低系统 / Minimum OS: iOS 26.0+\n- 版本 / Version: 1.3 (4)\n- 构建提交 / Build commit: a3baa58\n- 不含任何签名证书，需自行签名。/ No signing certificate included; sign it yourself.\n- SHA256: aa833c389dde078bb106ec03fec6646451e39e42a042eab85bdab92ce8fb6f9f\n\n## 本次更新（中文）\n\n- 底部 Dock：液态玻璃直接作用于控件本身——明显折射下方滚动内容 + 光影高光，图标与选中态保持清晰不被折射；四种玻璃样式差异明显（清澈最透、标准较透不过白、染色轻染、无玻璃不透明）。\n- Dock 图标视觉重心对齐：按 SF Symbol 视觉密度补偿字号（稍后再看 28pt、我的 26pt、首页/动态 24pt",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.2",
+          "date": "2026-12-22T08:04:43Z",
+          "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v1.2-unsigned/BiliPlus-unsigned.ipa",
+          "size": 4675260,
+          "localizedDescription": "未签名真机 arm64 IPA，使用 AltStore / Sideloadly / TrollStore 等工具自签安装。\nUnsigned arm64 device IPA. Sign it yourself with AltStore / Sideloadly / TrollStore or similar.\n\n- Bundle ID: com.example.biliplus\n- 最低系统 / Minimum OS: iOS 26.0+\n- 版本 / Version: 1.2 (3)\n- 构建提交 / Build commit: 6e39c91\n- 不含任何签名证书，需自行签名。/ No signing certificate included; sign it yourself.\n- SHA256: a5c5b80be27bbae0ca812b8bd7be12c316538bc3916b83acf58faa1835dfffa2\n\n## 本次更新（中文）\n\n- 新增独立听视频界面：不显示视频画面，展示封面、UP 主、发布时间（日期+时分）、BV 号、点赞/投币/收藏/分享/评论数（评论数可点击进入评论区）、播放控件、播放列表、定时退出（含当前播放完退出）。主播放控件与辅助控件各占一行。\n- 底部 Dock：图标与选中态浮在玻璃材质之上，不被折射，始终清晰；玻璃只模糊/折射下",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "BiliSail",
       "bundleIdentifier": "dev.bilisail.bilisail",
       "developerName": "CKopoer",
@@ -2085,6 +2123,44 @@
       ]
     },
     {
+      "name": "CrossDesk Mobile",
+      "bundleIdentifier": "cn.crossdesk.mobile.ios",
+      "developerName": "DDSRem-Dev",
+      "subtitle": "远程桌面增强版",
+      "localizedDescription": "CrossDesk 的五平台增强衍生版（第三方，非 CrossDesk 官方），原生 iOS 远程桌面与终端，液态玻璃界面。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/DDSRem-Dev/crossdesk-mobile/main/apps/ios/CrossDeskMobile/Assets.xcassets/AppIcon.appiconset/CrossDeskAppIcon-1024.png",
+      "tintColor": "#C62E33",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.13",
+          "date": "2026-12-22T21:40:31Z",
+          "downloadURL": "https://github.com/DDSRem-Dev/crossdesk-mobile/releases/download/v1.7.13.8/crossdesk-mobile-ios-arm64-unsigned-v1.7.13-8-20261223.ipa",
+          "size": 13365754,
+          "localizedDescription": "# CrossDesk Mobile v1.7.13.8\n\n## 📝 更新日志 / Changelog\n\n### Fixed — Desktop Zero-SSH P2P Remote Terminal Connection & Headless Mode\n- **Missing `kTerminalStream` on Desktop ID Viewer Peer**: Registered `MiniRtcAddDataStream(props->peer_, kTerminalStream, true)` in `apps/desktop/src/gui/runtime/connection_runtime.cpp`, resolving the issue where Desktop-to-Desktop P2P terminal tabs hung indefinitely on `正在建立终端连接... Zero-SSH · P2P` because outbound `Opcode::OpenReq` frames had no registered terminal data channel.\n- **Prevented Unexpected Remote Desktop Window Popup in Headless Terminal Mode**: Prese",
+          "minOSVersion": "16.0",
+          "buildVersion": "23",
+          "buildNumber": "23"
+        },
+        {
+          "version": "1.7.12",
+          "date": "2026-12-16T17:02:27Z",
+          "downloadURL": "https://github.com/DDSRem-Dev/crossdesk-mobile/releases/download/v1.7.12.2/crossdesk-mobile-ios-arm64-unsigned-v1.7.12-2-20261216.ipa",
+          "size": 11766085,
+          "localizedDescription": "# CrossDesk Mobile v1.7.12.2\n\n## 📝 更新日志 / Changelog\n\n### Fixed — Android Control Center Scrolling\n- **Eliminated 1 Hz Scroll Snap-Back in Control Center Drawer**: Stopped periodic `statisticsTick` / `service_status` privacy heartbeats from unconditionally rebuilding `UuNavAndControlCenter` and destroying its `ScrollView` / `HorizontalScrollView` every second.\n- **In-Place Updates & Scroll Offset Preservation**: Added state-signature diffing across host/video/resolution/privacy/microphone callbacks, in-place `TextView` updates for main drawer summaries and 1 Hz network telemetry rows, and `OnPr",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.7.10",
+          "date": "2026-12-12T06:31:35Z",
+          "downloadURL": "https://github.com/DDSRem-Dev/crossdesk-mobile/releases/download/v1.7.10/crossdesk-mobile-ios-arm64-unsigned-v1.7.10-20261212.ipa",
+          "size": 11344831,
+          "localizedDescription": "# CrossDesk Mobile v1.7.10\n\n## 📝 更新日志 / Changelog\n\n### Added — CrossDesk Mobile\n- **Adaptive Liquid Glass UI (Follow System / Light / Dark)**: Added manual appearance switching (`跟随系统` / `明亮` / `暗黑`) in Settings on both iOS and Android, with full Light + Dark Micro-Aurora Liquid Glass styling across Home, Recent Devices, Settings, Announcements, Privacy, Licenses, File Transfer, and Keymap Plan Library while preserving high-contrast dark glass for in-session video HUD overlays.\n- **Shared C++17 Session Engine (`libs/uu_session`)**: Unified cross-platform viewport math, 5-boolean gesture arbite",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
@@ -2439,6 +2515,36 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/images/home.webp"
+      ]
+    },
+    {
+      "name": "Dragonfly 蜻蜓",
+      "bundleIdentifier": "dev.dragonfly.app",
+      "developerName": "EventHorizonXT",
+      "subtitle": "影视与 IPTV 直播",
+      "localizedDescription": "原生影视与 IPTV 直播客户端，兼容 TVBox / CatVod 订阅配置与 M3U 直播源，需自备订阅。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/EventHorizonXT/Dragonfly/main/docs/logo.png",
+      "tintColor": "#29B653",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "26.12.23",
+          "date": "2026-12-22T16:33:07Z",
+          "downloadURL": "https://github.com/EventHorizonXT/Dragonfly/releases/download/v26.12.23/Dragonfly-v26.12.23-ios-arm64-unsigned.ipa",
+          "size": 17284440,
+          "localizedDescription": "## Dragonfly（蜻蜓）v26.12.23 — 三端 UI/UX 全面重构 & TV 遥控器框架上线\n\n本版本为每日定期发布版（`v26.12.23`），在完整保留三端统一 Rust 核心能力的前提下，重做了 **TV 大屏（蜂蜜TV 风格）**、**Desktop 桌面端（Atelier Liquid Glass）** 与 **Mobile 移动端（Pocket Liquid Glass）** 三套平台原生界面与交互框架，全面消除字符占位，换装官方 3D 蜻蜓 Logo 与 54 枚 24×24 矢量 SVG 图标。\n\n### 核心更新亮点\n\n#### 1. TV 大屏端：全新遥控器框架 & 蜂蜜TV（FongMi）Leanback 界面\n- **零重建遥控状态机 + 自动滚屏**：27 焦点区统一调度，`ElementRef::reveal` 自动滚入视口；完整支持方向键连发、`OK`/`PgUp/PgDn` 切台、`0–9` 数字选台、`M/F1` 快捷菜单、`Home` 回首页以及 Android 硬件返回键分层拦截（含首页双击防误退出）。\n- **局域网手机扫码推送（HTTP `:9978`）**：内置零依赖推送服务与真实可扫 SVG 二维码，手机扫码一键推送订阅接口、中文搜片词或直播源。\n- **蜂蜜TV 风格全页面**：顶栏 3D Logo + 左右直切站点 ",
+          "minOSVersion": "15.0",
+          "buildVersion": "261223",
+          "buildNumber": "261223"
+        },
+        {
+          "version": "26.12.22",
+          "date": "2026-12-22T01:47:33Z",
+          "downloadURL": "https://github.com/EventHorizonXT/Dragonfly/releases/download/v26.12.22/Dragonfly-v26.12.22-ios-arm64-unsigned.ipa",
+          "size": 15264324,
+          "localizedDescription": "## Dragonfly · 蜻蜓 `v26.12.22`\n\nDragonfly（蜻蜓）首个正式跨端发布版本，内置全新 **iOS 26 Liquid Glass 幻彩蜻蜓** 正式图标，并将 **Android 手机版 / Android TV 现代版（64 & 32 位）/ Android 4.4 老盒子 32 位专版** 全面拆分为独立安装包。\n\n### 核心亮点\n- **100% 共享 Rust 核心层**：涵盖 TVBox / CatVod 订阅解析（含图片隐写剥离、非标准 JSON 清洗与多仓聚合）、苹果 CMS v10 / QuickJS 沙箱（32MB 内存上限与 8s 超时熔断）/ WebDAV / 网盘爬虫、流式聚合搜索、M3U / TXT 直播与 EPG 测活测速、SQLite WAL + ChaCha20-Poly1305 加密凭据存储与 WebDAV LWW 同步，以及动态 `libmpv` 硬解播放器封装。\n- **Nocturne Cinema 统一设计语言 · 三套平台形态**：\n  - **Desktop（macOS / Windows）**：Atelier Liquid Glass 液态玻璃工作台、可折叠侧栏、全局快捷键、拖放播放。\n  - **TV（Android TV 8.0+ 与 Android 4.4+ 兼容专版）**：零模糊/零投影扁平",
+          "minOSVersion": "15.0"
+        }
       ]
     },
     {
@@ -2977,6 +3083,44 @@
           "size": 12698344,
           "localizedDescription": "## 本次更新\n\n- 升级底层框架至 Bern 0.7.0，同步升级 Rust 工具链至 1.100。\n- 优化高刷新率屏幕下的交互流畅度、页面切换响应与内存占用：减少冗余状态同步与列表重建，排行榜与热搜改为按需加载，显著降低 Windows 端运行与空闲时的内存占用。\n- 修复暂停状态下拖动播放进度条时，播放时间与歌词高亮不立即同步更新的问题。\n- Windows `.msi` 安装包新增原生安装目录向导，并自动记住自定义安装路径供后续覆盖升级直接复用。\n- 修复 Windows 端 Mini 窗口拖动卡死与松手粘滞跟随、切页转场动画丢失、窗口首次启动时标题栏图标误入失活半透明态以及覆盖页顶栏与顶部控制键错位等问题。\n\n## What's new\n\n- Upgraded the underlying framework to Bern 0.7.0 and aligned the Rust toolchain to 1.100.\n- Improved high-refresh-rate smoothness, page-switch latency, and memory footprint: reduced redundant state sync and list rebuilds, switched Charts and hot search to on-demand loa",
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Eroko",
+      "bundleIdentifier": "app.eroko.reader",
+      "developerName": "RickyUKI",
+      "subtitle": "成人多站点客户端",
+      "localizedDescription": "原生多站点成人内容客户端，在同一书库里读漫画、看视频、听音声。仅限成年人，含露骨内容警告与应用锁。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/RickyUKI/Eroko/main/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "tintColor": "#CF8E39",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.10.5",
+          "date": "2026-12-22T18:37:35Z",
+          "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.10.5/Eroko-0.10.5.ipa",
+          "size": 19951708,
+          "localizedDescription": "## 中文\n\n### 新功能\n- iOS 视频播放器新增独立音量条和静音按钮。拖动进度条可预览目标时间，切换全屏时保留播放位置、倍速和音量。\n- 双击画面中间可暂停或继续，双击左侧快退 10 秒，双击右侧快进 10 秒。长按临时以 2 倍速播放，松手恢复原状态。\n\n### 改进\n- 在 iOS 分层页面从屏幕左边缘右滑，当前页面会跟随手指移动，逐渐露出上一页。中途松手可以取消返回。\n- 漫画和大图支持双指缩放。放大后可拖动查看细节，双击恢复原始大小。\n- 排行榜直接显示封面和名称。详情页将预览图移到顶部，支持左右滑动切换，正文保留原站段落。\n- 站点管理集中显示检查进度和更新结果，检查失败后可直接重试。\n\n### 修复\n- 修复部分原站验证组件无法加载的问题。如果验证长时间没有进展，可在当前窗口刷新。\n\n### 插件更新\n- MGStage 0.0.11 修复手机端排行榜和旧版作品详情链接无法加载的问题。\n- SupJav 0.0.15 修复完成原站验证后列表和翻页仍可能中断的问题。\n- 推特（X） 0.0.30 改进网页登录后点「完成」时的账号识别，区分登录失效和访问受限。\n\n### 注意事项\n- Eroko-0.10.5.ipa 适用于 iOS 和 iPadOS 17 及以上版本。安装前需自行签名，覆盖安装请沿用原签名身份和应用标识。\n- Eroko 基于 twobirdsfl",
+          "minOSVersion": "17.0",
+          "buildVersion": "102",
+          "buildNumber": "102"
+        },
+        {
+          "version": "0.10.4",
+          "date": "2026-12-21T15:12:09Z",
+          "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.10.4/Eroko-0.10.4.ipa",
+          "size": 19789614,
+          "localizedDescription": "## 中文\n\n### 新功能\n- 浏览站点或播放内容时，遇到需要手动完成的 Cloudflare 验证，Eroko 会自动打开原站网页。检测到验证通过后，应用会自动返回并重试一次。\n\n### 改进\n- 发现页预览和跨站搜索会在需要验证的站点显示「去确认」，不会连续弹出多个网页。\n- 验证网页和登录网页沿用站点的代理设置。验证完成后若未自动返回，可点「重新读取原内容」。\n\n### 修复\n- 修复部分站点在网页中登录后，返回应用仍显示未登录的问题。请在原站登录完成后点「完成」。\n- 修复从详情页或原站收藏登录后，内容有时没有刷新的问题。\n\n### 插件更新\n- 推特（X） 0.0.29 和红迪 0.0.18 在检查账号时保留已有网页会话，避免因临时网络错误丢失登录状态。\n\n### 注意事项\n- Eroko-0.10.4.ipa 适用于 iOS 和 iPadOS 17 及以上版本。安装前需自行签名，覆盖安装请沿用原签名身份和应用标识。\n- Eroko 基于 twobirdsfly/Hentai-Park 重构，遵循 AGPL-3.0-only。完整对应源码可从本页的 Source code 下载。\n\n## English\n\n### New\n- When a site asks you to complete a Cloudflare check while browsing or pla",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.10.1",
+          "date": "2026-12-21T12:43:39Z",
+          "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.10.1/Eroko-0.10.1.ipa",
+          "size": 19731231,
+          "localizedDescription": "## 中文\n\n### 新功能\n- 在 iPhone 和 iPad 上跨站搜索漫画、小说、音声和视频。内置 102 个站点，可按分类浏览、收藏和追更。\n- 支持图片反搜，提交前可先裁剪图片并选择要使用的服务。\n- 支持按章节下载、批量保存图片到相册，以及单独播放、保存或删除直播录制分卷。\n- 在「我的 → 应用设置 → 关于」查看源代码、许可证和上游署名。\n\n### 改进\n- 发现页优先展示站点提供的最新内容。浏览历史统一放在「我的」，方便按日期找回作品。\n- 优化长图滚动、选集和音声播放，支持用字幕定位播放位置。\n- 部分需要登录的站点可在应用内打开原站登录页。\n\n### 修复\n- 修复点击发现页竖图时可能打开相邻作品的问题。\n- 修复首次启动时跳过按钮与内容重叠，以及图片反搜按钮在大字号下被挤压的问题。\n\n### 插件更新\n- MyFans 0.0.14 支持从列表、搜索、排行榜和收藏打开帖子，公开试看会显示预览提示。若站点页仍显示更新按钮，请确认更新一次。\n\n### 注意事项\n- 本次提供适用于 iOS 和 iPadOS 17 及以上的未签名 IPA，安装前需自行签名。下载后可用 SHA256.txt 核对文件。\n- Eroko 基于 twobirdsfly/Hentai-Park 重构，遵循 AGPL-3.0-only。本次构建的完整对应源码可从下方 Source code ",
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -3862,6 +4006,44 @@
       ]
     },
     {
+      "name": "HGhub",
+      "bundleIdentifier": "com.hghub.huangguo",
+      "developerName": "Kepler16f",
+      "subtitle": "社区移植增强版",
+      "localizedDescription": "HGhub 的社区跨平台移植增强版，由 Kepler16f 基于上游源码预编译打包，非上游官方发行。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Kepler16f/HGhub/main/app-icon.png",
+      "tintColor": "#31B98B",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-14T16:58:14Z",
+          "downloadURL": "https://github.com/Kepler16f/HGhub/releases/download/v1.3.0/HGhub_1.3.0_ios.ipa",
+          "size": 3922287,
+          "localizedDescription": "## HGhub v1.3.0（跨平台统一版）\n\n覆盖 macOS / Windows (x64 & ARM64) / Linux (x64 & ARM64) / Android / iOS 的全平台统一版本。感谢 @LittleOrange-i 在 [#6](https://github.com/Kepler16f/HGhub/pull/6) 中的重要贡献！\n\n### ✨ 本次更新\n\n- **新增剧集下载与离线缓存播放**\n  - 新增下载管理页，支持选集下载、任务暂停 / 恢复 / 取消、单集失败自动重试（最多 5 次）及多任务并发数可调（1~5）；\n  - 分片并发下载支持根据网络状态自适应调节并发，并在分片失效时跟随当前线路重新解析取址；\n  - 已下载剧集在搜索、推荐、分类、榜单与下载页中优先播放本地缓存文件（支持 `/file` 与 `/localhls` 范围拖动、失败自动回退在线播放）；\n  - 修复安卓端离线播放 500MB+ 大文件 OOM 闪退（统一 4MB 分块响应并对 TS 分段边界寻址），新增安卓公共目录存储权限插件（支持系统目录选择）。\n- **线路流式测速与冷启动稳定性**\n  - 启动后后台自动刷新镜像并流式推送测速结果（按封面真实下载带宽 `KB/s` 与延迟实时重排，省流量模式跳过自动测速）；\n  - 修复 `reqwest 0.13` 以 `",
+          "minOSVersion": "15.0",
+          "buildVersion": "1.3.0",
+          "buildNumber": "1.3.0"
+        },
+        {
+          "version": "1.2.3",
+          "date": "2026-11-27T16:14:50Z",
+          "downloadURL": "https://github.com/Kepler16f/HGhub/releases/download/v1.2.3/HGhub_1.2.3_ios.ipa",
+          "size": 3703362,
+          "localizedDescription": "## HGhub v1.2.3（跨平台统一版 · 修复接口协议与免代理直连）\n\n覆盖 macOS / Windows (x64 & ARM64) / Linux (x64 & ARM64) / Android / iOS 的全平台统一版本，重点解决近期源站升级加密网关及关闭代理后镜像拉取失败问题（[#3](https://github.com/Kepler16f/HGhub/issues/3)）。\n\n---\n\n### ✨ 本次更新\n\n- **适配源站 `dx150-edge-v1` 分域加密网关（修复 `503` / `404` 无法加载）**\n  - 源站已全面下线旧版明文接口 `/api/edge/request`（返回 `503`），本版本完整实现 `ECDH P-256 + HKDF-SHA256 + AES-256-GCM` 会话加密，按路由自动对接 `/api/public/request`、`/api/dynamic/request`、`/api/playback/request` 与 `/api/user/request`（公开列表支持 `X-HG-Public-JSON` 快速通道），支持会话过期自动重连；\n  - 将已变为纯静态地址导航页的 `https://huangguoai.ai` 移出固定线路与登录白名单（若本地旧配置仍停留在 `.ai` 将自动回退至主",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.2.2",
+          "date": "2026-11-17T15:25:33Z",
+          "downloadURL": "https://github.com/Kepler16f/HGhub/releases/download/v1.2.2-ios/HGhub_1.2.2_ios.ipa",
+          "size": 3669087,
+          "localizedDescription": "## HGhub iOS 增强版 (v1.2.2)\n\n### ✨ 核心特性\n- **沉浸式竖屏刷剧流**：支持首页无限推荐流、题材分类、三大榜单（热门/推荐/潜力）、搜索、吃瓜社区图文与视频帖、选集与历史续播。\n- **原生横竖屏智能切换**：横屏视频支持一键「横屏全屏」（调用 iOS 原生屏幕方向旋转），支持手机物理横置自动全屏、竖回自动退出，独立固定舞台层渲染不跑偏、不闪封面。\n- **丰富触控手势**：\n  - **双指自由缩放（1x~4x）与平移**：竖屏观看横屏视频可自由缩放，并提供「放大铺满 / 完整适应 / 还原缩放」胶囊按钮；\n  - **单击清屏 / 双击暂停**：单击屏幕隐藏所有控件与遮罩纯享画面，双击屏幕暂停/播放；\n  - **长按 2.0x 倍速 + 上滑锁定**：长按画面开启 2.0x 倍速，上滑即可锁定倍速；\n  - **左右横滑预览定位**：任意位置横滑精准跳转进度。\n- **HLS 播放稳定性加固**：内置 AES Key 与分片内存缓存、拖动进度条防卡死自愈重连、全屏旋转过渡期持续保活与片尾自动连播下一集。\n- **多线路与镜像测速**：内置固定主备线路 + 自动抓取最新镜像域名 + 一键延迟测速切换。\n\n### 📲 安装说明（免证书生产包 `.ipa`）\n1. **TrollStore（巨魔商店）**：下载 `HGhub_1.2.2_ios.i",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "HGhubX",
       "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
@@ -4163,6 +4345,26 @@
           "minOSVersion": "15.0",
           "buildVersion": "1",
           "buildNumber": "1"
+        }
+      ]
+    },
+    {
+      "name": "IPA Icons",
+      "bundleIdentifier": "com.itsalec.ipaicons",
+      "developerName": "ItsA13c",
+      "subtitle": "提取 IPA 应用图标",
+      "localizedDescription": "从 IPA 文件中提取全质量应用图标并导出为 PNG 图片。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ItsA13c/ipa-icons-ios/main/IPAIcons/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#D435BC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-23T01:53:00Z",
+          "downloadURL": "https://github.com/ItsA13c/ipa-icons-ios/releases/download/v1.0.1/IPAIcons.ipa",
+          "size": 739982,
+          "localizedDescription": "Unsigned generic iOS build of **IPA Icons** (`IPAIcons.ipa`). Install by signing/sideloading with AltStore, SideStore, Sideloadly, TrollStore, or your preferred tool.",
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -5262,6 +5464,36 @@
       ]
     },
     {
+      "name": "Local Typeless",
+      "bundleIdentifier": "com.localtypeless.app",
+      "developerName": "hyc1743",
+      "subtitle": "本地语音输入整理",
+      "localizedDescription": "全本地运行的语音输入与口语整理工具，基于 Qwen3 语音识别与文本整理模型在神经引擎离线推理，带自定义键盘。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/hyc1743/local-typeless/main/App/LocalTypeless/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#31BE31",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-23T02:41:58Z",
+          "downloadURL": "https://github.com/hyc1743/local-typeless/releases/download/v0.1.1/LocalTypeless-0.1.1-unsigned.ipa",
+          "size": 1749800,
+          "localizedDescription": "## Local Typeless v0.1.1 — Fix Empty Transcription & Add Diagnostics\n\n### 英文说明 · English\n\n#### Root Cause Fixed\n- **Empty transcription / flat waveform mid-recording:** `AVAudioSession.routeChangeNotification` previously cleared `AVAudioConverter` mid-recording when `.playAndRecord` settled on iPhone, silently dropping all incoming audio buffers (flat waveform dots and an empty result on Stop). `AudioCaptureService` now rebuilds the converter lazily under a dedicated lock, ignores `.categoryChange` / `.override` wipes while recording, installs the live tap with `format: nil`, bypasses conversi",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22T23:59:14Z",
+          "downloadURL": "https://github.com/hyc1743/local-typeless/releases/download/v0.1.0/LocalTypeless-0.1.0-unsigned.ipa",
+          "size": 1542968,
+          "localizedDescription": "**Local Typeless `v0.1.0` — 100% on-device, Typeless-style iOS 27 voice dictation & spoken-text cleanup powered by `Qwen3-ASR-1.7B` and `Qwen3.5-0.8B-Base` on the Apple Neural Engine (ANE).**\n\n**100% 本地端运行的 iPhone iOS 27 Typeless 风格语音输入与口语整理工具，基于 `Qwen3-ASR-1.7B` + `Qwen3.5-0.8B-Base` 全程在 Apple 神经引擎（ANE）离线推理。**\n\n> **Clean-Room & License · 开源协议与净室说明**\n> Licensed under **Apache-2.0**. Built solely on public Apple frameworks (`CoreAI`, `CoreML`, `IOSurface`, `Accelerate`, `AVFoundation`, `ActivityKit`, `WidgetKit`, `AppIntents`, `CryptoKit`) and Apache-2.0 / MIT specifications (`luokelabs/qwen3-a",
+          "minOSVersion": "27.0",
+          "buildVersion": "5",
+          "buildNumber": "5"
+        }
+      ]
+    },
+    {
       "name": "Locus",
       "bundleIdentifier": "com.chrismack.locus",
       "developerName": "ChrisMack32",
@@ -5439,6 +5671,44 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/images/settings.webp"
+      ]
+    },
+    {
+      "name": "LumiTV",
+      "bundleIdentifier": "com.liuying.ios",
+      "developerName": "m17y",
+      "subtitle": "影音聚合与直播",
+      "localizedDescription": "跨平台影音聚合客户端，基于 PandaTv 二次开发，含影视、短剧、电视直播与弹幕。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/m17y/LumiTV/main/resources/app-icon.png",
+      "tintColor": "#8E35CE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.16",
+          "date": "2026-12-22T17:29:35Z",
+          "downloadURL": "https://github.com/m17y/LumiTV/releases/download/v1.2.16/LumiTV-iOS-1.2.16-unsigned.ipa",
+          "size": 4747972,
+          "localizedDescription": "**Full Changelog**: https://github.com/m17y/LumiTV/compare/v1.2.15...v1.2.16",
+          "minOSVersion": "15.0",
+          "buildVersion": "60",
+          "buildNumber": "60"
+        },
+        {
+          "version": "1.2.15",
+          "date": "2026-12-22T16:33:56Z",
+          "downloadURL": "https://github.com/m17y/LumiTV/releases/download/v1.2.15/LumiTV-iOS-1.2.15-unsigned.ipa",
+          "size": 2795544,
+          "localizedDescription": "**Full Changelog**: https://github.com/m17y/LumiTV/compare/v1.2.14...v1.2.15",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.2.14",
+          "date": "2026-12-22T15:43:22Z",
+          "downloadURL": "https://github.com/m17y/LumiTV/releases/download/v1.2.14/LumiTV-iOS-1.2.14-unsigned.ipa",
+          "size": 2795139,
+          "localizedDescription": "**Full Changelog**: https://github.com/m17y/LumiTV/compare/v1.2.13...v1.2.14",
+          "minOSVersion": "15.0"
+        }
       ]
     },
     {
@@ -5910,6 +6180,66 @@
       }
     },
     {
+      "name": "MLoc",
+      "bundleIdentifier": "com.huami.mloc",
+      "developerName": "huami1314",
+      "subtitle": "模拟本机定位",
+      "localizedDescription": "huami1314 的本机定位模拟工具，走 gs-loc 中间人链路，支持固定位置、路线模拟与 GPX 路径。仅适用于未修复该漏洞的系统版本（iOS 26 起、27.3.1 之前等），需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/mloc/main/RoamControl/Resources/Assets.xcassets/AppIcon.appiconset/wloc-AppIcon.png",
+      "tintColor": "#29A4B6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-22T22:00:34Z",
+          "downloadURL": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
+          "size": 4095886,
+          "localizedDescription": "基于 **CVE-2026-114015** 的 gs-loc MITM 下发本机定位：`locationd` 读到的 `isSimulatedBySoftware` 与 `isProducedByAccessory` **都是 `false`**，不会被判定为模拟定位。\n\n**支持版本**：iOS / iPadOS **26.0 – 27.3**\n**27.3.1 已修复**该漏洞，升级后不可用（18.7.13 / 17.7.12 之后同理）。iOS 26.x 没有单独修复版本，整条均未修复。\n\n上游项目：[wloc-ios](https://github.com/ios151/wloc-ios-source)\n\n> 本机隧道依赖 Network Extension 权限，需用具备该权限的证书签名安装。仅限你自己拥有并控制的设备。",
+          "minOSVersion": "26.0",
+          "buildVersion": "43",
+          "buildNumber": "43"
+        }
+      ]
+    },
+    {
+      "name": "MOM",
+      "bundleIdentifier": "com.hzs.mom",
+      "developerName": "daiyurong666",
+      "subtitle": "115 云播客户端",
+      "localizedDescription": "MOM 的 iOS 客户端公开更新版，面向 115 云播与直链播放，仅公开安装包。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/daiyurong666.png?size=256",
+      "tintColor": "#25CE36",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.9.3",
+          "date": "2026-12-22T16:28:10Z",
+          "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.9.3/MOM-0.9.3.ipa",
+          "size": 14470288,
+          "localizedDescription": "MOM 0.9.3：115 云下载到播放链路提速。单文件任务用 pick_code 免列目录快速定位（旧版实测 5085ms → 0ms）；HLS 秒开主路径 + downurl 直链后台预热缓存（TTL 300s）+ HLS/直链竞速盒，直链先完成取消慢 HLS，缓存直链最多等 HLS 1.2s；任务轮询改为 1.2s/2.0s/3.0s 自适应，任务列表其余页 4 路并发查找。Linux 本机真实 115 账号随机 20 条首帧实测：18/20 ≤3000ms（成功样本 avg 1276.8ms / median 1139ms）；2 条为 cdnfhnfile.115cdn.net 上游 10s ReadTimeout。HLS 主清单测试期间被 115 风控 code=911 请验证账号 拦截（20/20 走直链兜底，HLS 秒开路径未完成在线复测）；源码门禁 12/0、行为门禁 1321/0、iOS 编译 0 warning/0 error；真机验收未执行。",
+          "minOSVersion": "15.0",
+          "buildVersion": "99",
+          "buildNumber": "99"
+        },
+        {
+          "version": "0.9.2",
+          "date": "2026-12-22T15:44:40Z",
+          "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.9.2/MOM-0.9.2.ipa",
+          "size": 14375423,
+          "localizedDescription": "MOM 0.9.2：修复底栏下滚缩小后选中色回退系统默认蓝（TabBarTintKeeper 写入 stacked/inline/compactInline 三种布局的选中图标与标题色，并同步 standard/scrollEdge 外观、copy 保留系统材质）；修复 115 云播无法播放的两个根因：回环租约 URL 补齐 .m3u8/.mp4 扩展名（Peach/Jav 双网关），以及 115 HLS 清单 CRLF 导致 Swift 按 \\n 拆行失效整份透传；HLS 改为优先、直链兜底。随机 20 条真实 115 视频经项目源码改写与回环网关 ffmpeg 首帧实测 20/20 ≤3000ms（avg 1548.8ms）；源码门禁 12/0、行为门禁 1298/0、iOS 编译 0 warning/0 error；真机验收未执行。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9.1",
+          "date": "2026-12-22T13:41:06Z",
+          "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.9.1/MOM-0.9.1.ipa",
+          "size": 14373393,
+          "localizedDescription": "MOM 0.9.1：115 云播定位与 HLS 回退修复。Peach115OfflineTask 新增 pick_code 解析；Peach115CloudPlayback 按任务 pick_code → file_id → 精确任务名定位，识别 file_id 回显保存根目录并禁止共享根目录按体积扫最大视频，修复 HMN-273 误选 10.59GB 旧文件；新增 115 转码 HLS 预检（HTTPS/200/≤4MB/#EXTM3U），原文件直链优先、HLS 作为第二源自适应换源；媒体库同步接入。真实 115 任务复算 HMN-273/LULU-249 2/2 命中，源码门禁 12/0、行为门禁 1281/0、iOS 编译 0 warning/0 error；真机验收未执行。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
@@ -6290,6 +6620,28 @@
       ]
     },
     {
+      "name": "NeonPlayer",
+      "bundleIdentifier": "com.neonplayer.ios",
+      "developerName": "kcijseries",
+      "subtitle": "原生影音播放器",
+      "localizedDescription": "NeonPlayer 的原生 iOS 移植版影音播放器。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/kcijseries.png?size=256",
+      "tintColor": "#2FB633",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-23T00:01:23Z",
+          "downloadURL": "https://github.com/kcijseries/NeonPlayer-iOS/releases/download/v2.1.0/NeonPlayer-unsigned.ipa",
+          "size": 1858929,
+          "localizedDescription": "# NeonPlayer for iOS (2.1.0)\r\n\r\nSwiftUI version of Android NeonPlayer 2.1.0. Requires iOS 17. iPhone and iPad.\r\n\r\nThe [main NeonPlayer project](https://github.com/kcijseries/NeonPlayer) documents the related Linux and Windows desktop app. This release is the iOS build.\r\n\r\n## Downloads\r\n\r\n- [NeonPlayer-unsigned.ipa](https://github.com/kcijseries/NeonPlayer-iOS/releases/download/v2.1.0/NeonPlayer-unsigned.ipa)\r\n- [iOS source archive](https://github.com/kcijseries/NeonPlayer-iOS/releases/download/v2.1.0/NeonPlayer-iOS-2.1.0-source.zip)\r\n- [Build artifact ZIP](https://github.com/kcijseries/NeonPla",
+          "minOSVersion": "17.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        }
+      ]
+    },
+    {
       "name": "Netcatty",
       "bundleIdentifier": "app.netcatty.ios",
       "developerName": "wxte",
@@ -6484,6 +6836,44 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/images/main.webp"
+      ]
+    },
+    {
+      "name": "OmniDive",
+      "bundleIdentifier": "io.github.dragonemprorx90.omnidive",
+      "developerName": "dragonemprorx90",
+      "subtitle": "语音控制手机",
+      "localizedDescription": "用语音控制 iPhone，基于 Stardive 的修改版，面向 iOS 18。第三方改版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dragonemprorx90/omnidive/main/vendor/iCTRL/iCTRLApp/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png",
+      "tintColor": "#CB2E55",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-23T02:25:27Z",
+          "downloadURL": "https://github.com/dragonemprorx90/omnidive/releases/download/v1.3.1/OmniDive.ipa",
+          "size": 5771998,
+          "localizedDescription": "Answers questions even when the phone can’t read the screen for a moment, instead of stopping with a runner error.",
+          "minOSVersion": "18.0",
+          "buildVersion": "16",
+          "buildNumber": "16"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-23T02:08:30Z",
+          "downloadURL": "https://github.com/dragonemprorx90/omnidive/releases/download/v1.3.0/OmniDive.ipa",
+          "size": 5767942,
+          "localizedDescription": "OmniDive now learns about you and keeps your chat: tell it what to remember, and see or delete it in Settings. Birds and background noise are no longer taken for commands on the voice server. The floating window is a small square. Each eye colours the whole app. A camera so OmniDive sees what you see. Quick commands, Arabic, a Talk widget, Ask OmniDive in Shortcuts, Claude cost, recent problems and a backup voice.",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-22T21:19:43Z",
+          "downloadURL": "https://github.com/dragonemprorx90/omnidive/releases/download/v1.0.1/OmniDive.ipa",
+          "size": 5560964,
+          "localizedDescription": "Fixes the microphone getting stuck on Mic paused, most of all with Bluetooth headphones.",
+          "minOSVersion": "18.0"
+        }
       ]
     },
     {
@@ -6782,6 +7172,28 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/images/main.webp"
+      ]
+    },
+    {
+      "name": "OSM",
+      "bundleIdentifier": "com.onestopmedia.osm.ios",
+      "developerName": "hbq0405",
+      "subtitle": "一站式媒体库客户端",
+      "localizedDescription": "OneStop Media 原生 iOS 客户端，多账号多服务器媒体库，支持影音播放、弹幕、画中画与投屏，需自备服务端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/hbq0405/osm-ios/main/OSMApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#CF512F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-22T16:15:07Z",
+          "downloadURL": "https://github.com/hbq0405/osm-ios/releases/download/v0.2.0/OSM-0.2.0-unsigned.ipa",
+          "size": 21341155,
+          "localizedDescription": "## 新增\n- **连续看剧**：播放中可以直接选集，看完能接着播下一集\n- **播放手势**：新增滑动手势、双指缩放和拖动进度条预览\n- **画中画和投屏**：支持画中画、AirPlay 投屏，以及锁屏和控制中心控制\n- **全屏按钮**：iPhone 锁定竖屏时也能横屏观看\n- **ASS/SSA 特效字幕**：按原始样式显示，可关闭\n- **媒体库筛选**：可按类型、标签、年份筛选，按最近播放、时长排序\n- **演员页**：显示演职员头像，点击可看其作品\n\n## 优化\n- 返回或切换标签时保留原来的位置，打开剧集自动定位到该看的那一集\n- 首页各板块先加载好的先显示，图片有缓存\n- 弹幕可调字号、透明度、密度、显示区域和速度，开关与服务器同步\n- 播放按钮重新排列，会记住你的播放选择\n- 各处长按菜单统一\n\n## 修复\n- 切到后台再回来黑屏、无法继续播放\n- iPad 剧集列表文字错位\n- 首页重复加载，下拉刷新看不到转圈\n- 手动输入服务器网址时，没输完就被拆开\n\n## 已知限制\n- 画中画里不显示弹幕，ASS 字幕只显示纯文字\n- ASS 字幕、HDR 和杜比视界还没有在真机上完整测试\n\n## 安装\n需要 iOS / iPadOS 17.4 或更高版本。IPA 未签名，请用 SideStore、AltStore、TrollStore 或 Sideloadly 等工具签名",
+          "minOSVersion": "17.4",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
       ]
     },
     {
@@ -8614,6 +9026,66 @@
       ]
     },
     {
+      "name": "Skerry",
+      "bundleIdentifier": "io.awe0.skerry",
+      "developerName": "awe0io",
+      "subtitle": "CF 第三方客户端",
+      "localizedDescription": "Cloudflare 的第三方原生 iOS 客户端，液态玻璃界面。第三方开源项目，与 Cloudflare 官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/awe0io.png?size=256",
+      "tintColor": "#2735B9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22T11:07:00Z",
+          "downloadURL": "https://github.com/awe0io/Skerry/releases/download/v0.1.0/Skerry-0.1.0-unsigned.ipa",
+          "size": 894888,
+          "localizedDescription": "## What's Changed\n* 登录、首页、域名和 DNS by @awe0io in https://github.com/awe0io/Skerry/pull/1\n\n## New Contributors\n* @awe0io made their first contribution in https://github.com/awe0io/Skerry/pull/1\n\n**Full Changelog**: https://github.com/awe0io/Skerry/commits/v0.1.0",
+          "minOSVersion": "26.0",
+          "buildVersion": "7",
+          "buildNumber": "7"
+        }
+      ]
+    },
+    {
+      "name": "Sonalis",
+      "bundleIdentifier": "io.github.giulio177.sonalis",
+      "developerName": "giulio177",
+      "subtitle": "Jellyfin 音乐客户端",
+      "localizedDescription": "Sonalis 的 iOS 客户端，浏览、播放与离线下载自建 Jellyfin 音乐库。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/giulio177/sonalis-ios/main/assets/icon.png",
+      "tintColor": "#CD31CA",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.14",
+          "date": "2026-12-23T01:51:36Z",
+          "downloadURL": "https://github.com/giulio177/sonalis-ios/releases/download/v0.1.14/Sonalis.ipa",
+          "size": 18236434,
+          "localizedDescription": "**Full Changelog**: https://github.com/giulio177/sonalis-ios/compare/v0.1.13...v0.1.14",
+          "minOSVersion": "16.4",
+          "buildVersion": "80",
+          "buildNumber": "80"
+        },
+        {
+          "version": "0.1.13",
+          "date": "2026-12-21T17:04:00Z",
+          "downloadURL": "https://github.com/giulio177/sonalis-ios/releases/download/v0.1.13/Sonalis.ipa",
+          "size": 18234499,
+          "localizedDescription": "**Full Changelog**: https://github.com/giulio177/sonalis-ios/compare/v0.1.12...v0.1.13",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.12",
+          "date": "2026-12-08T23:23:39Z",
+          "downloadURL": "https://github.com/giulio177/sonalis-ios/releases/download/v0.1.12/Sonalis.ipa",
+          "size": 18179671,
+          "localizedDescription": "**Full Changelog**: https://github.com/giulio177/sonalis-ios/compare/v0.1.11...v0.1.12",
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Songloft",
       "bundleIdentifier": "com.songloft.songloftFlutter",
       "developerName": "songloft-org",
@@ -8754,6 +9226,28 @@
       }
     },
     {
+      "name": "StarFall",
+      "bundleIdentifier": "com.starfall.app",
+      "developerName": "MyDawgLoki",
+      "subtitle": "AI 看屏操作手机",
+      "localizedDescription": "让 AI 助手看屏幕并操作 iPhone：点按、滑动、打字、打开应用，支持语音或文字指挥，需自备大模型 API 密钥或本地模型。仅发布包仓库，需 iOS 27。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/MyDawgLoki/StarFall-IPA/main/docs/icon.png",
+      "tintColor": "#C231CD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-23T02:05:52Z",
+          "downloadURL": "https://github.com/MyDawgLoki/StarFall-IPA/releases/download/v1.0/StarFall.ipa",
+          "size": 27544705,
+          "localizedDescription": "StarFall 1.0.\n\n**Requires iOS 27.0 or later.** Install StarFall.ipa through Zeus; see the [README](https://github.com/MyDawgLoki/StarFall-IPA#install) for the steps.\n\n- Control your iPhone by voice or text: reads the screen, taps, swipes, types and opens apps.\n- Hands-free calls from the Action Button, wake phrase, talk-back and Grok or Piper voices.\n- Quick commands, your own shortcuts, learned shortcuts and App Learning, which learns search bars, compose buttons and what each button opens.\n- Built-in maps for 106 apps, Apple's own and the most popular App Store apps, so requests work the fir",
+          "minOSVersion": "27.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "StarScout",
       "bundleIdentifier": "app.starscout.ios",
       "developerName": "sudq666",
@@ -8868,6 +9362,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/scripts.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/settings.webp"
+      ]
+    },
+    {
+      "name": "StreamLink",
+      "bundleIdentifier": "com.streamlink.client",
+      "developerName": "nmautz",
+      "subtitle": "直播流播放工具",
+      "localizedDescription": "StreamLink 的 iOS 版，解析并播放直播流。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/nmautz/streamlink-ios/main/icon.png",
+      "tintColor": "#C6B72E",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "20.82.10",
+          "date": "2026-12-23T00:47:45Z",
+          "downloadURL": "https://github.com/nmautz/streamlink-ios/releases/download/v20.82.10/StreamLink.ipa",
+          "size": 6556403,
+          "localizedDescription": "StreamLink 20.82.10",
+          "minOSVersion": "15.0",
+          "buildVersion": "20.82.10",
+          "buildNumber": "20.82.10"
+        },
+        {
+          "version": "20.82.6",
+          "date": "2026-11-13T23:35:57Z",
+          "downloadURL": "https://github.com/nmautz/streamlink-ios/releases/download/v20.82.6/StreamLink.ipa",
+          "size": 6554669,
+          "localizedDescription": "StreamLink 20.82.6",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "20.82.0",
+          "date": "2026-11-13T19:39:31Z",
+          "downloadURL": "https://github.com/nmautz/streamlink-ios/releases/download/v20.82.0/StreamLink.ipa",
+          "size": 6552876,
+          "localizedDescription": "StreamLink 20.82.0",
+          "minOSVersion": "15.0"
+        }
       ]
     },
     {
@@ -9813,6 +10345,44 @@
       ]
     },
     {
+      "name": "WorkTweaks",
+      "bundleIdentifier": "cc.forcequit.worse-query",
+      "developerName": "adnan120hz",
+      "subtitle": "解锁隐藏系统功能",
+      "localizedDescription": "MobileGestalt 系统定制工具，解锁灵动岛等隐藏功能，面向 iOS 18、26 与 27。修改系统配置有风险，使用前请备份。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/adnan120hz/WorkTweaks/main/icon.png",
+      "tintColor": "#2B87D3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "11.0",
+          "date": "2026-12-23T01:55:01Z",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v11.0/WorkTweaks-1293bc8c.ipa",
+          "size": 51412194,
+          "localizedDescription": "Introducing WorkTweaks v11.0\r\n\r\nSupport ios 15 up to 27.4!\r\n- Tweaks menu now works on iOS 27.3 beta 2, beta 3, RC, official stable, and 27.4 beta 1\r\n- Tested working on iOS 27.3 official stable\r\n- iOS 27.0 up to 27.4 status is Full supported\r\n- Support information is now ordered from iOS 15 upward\r\n- iOS 15 to 18 have potential support, with the Tweaks menu locked\r\n- iOS 26 has experimental support\r\n- The unsupported iOS screen is updated to v11.0 with the current support information\r\n\r\nLocal AI\r\n- New Local AI menu, fully offline with no internet needed\r\n- 1,488 contexts about the features, ",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "10.5",
+          "date": "2026-12-21T22:41:46Z",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v10.5/WorkTweaks-478ffd3f.ipa",
+          "size": 49675691,
+          "localizedDescription": "Introducing WorkTweaks v10.5\r\n\r\nSupport\r\n- iOS 15 to iOS 27.4 beta 1\r\n- PosterBoard support updated up to iOS 27.4 beta 1\r\n- Compatibility information updated for each iOS version and feature type\r\n\r\nImproved UI\r\n- New animated wave accent at the top of the background, with Half and Full options\r\n- Theme color follows your selected language automatically, and you can still change it manually\r\n- New Icon Color menu: change the center and edge colors separately, with live preview and Reset to Default Blue\r\n- New Layout and Config menu: adjust corner radius, UI shape, UI size, and spacing\r\n- Back",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "10.0",
+          "date": "2026-12-15T12:28:49Z",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v10.0/WorkTweaks-1d5c9e95.ipa",
+          "size": 35191242,
+          "localizedDescription": "Introducing WorkTweaks v10.0\r\n\r\nNew:\r\n- Camera Features — 22 camera switches in its own menu, including the iOS 26 pill Camera layout. 17 are free, only 5 are Plus/Pro: Live histogram, Single shot on timer (no 10-burst), Dual front & rear video, Auto Smart Framing, and Personal Photographer mode. Telephoto zoom PIP and Preserve all Camera settings are free\r\n- Backup Thermal can now be shared as a file and imported back after a revoke/reinstall, so Enable Thermal can work again. The existing backup system is unchanged\r\n- Google login in the app — redeem your code on the website first, then Plus",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
@@ -10584,6 +11154,28 @@
       ]
     },
     {
+      "name": "声浪音乐",
+      "bundleIdentifier": "com.shenglang.music",
+      "developerName": "TY-hub8220",
+      "subtitle": "声浪音乐客户端",
+      "localizedDescription": "Shenglang Music 的 iOS 版，仅公开未签名安装包下载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/TY-hub8220.png?size=256",
+      "tintColor": "#2FB6C5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-23T00:46:44Z",
+          "downloadURL": "https://github.com/TY-hub8220/shenglang-ios-dist/releases/download/v1.0.6/ShenglangMusic-iOS-v1.0.6-unsigned.ipa",
+          "size": 2988622,
+          "localizedDescription": "Shenglang Music iOS unsigned IPA, iOS 16.0+. Install with TrollStore.",
+          "minOSVersion": "16.0",
+          "buildVersion": "7",
+          "buildNumber": "7"
+        }
+      ]
+    },
+    {
       "name": "天使动漫 TSDM",
       "bundleIdentifier": "com.tsdm.tsdmClient",
       "developerName": "Carinoasd",
@@ -10949,6 +11541,86 @@
           "size": 1712604,
           "localizedDescription": "## 拾光 Shiguang v1.0.0（未签名 IPA，供自签安装）\n\n一款原生、简洁、流畅的 iOS 照片整理与随机回顾应用，灵感源自「去留」。\n\n### 安装说明\n1. 下载下方 `v1.0.0` 对应的 `.ipa` 文件。\n2. 使用你常用的自签工具（AltStore / SideStore / Sideloadly / Feather / ESign 等）签名并安装到 iPhone。\n3. 系统要求：**iOS 16.0 及以上**（arm64）。\n4. 所有照片与视频处理、统计数据均在本地完成，无广告、无内购、无联网上传。\n\n### 核心功能\n- 🎴 **照片盲盒整理**：自适应氛围背景、卡片手势（上滑删除、左滑跳过、右滑上一张、下滑详情、双击收藏、长按播放实况、点击沉浸查看）\n- 🎬 **短视频式视频回顾**：竖滑切换、自动循环播放、不打断后台音乐（ambient 混音）、可拖拽进度条、右侧快捷操作栏\n- 📂 **分类筛选与每组数量**：照片 / 截屏 / 自拍 / 实况 / 动图，支持 `15 / 20 / 30 / 50 / 100` 每组数量配置\n- 🗺️ **照片详情与「回到那天」**：EXIF 相机参数、文件信息、Apple 地图定位与海拔，一键查看同一天拍摄的所有回忆\n- 🗑️ **安全回收站**：先标记后集中确认删除，支持单张挽回与撤销，最终移入系统",
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "改名吧",
+      "bundleIdentifier": "com.yg.gaimingba",
+      "developerName": "ianewkay-byte",
+      "subtitle": "新生儿与成人起名",
+      "localizedDescription": "新生儿起名与成人改名工具。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ianewkay-byte.png?size=256",
+      "tintColor": "#B7492D",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "1.0.21",
+          "date": "2026-12-22T23:15:54Z",
+          "downloadURL": "https://github.com/ianewkay-byte/gaimingba/releases/download/v1.0.21/Gaimingba.ipa",
+          "size": 646970,
+          "localizedDescription": "TrollStore 测试包（arm64，ad-hoc 签名）。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "晨群聚合",
+      "bundleIdentifier": "com.xiaoqun.chenqun",
+      "developerName": "xiaoqun666",
+      "subtitle": "聚合内容原生客户端",
+      "localizedDescription": "晨群聚合的 iOS 原生客户端，仅公开安装包发布仓、不含源码。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/icon.png",
+      "tintColor": "#92D930",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.4.12",
+          "date": "2026-12-22T18:19:26Z",
+          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.12-b17/Chenqun-unsigned.ipa",
+          "size": 3583773,
+          "localizedDescription": "1. 彻底修复 Discord 频道图片溢出屏幕与矮图被强行放大裁切，按原图真实比例精致展示\n2. 对齐 Discord 原版消息头排列（长昵称截断 + APP 徽标 + 完整日期时间）\n3. 支持 @身份组/@用户/#频道 紫蓝高亮胶囊、Embed 左色条卡片与引用卡片\n4. 进入频道聊天页自动隐藏底部 TabBar，底部消息不再被遮挡",
+          "minOSVersion": "17.0",
+          "buildVersion": "17",
+          "buildNumber": "17"
+        },
+        {
+          "version": "0.4.11",
+          "date": "2026-12-22T17:42:15Z",
+          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.11-b16/Chenqun-unsigned.ipa",
+          "size": 3540991,
+          "localizedDescription": "1. Discord 图片因 CDN 签名过期加载失败时，自动向采集器重新采集最新附件 URL 并重载（支持旧历史单条精准回采 + 频道最新 30 条兜底），同时支持点击手动重新采集\n2. 进入频道时后台静默刷新最新 30 条消息签名 URL（对齐采集器网页版）\n3. Discord 图片磁盘缓存键剥离时效签名参数，加载过一次后即使原链接过期也可本地秒开",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.10",
+          "date": "2026-12-22T17:21:36Z",
+          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.10-b15/Chenqun-unsigned.ipa",
+          "size": 3498303,
+          "localizedDescription": "1. 新增本地磁盘缓存：Discord 频道消息（每频道最近 500 条）、代理图片/头像（200MB LRU 自动淘汰）及信号/胜率快照本地持久化，点进频道 0ms 秒开\n2. 优化编辑消息同步：实时流与重新进入频道时按 messageId 覆写最新正文，离线期间编辑且 seq 不变的消息也能自动校准同步并保留编辑前原文\n3. 设置页新增「通用」入口：支持查看各分类缓存真实大小、按分类清除或一键清除全部缓存，同时收纳外观与刷新率监测设置",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "测音响",
+      "bundleIdentifier": "com.ummooyaa.speakertest",
+      "developerName": "Ummooyaa",
+      "subtitle": "扬声器测试与音调发生",
+      "localizedDescription": "iOS 扬声器测试与音调发生工具，含低音测试、双耳节拍、白噪声与房间模式测试。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Ummooyaa.png?size=256",
+      "tintColor": "#2637BA",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-22T20:30:09Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/Ummooyaa/SpeakerTest/releases/download/v20261222-2030/SpeakerTest.ipa",
+          "size": 917486,
+          "minOSVersion": "17.0",
+          "buildNumber": "1"
         }
       ]
     },
