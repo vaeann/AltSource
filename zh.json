@@ -1230,5 +1230,69 @@
   "io.github.dragonemprorx90.omnidive": {
     "subtitle": "语音控制手机",
     "description": "用语音控制 iPhone，基于 Stardive 的修改版，面向 iOS 18。第三方改版。未签名 IPA，需签名后安装。"
+  },
+  "com.lcs.wtmate": {
+    "subtitle": "多平台无水印下载",
+    "description": "纯原生 SwiftUI 无水印下载器，粘贴抖音、快手、小红书、哔哩哔哩、微博等分享链接，解析原始视频、图集与音频存入相册，无后端、解析在本机完成。未签名 IPA，需签名后安装。"
+  },
+  "wb.uniusc8301.tool7": {
+    "subtitle": "动态壁纸编辑器",
+    "description": "在 iPhone 和 iPad 上制作动态壁纸：分图层排锁屏、解锁、桌面等状态，加动画与特效，导出 .tendies 壁纸包。未签名 IPA，需签名后安装。"
+  },
+  "app.bain.liquidmusic": {
+    "subtitle": "液态玻璃音乐播放器",
+    "description": "iOS 26 原生液态玻璃音乐播放器，支持本地歌曲与歌词导入、网易云与 QQ 音乐网页曲库、iTunes 试听和自配音源。未签名 IPA，需签名后安装。"
+  },
+  "com.iosdm.downloader": {
+    "subtitle": "多线程断点续传下载",
+    "description": "轻量原生多线程断点续传下载器，支持磁力、种子、迅雷链和多种海外网盘直链解析，可跟随 Surge、Clash 等代理分流。未签名 IPA，需签名后安装。"
+  },
+  "cn.heybox.checkin": {
+    "subtitle": "小黑盒每日签到",
+    "description": "小黑盒、哔哩哔哩、米游社每日签到工具，纯本地运行、凭据存本机钥匙串，支持多账号与快捷指令定时执行。由 Android 版移植，代码由 AI 生成、作者真机验证。未签名 IPA，需签名后安装。"
+  },
+  "io.motohub.ios": {
+    "subtitle": "摩托车仪表投屏导航",
+    "description": "把 iPhone 的导航与骑行数据投到摩托车自带屏幕上，支持 CFMOTO、Voge、Zontes 等多品牌 EasyConn 仪表。仅发布包仓库、无源码。未签名 IPA，需签名后安装。"
+  },
+  "com.cyletix.cyime.ios": {
+    "subtitle": "Rime 输入法移植版",
+    "description": "CyIME 的 iOS 移植版，主应用加键盘扩展、复用 librime 引擎。当前为早期 M0 版，功能还不完整。未签名 IPA，需签名后安装。"
+  },
+  "com.qiaoborui.ledger.mobile": {
+    "subtitle": "Beancount 复式记账",
+    "description": "Beancount Ledger 的 iOS 客户端，复式记账与账本查看。仅发布包仓库，源码在作者的 beancount-ledger-web 仓库。未签名 IPA，需签名后安装。"
+  },
+  "com.defaultnotes.app": {
+    "subtitle": "本地笔记与待办",
+    "description": "本地笔记应用，支持 Markdown 编辑预览、待办清单、标签分类与导入导出，HyperOS 风格界面。未签名 IPA，需签名后安装。"
+  },
+  "com.yg.frankenmix": {
+    "subtitle": "DJ 串烧编排",
+    "description": "DJ 串烧工具：自动测 BPM、拍点与调性，多轨时间线编排过渡，支持 AI 编排并导出 MP3/WAV。网页版的 iOS 壳。未签名 IPA，需签名后安装。"
+  },
+  "com.guoapp.app": {
+    "subtitle": "成人多板块聚合客户端",
+    "description": "成人向多板块聚合客户端，整合音声、漫画、视频、GAL 与 EPUB 阅读，基于小果影视的站源工具链重构。仅限成年人。未签名 IPA，需签名后安装。"
+  },
+  "com.videoparse.kxqp": {
+    "subtitle": "无水印视频解析",
+    "description": "无水印视频解析工具，粘贴分享链接解析视频、图集与背景音乐，可预览、下载与收藏，走第三方公开接口。需 iOS 26。未签名 IPA，需签名后安装。"
+  },
+  "com.nano.skydive": {
+    "subtitle": "AI 看屏操作手机",
+    "description": "Skydive 的第三方构建版，让 AI 看屏幕并跨应用操作手机，改用 DeepSeek 视觉接口、英文界面。需 ChatGPT 的 Skydive 权限与 iOS 27，非官方发行。未签名 IPA，需签名后安装。"
+  },
+  "app.wowtype.ios": {
+    "subtitle": "拼音输入法第三方构建",
+    "description": "WowType 拼音输入法的 iOS 第三方构建版，长句整句输入、容错纠正与个人词频学习。非上游官方发行。未签名 IPA，需签名后安装。"
+  },
+  "app.uaena.music": {
+    "subtitle": "原生音乐客户端",
+    "description": "原生 SwiftUI 音乐客户端，封面流、逐字歌词与封面取色播放页，适配 iPhone 与 iPad。未签名 IPA，需签名后安装。"
+  },
+  "com.rolechat.app": {
+    "subtitle": "AI 角色扮演聊天",
+    "description": "离线优先的 AI 角色扮演聊天应用，自备大模型接口，可为每个对话设定角色、世界观与模型参数。未签名 IPA，需签名后安装。"
   }
 }
