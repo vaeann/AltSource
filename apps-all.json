@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，328 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，344 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -2182,6 +2182,28 @@
       }
     },
     {
+      "name": "CyIME",
+      "bundleIdentifier": "com.cyletix.cyime.ios",
+      "developerName": "Varusteki",
+      "subtitle": "Rime 输入法移植版",
+      "localizedDescription": "CyIME 的 iOS 移植版，主应用加键盘扩展、复用 librime 引擎。当前为早期 M0 版，功能还不完整。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Varusteki.png?size=256",
+      "tintColor": "#CC2C5A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22T10:01:14Z",
+          "downloadURL": "https://github.com/Varusteki/cyime-ios/releases/download/v0.1.0/CyIME-unsigned.ipa",
+          "size": 1202671,
+          "localizedDescription": "**Full Changelog**: https://github.com/Varusteki/cyime-ios/commits/v0.1.0",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "D2R Mobile",
       "bundleIdentifier": "org.d2rmobile.app",
       "developerName": "d2r-mobile",
@@ -2234,6 +2256,36 @@
           "buildNumber": "1",
           "localizedDescription": "TrollSpeed for DarkSword\r\n**DarkSpeed 支持 DarkSword 所支持的全部设备。由于 MTE，DarkSpeed 无法在 M5、A19 和 A19 Pro 设备上工作。**\r\n\r\n### 使用提醒\r\n\r\n- IPA 需要签名后安装。\r\n- CH/A 设备首次弹出提示时，请允许网络权限。\r\n- DarkSpeed HUD 启动成功后，请勿关闭或强制结束 DarkSpeed。\r\n\r\n### 已知问题\r\n\r\n- iOS 18.7 与 18.7.1 在部分设备上可能仍有兼容性问题。\r\n\r\n感谢 Lara 提供 RemoteCall 参考，以及 i_82 / Lessica 的 TrollSpeed 项目。\r\n\r\n---\r\n\r\n**DarkSpeed supports all devices supported by DarkSword. It will not work on M5, A19, or A19 Pro devices due to MTE.**\r\n\r\n### Notes\r\n\r\n- The IPA must be signed before installation.\r\n- On CH/A devices, allow network access when prompted for the first time.\r\n- After th",
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "DefaultNotes",
+      "bundleIdentifier": "com.defaultnotes.app",
+      "developerName": "Defaultuesr",
+      "subtitle": "本地笔记与待办",
+      "localizedDescription": "本地笔记应用，支持 Markdown 编辑预览、待办清单、标签分类与导入导出，HyperOS 风格界面。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Defaultuesr.png?size=256",
+      "tintColor": "#BD2BD3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-23T13:14:19Z",
+          "downloadURL": "https://github.com/Defaultuesr/DefaultNotes/releases/download/v1.1.0-kmp/DefaultNotes-v1.1.0-unsigned.ipa",
+          "size": 11303072,
+          "localizedDescription": "## DefaultNotes v1.1.0（Android + iOS）\n\n基于 **Miuix 0.9.5-rc06** 与 **Compose Multiplatform 1.13** 的跨平台记事本，Android 与 iOS 共用同一套界面和业务逻辑。\n\n### 下载\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Android | `DefaultNotes-v1.1.0.apk` | Release 构建，debug 签名，可直接安装；minSdk 24 / targetSdk 37 |\n| iOS | `DefaultNotes-v1.1.0-unsigned.ipa` | 未签名 arm64 IPA；min iOS 15，需使用自己的证书重签名后安装 |\n\n### 1.1 新功能\n\n- **三种笔记格式**：Markdown、纯文本、待办清单，编辑页随时切换\n- **Markdown 编辑与预览**：工具栏支持标题、粗体、斜体、删除线、列表、待办、引用、行内代码、代码块、分割线、链接；一键切换预览\n- **待办清单**：`- [ ]` / `- [x]`，预览中点击方框切换完成状态，卡片显示完成进度\n- **多标签**：每篇最多 8 个标签，首页标签筛选，搜索支持标签\n- **排序方式**：最近编辑 / 最近创建 / 标题排序 /",
+          "minOSVersion": "15.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-23T11:28:36Z",
+          "downloadURL": "https://github.com/Defaultuesr/DefaultNotes/releases/download/v1.0.0-kmp/DefaultNotes-v1.0.0-unsigned.ipa",
+          "size": 10840770,
+          "localizedDescription": "## DefaultNotes v1.0.0（Android + iOS）\n\n基于 **Miuix 0.9.5-rc06** 与 **Compose Multiplatform 1.13** 的跨平台记事本，Android 与 iOS 共用同一套界面和业务逻辑。\n\n### 下载\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Android | `DefaultNotes-v1.0.0.apk` | Release 构建，debug 签名，可直接安装；minSdk 24 / targetSdk 37 |\n| iOS | `DefaultNotes-v1.0.0-unsigned.ipa` | 未签名 arm64 IPA；min iOS 15，需使用自己的证书重签名后安装 |\n\n### 功能\n\n- 新建、编辑、自动保存，按最后编辑时间排序\n- 星标收藏、置顶、标题 / 正文 / 分类搜索\n- 回收站：恢复、彻底删除、清空（带二次确认）\n- 5 个分类、6 种纸张配色\n- 跟随系统 / 浅色 / 深色主题，字数统计开关\n- 本地持久化：Android `SharedPreferences`，iOS `NSUserDefaults`\n- 首次启动附带欢迎笔记\n\n### 说明\n\n- `DefaultNotes-v1.0.0-unsigned.ipa` 由 G",
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -2508,10 +2560,10 @@
       "versions": [
         {
           "version": "26.12.24",
-          "date": "2026-12-23T16:41:20Z",
-          "downloadURL": "https://github.com/EventHorizonXT/Dragonfly/releases/download/v26.12.24/Dragonfly-v26.12.24-ios-universal.ipa",
-          "size": 18686564,
-          "localizedDescription": "# Dragonfly（蜻蜓）`v26.12.24`\n\n本次发布包含后端核心全面重构、全端播放内核自动回退体系、Android 通用单包整合、NSH 0.11.0 升级，以及对照 Apple HIG 完成的 16 项系统级交互与视觉降噪精修。\n\n---\n\n## 核心亮点\n\n### 1. 全端 UI/UX 与 Apple HIG 16 项精修\n- **克制的液态玻璃与高留白层次**：液态玻璃严格收敛至悬浮顶栏、底部/顶部导航胶囊、播放器 HUD 与 Toast；内容卡片零毛玻璃、阴影降噪 ~35%、每屏保持单高饱和主按钮；统一物理阻尼缓动（`cubic-bezier(0.22, 1, 0.36, 1)`）并尊重系统 `reduce_motion()`。\n- **三段外观自动跟随**：支持「跟随系统 / 深色 / 浅色」实时昼夜切换，统一钛黑与蓝宝石高亮（Dark `#4A9EFF` / Light `#0071E3`）。\n- **Apple TV 级清透横屏播放器**：移动端横屏中心视频无遮挡视野 >75%，亮度/音量/外部播放收纳进右上角悬浮调校面板，不挤压播放画面。\n- **iPadOS 26 适配**：iPad 常规宽度自动切换为顶部居中悬浮液态玻璃胶囊 Tab，支持 5 列海报墙、满高双栏直播分屏与妙控键盘全套快捷键。\n- **系统级原生能力接入**：系统 MediaSess",
+          "date": "2026-12-24T02:36:40Z",
+          "downloadURL": "https://github.com/EventHorizonXT/Dragonfly/releases/download/v26.12.24_fix1/Dragonfly-v26.12.24_fix1-ios-universal.ipa",
+          "size": 18747478,
+          "localizedDescription": "# Dragonfly（蜻蜓）`v26.12.24_fix1`\n\n紧急功能修复版，围绕全端**内嵌/外挂字幕选择**、**Android 非全屏状态栏避让**、**网盘扫码二维码全屏居中灰色蒙版弹窗**、**统一播放器内核与软硬解选择器**及 **Android TV 遥控器交互**进行了系统修复，并通过独立只读 **Gemini Neon (XHigh)** 三轮代码审计（`VERDICT: APPROVE`，0 P0 / 0 P1 / 0 P2 遗留）。\n\n---\n\n## 本次修复与改进\n\n### 1. 全端内嵌 & 外挂字幕选择（致命缺陷修复）\n- **Android 手机 / 平板 / TV（Media3 1.8.0）**：完整支持 MKV/MP4/HLS 内嵌字幕轨、网盘/蜘蛛返回的 `subs`/`subt` 外挂字幕、本地文件导入（`.srt`/`.ass`/`.ssa`/`.vtt`/`.ttml`）、网络字幕 URL 载入、一键开关字幕以及四档字号预设（小 / 标准 / 大 / 超大），同步保留用户关闭字幕偏好。\n- **Android 4.4 老旧 TV 兼容内核**：菜单键快捷菜单新增内嵌定时文本字幕轨切换与关闭，切轨自动清屏避免旧字幕残留。\n- **macOS / Windows / iOS & iPadOS**：`core-player` 新增实时 SRT",
           "minOSVersion": "15.0"
         }
       ]
@@ -3323,6 +3375,42 @@
           "size": 7849666,
           "localizedDescription": "# FlyEQ 0.9.18\n\nNew read-only test paths for more earbuds that aren't Airoha, so owners can send a diagnostics report that helps add support later. Nothing is ever written to the earbuds — every command passes an allowlist.\n\n- **Pro 3 SE / XiaoBai (Bluetrum chip):** a read test over the serial port on Mac and Android (EQ, noise control, dynamic range, call mic). The iPhone can't reach these earbuds over Bluetooth, so there it's detection and reporting only — the in-app notice now explains why.\n- **Huilian earbuds on iPhone:** a best-effort read test over Bluetooth LE, matching the one already ",
           "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "FrankenMix 缝合怪",
+      "bundleIdentifier": "com.yg.frankenmix",
+      "developerName": "ianewkay-byte",
+      "subtitle": "DJ 串烧编排",
+      "localizedDescription": "DJ 串烧工具：自动测 BPM、拍点与调性，多轨时间线编排过渡，支持 AI 编排并导出 MP3/WAV。网页版的 iOS 壳。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ianewkay-byte.png?size=256",
+      "tintColor": "#2368C1",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-12-23T09:07:22Z",
+          "downloadURL": "https://github.com/ianewkay-byte/frankenmix/releases/download/ios-v1.0.7/FrankenMix.ipa",
+          "size": 452758,
+          "localizedDescription": "iOS 测试包（arm64，ad-hoc 签名，TrollStore 可装）。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-12-23T08:59:10Z",
+          "downloadURL": "https://github.com/ianewkay-byte/frankenmix/releases/download/ios-v1.0.6/FrankenMix.ipa",
+          "size": 450888,
+          "localizedDescription": "iOS 测试包（arm64，ad-hoc 签名，TrollStore 可装）。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-12-23T08:52:36Z",
+          "downloadURL": "https://github.com/ianewkay-byte/frankenmix/releases/download/ios-v1.0.5/FrankenMix.ipa",
+          "size": 450888,
+          "localizedDescription": "iOS 测试包（arm64，ad-hoc 签名，TrollStore 可装）。",
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -4309,6 +4397,28 @@
       ]
     },
     {
+      "name": "iosdm",
+      "bundleIdentifier": "com.iosdm.downloader",
+      "developerName": "amiamii1983",
+      "subtitle": "多线程断点续传下载",
+      "localizedDescription": "轻量原生多线程断点续传下载器，支持磁力、种子、迅雷链和多种海外网盘直链解析，可跟随 Surge、Clash 等代理分流。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/amiamii1983.png?size=256",
+      "tintColor": "#BF2B8B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-22T13:39:25Z",
+          "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm-iPhone.ipa",
+          "size": 1271014,
+          "localizedDescription": "## 安装包（未签名 arm64，支持 iOS / iPadOS 15.0+）\n\n- **`iosdm-iPhone.ipa`**（~1.26 MB）：iPhone 手机专用版\n- **`iosdm.ipa`**（~1.66 MB）：iPhone + iPad 通用版\n\n## 核心功能\n\n- **多协议高速断点续传**：支持 HTTP / HTTPS（最高 32 线程，平滑阶梯建连、智能自适应防限流、HTTP/3 QUIC 抢跑、异步零拷贝写入、慢线程自动替换与 256 KB 尾片动态接管）、`thunder://` 迅雷链自动解码、`magnet:?` 磁力链接与 `.torrent` BT 种子分块校验续传（含 HTTP/UDP Tracker、Mainline DHT、BEP-9 元数据拉取与 WebSeed 混下）。\n- **全自动续传与自愈**：临时 `302` 签名直链过期（401 / 403 / 410）自动回源刷新并保留已下载进度续传；按需监听网络恢复自动唤醒中断任务；新增磁盘空间预检与孤儿缓存自动清理。\n- **国内外热门网盘与中转站适配**：支持 **MEGA（本地 AES-128-CTR 分片实时解密）、Cloud Mail.ru、Google Drive、MediaFire、Buzzheavier / FuckingFast、Pixeldrain、Gofil",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "IPA Icons",
       "bundleIdentifier": "com.itsalec.ipaicons",
       "developerName": "ItsA13c",
@@ -5181,6 +5291,44 @@
       }
     },
     {
+      "name": "Ledger",
+      "bundleIdentifier": "com.qiaoborui.ledger.mobile",
+      "developerName": "qiaoborui",
+      "subtitle": "Beancount 复式记账",
+      "localizedDescription": "Beancount Ledger 的 iOS 客户端，复式记账与账本查看。仅发布包仓库，源码在作者的 beancount-ledger-web 仓库。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/qiaoborui.png?size=256",
+      "tintColor": "#BC6129",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.26",
+          "date": "2026-12-24T01:44:41Z",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.26/LedgerMobile-0.2.26-226-SideStore.ipa",
+          "size": 52261990,
+          "localizedDescription": "## 新功能\n- 周期记账：房租、订阅、工资设一次规则，到期后确认金额和日期即可入账，也可以跳过或暂停；到期提醒默认关闭（#905）\n- 附件页：从文件、照片或相机添加票据并关联交易，按时间或账户查看，也会列出找不到文件的记录（#911）\n- Pilot「试试」里的建议可以标「不喜欢」，之后少推荐同类问题（#910）\n## 改进\n- 重做手动记账：直接选「从哪到哪」，拆分时自动配平，保存前先看改动；分类和账户按最近使用次数排序（#909）\n- 重做事件页：按年份查看，每个事件有总额、每日图表、分类、附件和逐日流水（#911）\n- 重做分类管理：图标网格，点一下就能改名、换图标或停用，合并、移动和拆分可以交给 Pilot（#907）\n- 账户页直接显示核平状态；账户详情列出最近一次断言、差额和之后的流水（#908）\n- 流水页会提前读取后面的内容，滚动翻页更顺（#903）\n- 精简收支分析和「更多」页，移除周报和月报（#906）\n## 修复\n- 概览里的净资产、资产与负债和币种分布现在跟随所选期间，与账户页一致（#904）\n- 在账户详情的余额趋势图上滑动时，页面现在可以滚动（#911）\n\n## 安装包\n`LedgerMobile-0.2.26-226-SideStore.ipa`：0.2.26（build 226），ad-hoc 签名，用 SideStore / AltStore ",
+          "minOSVersion": "17.0",
+          "buildVersion": "226",
+          "buildNumber": "226"
+        },
+        {
+          "version": "0.2.25",
+          "date": "2026-12-22T12:25:26Z",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.25/LedgerMobile-0.2.25-225-SideStore.ipa",
+          "size": 51377958,
+          "localizedDescription": "## 新功能\n- 用了不支持插件的账本现在可以只读打开，页面会写明哪些插件没有运行（#900）\n- Pilot 附件支持预览，图片直接显示缩略图（#897）\n- 新建账本后，Pilot 用卡片介绍能做什么（#899）\n## 改进\n- 账本助手更名为 Pilot（#896）\n- 重做 Pilot 和「更多」页，统一全 App 的字号、间距和配色（#898）\n- 底部标签栏不再透出后面的内容，过渡更柔和（#895）\n## 修复\n- 启动画面淡出时，点击首页按钮不再没反应（#901）\n- 导入时编辑的输入框不再被键盘挡住（#892）\n- 批量打标签时不再丢失已输入的内容（#892）\n- 从外部链接打开的页面不再被「更多」首页盖掉（#892）\n\n## 安装包\n`LedgerMobile-0.2.25-225-SideStore.ipa`：0.2.25（build 225），ad-hoc 签名，用 SideStore / AltStore 安装时会用你自己的 Apple ID 重签。SideStore 源：https://raw.githubusercontent.com/qiaoborui/beancount-ledger-releases/main/sidestore/source.json",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.2.24",
+          "date": "2026-12-20T13:54:04Z",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.24/LedgerMobile-0.2.24-224-SideStore.ipa",
+          "size": 51306245,
+          "localizedDescription": "## 新功能\n- 账本助手的回复可以带互动组件（visual-jsx），用滑块、开关、选项和按钮直接操作，边写边显示（#894）\n## 改进\n- 账户详情页重新设计：顶部余额卡片、按余额范围缩放的趋势图和按日期分组的流水（#891）\n- 暗色模式改为「素白·夜」：暖炭灰底色、纸白文字和更柔和的收支色（#890）\n- 本地账本只用 Face ID / Touch ID 解锁，不再回退设备密码；识别失败或锁定后可在 App 内无限重试（#893）\n\n## 安装包\n`LedgerMobile-0.2.24-224-SideStore.ipa`：0.2.24（build 224），ad-hoc 签名，用 SideStore / AltStore 安装时会用你自己的 Apple ID 重签。SideStore 源：https://raw.githubusercontent.com/qiaoborui/beancount-ledger-releases/main/sidestore/source.json",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "LightNovelShelf",
       "bundleIdentifier": "app.lightnovel.shelf",
       "developerName": "LightNovelShelf",
@@ -5385,6 +5533,44 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/images/guide.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/images/main.webp"
+      ]
+    },
+    {
+      "name": "LiquidMusic",
+      "bundleIdentifier": "app.bain.liquidmusic",
+      "developerName": "bain46299-creator",
+      "subtitle": "液态玻璃音乐播放器",
+      "localizedDescription": "iOS 26 原生液态玻璃音乐播放器，支持本地歌曲与歌词导入、网易云与 QQ 音乐网页曲库、iTunes 试听和自配音源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/bain46299-creator.png?size=256",
+      "tintColor": "#8DC123",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1.4",
+          "date": "2026-12-23T23:35:15Z",
+          "downloadURL": "https://github.com/bain46299-creator/LiquidMusic-iOS/releases/download/v1.1.4/LiquidMusic-1.1.4-unsigned.ipa",
+          "size": 835740,
+          "localizedDescription": "## 液态音乐 v1.1.4（按原版 Apple Music 重排界面）\n\n适用于 iOS 26 及以上版本的 iPhone。本版本同时提供 **`LiquidMusic-1.1.4-unsigned.ipa`** 与 **`LiquidMusic-1.1.4-unsigned.ipa.zip`**，均为未签名 ARM64 安装包，供全能签 / 轻松签 / TrollStore 签名安装。\n\n### 正在播放页（按 Apple Music 重排）\n\n- 结构改为原版顺序：封面/歌词/队列 → 歌名（20pt）+ 艺人（17pt）+ 收藏 → 进度 → 播放控制 → 音量 → 底部图标行，左右边距 28。歌名、艺人、进度时间在任何模式下都固定可见，不再被封面挤出屏幕，封面下方不再大片空白。\n- 进度条与音量条不再用系统 Slider（此前渲染成贴边全宽白线），改为自绘 Apple Music 细轨：6pt 圆角胶囊、已播白色/未播半透明，拖动时变粗；进度下方有已播与剩余时间标签，拖动松手跳转，VoiceOver 可调 ±10 秒。\n- 播放控制改为原版无底纹大图标（上一首/播放暂停/下一首），去掉五个玻璃圆钮；随机与循环移到队列页顶部开关行，状态可见。\n- 底部行改为原版纯图标：歌词、AirPlay、队列，选中态高亮，不再是带文字的玻璃胶囊。\n- 歌词模式保留定宽换行修复；无歌词显示",
+          "minOSVersion": "26.0",
+          "buildVersion": "7",
+          "buildNumber": "7"
+        },
+        {
+          "version": "1.1.3",
+          "date": "2026-12-23T19:22:07Z",
+          "downloadURL": "https://github.com/bain46299-creator/LiquidMusic-iOS/releases/download/v1.1.3/LiquidMusic-1.1.3-unsigned.ipa",
+          "size": 861734,
+          "localizedDescription": "## 液态音乐 v1.1.3（同机登录与歌词页修复）\n\n适用于 iOS 26 及以上版本的 iPhone。本版本同时提供 **`LiquidMusic-1.1.3-unsigned.ipa`** 与 **`LiquidMusic-1.1.3-unsigned.ipa.zip`**，均为未签名 ARM64 安装包，供全能签 / 轻松签 / TrollStore 签名安装。\n\n### 网易云 / QQ 同机登录\n\n- 之前官网只弹出桌面版扫码二维码，只有一台手机时扫不了自己屏幕上的码。现在登录页底部有明确的同机登录入口：\n  - 「手机号登录 / 账号密码登录」：一键把官网页面切换到非扫码登录表单（网易云经「选择其他登录模式」到手机号登录，QQ 切到账密登录；QQ 还可一键切微信登录页签）。\n  - 「保存二维码到相册」：把当前官网页面截图保存到相册，再去网易云音乐、QQ 音乐或微信的扫一扫里从相册识别登录。保存成功或失败都有状态提示，截图仅在点按按钮时进行，应用不会读取二维码内容、Cookie 或凭据。\n- 引导文案改为同机方案说明，不再要求用另一台设备扫码。\n- 登录域名白名单补齐 QQ 的 `ssl.ptlogin2.qq.com`、`ptlogin2.qq.com`、`accounts.qq.com` 与网易云的 `s.music.163.com`，账号登录跳转不再被拦截；ht",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.1.2",
+          "date": "2026-12-23T19:06:08Z",
+          "downloadURL": "https://github.com/bain46299-creator/LiquidMusic-iOS/releases/download/v1.1.2/LiquidMusic-1.1.2-unsigned.ipa",
+          "size": 842052,
+          "localizedDescription": "## 液态音乐 v1.1.2（稳定性与数据安全修复）\n\n适用于 iOS 26 及以上版本的 iPhone。本版本同时提供 **`LiquidMusic-1.1.2-unsigned.ipa`** 与 **`LiquidMusic-1.1.2-unsigned.ipa.zip`**，均为未签名 ARM64 安装包，供全能签 / 轻松签 / TrollStore 签名安装。\n\n### 数据安全\n- 曲库与配置改为容错解码：未知枚举、缺失字段、单条损坏记录不再导致整库丢失；解码失败时保留原始数据备份，不会被空库覆盖。\n- 保存改为合并节流，切歌不再每次全量编码写盘。\n- 新增播放状态持久化：重启后恢复上次歌曲、进度、音量、随机/循环模式（暂停态，不自动出声）。\n\n### 播放\n- 播放/缓冲状态以系统 `timeControlStatus` 为准，缓冲时锁屏进度不再假装前进，时长未知时不再上报假时长。\n- 耳机/蓝牙断开自动暂停；来电等中断恢复包含加载中状态。\n- 过期直链自动清掉并重新解析重试一次；仍失败且开启循环时自动跳下一首（连续失败有上限，不会死循环）。\n- 歌词改为后台后补，不再阻塞起播；随机播放维护历史，上一首可回溯；顺序模式下随机切歌同样生效。\n- 榜单同步防劫持：同步期间手动切歌后，旧榜单不会再抢播；网易云/QQ 同步状态分开显示，首次同步失败可重试。\n- seek 钳制",
+          "minOSVersion": "26.0"
+        }
       ]
     },
     {
@@ -6283,6 +6469,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/lyrics.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/devices.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/settings.webp"
+      ]
+    },
+    {
+      "name": "MOTO-HUB",
+      "bundleIdentifier": "io.motohub.ios",
+      "developerName": "vincenzobpt",
+      "subtitle": "摩托车仪表投屏导航",
+      "localizedDescription": "把 iPhone 的导航与骑行数据投到摩托车自带屏幕上，支持 CFMOTO、Voge、Zontes 等多品牌 EasyConn 仪表。仅发布包仓库、无源码。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/vincenzobpt.png?size=256",
+      "tintColor": "#28A7B8",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.38.2",
+          "date": "2026-12-23T13:40:37Z",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.38.2/MOTO-HUB-iOS.ipa",
+          "size": 26401359,
+          "localizedDescription": "## Our website: motohub.techub.eu\n\n**Everything about MOTO-HUB is at** [motohub.techub.eu](https://motohub.techub.eu)**.**\nDownloads, what the app can do, release notes and community dashboards, all in one place.\n\n## 🔧 Fixed\n\n* **Garage:** two motorcycles that use your iPhone's hotspot now stay separate. Before, one could disappear when you opened the app again. If you lost one, pair it again.\n* **Scan again:** scanning the code of a motorcycle on your iPhone's hotspot updates it, instead of adding a second copy.\n* **Dashboard details:** each motorcycle on the hotspot now keeps its own screen ",
+          "minOSVersion": "17.0",
+          "buildVersion": "120",
+          "buildNumber": "120"
+        },
+        {
+          "version": "1.38.1",
+          "date": "2026-12-23T12:04:03Z",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.38.1/MOTO-HUB-iOS.ipa",
+          "size": 26401128,
+          "localizedDescription": "## Our website: motohub.techub.eu\n\n**Everything about MOTO-HUB is at** [motohub.techub.eu](https://motohub.techub.eu)**.**\nDownloads, what the app can do, release notes and community dashboards, all in one place.\n\n## 🏍️ Connection\n\n* **More QR codes:** the app now reads dashboard codes that carry no Wi-Fi name, and tells you to turn on Personal Hotspot.\n* **Hidden Wi-Fi:** the app can join a dashboard that does not show its network name.\n* **Dashboard clock:** better support for dashboards that expect a different reply from the phone.\n* **Bluetooth setup:** more reliable when the dashboard sen",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.38.0",
+          "date": "2026-12-23T08:34:39Z",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.38.0/MOTO-HUB-iOS.ipa",
+          "size": 26395314,
+          "localizedDescription": "## Our website: motohub.techub.eu\n\n**Everything about MOTO-HUB is at** [motohub.techub.eu](https://motohub.techub.eu)**.**\nDownloads, what the app can do, release notes and community dashboards, all in one place.\n\n## ✨ New\n\n* **Make your own dashboards:** the Dash editor is now on iPhone. Start from a theme or from a community dashboard, change it, and show it on your bike. You can also publish yours.\n* **Dashboards tab:** the dashboard you use, your own and the community ones, all in one place.\n* **Engine data:** connect a Bluetooth LE OBD adapter, or an OBDLink MX+, to see revs, speed, gear ",
+          "minOSVersion": "17.0"
+        }
       ]
     },
     {
@@ -8461,6 +8685,26 @@
       ]
     },
     {
+      "name": "RoleChat",
+      "bundleIdentifier": "com.rolechat.app",
+      "developerName": "xVanDat",
+      "subtitle": "AI 角色扮演聊天",
+      "localizedDescription": "离线优先的 AI 角色扮演聊天应用，自备大模型接口，可为每个对话设定角色、世界观与模型参数。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xVanDat.png?size=256",
+      "tintColor": "#C02E7F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-23T11:25:46Z",
+          "downloadURL": "https://github.com/xVanDat/RoleChat/releases/download/v1.1/RoleChat.ipa",
+          "size": 200505,
+          "localizedDescription": "## Thay đổi trong bản 1.1\n\n- **Sửa lỗi hiển thị Lời chào mở đầu của AI**: Tự động hiển thị và đồng bộ tin nhắn chào mở đầu vào khung chat khi tạo mới, mở đoạn chat trống, hoặc khi thêm/chỉnh sửa Lời chào mở đầu trong Cài đặt đoạn chat.\n- **Mặc định tắt \"Vai trò của bạn (User Persona)\"**: Thêm công tắc **Bật Vai trò của bạn** (mặc định Tắt) trong Cài đặt đoạn chat để giữ System Prompt gọn sạch và chỉ chèn thông tin Persona khi bạn chủ động bật lên.\n\n### Tải xuống\n- `RoleChat.tipa` — cài trực tiếp qua **TrollStore**\n- `RoleChat.ipa` — cài qua **AltStore / SideStore / Sideloadly / ESign**",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Roost",
       "bundleIdentifier": "yes.computer.roost",
       "developerName": "yescomputer",
@@ -9010,6 +9254,28 @@
       ]
     },
     {
+      "name": "Skydive DeepSeek版",
+      "bundleIdentifier": "com.nano.skydive",
+      "developerName": "nano-sketch",
+      "subtitle": "AI 看屏操作手机",
+      "localizedDescription": "Skydive 的第三方构建版，让 AI 看屏幕并跨应用操作手机，改用 DeepSeek 视觉接口、英文界面。需 ChatGPT 的 Skydive 权限与 iOS 27，非官方发行。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/nano-sketch.png?size=256",
+      "tintColor": "#B2BC29",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.30.0",
+          "buildVersion": "76",
+          "date": "2026-12-24T01:53:20Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/nano-sketch/skydive-deepseek/releases/download/build-1/Skydive-DeepSeek-unsigned.ipa",
+          "size": 16194589,
+          "minOSVersion": "27.0",
+          "buildNumber": "76"
+        }
+      ]
+    },
+    {
       "name": "Sonalis",
       "bundleIdentifier": "io.github.giulio177.sonalis",
       "developerName": "giulio177",
@@ -9220,6 +9486,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.11",
+          "date": "2026-12-24T02:28:28Z",
+          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.11/StarScout-iOS-1.0.11-unsigned.ipa",
+          "size": 4365600,
+          "localizedDescription": "## 1.0.11 —— 在线翻译再提速（手机 / TV 同一条链路）\r\n\r\n### 这次改了什么（只动取译文的链路，UI 与使用习惯零改动）\r\n- **MyMemory 优先**：免 key、国内直连、CORS `*`；单请求 ≤500 字，超长或失败自动回落 Google\r\n- **六路并发**：README 段落与长段落内切片从「一次一个」改成有界并发 6，结果按原顺序拼回\r\n- **429 整段冷却**：撞到 429/403 或额度告警就冷却 10 分钟，不再逐块白撞一次\r\n- **通道探测**：启动后空闲探一次 MyMemory，结论存本地 30 分钟，详情页第一段不再先等一次失败\r\n- **切片 450 → 480 字**：贴近 MyMemory 500 字上限，块数少约 6%\r\n- **片缓存改内容寻址**：同一句跨仓库、跨版本命中同一条缓存\r\n- **网络更从容**：在线翻译超时 2.2s → 3.2s；失败冷却从「连挂 2 次歇 10 分钟」调整为「首次歇 90 秒、连挂 3 次才 10 分钟」\r\n- **TV 版同步**：TV 内核此前只有 Google 一条通道、1000 字一块、纯串行，本次与手机端对齐（界面与遥控器逻辑未动）\r\n\r\n### 实测（本地注入固定延迟：MyMemory 400ms / Google 700ms，2910 字 README，12 ",
+          "minOSVersion": "15.6"
+        },
+        {
           "version": "1.0.9",
           "date": "2026-12-24T01:12:59Z",
           "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.9/StarScout-iOS-1.0.9-unsigned.ipa",
@@ -9233,14 +9507,6 @@
           "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.8/StarScout-iOS-1.0.8-unsigned.ipa",
           "size": 4355505,
           "localizedDescription": "搜索页时间筛选修正：24 小时 / 近 7 天 / 近 30 天 / 近 1 年 统一按「最近发版」计算，窗口越宽结果只会更多；单次检索打满 150 条时标题行会标注上限。含发现页改版（简介并入启动欢迎语，3 秒自动收起）与可选 GitHub 登录。\r\n\r\n安装包：iOS 为免签名 IPA，Android 手机为通用 APK，Android TV 为专用 APK（TV 版本次同步：设置与关于里的版本号改为跟随 RELEASE，最近更新榜单与搜索排序按发版时间、越新越靠前；界面布局与遥控器操作未改动）。",
-          "minOSVersion": "15.6"
-        },
-        {
-          "version": "1.0.5",
-          "date": "2026-12-23T23:02:22Z",
-          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.5/StarScout-iOS-1.0.5.ipa",
-          "size": 4350617,
-          "localizedDescription": "发现页分页修复版：计数与卡片同源，不再出现「共 16 个」只能划出 7 个；分类条目不多时首屏一次给全；只有真还有更多才显示「加载更多」，到底显示「已显示 N 个 · 这就是全部了」。另把「最新」改为按创建时间排、缺失日期沉底。版本 1.0.5（iOS build 3），iOS 为免签名 IPA，Android 为通用 APK。",
           "minOSVersion": "15.6"
         }
       ]
@@ -9935,6 +10201,44 @@
       }
     },
     {
+      "name": "Uaena Music",
+      "bundleIdentifier": "app.uaena.music",
+      "developerName": "IU19930516YPF",
+      "subtitle": "原生音乐客户端",
+      "localizedDescription": "原生 SwiftUI 音乐客户端，封面流、逐字歌词与封面取色播放页，适配 iPhone 与 iPad。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/IU19930516YPF.png?size=256",
+      "tintColor": "#3244CC",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.27",
+          "date": "2026-12-14T19:53:23Z",
+          "downloadURL": "https://github.com/IU19930516YPF/uaena-music/releases/download/v0.6.27/UaenaMusic-0.6.27-iPad.ipa",
+          "size": 23653820,
+          "localizedDescription": "Uaena Music 0.6.27（构建 129）",
+          "minOSVersion": "16.0",
+          "buildVersion": "129",
+          "buildNumber": "129"
+        },
+        {
+          "version": "0.6.26",
+          "date": "2026-12-14T19:03:47Z",
+          "downloadURL": "https://github.com/IU19930516YPF/uaena-music/releases/download/v0.6.26/UaenaMusic-0.6.26-iPad.ipa",
+          "size": 23648084,
+          "localizedDescription": "Uaena Music 0.6.26（构建 128）\n\n- 修复切出去再回来黑屏：iPad scenePhase 回前台不更新时用 UIKit 通知兜底重建内容层与背景层；开屏层回前台强制撤掉，不再盖住首页。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.6.25",
+          "date": "2026-12-14T17:35:54Z",
+          "downloadURL": "https://github.com/IU19930516YPF/uaena-music/releases/download/v0.6.25/UaenaMusic-0.6.25-iPad.ipa",
+          "size": 23643458,
+          "localizedDescription": "Uaena Music 0.6.25（构建 127）\n\n- 修复切出去再回来黑屏：进过后台再回前台时重建内容层，界面正常显示，不用杀掉重开。其他功能不动。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Unbound",
       "bundleIdentifier": "com.hammerandchisel.discord",
       "developerName": "marioparaschiv / Unbound contributors",
@@ -10264,6 +10568,44 @@
       }
     },
     {
+      "name": "VideoParse 快析",
+      "bundleIdentifier": "com.videoparse.kxqp",
+      "developerName": "yr123466",
+      "subtitle": "无水印视频解析",
+      "localizedDescription": "无水印视频解析工具，粘贴分享链接解析视频、图集与背景音乐，可预览、下载与收藏，走第三方公开接口。需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/yr123466.png?size=256",
+      "tintColor": "#D12799",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-22T11:49:00Z",
+          "downloadURL": "https://github.com/yr123466/VideoParse-iOS/releases/download/v1.6.0/VideoParse-unsigned.ipa",
+          "size": 779271,
+          "localizedDescription": "- 移除两条明文解析线路，作者主页和媒体加载仅使用 HTTPS。\n- 点击抖音头像或昵称进入作者主页，支持收藏作者、连续加载和批量下载。\n- 封面取色、原生玻璃控件、素材分组与双指缩放、滑动多选和独立下载中心。\n- 新增系统后台下载、断点恢复、动态岛和锁屏实时活动、前台完成触感。\n- 系统分享面板可直接使用内置综合接口解析链接。视频可裁切片段、选择封面后保存为实况，图集可批量保存到相册。\n- 自签请保留并签署 QuickShare 和 ProgressWidget 两个扩展。实时活动需开启系统权限，断点续传取决于媒体服务器。\n\n---\n未签名 IPA · 构建 11 · 提交 6f3b586 · 大小 764K\n安装：用 eSign / AltStore / Sideloadly 导入本 IPA 自签。",
+          "minOSVersion": "26.0",
+          "buildVersion": "11",
+          "buildNumber": "11"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-12-22T10:44:55Z",
+          "downloadURL": "https://github.com/yr123466/VideoParse-iOS/releases/download/v1.5.0/VideoParse-unsigned.ipa",
+          "size": 658806,
+          "localizedDescription": "- iOS 26 原生玻璃标签栏、解析面板、素材网格、平台搜索与分组设置。\n- 新增抖音原画、抖音专线和作者作品分页，支持筛选、多选和批量下载。\n- 增加本地下载文件分享、删除，兼容更多图集数据格式。\n\n---\n未签名 IPA · 构建 10 · 提交 a9855d2 · 大小 644K\n安装：用 eSign / AltStore / Sideloadly 导入本 IPA 自签。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2026-11-17T00:49:17Z",
+          "downloadURL": "https://github.com/yr123466/VideoParse-iOS/releases/download/v1.4.1/VideoParse-unsigned.ipa",
+          "size": 656084,
+          "localizedDescription": "- 实况照片本地合成：从视频取关键帧 + 写入配对元数据（assetIdentifier），彻底修复保存失败（PHPhotosErrorDomain 330）\n- 新增单张保存：查看器顶栏按钮，普通图存相册、实况图存为真正的 Live Photo\n- 液态玻璃 Dock 支持按住放大提起 + 左右拖动切换，液体形变与松手吸附\n- 更新检测新增「软件源线路」：GitHub 官方直连 / 国内加速镜像，切换后立即重检\n- 图集卡片图片改为完整显示，不再裁切\n- 查看器顶栏按钮改深色磨砂底，浅色图片上也清晰\n\n---\n未签名 IPA · 构建 9 · 提交 8a491b6 · 大小 644K\n安装：用 eSign / AltStore / Sideloadly 导入本 IPA 自签。",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "WCLab",
       "bundleIdentifier": "com.huami.wclab",
       "developerName": "huami1314",
@@ -10338,6 +10680,26 @@
           "size": 35191242,
           "localizedDescription": "Introducing WorkTweaks v10.0\r\n\r\nNew:\r\n- Camera Features — 22 camera switches in its own menu, including the iOS 26 pill Camera layout. 17 are free, only 5 are Plus/Pro: Live histogram, Single shot on timer (no 10-burst), Dual front & rear video, Auto Smart Framing, and Personal Photographer mode. Telephoto zoom PIP and Preserve all Camera settings are free\r\n- Backup Thermal can now be shared as a file and imported back after a revoke/reinstall, so Enable Thermal can work again. The existing backup system is unchanged\r\n- Google login in the app — redeem your code on the website first, then Plus",
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "WowType",
+      "bundleIdentifier": "app.wowtype.ios",
+      "developerName": "INymph",
+      "subtitle": "拼音输入法第三方构建",
+      "localizedDescription": "WowType 拼音输入法的 iOS 第三方构建版，长句整句输入、容错纠正与个人词频学习。非上游官方发行。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/INymph.png?size=256",
+      "tintColor": "#90D029",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "16.6",
+          "date": "2026-12-23T17:45:00Z",
+          "downloadURL": "https://github.com/INymph/wowtype-ios-build/releases/download/ios-v0.7.18-unsigned.1/WowType-iOS-16.6-unsigned.ipa",
+          "size": 48784335,
+          "localizedDescription": "基于 Gloridust/WowType v0.7.18 核心的 iOS 16.6+ 原生适配（Swift/UIKit + Rust 静态库，arm64，未签名，需自备证书签名安装）。\n\n- 离线雾凇拼音词库 + 全拼/简拼候选、中英切换、符号/数字面板\n- IPA SHA-256: 936f7623b8668fd5a8c49dee96adfd5b211fe604091671b8aa958ddc3a993649\n- 构建 run: https://github.com/INymph/wowtype-ios-build/actions/runs/51394164230",
+          "minOSVersion": "16.6"
         }
       ]
     },
@@ -10528,6 +10890,28 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/walking-active.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/settings.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/privacy.webp"
+      ]
+    },
+    {
+      "name": "WTMate",
+      "bundleIdentifier": "com.lcs.wtmate",
+      "developerName": "Lorroin",
+      "subtitle": "多平台无水印下载",
+      "localizedDescription": "纯原生 SwiftUI 无水印下载器，粘贴抖音、快手、小红书、哔哩哔哩、微博等分享链接，解析原始视频、图集与音频存入相册，无后端、解析在本机完成。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Lorroin.png?size=256",
+      "tintColor": "#C9BA2A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.1",
+          "date": "2026-12-08T02:01:11Z",
+          "downloadURL": "https://github.com/Lorroin/WTMate/releases/download/v1.7.1/WTMate-unsigned.ipa",
+          "size": 892193,
+          "localizedDescription": "未签名 IPA，**不能直接安装**。装之前先选一种方式：\n\n- **TrollStore**（iOS 14.0–16.6.1 / 17.0）：传到手机直接用 TrollStore 打开，无需签名\n- **爱思助手 / Sideloadly**：拖入 ipa，填 Apple ID，Start\n- **自己 codesign**：仓库里有 sign.sh\n\n`WTMate-unsigned.ipa` · 872K · SHA256 `70f306ad683ccebd49b3429c391ba87fd1785d2d5579fc458877127ecf21a17a`\n\n完整说明见 https://github.com/Lorroin/WTMate#二把-ipa-装到-iphone",
+          "minOSVersion": "16.0",
+          "buildVersion": "17",
+          "buildNumber": "17"
+        }
       ]
     },
     {
@@ -10935,6 +11319,48 @@
       ]
     },
     {
+      "name": "亨泰之神",
+      "bundleIdentifier": "com.guoapp.app",
+      "developerName": "chiggaluo",
+      "subtitle": "成人多板块聚合客户端",
+      "localizedDescription": "成人向多板块聚合客户端，整合音声、漫画、视频、GAL 与 EPUB 阅读，基于小果影视的站源工具链重构。仅限成年人。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/chiggaluo.png?size=256",
+      "tintColor": "#28CC54",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.1.18",
+          "date": "2026-12-24T02:11:08Z",
+          "downloadURL": "https://github.com/chiggaluo/the-god-of-hentai/releases/download/hengtai-2.1.18-139/hengtai-2.1.18%2B139-ios-unsigned.ipa",
+          "size": 65522188,
+          "buildVersion": "139",
+          "buildNumber": "139",
+          "localizedDescription": "亨泰之神 2.1.18+139 自动构建发布。包含 iOS 未签名 IPA 与 Windows 便携版 zip。",
+          "minOSVersion": "15.5"
+        },
+        {
+          "version": "2.1.17",
+          "date": "2026-12-24T01:12:02Z",
+          "downloadURL": "https://github.com/chiggaluo/the-god-of-hentai/releases/download/hengtai-2.1.17-138/hengtai-2.1.17%2B138-ios-unsigned.ipa",
+          "size": 65491505,
+          "buildVersion": "138",
+          "buildNumber": "138",
+          "localizedDescription": "亨泰之神 2.1.17+138 自动构建发布。包含 iOS 未签名 IPA 与 Windows 便携版 zip。",
+          "minOSVersion": "15.5"
+        },
+        {
+          "version": "2.1.7",
+          "date": "2026-12-23T04:40:46Z",
+          "downloadURL": "https://github.com/chiggaluo/the-god-of-hentai/releases/download/hengtai-2.1.7-127/hengtai-2.1.7%2B127-ios-unsigned.ipa",
+          "size": 65372344,
+          "buildVersion": "127",
+          "buildNumber": "127",
+          "localizedDescription": "亨泰之神 2.1.7+127 自动构建发布。包含 iOS 未签名 IPA 与 Windows 便携版 zip。",
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "仪表投屏 DashCast",
       "bundleIdentifier": "local.tds.carkit",
       "developerName": "shaoqilan",
@@ -11117,6 +11543,44 @@
           "minOSVersion": "17.0",
           "buildVersion": "1",
           "buildNumber": "1"
+        }
+      ]
+    },
+    {
+      "name": "壁纸坊",
+      "bundleIdentifier": "wb.uniusc8301.tool7",
+      "developerName": "zylovehh",
+      "subtitle": "动态壁纸编辑器",
+      "localizedDescription": "在 iPhone 和 iPad 上制作动态壁纸：分图层排锁屏、解锁、桌面等状态，加动画与特效，导出 .tendies 壁纸包。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zylovehh.png?size=256",
+      "tintColor": "#A7CE30",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.9",
+          "date": "2026-12-24T01:03:45Z",
+          "downloadURL": "https://github.com/zylovehh/tendies-editor-ipad/releases/download/v1.1.9/TendiesEditor-unsigned.ipa",
+          "size": 6046600,
+          "localizedDescription": "修无陀螺仪包误显示深景、版本牌只留主页、设备切换改图标、同版本不提示更新。",
+          "minOSVersion": "16.0",
+          "buildVersion": "87",
+          "buildNumber": "87"
+        },
+        {
+          "version": "1.1.8",
+          "date": "2026-12-23T19:05:46Z",
+          "downloadURL": "https://github.com/zylovehh/tendies-editor-ipad/releases/download/v1.1.8/TendiesEditor-unsigned.ipa",
+          "size": 7458768,
+          "localizedDescription": "一键深景、涂抹划线指定区域、整体四色渐变界面、导出与预览修复。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.1.6",
+          "date": "2026-12-21T15:48:44Z",
+          "downloadURL": "https://github.com/zylovehh/tendies-editor-ipad/releases/download/v1.1.6/TendiesEditor-unsigned.ipa",
+          "size": 8203217,
+          "localizedDescription": "网页预览、导出修复、换新 origin 防旧界面、字号封顶。",
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -11674,6 +12138,44 @@
           "minOSVersion": "15.0",
           "buildVersion": "1",
           "buildNumber": "1"
+        }
+      ]
+    },
+    {
+      "name": "盒签",
+      "bundleIdentifier": "cn.heybox.checkin",
+      "developerName": "dzt4y8b8mm-rgb",
+      "subtitle": "小黑盒每日签到",
+      "localizedDescription": "小黑盒、哔哩哔哩、米游社每日签到工具，纯本地运行、凭据存本机钥匙串，支持多账号与快捷指令定时执行。由 Android 版移植，代码由 AI 生成、作者真机验证。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/dzt4y8b8mm-rgb.png?size=256",
+      "tintColor": "#7835C9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.16.4",
+          "date": "2026-12-23T17:39:11Z",
+          "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.16.4/HeyboxCheckin-v0.16.4-unsigned.ipa",
+          "size": 1936756,
+          "localizedDescription": "## 0.16.4\n\n**执行进度 / 记录 / 实时活动 / 日志 一起收**\n\n- 首页一键执行：正在跑的账号右侧转圈，还没轮到的显示「等待」。\n- 修「记录」页明明有历史却写「还没有记录」：以前只查今天，今天没跑就当成没记录；现在回退显示最近一次的日期和完成度。同时给记录解码加了容错，旧结构缺字段不会让整批历史读不出来。\n- 小黑盒「连续 / 本月 / 最近七天」按开启的任务判定，关掉分享任务不再让那几天算作没完成。\n- 详情页图标和完成度统一：今天已确认完成的项，重跑失败也画绿勾，不再出现「3/3」配红叉、右边还写「已完成」。\n- B站分享返回 `-403 账号异常,操作失败` 按「今天已分享过」处理（重复分享同一视频 B 站就这么回），不再标失败。\n- 锁屏实时活动只在到达或超过设定提醒时间才出现；白天手动执行完没做完，不再往锁屏留一条。\n- 删掉设置里「签到提醒 → 现在检查一次」按钮。\n- 修「查看运行日志」一片空白：十几万字符塞进一个 Text 渲染不出来，改成逐行渲染、显示最近 800 行，完整内容仍可复制或分享文件。\n\n未签名 IPA，用 SideStore / AltStore / Feather 签名安装。",
+          "minOSVersion": "16.1",
+          "buildVersion": "53",
+          "buildNumber": "53"
+        },
+        {
+          "version": "0.16.0",
+          "date": "2026-12-23T14:46:23Z",
+          "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.16.0/HeyboxCheckin-v0.16.0-unsigned.ipa",
+          "size": 1924019,
+          "localizedDescription": "## 0.16.0\n\n**恢复任务开关 + 完成度按开启任务计**\n\n- 「账号」页点进详情页可以逐项开关任务：小黑盒三个分享任务、B站三/四项、米游社五项。首页（今天）点进去保持只读，只看状态，避免误触。\n- 完成度统一成“开几个任务，分数就是几”：分母 = 已开启任务 − 今天判定不适用的任务（B站没开大会员的「大会员权益」、米游社没绑角色或没接 ltoken 的游戏）。首页平台卡之前漏剔了不适用的项，这次一起修。\n- 关掉的任务不执行、也不进分母；重新打开立即恢复，不需要重登。\n\n未签名 IPA，用 SideStore / AltStore / Feather 签名安装。\nSHA256 见下方附件 digest。",
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "0.15.9",
+          "date": "2026-12-23T13:59:12Z",
+          "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.15.9/HeyboxCheckin-v0.15.9-unsigned.ipa",
+          "size": 1912141,
+          "localizedDescription": "## 改进\n\n- **下载中再点「下载到本地」会先问一句**：现在会写明正在下哪个包、下到几成，让你选「中断并重新下载」还是「继续当前下载」。以前只会静默失败或顶掉当前任务。\n- 「发现新版本」弹窗在下载中打开时，按钮变成「重新下载（会中断当前）」，正文也会提示当前正在下的文件。\n- 中断流程是先把旧任务取消、等它的回调清干净再开新的，不会出现两个下载互相覆盖进度。\n\n## 安装\n\n未签名 IPA，用 SideStore / AltStore / Feather 等签名安装。",
+          "minOSVersion": "16.1"
         }
       ]
     },
