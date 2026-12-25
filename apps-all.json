@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，345 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，361 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -682,6 +682,36 @@
       }
     },
     {
+      "name": "Antigravity 汉化版",
+      "bundleIdentifier": "com.google.Antigravity",
+      "developerName": "Zwbfpm4s7w-afk",
+      "subtitle": "汉化与自签修复版",
+      "localizedDescription": "Google Antigravity iOS 的第三方汉化修复版，全界面简体中文，修复自签后 Google 登录报错与文件上传问题，非 Google 官方发行。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Zwbfpm4s7w-afk.png?size=256",
+      "tintColor": "#9BCA34",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-22T06:30:55Z",
+          "downloadURL": "https://github.com/Zwbfpm4s7w-afk/antigravity-ios-sideload-fix/releases/download/v1.1.0/Antigravity_1.1_zh-CN_sideload_fixed.ipa",
+          "size": 45900085,
+          "localizedDescription": "## Antigravity iOS 1.1 简体中文汉化 & 自签登录修复版\n\n- **适用版本**：Antigravity for iOS `v1.1 (build 1110.4)`\n- **更新内容**：\n  - ✅ 同步升级至官方 `v1.1 (build 1110.4)`\n  - ✅ 完整简体中文汉化（1,154 条本地化词条，包含 1.1 新增界面文案、系统权限提示与全子组件 `zh-Hans` 适配）\n  - ✅ 修复未越狱自签 Google 登录 `code=14: The account's details could not be loaded.` 报错（7 处 Keychain 补丁全部自动适配）\n  - ✅ **免改 Bundle ID 修复文件上传**：内置纯二进制 `UIDocumentPickerViewController` (`asCopy: YES`) 启动 Hook，无需修改 Bundle ID 即可正常选择并上传文件；同时也兼容修改 Bundle ID 后的 Google 登录\n  - ✅ 已彻底剥离原版 `_CodeSignature`、`SC_Info`（FairPlay DRM 元数据）、`iTunesMetadata.plist` 与 `META-INF`，不含任何个人账号或签名证书信息\n\n### 安装与签名注意事项\n1. 下载下方 ",
+          "minOSVersion": "26.0",
+          "buildVersion": "1110.4",
+          "buildNumber": "1110.4"
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-22T06:04:58Z",
+          "downloadURL": "https://github.com/Zwbfpm4s7w-afk/antigravity-ios-sideload-fix/releases/download/v1.0.0/Antigravity_1.0_zh-CN_sideload_fixed.ipa",
+          "size": 45451746,
+          "localizedDescription": "## Antigravity iOS 1.0 简体中文汉化 & 自签登录修复版\n\n- **适用版本**：Antigravity for iOS `v1.0 (build 964.4)`\n- **主要特性**：\n  - ✅ 全界面简体中文汉化\n  - ✅ 修复未越狱自签 Google 登录 `code=14: The account's details could not be loaded.` 报错\n  - ✅ **免改 Bundle ID 修复文件上传**：内置纯二进制 `UIDocumentPickerViewController` (`asCopy: YES`) 启动 Hook，无需修改 Bundle ID 即可正常选择并上传文件；同时也兼容修改 Bundle ID 后的 Google 登录\n  - ✅ 已彻底清理原版 `_CodeSignature` 与 `SC_Info`（FairPlay DRM 元数据），不含任何个人账号或签名证书信息\n\n### 安装与签名注意事项\n1. 下载下方 `Antigravity_1.0_zh-CN_sideload_fixed.ipa`\n2. 导入 **全能签（ESign）/ SideStore / Sideloadly / AltStore** 等签名工具重签安装（如提示扩展权限冲突，勾选「移除应用扩展」）\n3. 无论保留原 `Bundl",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Antunes",
       "bundleIdentifier": "com.antunes.app",
       "developerName": "Anyu1014",
@@ -720,6 +750,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/images/explore.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/images/radio.webp"
+      ]
+    },
+    {
+      "name": "Aperature",
+      "bundleIdentifier": "com.txslicknick.aperature",
+      "developerName": "txslicknick",
+      "subtitle": "影音站点原生客户端",
+      "localizedDescription": "aperature.lol 的 iPhone 原生客户端，WKWebView 加 mpv 播放内核，包由 GitHub 云端构建发布。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/txslicknick.png?size=256",
+      "tintColor": "#6B31D7",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.128",
+          "date": "2026-12-25T00:53:45Z",
+          "downloadURL": "https://github.com/txslicknick/aperature-ios/releases/download/v1.0.128/Aperature-iOS.ipa",
+          "size": 13450628,
+          "localizedDescription": "iPhone: a file its server refuses is tried again, on the same episode; a lower quality no longer jumps to the next episode",
+          "minOSVersion": "16.0",
+          "buildVersion": "128",
+          "buildNumber": "128"
+        },
+        {
+          "version": "1.0.127",
+          "date": "2026-12-23T12:01:09Z",
+          "downloadURL": "https://github.com/txslicknick/aperature-ios/releases/download/v1.0.127/Aperature-iOS.ipa",
+          "size": 13446695,
+          "localizedDescription": "iPhone: asks over the player before the daily downtime whether to download enough to keep watching; saved episodes go into the player's list",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.125",
+          "date": "2026-12-15T20:48:04Z",
+          "downloadURL": "https://github.com/txslicknick/aperature-ios/releases/download/v1.0.125/Aperature-iOS.ipa",
+          "size": 13419861,
+          "localizedDescription": "iPhone 1.0.125: Boost clean up to 400% — our own MPVKit with FFmpeg's limiter and compressor, the Windows chain with the gain first and an oversampled limiter at -1.5 dBFS last",
+          "minOSVersion": "16.0"
+        }
       ]
     },
     {
@@ -1165,6 +1233,28 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "AZCar 零控",
+      "bundleIdentifier": "com.azcar.lingkong",
+      "developerName": "DaZuiZZZZ",
+      "subtitle": "零跑车伴联动客户端",
+      "localizedDescription": "AZCar 车伴的原生联动客户端，扫码配对后可远程开关哨兵、看四路实时画面、查车况与哨兵事件。仅发布包仓库。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/DaZuiZZZZ.png?size=256",
+      "tintColor": "#C69B24",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.5.3",
+          "date": "2026-12-24T21:04:07Z",
+          "downloadURL": "https://github.com/DaZuiZZZZ/AZCarZero/releases/download/v2.5.3/AZCarZero-2.5.3.ipa",
+          "size": 1106102,
+          "localizedDescription": "首个 iOS 原生版本 SideStore 源发布。\n\n- 扫码 / 6 位绑定码配对 AZCar 车伴\n- 远程哨兵开关（guard.sentry_on 深浅图标）\n- 四路远程看车 + 单路 2×2 象限放大（单次 3 分钟）\n- 车况/能耗快照、最近哨兵事件、720p 事件原图自动补图与缩放\n- 哨兵异常告警每 3 秒轮询 + 本地通知（非 APNs）\n\n源地址：https://dazuizzzz.github.io/AZCarZero/source.json\n主页：https://dazuizzzz.github.io/AZCarZero/\n说明：IPA 为未签名 arm64 构建，由 SideStore 在本机重签安装。",
+          "minOSVersion": "15.0",
+          "buildVersion": "253",
+          "buildNumber": "253"
+        }
+      ]
     },
     {
       "name": "Bangumi",
@@ -2104,6 +2194,44 @@
           "size": 17498838,
           "localizedDescription": "### 新增\n\n- 长引用先收起：回复和 Markdown 私信开头的长引用先显示最多三行，方便直接看到新内容。轻点「展开引用」可查看完整图文。\n- 高亮定位到的回复：从通知、回复列表或链接跳到某一楼，或从对话回到原楼时，左侧的橙色竖线和高亮楼号会标出这条回复。\n- 回复树：在「设置 → 抢先体验 → 实验性」里打开后，轻点楼层下的回复数查看对话，首楼较长时可展开全文。也可以在「更多」里切到树形模式。两者默认向后预加载 3 页，可调整页数或关闭预加载。\n- 查看 NQ 和 TQ 测评：轻点 NodeQuality 或 TcpQuality 的报告链接，分项查看测评。可以复制当前分项的文字，也可以打开原网页。\n- 实验性功能：在「设置 → 抢先体验 → 实验性」里设置回复树和测评预览，或为「猜你想搜」开启端侧模型。导入外部字体也从「字体与字号」移到了这里，已导入的字体仍在「字体与字号」里选用。\n\n### 修复\n\n- 从通知打开帖子：修复了在内屏打开通知后，靠近帖尾的回复会反复上下跳动的问题。\n- 同步回复数：读到帖尾或发出回复后，列表会同步回复数、最后回复人和时间。先前开始的刷新不会把这些信息改回去。\n- 树形模式下编辑和回帖：编辑预加载的回复后能看到新内容。从对话点楼号会回到原楼。翻页时发出回复，仍能读到期间新增的楼层。\n- 在预览里查看测评：在编辑器的预览里轻点 NQ 或 TQ ",
           "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
+      "name": "Crest",
+      "bundleIdentifier": "com.johndie.crest",
+      "developerName": "Jond-ie",
+      "subtitle": "本地音乐有声书播放器",
+      "localizedDescription": "本地音乐与有声书播放器，播手机里的 FLAC、DSD、Opus 等文件，无流媒体、无账号、无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Jond-ie.png?size=256",
+      "tintColor": "#3B90CE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-24T03:03:35Z",
+          "downloadURL": "https://github.com/Jond-ie/crest/releases/download/v1.2.1/Crest_1.2.1_Sideload_1.ipa",
+          "size": 6933260,
+          "localizedDescription": "**Crest 1.2.1: fixes for servers, linked folders and Now Playing.**\n\n### Fixed\n- WebDAV and UPnP songs didn't download or play in 1.2.0. Crest asked those servers for the wrong address.\n- Linked folders listed songs by file name, with no artist. Files already on the iPhone now show their own tags right away, and songs from a cloud or a WebDAV server take theirs as soon as they're downloaded ([#30](https://github.com/Jond-ie/crest/issues/30)).\n- Opus `.m4a` files had no cover ([#30](https://github.com/Jond-ie/crest/issues/30)).\n- Now Playing flashed black between songs with Background set to Bl",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-20T16:01:20Z",
+          "downloadURL": "https://github.com/Jond-ie/crest/releases/download/v1.2.0/Crest_1.2.0_Sideload_1.ipa",
+          "size": 6926547,
+          "localizedDescription": "**Crest 1.2.0: servers, media servers and linked folders, Classic, Key, and a cleaner engine.**\n\n### New\n- **Servers:** Settings → Servers adds Navidrome and other Subsonic servers, WebDAV folders and UPnP / DLNA media servers (Plex, Jellyfin, Emby, MiniDLNA, NAS). Songs join your library. Crest downloads the original file as a song plays, so Bit-Perfect, gapless and Automix work the same as with your own files.\n- **Linked folders:** Add Server → Folder in Files links a folder from Google Drive, Dropbox, OneDrive, iCloud Drive, an SMB share or a USB drive without copying it. Songs are copied i",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.9",
+          "date": "2026-12-08T06:26:49Z",
+          "downloadURL": "https://github.com/Jond-ie/crest/releases/download/v1.1.9/Crest_1.1.9_Sideload_1.ipa",
+          "size": 6224897,
+          "localizedDescription": "**Crest 1.1.9: audiobooks with chapters, a new Home, skin editing, and paste that works.**\n\n### New\n- **Audiobooks:** .m4b files get their own Books tab and stay out of your music lists. A book remembers its place, even when you switch to music for a while, and only finishing it clears that place.\n- **Chapters:** the player, mini player and Lock Screen show the chapter you're in, and the progress bar covers that chapter. ◀◀ and ▶▶ move between chapters. Up Next and Lyrics list the chapters.\n- **Book controls:** the skip buttons jump 15 s back and 30 s ahead, Sleep Timer has End of Chapter, and",
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -4349,6 +4477,28 @@
       ]
     },
     {
+      "name": "IconPull",
+      "bundleIdentifier": "com.iconpull.app",
+      "developerName": "ItsA13c",
+      "subtitle": "提取IPA图标工具",
+      "localizedDescription": "把 IPA 包里的应用图标全部提取成 PNG 保存，包括深色与着色版图标和 App Store 素材图。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ItsA13c.png?size=256",
+      "tintColor": "#BD223F",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-23T01:56:43Z",
+          "downloadURL": "https://github.com/ItsA13c/IconPull/releases/download/v1.0.0/IconPull.ipa",
+          "size": 117729,
+          "localizedDescription": "Unsigned IPA (iOS 17+). Install it with a sideloading tool that signs it for your device.",
+          "minOSVersion": "17.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        }
+      ]
+    },
+    {
       "name": "iDeck",
       "bundleIdentifier": "com.kuschqin.madeira.steamui",
       "developerName": "kuscholar",
@@ -5896,6 +6046,28 @@
       ]
     },
     {
+      "name": "LumenTV",
+      "bundleIdentifier": "cc.itsa13c.LumenTV",
+      "developerName": "ItsA13c",
+      "subtitle": "液态玻璃IPTV播放器",
+      "localizedDescription": "iOS 26 液态玻璃风格的原生 IPTV 播放器，支持 M3U/M3U8、Xtream Codes、节目单与画中画，需自备直播源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ItsA13c.png?size=256",
+      "tintColor": "#322DC2",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-24T23:36:16Z",
+          "downloadURL": "https://github.com/ItsA13c/LumenTV/releases/download/v1.0.0/LumenTV-1.0.0-unsigned.ipa",
+          "size": 2232611,
+          "localizedDescription": "## LumenTV v1.0.0 — iOS 26 Liquid Glass IPTV Streamer\n\nBuilt **unsigned** for **generic/platform=iOS** (`arm64`, MinimumOSVersion **26.0**).\n\n### Artifact\n- `LumenTV-1.0.0-unsigned.ipa` (unsigned `.ipa` containing `Payload/LumenTV.app`)\n- `LumenTV-1.0.0-unsigned.ipa.sha256` (SHA-256 checksum)\n\n### Sideloading\nInstall using your preferred signer:\n- **SideStore / AltStore**\n- **Feather / ESign**\n- **TrollStore** (on supported versions)\n- **LiveContainer**\n\n### Highlights\n- Native **iOS 26 Liquid Glass** interface (`glassEffect`, `GlassEffectContainer`, `tabViewBottomAccessory`, `tabBarMinimizeBe",
+          "minOSVersion": "26.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "LumiTV",
       "bundleIdentifier": "com.liuying.ios",
       "developerName": "m17y",
@@ -5928,6 +6100,44 @@
           "size": 4751664,
           "localizedDescription": "**Full Changelog**: https://github.com/m17y/LumiTV/compare/v1.2.18...v1.2.19",
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Lyrenne",
+      "bundleIdentifier": "com.lyrenne.ipad",
+      "developerName": "Doctordefector",
+      "subtitle": "iPad音乐播放器",
+      "localizedDescription": "Lyrenne 的 iPad 移植版，YouTube Music 第三方播放器，可登录自己的账号看推荐、歌单与资料库，非官方应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Doctordefector.png?size=256",
+      "tintColor": "#BD22BB",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-24T22:07:08Z",
+          "downloadURL": "https://github.com/Doctordefector/Lyrenne-iPad/releases/download/v0.6.0/Lyrenne-0.6.0.ipa",
+          "size": 1575638,
+          "localizedDescription": "Sideload with Sideloadly or AltStore/SideStore; the IPA is signed ad hoc and your sideloading app signs it as you.\n\n- **Give your playlists their own cover.** Open one of your playlists, tap ⋯, then Change cover. Pick a picture, drag and pinch it into the square, and save. It goes to YouTube, so your other devices show it too. Remove cover brings the old one back.\n- **Creating playlists and adding songs to them works again.** YouTube changed what it accepts this month and was refusing both.\n- **Playlists list only your songs.** Short playlists of your own also showed YouTube's suggestions as i",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "0.5.0",
+          "date": "2026-12-07T10:50:12Z",
+          "downloadURL": "https://github.com/Doctordefector/Lyrenne-iPad/releases/download/v0.5.0/Lyrenne-0.5.0.ipa",
+          "size": 1511854,
+          "localizedDescription": "Sideload with Sideloadly or AltStore/SideStore; the IPA is signed ad hoc and your sideloading app signs it as you.\n\n- **Up next, Lyrics, Recent.** On Now Playing, the lyrics card and the Up next card are one card with three tabs. Edit opens the whole queue.\n- **A new mini player in narrow windows.** In Slide Over or a narrow split, the mini player is a card: cover, title and like, a gold seek bar you can drag, and previous, play, next plus one button you choose (lyrics, up next, shuffle or repeat; long press the card or Settings). Swipe it down to fold it to one line, tap to bring it back.\n- *",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.2",
+          "date": "2026-12-01T16:51:47Z",
+          "downloadURL": "https://github.com/Doctordefector/Lyrenne-iPad/releases/download/v0.4.2/Lyrenne-0.4.2.ipa",
+          "size": 1436847,
+          "localizedDescription": "Sideload with Sideloadly or AltStore/SideStore; the IPA is signed ad hoc and your sideloading app signs it as you.\n\n- **The lyrics card on the player scrolls.** Scroll through the whole song right on the player and tap a line to jump there. It goes back to following the song a few seconds after you let go. Tap the Lyrics header for full screen, like before.",
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -7479,6 +7689,44 @@
       ]
     },
     {
+      "name": "Phonebox for iOS",
+      "bundleIdentifier": "net.oxog.phonebox.ios",
+      "developerName": "boyjeffrey95698-lgtm",
+      "subtitle": "桌面信息面板第三方构建",
+      "localizedDescription": "Phonebox 桌面信息面板的 iOS 第三方构建版，把旧设备变成桌面信息面板，内置绝区零主题，非上游官方发行。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/boyjeffrey95698-lgtm.png?size=256",
+      "tintColor": "#3BB42B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.7",
+          "date": "2026-12-23T18:45:09Z",
+          "downloadURL": "https://github.com/boyjeffrey95698-lgtm/Phonebox-for-iOS/releases/download/v0.1.7/Phonebox-for-iOS-0.1.7-unsigned.ipa",
+          "size": 6880634,
+          "localizedDescription": "**Phonebox for iOS 0.1.7（unsigned / 未签名，experimental）**\n\n由 `.github/workflows/ios-ipa.yml` 在 GitHub 的 macOS runner 上从上游源码编译，并叠加内置的绝区零（ZZZ）主题，未做任何签名。\n\n| 项目 | 值 |\n|---|---|\n| 上游提交 | [`1d4a1d3`](https://github.com/ersinkoc/phonebox/commit/1d4a1d3)（2026-12-23） |\n| 版本 | 0.1.7 |\n| 应用名称 | Phonebox for iOS |\n| Bundle ID | `net.oxog.phonebox.ios` |\n| 系统 | iPhone / iPad，iOS 15.0+ |\n| 体积 | 7.0M |\n| SHA-256 | `011b60ffda905ef529b571b59b6fb7742c1ffab27154b2d20c2f6ecdec8979a7` |\n\n### 绝区零（ZZZ）主题\n\n- 手机端切换：在「所有页面」顶部点「主题 → 绝区零版」进入；绝区零主页右上角点「原版」返回。\n- 包含 4 个全屏页面：ZZZ Home、额度、音像店、委托；字体、脚本与占位素材均已内嵌，不需要电脑上的 Python 桥接",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "0.1.5",
+          "date": "2026-12-23T17:45:16Z",
+          "downloadURL": "https://github.com/boyjeffrey95698-lgtm/Phonebox-for-iOS/releases/download/v0.1.5/PhoneBox-0.1.5-unsigned.ipa",
+          "size": 6877590,
+          "localizedDescription": "**PhoneBox iOS 0.1.5（unsigned / 未签名，experimental）**\n\n由 `.github/workflows/ios-ipa.yml` 在 GitHub 的 macOS runner 上从上游源码编译，并叠加内置的绝区零（ZZZ）主题，未做任何签名。\n\n| 项目 | 值 |\n|---|---|\n| 上游提交 | [`073f32a`](https://github.com/ersinkoc/phonebox/commit/073f32a)（2026-12-23） |\n| 版本 | 0.1.5 |\n| Bundle ID | `net.oxog.phonebox.ios` |\n| 系统 | iPhone / iPad，iOS 15.0+ |\n| 体积 | 6.6M |\n| SHA-256 | `f8227a771dbaca77655c204ccf25596d295d81f43645f75420e916a44a230eee` |\n\n### 绝区零（ZZZ）主题\n\n- 手机端切换：在「所有页面」顶部点「主题 → 绝区零版」进入；绝区零主页右上角点「原版」返回。\n- 包含 4 个全屏页面：ZZZ Home、额度、音像店、委托；字体、脚本与占位素材均已内嵌，不需要电脑上的 Python 桥接服务。\n- 限制：无桥接时音像店显示离线模拟播放（没有声音）；私",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.4",
+          "date": "2026-12-23T16:33:20Z",
+          "downloadURL": "https://github.com/boyjeffrey95698-lgtm/Phonebox-for-iOS/releases/download/v0.1.4/PhoneBox-0.1.4-unsigned.ipa",
+          "size": 4989390,
+          "localizedDescription": "**PhoneBox iOS 0.1.4（unsigned / 未签名，experimental）**\n\n由  在 GitHub 的 macOS runner 上从上游源码编译，未做任何签名。\n\n| 项目 | 值 |\n|---|---|\n| 上游提交 | [](https://github.com/ersinkoc/phonebox/commit/60c5684)（2026-12-23） |\n| 版本 | 0.1.4 |\n| Bundle ID |  |\n| 系统 | iPhone / iPad，iOS 15.0+ |\n| 体积 | 4.8M |\n| SHA-256 |  |\n\n### 上游变更（最近提交）\n\n- Docs: list Dekko in the community add-ons (#2308)\n- Notifications can be spoken, behind a switch that is off by default (#2292)\n- Warn when the panel config cannot be cached (#2303)\n- Custom HTML: send only the changed push item to a frame (#2298)\n- Basalt widget: the engine's own numbers",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "PicaComic",
       "bundleIdentifier": "com.github.pacalini.picaComic",
       "developerName": "ccbkv",
@@ -8101,6 +8349,44 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "Polaris",
+      "bundleIdentifier": "app.polaris.ios",
+      "developerName": "capbeard",
+      "subtitle": "开源应用与侧载雷达",
+      "localizedDescription": "开源应用与侧载雷达，聚合 GitHub 上的开源 iOS 应用与可侧载项目，方便发现和追踪新应用与新版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/capbeard.png?size=256",
+      "tintColor": "#33C18A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.3.3",
+          "date": "2026-12-24T15:45:09Z",
+          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.3.3/polaris-v0.3.3-unsigned.ipa",
+          "size": 7359440,
+          "localizedDescription": "## 版本信息\n\n- 应用名称：Polaris（开源应用与侧载雷达）\n- 版本号：`v0.3.3`（Tag：`ipa-v0.3.3`）\n- 附件：`polaris-v0.3.3-unsigned.ipa`（未签名 IPA）\n- 文件大小：7.02 MB（7359440 字节）\n- SHA-256：`45f173dce43aa27283379bbaccda6477a7708d254aab08b2f72b8b79804d6360`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.3.3）\n\n> **从 v0.2.x 及更早版本升级的迁移指南**：由于包名已收口为 `app.polaris.ios`，老版本用户需先在旧 App 的『设置 → 备份与恢复』导出 JSON，卸载旧包后安装新包，再导入 JSON 恢复收藏与配置。\n\n- **iOS 搜索防放大与 GitHub 搜索净化**：全站输入框移动端字号统一为 `16px`（viewport 补 `maximum-scale=1, viewport-fit=cover`），消除聚焦放大；GitHub 公开搜索对齐 `AppCard` 视觉、过滤/折叠 `homebrew-*` 等非安装包噪音仓",
+          "minOSVersion": "16.0",
+          "buildVersion": "13",
+          "buildNumber": "13"
+        },
+        {
+          "version": "0.3.2",
+          "date": "2026-12-24T11:27:42Z",
+          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.3.2/polaris-v0.3.2-unsigned.ipa",
+          "size": 7299463,
+          "localizedDescription": "## 版本信息\n\n- 应用名称：Polaris（跟着北极星，找好应用）\n- 版本号：`v0.3.2`（Tag：`ipa-v0.3.2`）\n- 附件：`polaris-v0.3.2-unsigned.ipa`（未签名 IPA）\n- 文件大小：6.96 MB（7299463 字节）\n- SHA-256：`586f27c4b49e04b79720c93fe38a0cd82a96e8ec562983e4b22f295c60f57b10`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.3.2）\n\n> **从 v0.2.x 及更早版本升级的迁移指南**：由于包名已收口为 `app.polaris.ios`，老版本用户需先在旧 App 的『设置 → 备份与恢复』导出 JSON，卸载旧包后安装新包，再导入 JSON 恢复收藏与配置。\n\n- 彻底移除「今日种草」及全部 RSS/TG 信息流管线与缓存数据，应用页回归纯净高星应用目录（搜索 + 分类 + 列表直达首屏）。\n- 清理旧版 Telegram 推送管线残留（`notify-telegram.mjs`、`alert-failure.mjs` 及相关 Actions secrets/告警步骤）。\n-",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.3.1",
+          "date": "2026-12-24T08:55:06Z",
+          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.3.1/polaris-v0.3.1-unsigned.ipa",
+          "size": 7298367,
+          "localizedDescription": "## 版本信息\n\n- 应用名称：Polaris（跟着北极星，找好应用）\n- 版本号：`v0.3.1`（Tag：`ipa-v0.3.1`）\n- 附件：`polaris-v0.3.1-unsigned.ipa`（未签名 IPA）\n- 文件大小：6.96 MB（7298367 字节）\n- SHA-256：`40c9b8052cf7c1dc9813ab32d04a18303a14c8ddb568314decb1a627552395a8`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.3.1）\n\n> **从 v0.2.x 及更早版本升级的迁移指南**：由于包名已收口为 `app.polaris.ios`，老版本用户需先在旧 App 的『设置 → 备份与恢复』导出 JSON，卸载旧包后安装新包，再导入 JSON 恢复收藏与配置。\n\n- 彻底移除「今日种草」及全部 RSS/TG 信息流管线与缓存数据，应用页回归纯净高星应用目录（搜索 + 分类 + 列表直达首屏）。\n- 清理旧版 Telegram 推送管线残留（`notify-telegram.mjs`、`alert-failure.mjs` 及相关 Actions secrets/告警步骤）。\n-",
+          "minOSVersion": "16.0"
+        }
+      ]
     },
     {
       "name": "PPSSPP",
@@ -9414,6 +9700,36 @@
       ]
     },
     {
+      "name": "Sonora",
+      "bundleIdentifier": "com.finalflasher.sonora",
+      "developerName": "finalflasher",
+      "subtitle": "YouTube音乐播放器",
+      "localizedDescription": "Apple Music 风格的原生音乐播放器，走 YouTube / YouTube Music 接口，无广告播放、后台与锁屏控制、同步歌词和离线下载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/finalflasher.png?size=256",
+      "tintColor": "#2AB5A7",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-24T20:54:41Z",
+          "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v1.1.0/Sonora.ipa",
+          "size": 590961,
+          "localizedDescription": "Sonora v1.1.0 (Build 2) — Apple Music UI + Ad-Free YouTube Music backend for iOS (SideStore IPA).",
+          "minOSVersion": "17.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-24T20:31:43Z",
+          "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v1.0.0/Sonora.ipa",
+          "size": 429074,
+          "localizedDescription": "Sonora v1.0.0 (Build 1) — Apple Music UI + Ad-Free YouTube Music backend for iOS (SideStore IPA). Includes background playback, Lock Screen controls, synced lyrics, dynamic artwork glow, offline cache, custom playlists, and AI-cover filter.",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Spanani Store",
       "bundleIdentifier": "de.spanani.store",
       "developerName": "spananide",
@@ -9874,6 +10190,28 @@
           "size": 57383070,
           "minOSVersion": "16.0",
           "buildNumber": "22"
+        }
+      ]
+    },
+    {
+      "name": "T3 Code Nitro",
+      "bundleIdentifier": "com.t3tools.nitrotrial",
+      "developerName": "Nichokas",
+      "subtitle": "T3编程助手第三方构建",
+      "localizedDescription": "T3 Code Nitro 移动版的第三方未签名构建，自动跟上游提交云端编译，非上游官方发行；推送与通用链接在自签下不可用。需签名后安装。",
+      "iconURL": "https://github.com/Nichokas.png?size=256",
+      "tintColor": "#76D727",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.0.23414",
+          "buildVersion": "23414",
+          "date": "2026-12-25T00:15:30Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/Nichokas/t3code-nitro-ipa/releases/download/build-23414/T3CodeNitro-1.0.23414.ipa",
+          "size": 40000985,
+          "minOSVersion": "17.0",
+          "buildNumber": "23414"
         }
       ]
     },
@@ -11096,6 +11434,48 @@
       }
     },
     {
+      "name": "Yorin 夜輪",
+      "bundleIdentifier": "app.yorin.ios",
+      "developerName": "yorinapp",
+      "subtitle": "漫画动漫影视聚合",
+      "localizedDescription": "漫画、韩漫、动漫与影视聚合应用，一个应用里看多种内容，需自备可用源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/yorinapp.png?size=256",
+      "tintColor": "#CF5739",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.23.0",
+          "date": "2026-12-24T17:29:44Z",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.0-93/app.yorin.ios.friends.ipa",
+          "size": 68728386,
+          "buildVersion": "93",
+          "buildNumber": "93",
+          "localizedDescription": "## Yorin 0.23.0 (93)\n\nTranslation for subtitles, books and manga, plus Pin to top, Recently added and an Update errors screen.\n\n### New\n\n- **Translation:** translate subtitles in the player, chapters in the book reader, and manga and comic pages in the reader, with the text recognised and lettered right into the balloons. Caption boxes and screentone text are lettered as one block.\n- **Three ways to translate:** Online, On device (download an AI model, from fast to best quality, and delete it again when you like) or My AI key (your own OpenAI, Claude, Gemini, DeepL or compatible key). Serbian ",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.22.31",
+          "date": "2026-12-22T17:29:20Z",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.31-91/app.yorin.ios.friends.ipa",
+          "size": 62785925,
+          "buildVersion": "91",
+          "buildNumber": "91",
+          "localizedDescription": "## Yorin 0.22.31 (91)\n\nExtensions load only when you use them, and Where to watch finds more.\n\n### Improved\n\n- **Faster start:** extensions now load only when you use them, so the app starts faster and stays smooth even with many extensions installed.\n- **Where to watch finds more:** CloudStream extensions now also show in Where to watch for films and series opened from search and other sources.",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.22.30",
+          "date": "2026-12-21T13:24:47Z",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.30-90/app.yorin.ios.friends.ipa",
+          "size": 62782898,
+          "buildVersion": "90",
+          "buildNumber": "90",
+          "localizedDescription": "## Yorin 0.22.30 (90)\n\nExtensions on this iPhone install much faster, and CloudStream sources get more time to find links.\n\n### Improved\n\n- **Much faster installs:** extensions on this iPhone are converted with WebAssembly. Big extensions install in about 20 to 30 seconds instead of several minutes, and small ones in a second or two. If it can't be used (for example in Lockdown Mode), Yorin falls back automatically.\n- **More time to find links:** CloudStream sources get up to a minute to find links, so all-in-one extensions that check many sites no longer time out. Links found so far show afte",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "YouProEXTRA",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "alibusut",
@@ -11132,14 +11512,14 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "9.50.2",
-          "buildVersion": "9.50.2",
-          "date": "2026-12-20T00:00:00Z",
-          "localizedDescription": "YouTube Music 9.50.2 + YTMusicUltimate 2.4.1，第三方编译版。",
-          "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.50.2_2.4.1.ipa",
-          "size": 109153784,
+          "version": "9.51.1",
+          "buildVersion": "9.51.1",
+          "date": "2026-12-25T00:00:00Z",
+          "localizedDescription": "YouTube Music 9.51.1 + YTMusicUltimate 2.4.1，第三方编译版。",
+          "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.51.1_2.4.1.ipa",
+          "size": 110210824,
           "minOSVersion": "17.0",
-          "buildNumber": "9.50.2"
+          "buildNumber": "9.51.1"
         }
       ]
     },
@@ -12107,6 +12487,74 @@
       ]
     },
     {
+      "name": "栖核 CoreNest",
+      "bundleIdentifier": "org.corenest.app",
+      "developerName": "awe0io",
+      "subtitle": "自托管开发板控制台",
+      "localizedDescription": "面向自托管开发板的原生控制台，扫码配对后查看主板指标与服务状态，需自备配套服务端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/awe0io.png?size=256",
+      "tintColor": "#53BC2D",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.3",
+          "date": "2026-10-29T05:22:23Z",
+          "downloadURL": "https://github.com/awe0io/cubie-companion/releases/download/v0.9.3/CoreNest-0.9.3-iOS-unsigned.ipa",
+          "size": 8203696,
+          "localizedDescription": "栖核 CoreNest 0.9.3（14）\n\n本次重点调整操作层级与系统控件：\n\n- 设置、绑定、灯光、服务和容器详情采用统一的 iOS 系统分组列表。\n- 启动与重启按实际状态显示；停止单独分组，仍需二次确认。刷新移至右上角，也可下拉刷新。\n- 启停和解除绑定使用原生确认警告框，明确显示取消与确认；危险操作不依赖点空白处取消。\n- 指示灯改为原生带勾选的模式菜单，不再用三颗蓝色按钮；选择后等待设备回读确认。\n- 已绑定设备以紧凑信息展示，更换绑定降为次要入口；解除绑定单独区分。\n- 服务列表统一线性图标，名称与状态优先；系统单元、镜像等技术信息仍可搜索，并可进入详情查看。\n- 保留单层系统液态玻璃导航栏、设置长按开发者入口、扫码绑定及节能连接策略。\n\n原生页面和控件需要安装此 IPA；仅 OTA 不能替换旧版原生界面。页面 OTA 的兼容运行时仍为 0.9.0。\n\n此 IPA 未签名，需要使用你自己的有效签名方式安装；不含证书、设备凭据或部署信息。\n模拟器截图使用演示数据；控件交互预览仅用于测试，不包含在发行 IPA 中。\n真实 iPhone 的网络切换、操作延迟和电量消耗仍需实机验收。\n\n验证：140 项 Python 测试、25 项页面测试通过；两组 iOS 系统分别通过 28 项逻辑测试和 17 项交互测试。\n[完整构建与测试记录](https://github.com/a",
+          "minOSVersion": "17.0",
+          "buildVersion": "14",
+          "buildNumber": "14"
+        },
+        {
+          "version": "0.9.2",
+          "date": "2026-10-27T13:18:34Z",
+          "downloadURL": "https://github.com/awe0io/cubie-companion/releases/download/v0.9.2/CoreNest-0.9.2-iOS-unsigned.ipa",
+          "size": 8185238,
+          "localizedDescription": "# 栖核 CoreNest 0.9.2（13）\n\n原生设置、服务操作反馈与自适应连接一起更新。\n\n- 首页收为“设备连接”和“应用”两组：设备绑定、数据连接、关于与更新、隐私与安全。\n- 统一彩色方形图标、系统正文字号、列表行高和分隔线；使用系统分组背景与大标题。\n- 连接状态保留简短摘要，采样规则、网络详情和隐私说明移入对应详情页。\n- 大字号下状态自动换行；保留扫码绑定、单层系统液态玻璃标签栏，以及长按“设置”进入开发者工具。\n- 服务、Docker 与指示灯区分发送中、等待确认、已确认和结果未确认。只确认真实的新状态，不将“已受理”显示为最终成功；超时不会自动重发操作。\n- 只在既有授权与控制白名单内操作。启动/停止按钮跟随实际状态，受保护或只读的原因明确显示；不提供任意命令、容器删除或数据卷删除。\n- 前台按页面和系统信号调整采样：Wi-Fi 概览 1 秒，计费网络概览及服务/设备页 5 秒，设置/节能模式 15 秒。低电量、低数据模式、严重发热时自动降频；设置中也可手动启用节能刷新。\n- 断网等待系统网络恢复，网络切换后重新建立连接；授权失败暂停自动重试。瞬时故障使用有上限的抖动退避，旧请求与旧绑定不能覆盖新会话。\n- 隐藏页面不再接收高频快照。切后台停止监控，只有用户已经发起的操作获得有限完成时间，不维持永久后台连接。\n- 服务端支持 90 秒有界数据流租期和 1/5/",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.9.1",
+          "date": "2026-10-27T10:02:07Z",
+          "downloadURL": "https://github.com/awe0io/cubie-companion/releases/download/v0.9.1/CoreNest-0.9.1-iOS-unsigned.ipa",
+          "size": 8113404,
+          "localizedDescription": "## CoreNest 0.9.1\n\n- 参考 Tempo 的交互，长按底部“设置”约 0.65 秒，弹出开发者工具；普通点击仍是设置，保留原生液态玻璃标签栏。\n- 开发者页面显示热更新状态、SDK 下载进度、兼容运行时、通道、页面来源与更新 ID，以及只读会话计数。\n- 不提供任意命令或地址、令牌查看；测试模式不访问更新服务。\n- 构建按变更分流：纯页面走 OTA，原生改动生成 IPA，服务端改动才构建 Docker；成功运行不再上传多份调试归档。\n\n此次增加原生长按入口，需要使用自己的有效签名覆盖安装一次。\n原生兼容 runtime 保持 0.9.0；后续开发者内容和普通页面变化可 OTA，不必重新安装 IPA。\nOTA 下载后下次冷启动生效，不会强制打断当前页面，也不会重启主板。\n\n旧安装包与历史产物没有删除。用户只需要安装 IPA，校验文件和 CI 依赖不是额外安装程序。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "比亚迪海豚车控",
+      "bundleIdentifier": "com.zhanghao.dolphinprobe",
+      "developerName": "ZH-QQQ",
+      "subtitle": "比亚迪海豚远程控车",
+      "localizedDescription": "比亚迪海豚第三方车控客户端，支持远程空调、锁车、电量查看、定位与签到，非比亚迪官方应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ZH-QQQ.png?size=256",
+      "tintColor": "#CACC2C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.9.5",
+          "date": "2026-12-25T02:14:27Z",
+          "downloadURL": "https://github.com/ZH-QQQ/BYD-Dolphinzh/releases/download/1.9.5/BYD.-v1.9.5.ipa",
+          "size": 16366240,
+          "localizedDescription": "空调逻辑优化，新增备车，行程轨迹优化，日志",
+          "minOSVersion": "17.0",
+          "buildVersion": "53",
+          "buildNumber": "53"
+        },
+        {
+          "version": "1.8.10",
+          "date": "2026-12-24T10:11:26Z",
+          "downloadURL": "https://github.com/ZH-QQQ/BYD-Dolphinzh/releases/download/%E6%B5%B7%E8%B1%9A/Dolphin-1.8.10-unsigned.ipa",
+          "size": 12179199,
+          "localizedDescription": "kongtiao",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "测音响",
       "bundleIdentifier": "com.ummooyaa.speakertest",
       "developerName": "Ummooyaa",
@@ -12275,6 +12723,36 @@
       ]
     },
     {
+      "name": "秽翼的尤斯蒂娅",
+      "bundleIdentifier": "org.local.eustia.HM588ACCT5",
+      "developerName": "galhack",
+      "subtitle": "视觉小说移植播放器",
+      "localizedDescription": "《秽翼的尤斯蒂娅》iPhone/iPad 移植播放器，支持日文原版与汉化补丁目录；包内不含游戏内容，需自备正版游戏文件导入。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/galhack.png?size=256",
+      "tintColor": "#2B9FB9",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-24T13:14:26Z",
+          "downloadURL": "https://github.com/galhack/Eustia_iOS/releases/download/v1.0.0/Eustia-ios.ipa",
+          "size": 1015504,
+          "localizedDescription": "# Eustia_iOS v1.0.0 正式版\n\n《秽翼的尤斯蒂娅》（Aiyoku no Eustia）的 Apple 平台原生移植正式版本。\n\n- **作者**：galhack\n- **联系**：galhack@protonmail.com\n- **协作**：DeepSeek\n- **支持**：iPhone（iOS 17+）、iPad（iPadOS 17+）、Mac（Mac Catalyst 14+）、\n  Apple Vision Pro（visionOS 1+）\n- **不包含游戏内容**：本仓库、应用和安装包均不包含任何剧本、图片、音乐、语音、影片、\n  可执行游戏数据或汉化补丁。请自行购买正版并导入自己的游戏目录。\n\n## 本版重点\n\n- 启动器新增只读存档概览：检测到已有存档时显示数量、最近保存槽位与时间；提示进入\n  游戏后用 `LOAD` / `Q-LOAD` 继续，不读取、修改或删除存档。\n- Apple 后端完成长程自动验证：macOS 真实 Apple 后端实际到达 **5 个结局脚本的 6 条\n  路径**、66 次菜单选择、累计约 115 分钟，逐条日志未发现未实现指令、非法指针、崩溃\n  或错误框。验证运行均在抵达结局后由外部终止，不是自然退出，也不代表全部支线或\n  iOS/visionOS 真机测试；详见仓库 `docs/PLAYTHROUGH.md",
+          "minOSVersion": "17.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-10-18T16:04:31Z",
+          "downloadURL": "https://github.com/galhack/Eustia_iOS/releases/download/v0.1.0/Eustia-ios.ipa",
+          "size": 995123,
+          "localizedDescription": "# Eustia_iOS v0.1.0\n\n《秽翼的尤斯蒂娅》（Aiyoku no Eustia）的 iPhone / iPad / Mac 移植首个版本。\n\n- **作者**：galhack\n- **联系**：galhack@protonmail.com\n- **协作**：DeepSeek\n- **支持**：iPhone（iOS 17+）、iPad（iPadOS 17+）、Mac（Mac Catalyst 14+）\n- **不包含**：Vision Pro 版本（尚未调试，本次不发布）\n\n## 安装（iPhone / iPad）\n\n1. 下载本 Release 里的 `Eustia-ios.ipa`。\n2. 用 [Sideloadly](https://sideloadly.io/) 连接设备、选择该 IPA 与你的 Apple ID，点 Start。\n3. 在设备上：设置 › 通用 › VPN 与设备管理 › 开发者 App，信任你的证书；\n   并在 设置 › 隐私与安全性 › 开发者模式 中开启开发者模式。\n4. 打开应用，按提示用「访达 › 文件」或应用内「局域网接收游戏文件」导入自行购买的游戏目录\n   （约 4.6 GB）。\n5. 点「开始游戏」。\n\n免费 Apple ID 签名 7 天有效，到期后用相同 Bundle ID 覆盖安装即可，数据和存档会保留。\n\n## 资",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "红旗LINK",
       "bundleIdentifier": "com.hqlink.ios",
       "developerName": "WhyWhySeeYa",
@@ -12414,6 +12892,28 @@
           "size": 95870509,
           "localizedDescription": "适配iOS26",
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "轻驭 LeapLite",
+      "bundleIdentifier": "cn.imartin.leaplite",
+      "developerName": "DaZuiZZZZ",
+      "subtitle": "零跑车主第三方客户端",
+      "localizedDescription": "零跑车主第三方客户端，查看车况与远程控车。仅发布包仓库、无源码，非零跑官方应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/DaZuiZZZZ.png?size=256",
+      "tintColor": "#C02E97",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.67.1",
+          "date": "2026-12-24T12:34:17Z",
+          "downloadURL": "https://github.com/DaZuiZZZZ/LeapLite/releases/download/v1.67.1/LeapLite-1.67.1.ipa",
+          "size": 1519759,
+          "localizedDescription": "补齐车控功能：车况总览、车锁/车窗/后备箱/遮阳帘/寻车、空调、充电与电池、车辆与位置、哨兵模式；修复登录后重复车端登录；单元测试 31/31 与 Mock UI 全流程测试通过。\n\n- 源地址：https://dazuizzzz.github.io/LeapLite/source.json\n- 未签名 IPA（arm64，iOS 16.0+）：LeapLite-1.67.1.ipa（1,519,759 字节）\n- SHA-256：fd42441eda52acf1b81ab5f813a5a1083aa137276431e1f1a7fd4e3de619da30",
+          "minOSVersion": "16.0",
+          "buildVersion": "72",
+          "buildNumber": "72"
         }
       ]
     },
