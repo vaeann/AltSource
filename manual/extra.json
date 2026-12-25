@@ -308,13 +308,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "9.50.2",
-          "buildVersion": "9.50.2",
-          "date": "2026-12-20T00:00:00Z",
-          "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.50.2_2.4.1.ipa",
-          "size": 109153784,
+          "version": "9.51.1",
+          "buildVersion": "9.51.1",
+          "date": "2026-12-25T00:00:00Z",
+          "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.51.1_2.4.1.ipa",
+          "size": 110210824,
           "minOSVersion": "17.0",
-          "localizedDescription": "YouTube Music 9.50.2 + YTMusicUltimate 2.4.1，第三方编译版。"
+          "localizedDescription": "YouTube Music 9.51.1 + YTMusicUltimate 2.4.1，第三方编译版。"
         }
       ]
     },
@@ -3774,6 +3774,326 @@
           "downloadURL": "https://github.com/xVanDat/RoleChat/releases/download/v1.1/RoleChat.ipa",
           "size": 200505,
           "minOSVersion": "14.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Polaris",
+      "bundleIdentifier": "app.polaris.ios",
+      "developerName": "capbeard",
+      "subtitle": "开源应用与侧载雷达",
+      "localizedDescription": "开源应用与侧载雷达，聚合 GitHub 上的开源 iOS 应用与可侧载项目，方便发现和追踪新应用与新版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/capbeard.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.3.3",
+          "buildVersion": "13",
+          "date": "2026-12-24T15:45:09Z",
+          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.3.3/polaris-v0.3.3-unsigned.ipa",
+          "size": 7359440,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "比亚迪海豚车控",
+      "bundleIdentifier": "com.zhanghao.dolphinprobe",
+      "developerName": "ZH-QQQ",
+      "subtitle": "比亚迪海豚远程控车",
+      "localizedDescription": "比亚迪海豚第三方车控客户端，支持远程空调、锁车、电量查看、定位与签到，非比亚迪官方应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ZH-QQQ.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.9.5",
+          "buildVersion": "53",
+          "date": "2026-12-25T02:14:27Z",
+          "downloadURL": "https://github.com/ZH-QQQ/BYD-Dolphinzh/releases/download/1.9.5/BYD.-v1.9.5.ipa",
+          "size": 16366240,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Aperature",
+      "bundleIdentifier": "com.txslicknick.aperature",
+      "developerName": "txslicknick",
+      "subtitle": "影音站点原生客户端",
+      "localizedDescription": "aperature.lol 的 iPhone 原生客户端，WKWebView 加 mpv 播放内核，包由 GitHub 云端构建发布。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/txslicknick.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.128",
+          "buildVersion": "128",
+          "date": "2026-12-25T00:53:45Z",
+          "downloadURL": "https://github.com/txslicknick/aperature-ios/releases/download/v1.0.128/Aperature-iOS.ipa",
+          "size": 13450628,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "T3 Code Nitro",
+      "bundleIdentifier": "com.t3tools.nitrotrial",
+      "developerName": "Nichokas",
+      "subtitle": "T3编程助手第三方构建",
+      "localizedDescription": "T3 Code Nitro 移动版的第三方未签名构建，自动跟上游提交云端编译，非上游官方发行；推送与通用链接在自签下不可用。需签名后安装。",
+      "iconURL": "https://github.com/Nichokas.png?size=256",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.0.23414",
+          "buildVersion": "23414",
+          "date": "2026-12-25T00:15:30Z",
+          "downloadURL": "https://github.com/Nichokas/t3code-nitro-ipa/releases/download/build-23414/T3CodeNitro-1.0.23414.ipa",
+          "size": 40000985,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "LumenTV",
+      "bundleIdentifier": "cc.itsa13c.LumenTV",
+      "developerName": "ItsA13c",
+      "subtitle": "液态玻璃IPTV播放器",
+      "localizedDescription": "iOS 26 液态玻璃风格的原生 IPTV 播放器，支持 M3U/M3U8、Xtream Codes、节目单与画中画，需自备直播源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ItsA13c.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-24T23:36:16Z",
+          "downloadURL": "https://github.com/ItsA13c/LumenTV/releases/download/v1.0.0/LumenTV-1.0.0-unsigned.ipa",
+          "size": 2232611,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Lyrenne",
+      "bundleIdentifier": "com.lyrenne.ipad",
+      "developerName": "Doctordefector",
+      "subtitle": "iPad音乐播放器",
+      "localizedDescription": "Lyrenne 的 iPad 移植版，YouTube Music 第三方播放器，可登录自己的账号看推荐、歌单与资料库，非官方应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Doctordefector.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "buildVersion": "1",
+          "date": "2026-12-24T22:07:08Z",
+          "downloadURL": "https://github.com/Doctordefector/Lyrenne-iPad/releases/download/v0.6.0/Lyrenne-0.6.0.ipa",
+          "size": 1575638,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Sonora",
+      "bundleIdentifier": "com.finalflasher.sonora",
+      "developerName": "finalflasher",
+      "subtitle": "YouTube音乐播放器",
+      "localizedDescription": "Apple Music 风格的原生音乐播放器，走 YouTube / YouTube Music 接口，无广告播放、后台与锁屏控制、同步歌词和离线下载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/finalflasher.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-24T20:54:41Z",
+          "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v1.1.0/Sonora.ipa",
+          "size": 590961,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "AZCar 零控",
+      "bundleIdentifier": "com.azcar.lingkong",
+      "developerName": "DaZuiZZZZ",
+      "subtitle": "零跑车伴联动客户端",
+      "localizedDescription": "AZCar 车伴的原生联动客户端，扫码配对后可远程开关哨兵、看四路实时画面、查车况与哨兵事件。仅发布包仓库。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/DaZuiZZZZ.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.5.3",
+          "buildVersion": "253",
+          "date": "2026-12-24T21:04:07Z",
+          "downloadURL": "https://github.com/DaZuiZZZZ/AZCarZero/releases/download/v2.5.3/AZCarZero-2.5.3.ipa",
+          "size": 1106102,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "轻驭 LeapLite",
+      "bundleIdentifier": "cn.imartin.leaplite",
+      "developerName": "DaZuiZZZZ",
+      "subtitle": "零跑车主第三方客户端",
+      "localizedDescription": "零跑车主第三方客户端，查看车况与远程控车。仅发布包仓库、无源码，非零跑官方应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/DaZuiZZZZ.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.67.1",
+          "buildVersion": "72",
+          "date": "2026-12-24T12:34:17Z",
+          "downloadURL": "https://github.com/DaZuiZZZZ/LeapLite/releases/download/v1.67.1/LeapLite-1.67.1.ipa",
+          "size": 1519759,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "秽翼的尤斯蒂娅",
+      "bundleIdentifier": "org.local.eustia.HM588ACCT5",
+      "developerName": "galhack",
+      "subtitle": "视觉小说移植播放器",
+      "localizedDescription": "《秽翼的尤斯蒂娅》iPhone/iPad 移植播放器，支持日文原版与汉化补丁目录；包内不含游戏内容，需自备正版游戏文件导入。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/galhack.png?size=256",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "2",
+          "date": "2026-12-24T13:14:26Z",
+          "downloadURL": "https://github.com/galhack/Eustia_iOS/releases/download/v1.0.0/Eustia-ios.ipa",
+          "size": 1015504,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "栖核 CoreNest",
+      "bundleIdentifier": "org.corenest.app",
+      "developerName": "awe0io",
+      "subtitle": "自托管开发板控制台",
+      "localizedDescription": "面向自托管开发板的原生控制台，扫码配对后查看主板指标与服务状态，需自备配套服务端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/awe0io.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.3",
+          "buildVersion": "14",
+          "date": "2026-10-29T05:22:23Z",
+          "downloadURL": "https://github.com/awe0io/cubie-companion/releases/download/v0.9.3/CoreNest-0.9.3-iOS-unsigned.ipa",
+          "size": 8203696,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Crest",
+      "bundleIdentifier": "com.johndie.crest",
+      "developerName": "Jond-ie",
+      "subtitle": "本地音乐有声书播放器",
+      "localizedDescription": "本地音乐与有声书播放器，播手机里的 FLAC、DSD、Opus 等文件，无流媒体、无账号、无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Jond-ie.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "buildVersion": "1",
+          "date": "2026-12-24T03:03:35Z",
+          "downloadURL": "https://github.com/Jond-ie/crest/releases/download/v1.2.1/Crest_1.2.1_Sideload_1.ipa",
+          "size": 6933260,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "IconPull",
+      "bundleIdentifier": "com.iconpull.app",
+      "developerName": "ItsA13c",
+      "subtitle": "提取IPA图标工具",
+      "localizedDescription": "把 IPA 包里的应用图标全部提取成 PNG 保存，包括深色与着色版图标和 App Store 素材图。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ItsA13c.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "2",
+          "date": "2026-12-23T01:56:43Z",
+          "downloadURL": "https://github.com/ItsA13c/IconPull/releases/download/v1.0.0/IconPull.ipa",
+          "size": 117729,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Yorin 夜輪",
+      "bundleIdentifier": "app.yorin.ios",
+      "developerName": "yorinapp",
+      "subtitle": "漫画动漫影视聚合",
+      "localizedDescription": "漫画、韩漫、动漫与影视聚合应用，一个应用里看多种内容，需自备可用源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/yorinapp.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.23.0",
+          "buildVersion": "93",
+          "date": "2026-12-24T17:29:44Z",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.0-93/app.yorin.ios.ipa",
+          "size": 62455661,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Antigravity 汉化版",
+      "bundleIdentifier": "com.google.Antigravity",
+      "developerName": "Zwbfpm4s7w-afk",
+      "subtitle": "汉化与自签修复版",
+      "localizedDescription": "Google Antigravity iOS 的第三方汉化修复版，全界面简体中文，修复自签后 Google 登录报错与文件上传问题，非 Google 官方发行。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Zwbfpm4s7w-afk.png?size=256",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "1110.4",
+          "date": "2026-12-22T06:30:55Z",
+          "downloadURL": "https://github.com/Zwbfpm4s7w-afk/antigravity-ios-sideload-fix/releases/download/v1.1.0/Antigravity_1.1_zh-CN_sideload_fixed.ipa",
+          "size": 45900085,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Phonebox for iOS",
+      "bundleIdentifier": "net.oxog.phonebox.ios",
+      "developerName": "boyjeffrey95698-lgtm",
+      "subtitle": "桌面信息面板第三方构建",
+      "localizedDescription": "Phonebox 桌面信息面板的 iOS 第三方构建版，把旧设备变成桌面信息面板，内置绝区零主题，非上游官方发行。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/boyjeffrey95698-lgtm.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.7",
+          "buildVersion": "1",
+          "date": "2026-12-23T18:45:09Z",
+          "downloadURL": "https://github.com/boyjeffrey95698-lgtm/Phonebox-for-iOS/releases/download/v0.1.7/Phonebox-for-iOS-0.1.7-unsigned.ipa",
+          "size": 6880634,
+          "minOSVersion": "15.0",
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]

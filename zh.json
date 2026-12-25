@@ -1294,5 +1294,69 @@
   "com.rolechat.app": {
     "subtitle": "AI 角色扮演聊天",
     "description": "离线优先的 AI 角色扮演聊天应用，自备大模型接口，可为每个对话设定角色、世界观与模型参数。未签名 IPA，需签名后安装。"
+  },
+  "app.polaris.ios": {
+    "subtitle": "开源应用与侧载雷达",
+    "description": "开源应用与侧载雷达，聚合 GitHub 上的开源 iOS 应用与可侧载项目，方便发现和追踪新应用与新版。未签名 IPA，需签名后安装。"
+  },
+  "com.zhanghao.dolphinprobe": {
+    "subtitle": "比亚迪海豚远程控车",
+    "description": "比亚迪海豚第三方车控客户端，支持远程空调、锁车、电量查看、定位与签到，非比亚迪官方应用。未签名 IPA，需签名后安装。"
+  },
+  "com.txslicknick.aperature": {
+    "subtitle": "影音站点原生客户端",
+    "description": "aperature.lol 的 iPhone 原生客户端，WKWebView 加 mpv 播放内核，包由 GitHub 云端构建发布。未签名 IPA，需签名后安装。"
+  },
+  "com.t3tools.nitrotrial": {
+    "subtitle": "T3编程助手第三方构建",
+    "description": "T3 Code Nitro 移动版的第三方未签名构建，自动跟上游提交云端编译，非上游官方发行；推送与通用链接在自签下不可用。需签名后安装。"
+  },
+  "cc.itsa13c.LumenTV": {
+    "subtitle": "液态玻璃IPTV播放器",
+    "description": "iOS 26 液态玻璃风格的原生 IPTV 播放器，支持 M3U/M3U8、Xtream Codes、节目单与画中画，需自备直播源。未签名 IPA，需签名后安装。"
+  },
+  "com.lyrenne.ipad": {
+    "subtitle": "iPad音乐播放器",
+    "description": "Lyrenne 的 iPad 移植版，YouTube Music 第三方播放器，可登录自己的账号看推荐、歌单与资料库，非官方应用。未签名 IPA，需签名后安装。"
+  },
+  "com.finalflasher.sonora": {
+    "subtitle": "YouTube音乐播放器",
+    "description": "Apple Music 风格的原生音乐播放器，走 YouTube / YouTube Music 接口，无广告播放、后台与锁屏控制、同步歌词和离线下载。未签名 IPA，需签名后安装。"
+  },
+  "com.azcar.lingkong": {
+    "subtitle": "零跑车伴联动客户端",
+    "description": "AZCar 车伴的原生联动客户端，扫码配对后可远程开关哨兵、看四路实时画面、查车况与哨兵事件。仅发布包仓库。未签名 IPA，需签名后安装。"
+  },
+  "cn.imartin.leaplite": {
+    "subtitle": "零跑车主第三方客户端",
+    "description": "零跑车主第三方客户端，查看车况与远程控车。仅发布包仓库、无源码，非零跑官方应用。未签名 IPA，需签名后安装。"
+  },
+  "org.local.eustia.HM588ACCT5": {
+    "subtitle": "视觉小说移植播放器",
+    "description": "《秽翼的尤斯蒂娅》iPhone/iPad 移植播放器，支持日文原版与汉化补丁目录；包内不含游戏内容，需自备正版游戏文件导入。未签名 IPA，需签名后安装。"
+  },
+  "org.corenest.app": {
+    "subtitle": "自托管开发板控制台",
+    "description": "面向自托管开发板的原生控制台，扫码配对后查看主板指标与服务状态，需自备配套服务端。未签名 IPA，需签名后安装。"
+  },
+  "com.johndie.crest": {
+    "subtitle": "本地音乐有声书播放器",
+    "description": "本地音乐与有声书播放器，播手机里的 FLAC、DSD、Opus 等文件，无流媒体、无账号、无追踪。未签名 IPA，需签名后安装。"
+  },
+  "com.iconpull.app": {
+    "subtitle": "提取IPA图标工具",
+    "description": "把 IPA 包里的应用图标全部提取成 PNG 保存，包括深色与着色版图标和 App Store 素材图。未签名 IPA，需签名后安装。"
+  },
+  "app.yorin.ios": {
+    "subtitle": "漫画动漫影视聚合",
+    "description": "漫画、韩漫、动漫与影视聚合应用，一个应用里看多种内容，需自备可用源。未签名 IPA，需签名后安装。"
+  },
+  "com.google.Antigravity": {
+    "subtitle": "汉化与自签修复版",
+    "description": "Google Antigravity iOS 的第三方汉化修复版，全界面简体中文，修复自签后 Google 登录报错与文件上传问题，非 Google 官方发行。未签名 IPA，需签名后安装。"
+  },
+  "net.oxog.phonebox.ios": {
+    "subtitle": "桌面信息面板第三方构建",
+    "description": "Phonebox 桌面信息面板的 iOS 第三方构建版，把旧设备变成桌面信息面板，内置绝区零主题，非上游官方发行。未签名 IPA，需签名后安装。"
   }
 }
