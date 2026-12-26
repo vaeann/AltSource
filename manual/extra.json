@@ -4097,6 +4097,286 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "觅声",
+      "bundleIdentifier": "top.izuna.misheng.full",
+      "developerName": "Tsengpets",
+      "subtitle": "多音源聚合音乐播放器",
+      "localizedDescription": "原生音乐播放器，本机直连 QQ、咪咕、酷我、网易云公开接口搜索播放，支持歌词、歌单导入、下载离线与 QQ 日推，也可连接电脑上的觅声后端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Tsengpets.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "buildVersion": "3",
+          "date": "2026-12-25T21:35:32Z",
+          "downloadURL": "https://github.com/Tsengpets/misheng-ios/releases/download/ci-latest-full/MishengFull.ipa",
+          "size": 15460858,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "羊城出行",
+      "bundleIdentifier": "com.ipo207.yangchengtransit",
+      "developerName": "Ipo207",
+      "subtitle": "广州地铁公交时刻表",
+      "localizedDescription": "广州地铁公交出行应用，内置 19 条地铁线与公交时刻表，支持到站倒计时、换乘规划、地图与灵动岛实时活动，数据来自羊城腕行快应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Ipo207.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "3",
+          "date": "2026-12-25T18:32:12Z",
+          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.2.0/YangchengTransit-1.2.0-unsigned.ipa",
+          "size": 3095306,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "BuildBox",
+      "bundleIdentifier": "com.mikevillarroel.buildbox",
+      "developerName": "mikevillarroel",
+      "subtitle": "手机编译签名装应用",
+      "localizedDescription": "在 iPhone 上写 Swift 代码、借自己的 GitHub 云端编译成未签名 IPA，再导入自己的证书在本机签名安装，支持注入 dylib；签名用自有证书，应用本身不卖证书。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/mikevillarroel.png?size=256",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "350",
+          "date": "2026-12-18T14:00:09Z",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+          "size": 28376493,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Code2Video",
+      "bundleIdentifier": "com.xel.code2video",
+      "developerName": "xexel-dev",
+      "subtitle": "代码在手机渲染成视频",
+      "localizedDescription": "把 Remotion 项目压缩包或 HTML/JavaScript 代码直接在 iPhone 上渲染成 MP4 视频，支持逐帧预览与 three.js 场景，无需电脑和服务器。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xexel-dev.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.3",
+          "buildVersion": "13",
+          "date": "2026-12-25T14:01:38Z",
+          "downloadURL": "https://github.com/xexel-dev/code2video/releases/download/v0.1.3-beta/Code2Video-0.1.3-beta.ipa",
+          "size": 1183362,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "文言阅",
+      "bundleIdentifier": "com.yijkehjd.wenyanreader",
+      "developerName": "yijkehjd",
+      "subtitle": "文言文对照翻译朗读",
+      "localizedDescription": "文言文古籍读书软件，逐段现代汉语对照翻译加拟人情感朗读，带书架与书源管理。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/yijkehjd.png?size=256",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T02:09:04Z",
+          "downloadURL": "https://github.com/yijkehjd/WenyanReader-iOS/releases/download/ipa-build-4/WenyanReader.ipa",
+          "size": 430836,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Icarus",
+      "bundleIdentifier": "com.icarus.replica",
+      "developerName": "563617356",
+      "subtitle": "iCarry协议逆向演示",
+      "localizedDescription": "对 iCarry 做本机静态逆向后重建的协议演示应用，含 iAP2 帧解析、控制消息拆分、加密通道与 Wi-Fi 凭证交换实验，偏研究用途。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/563617356.png?size=256",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-24T05:11:46Z",
+          "downloadURL": "https://github.com/563617356/Icarus/releases/download/ci-latest/Icarus-unsigned.ipa",
+          "size": 230302,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Dotline",
+      "bundleIdentifier": "com.dotline.game",
+      "developerName": "2421318338",
+      "subtitle": "极简点阵放置小游戏",
+      "localizedDescription": "极简放置游戏：点沿传送带经过工站增值出售，升级产线、开多线并行与转生芯片，支持离线收益。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/2421318338.png?size=256",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.3",
+          "buildVersion": "2",
+          "date": "2026-12-26T02:17:57Z",
+          "downloadURL": "https://github.com/2421318338/dotline/releases/download/latest/Dotline.ipa",
+          "size": 322821,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "本地汐音",
+      "bundleIdentifier": "com.wonteddiscovery.shionlocal",
+      "developerName": "WontedDiscovery",
+      "subtitle": "本地大模型聊天",
+      "localizedDescription": "在 iPhone 本地用 llama.cpp 运行 Qwen3.5-4B 量化模型聊天，模型首次打开时在应用内下载（约 2.5GB），对话与记忆只存本机。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/WontedDiscovery.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-25T18:45:37Z",
+          "downloadURL": "https://github.com/WontedDiscovery/ShionLocal-iOS/releases/download/v1.0.1/ShionLocal-unsigned.ipa",
+          "size": 5339371,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "人情簿",
+      "bundleIdentifier": "cn.renqing.renqingApp",
+      "developerName": "3449919932",
+      "subtitle": "家庭礼金往来账本",
+      "localizedDescription": "老人友好的家庭礼金往来账本，首页只有待回礼与已回礼两个大按钮，账本加密后存放在自己的 Gitee 私有仓库。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/3449919932.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "8",
+          "date": "2026-12-25T17:39:43Z",
+          "downloadURL": "https://github.com/3449919932/renqing-app/releases/download/v1.1.0/renqing-ios-v1.1.0.ipa",
+          "size": 10584085,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "SSH终端",
+      "bundleIdentifier": "com.ms299.sshmobile",
+      "developerName": "ms299-ui",
+      "subtitle": "手机SSH命令客户端",
+      "localizedDescription": "保存多台服务器，用私钥或密码登录执行命令并实时看输出，支持快捷命令与历史回填；非完整交互终端，全屏程序用不了。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ms299-ui.png?size=256",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-25T17:14:44Z",
+          "downloadURL": "https://github.com/ms299-ui/ssh-mobile/releases/download/latest/SSHMobile.ipa",
+          "size": 4068797,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "IPAFetch",
+      "bundleIdentifier": "com.therenery.ipafetch",
+      "developerName": "Therenery",
+      "subtitle": "IPA软件源聚合追踪",
+      "localizedDescription": "聚合多个 AltStore/SideStore 格式软件源，追踪可侧载应用的新版，支持从分享文本里提取源链接一键导入，不托管安装包。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Therenery.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-23T03:45:09Z",
+          "downloadURL": "https://github.com/Therenery/IPAFetch/releases/download/v0.6.3/IPAFetch-unsigned-v0.6.3.ipa",
+          "size": 171602,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "流动性雷达",
+      "bundleIdentifier": "com.liquidityradar.app",
+      "developerName": "2297603524",
+      "subtitle": "全球与中国流动性终端",
+      "localizedDescription": "原生宏观与资金面终端，全球流动性与中国流动性多因子拆解，带汇率、商品、A股与港股等行情数据，需联网取数。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/2297603524.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "8.0.0",
+          "buildVersion": "2026122520",
+          "date": "2026-12-26T02:26:36Z",
+          "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v8.0.18/LiquidityRadar-v8.0.0.ipa",
+          "size": 25742551,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "去OreUI打包",
+      "bundleIdentifier": "com.hyni.oreuipatcher",
+      "developerName": "Xiaobumoxie",
+      "subtitle": "去掉Minecraft新版界面",
+      "localizedDescription": "把自己砸壳的 Minecraft IPA 导入后去掉 Ore UI 界面并重新打包，需自备游戏包，应用内不含游戏内容。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Xiaobumoxie.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.9.8",
+          "buildVersion": "71",
+          "date": "2026-12-25T23:52:36Z",
+          "downloadURL": "https://github.com/Xiaobumoxie/oreui-patcher-ios/releases/download/v1.9.8/OreUI-Patcher-1.9.8.ipa",
+          "size": 2494149,
+          "minOSVersion": "12.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "星坞 StarDock",
+      "bundleIdentifier": "com.mystar.htmlshell",
+      "developerName": "xiaoyuzhou21",
+      "subtitle": "本地HTML停靠运行",
+      "localizedDescription": "在 iPhone 上导入本地 HTML 文件或整站压缩包直接打开运行，多开隔离存储，带精选库；源码开放、非商业许可。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xiaoyuzhou21.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.17.1",
+          "buildVersion": "3171",
+          "date": "2026-12-25T17:42:37Z",
+          "downloadURL": "https://github.com/xiaoyuzhou21/htmlshell-ios/releases/download/v3.17.1/StarDock-3.17.1-unsigned.ipa",
+          "size": 960217,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []

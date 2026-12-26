@@ -1358,5 +1358,61 @@
   "net.oxog.phonebox.ios": {
     "subtitle": "桌面信息面板第三方构建",
     "description": "Phonebox 桌面信息面板的 iOS 第三方构建版，把旧设备变成桌面信息面板，内置绝区零主题，非上游官方发行。未签名 IPA，需签名后安装。"
+  },
+  "top.izuna.misheng.full": {
+    "subtitle": "多音源聚合音乐播放器",
+    "description": "原生音乐播放器，本机直连 QQ、咪咕、酷我、网易云公开接口搜索播放，支持歌词、歌单导入、下载离线与 QQ 日推，也可连接电脑上的觅声后端。未签名 IPA，需签名后安装。"
+  },
+  "com.ipo207.yangchengtransit": {
+    "subtitle": "广州地铁公交时刻表",
+    "description": "广州地铁公交出行应用，内置 19 条地铁线与公交时刻表，支持到站倒计时、换乘规划、地图与灵动岛实时活动，数据来自羊城腕行快应用。未签名 IPA，需签名后安装。"
+  },
+  "com.mikevillarroel.buildbox": {
+    "subtitle": "手机编译签名装应用",
+    "description": "在 iPhone 上写 Swift 代码、借自己的 GitHub 云端编译成未签名 IPA，再导入自己的证书在本机签名安装，支持注入 dylib；签名用自有证书，应用本身不卖证书。未签名 IPA，需签名后安装。"
+  },
+  "com.xel.code2video": {
+    "subtitle": "代码在手机渲染成视频",
+    "description": "把 Remotion 项目压缩包或 HTML/JavaScript 代码直接在 iPhone 上渲染成 MP4 视频，支持逐帧预览与 three.js 场景，无需电脑和服务器。未签名 IPA，需签名后安装。"
+  },
+  "com.yijkehjd.wenyanreader": {
+    "subtitle": "文言文对照翻译朗读",
+    "description": "文言文古籍读书软件，逐段现代汉语对照翻译加拟人情感朗读，带书架与书源管理。未签名 IPA，需签名后安装。"
+  },
+  "com.icarus.replica": {
+    "subtitle": "iCarry协议逆向演示",
+    "description": "对 iCarry 做本机静态逆向后重建的协议演示应用，含 iAP2 帧解析、控制消息拆分、加密通道与 Wi-Fi 凭证交换实验，偏研究用途。未签名 IPA，需签名后安装。"
+  },
+  "com.dotline.game": {
+    "subtitle": "极简点阵放置小游戏",
+    "description": "极简放置游戏：点沿传送带经过工站增值出售，升级产线、开多线并行与转生芯片，支持离线收益。未签名 IPA，需签名后安装。"
+  },
+  "com.wonteddiscovery.shionlocal": {
+    "subtitle": "本地大模型聊天",
+    "description": "在 iPhone 本地用 llama.cpp 运行 Qwen3.5-4B 量化模型聊天，模型首次打开时在应用内下载（约 2.5GB），对话与记忆只存本机。未签名 IPA，需签名后安装。"
+  },
+  "cn.renqing.renqingApp": {
+    "subtitle": "家庭礼金往来账本",
+    "description": "老人友好的家庭礼金往来账本，首页只有待回礼与已回礼两个大按钮，账本加密后存放在自己的 Gitee 私有仓库。未签名 IPA，需签名后安装。"
+  },
+  "com.ms299.sshmobile": {
+    "subtitle": "手机SSH命令客户端",
+    "description": "保存多台服务器，用私钥或密码登录执行命令并实时看输出，支持快捷命令与历史回填；非完整交互终端，全屏程序用不了。未签名 IPA，需签名后安装。"
+  },
+  "com.therenery.ipafetch": {
+    "subtitle": "IPA软件源聚合追踪",
+    "description": "聚合多个 AltStore/SideStore 格式软件源，追踪可侧载应用的新版，支持从分享文本里提取源链接一键导入，不托管安装包。未签名 IPA，需签名后安装。"
+  },
+  "com.liquidityradar.app": {
+    "subtitle": "全球与中国流动性终端",
+    "description": "原生宏观与资金面终端，全球流动性与中国流动性多因子拆解，带汇率、商品、A股与港股等行情数据，需联网取数。未签名 IPA，需签名后安装。"
+  },
+  "com.hyni.oreuipatcher": {
+    "subtitle": "去掉Minecraft新版界面",
+    "description": "把自己砸壳的 Minecraft IPA 导入后去掉 Ore UI 界面并重新打包，需自备游戏包，应用内不含游戏内容。未签名 IPA，需签名后安装。"
+  },
+  "com.mystar.htmlshell": {
+    "subtitle": "本地HTML停靠运行",
+    "description": "在 iPhone 上导入本地 HTML 文件或整站压缩包直接打开运行，多开隔离存储，带精选库；源码开放、非商业许可。未签名 IPA，需签名后安装。"
   }
 }
