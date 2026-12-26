@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，362 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，376 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1727,6 +1727,44 @@
       ]
     },
     {
+      "name": "BuildBox",
+      "bundleIdentifier": "com.mikevillarroel.buildbox",
+      "developerName": "mikevillarroel",
+      "subtitle": "手机编译签名装应用",
+      "localizedDescription": "在 iPhone 上写 Swift 代码、借自己的 GitHub 云端编译成未签名 IPA，再导入自己的证书在本机签名安装，支持注入 dylib；签名用自有证书，应用本身不卖证书。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/mikevillarroel.png?size=256",
+      "tintColor": "#A1BD32",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-18T14:00:09Z",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+          "size": 28376493,
+          "localizedDescription": "# BuildBox 2.2.0\n\nThe biggest BuildBox update yet — a rebuilt Sign page, Backup & Restore, smarter signing warnings, versions everywhere, and a full visual refresh.\n\n## ✍️ Sign page, rebuilt\n- Hero **Signing Identity** card showing the active certificate combo at a glance\n- Fixed-size **Import IPA** card with app icon, name, bundle ID, version, size and signed/unsigned state\n- **Change Icon** button next to the imported IPA, plus long-press on the icon\n- Redesigned **Signature** button with a clean rounded shape, pinned just above the bottom bar\n\n## 🪪 Signing Identity & certificates\n- One **Si",
+          "minOSVersion": "18.0",
+          "buildVersion": "350",
+          "buildNumber": "350"
+        },
+        {
+          "version": "2.1.9",
+          "date": "2026-11-28T14:56:59Z",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+          "size": 27614211,
+          "localizedDescription": "Maintenance update.",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.1.8",
+          "date": "2026-11-17T00:01:52Z",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.8/BuildBox-2.1.8.ipa",
+          "size": 25079319,
+          "localizedDescription": "# BuildBox 2.1.8 — What's New (release notes)\n\n**Headline: Sign with Apple ID is here — plus a whole new look.**\n\n- **Sign with Apple ID** — no certificate files needed. Sign in with your Apple ID right in the Sign tab and BuildBox takes care of the rest: sign your IPAs and install them, all on your iPhone. Developer accounts and free Apple IDs both work.\n- **Free Apple IDs install too** — apps signed with a free Apple ID install right from the same page, with the built-in Pair & LocalDev. No computer needed.\n- **Remove Glass theme** — new in Settings → Appearance, on by default: every glass s",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Camlo",
       "bundleIdentifier": "com.kianuni.Camlo",
       "developerName": "Kianuni",
@@ -2135,6 +2173,28 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "Code2Video",
+      "bundleIdentifier": "com.xel.code2video",
+      "developerName": "xexel-dev",
+      "subtitle": "代码在手机渲染成视频",
+      "localizedDescription": "把 Remotion 项目压缩包或 HTML/JavaScript 代码直接在 iPhone 上渲染成 MP4 视频，支持逐帧预览与 three.js 场景，无需电脑和服务器。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xexel-dev.png?size=256",
+      "tintColor": "#A624C0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.3",
+          "date": "2026-12-25T14:01:38Z",
+          "downloadURL": "https://github.com/xexel-dev/code2video/releases/download/v0.1.3-beta/Code2Video-0.1.3-beta.ipa",
+          "size": 1183362,
+          "localizedDescription": "Render Remotion ZIP projects and HTML/JS code to MP4 directly on iPhone. Rust core + SwiftUI/WKWebView shell. / Render proyek Remotion ZIP dan kode HTML/JS jadi MP4 langsung di iPhone. Inti Rust + shell SwiftUI/WKWebView.\r\n\r\nHighlights: Liquid Glass UI, Track Code app icon, Indonesian/English language switcher, three.js support, folder-based ZIP import (Files > On My iPhone > Code2Video).\r\n\r\nFix: object-type array annotation ({...}[]) no longer breaks bundle\r\n\r\nFix: Rust core statically linked on iOS again (launch crash)\r\n\r\nInstall: unsigned IPA, sideload with AltStore/SideStore, iOS 17+. SHA2",
+          "minOSVersion": "17.0",
+          "buildVersion": "13",
+          "buildNumber": "13"
+        }
+      ]
     },
     {
       "name": "CoolapkDesktop",
@@ -2662,6 +2722,28 @@
           "size": 17963367,
           "minOSVersion": "14.0",
           "buildNumber": "26"
+        }
+      ]
+    },
+    {
+      "name": "Dotline",
+      "bundleIdentifier": "com.dotline.game",
+      "developerName": "2421318338",
+      "subtitle": "极简点阵放置小游戏",
+      "localizedDescription": "极简放置游戏：点沿传送带经过工站增值出售，升级产线、开多线并行与转生芯片，支持离线收益。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/2421318338.png?size=256",
+      "tintColor": "#339FC6",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.3",
+          "buildVersion": "2",
+          "date": "2026-12-26T02:17:57Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/2421318338/dotline/releases/download/latest/Dotline.ipa",
+          "size": 322821,
+          "minOSVersion": "15.0",
+          "buildNumber": "2"
         }
       ]
     },
@@ -4507,6 +4589,28 @@
       ]
     },
     {
+      "name": "Icarus",
+      "bundleIdentifier": "com.icarus.replica",
+      "developerName": "563617356",
+      "subtitle": "iCarry协议逆向演示",
+      "localizedDescription": "对 iCarry 做本机静态逆向后重建的协议演示应用，含 iAP2 帧解析、控制消息拆分、加密通道与 Wi-Fi 凭证交换实验，偏研究用途。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/563617356.png?size=256",
+      "tintColor": "#6127B9",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-24T05:11:46Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/563617356/Icarus/releases/download/ci-latest/Icarus-unsigned.ipa",
+          "size": 230302,
+          "minOSVersion": "16.0",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "IconPull",
       "bundleIdentifier": "com.iconpull.app",
       "developerName": "ItsA13c",
@@ -4826,6 +4930,42 @@
           "minOSVersion": "17.0",
           "buildVersion": "64",
           "buildNumber": "64"
+        }
+      ]
+    },
+    {
+      "name": "IPAFetch",
+      "bundleIdentifier": "com.therenery.ipafetch",
+      "developerName": "Therenery",
+      "subtitle": "IPA软件源聚合追踪",
+      "localizedDescription": "聚合多个 AltStore/SideStore 格式软件源，追踪可侧载应用的新版，支持从分享文本里提取源链接一键导入，不托管安装包。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Therenery.png?size=256",
+      "tintColor": "#D2D036",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.6.3",
+          "date": "2026-12-23T03:45:09Z",
+          "downloadURL": "https://github.com/Therenery/IPAFetch/releases/download/v0.6.3/IPAFetch-unsigned-v0.6.3.ipa",
+          "size": 171602,
+          "localizedDescription": "## IPAFetch 多端安装包\n\n本版本自动构建了三个平台的安装包，请按设备选择下载：\n\n- **安卓伴侣壳**：下载 `IPAFetch-android-*.apk`，安装后内置浏览器支持下载 IPA 并通过系统打开方式直接移交给 iDroid 导入，顶部「外壳设置」按钮可随时切换自定义服务器地址或填入 `dev.idroid.panel`。\n- **iOS 无签名壳**：下载 `IPAFetch-unsigned-*.ipa`，适合 iDroid、TrollStore 或自签名侧载工具安装，内置完整图标资源、`LaunchScreen.storyboard` 全面屏启动页、下载进度接管与分享面板。\n- **Web 纯静态包**：下载 `IPAFetch-web-*.zip`，解压即可托管到任意静态服务器。\n\n在线网页版：https://therenery.github.io/IPAFetch/",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.6.2",
+          "date": "2026-12-22T18:32:24Z",
+          "downloadURL": "https://github.com/Therenery/IPAFetch/releases/download/v0.6.2/IPAFetch-unsigned-v0.6.2.ipa",
+          "size": 171602,
+          "localizedDescription": "## IPAFetch 多端安装包\n\n本版本自动构建了三个平台的安装包，请按设备选择下载：\n\n- **安卓伴侣壳**：下载 `IPAFetch-android-*.apk`，安装后内置浏览器支持下载 IPA 并通过系统打开方式直接移交给 iDroid 导入，顶部「外壳设置」按钮可随时切换自定义服务器地址或填入 `dev.idroid.panel`。\n- **iOS 无签名壳**：下载 `IPAFetch-unsigned-*.ipa`，适合 iDroid、TrollStore 或自签名侧载工具安装，内置完整图标资源、`LaunchScreen.storyboard` 全面屏启动页、下载进度接管与分享面板。\n- **Web 纯静态包**：下载 `IPAFetch-web-*.zip`，解压即可托管到任意静态服务器。\n\n在线网页版：https://therenery.github.io/IPAFetch/",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.6.1",
+          "date": "2026-12-22T15:18:31Z",
+          "downloadURL": "https://github.com/Therenery/IPAFetch/releases/download/v0.6.1/IPAFetch-unsigned-v0.6.1.ipa",
+          "size": 171602,
+          "localizedDescription": "## IPAFetch 多端安装包\n\n本版本自动构建了三个平台的安装包，请按设备选择下载：\n\n- **安卓伴侣壳**：下载 `IPAFetch-android-*.apk`，安装后内置浏览器支持下载 IPA 并通过系统打开方式直接移交给 iDroid 导入，顶部「外壳设置」按钮可随时切换自定义服务器地址或填入 `dev.idroid.panel`。\n- **iOS 无签名壳**：下载 `IPAFetch-unsigned-*.ipa`，适合 iDroid、TrollStore 或自签名侧载工具安装，内置完整图标资源、`LaunchScreen.storyboard` 全面屏启动页、下载进度接管与分享面板。\n- **Web 纯静态包**：下载 `IPAFetch-web-*.zip`，解压即可托管到任意静态服务器。\n\n在线网页版：https://therenery.github.io/IPAFetch/",
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -9907,6 +10047,28 @@
       ]
     },
     {
+      "name": "SSH终端",
+      "bundleIdentifier": "com.ms299.sshmobile",
+      "developerName": "ms299-ui",
+      "subtitle": "手机SSH命令客户端",
+      "localizedDescription": "保存多台服务器，用私钥或密码登录执行命令并实时看输出，支持快捷命令与历史回填；非完整交互终端，全屏程序用不了。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ms299-ui.png?size=256",
+      "tintColor": "#C0702E",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-25T17:14:44Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/ms299-ui/ssh-mobile/releases/download/latest/SSHMobile.ipa",
+          "size": 4068797,
+          "minOSVersion": "15.0",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "StarFall",
       "bundleIdentifier": "com.starfall.app",
       "developerName": "MyDawgLoki",
@@ -11860,6 +12022,44 @@
       ]
     },
     {
+      "name": "人情簿",
+      "bundleIdentifier": "cn.renqing.renqingApp",
+      "developerName": "3449919932",
+      "subtitle": "家庭礼金往来账本",
+      "localizedDescription": "老人友好的家庭礼金往来账本，首页只有待回礼与已回礼两个大按钮，账本加密后存放在自己的 Gitee 私有仓库。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/3449919932.png?size=256",
+      "tintColor": "#C232BB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-25T17:39:43Z",
+          "downloadURL": "https://github.com/3449919932/renqing-app/releases/download/v1.1.0/renqing-ios-v1.1.0.ipa",
+          "size": 10584085,
+          "localizedDescription": "人情簿 v1.1.0（构建 #30）\n\n本次更新：\n- 首页新增大号「＋ 记一笔」，事由标签扩充（满月/升学/探病/过年等），常用金额快捷键与金额朗读\n- 按人查看全部往来、上次礼金提示与一键按上次金额回礼；同名重复记账提醒\n- 按年/月/事由统计；待回礼提醒日期 + 本机通知；凭证照片；修改历史\n- CSV/文字清单分享、批量导入旧账\n- 设置里可检查更新：安卓下载校验后直接拉起安装，iPhone 尝试唤起 TrollStore\n\n同一版本同时提供 iOS 与安卓安装包：\n- `renqing-ios-v1.1.0.ipa`：iOS 包（Ad-hoc 签名，用 TrollStore 打开安装）\n- `renqing-android-v1.1.0.apk`：安卓包（直接安装，包名 cn.renqing.renqing_app）\n- 源码提交：cce1031581ad5b8740babbe65ec91f3425368425",
+          "minOSVersion": "15.0",
+          "buildVersion": "8",
+          "buildNumber": "8"
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-12-25T15:40:52Z",
+          "downloadURL": "https://github.com/3449919932/renqing-app/releases/download/v1.0.6/renqing-ios-v1.0.6.ipa",
+          "size": 10441966,
+          "localizedDescription": "人情簿 v1.0.6（构建 #26）\n\n同一版本同时提供 iOS 与安卓安装包：\n- `renqing-ios-v1.0.6.ipa`：iOS 包（Ad-hoc 签名，用 TrollStore 打开安装）\n- `renqing-android-v1.0.6.apk`：安卓包（直接安装，包名 cn.renqing.renqing_app）\n- 源码提交：e65d4f2ed6184303f477c900ffe8ca063fb1ce09",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-12-25T14:52:06Z",
+          "downloadURL": "https://github.com/3449919932/renqing-app/releases/download/v1.0.5/renqing-ios-v1.0.5.ipa",
+          "size": 10398122,
+          "localizedDescription": "人情簿 v1.0.5（构建 #22）\n\n同一版本同时提供 iOS 与安卓安装包：\n- `renqing-ios-v1.0.5.ipa`：iOS 包（Ad-hoc 签名，用 TrollStore 打开安装）\n- `renqing-android-v1.0.5.apk`：安卓包（直接安装，包名 cn.renqing.renqing_app）\n- 源码提交：384ee9dca0c398e512f8f0dec07a3f29d09dad49",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "仪表投屏 DashCast",
       "bundleIdentifier": "local.tds.carkit",
       "developerName": "shaoqilan",
@@ -11946,6 +12146,44 @@
           "minOSVersion": "17.0",
           "buildVersion": "1",
           "buildNumber": "1"
+        }
+      ]
+    },
+    {
+      "name": "去OreUI打包",
+      "bundleIdentifier": "com.hyni.oreuipatcher",
+      "developerName": "Xiaobumoxie",
+      "subtitle": "去掉Minecraft新版界面",
+      "localizedDescription": "把自己砸壳的 Minecraft IPA 导入后去掉 Ore UI 界面并重新打包，需自备游戏包，应用内不含游戏内容。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Xiaobumoxie.png?size=256",
+      "tintColor": "#2745BE",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.9.8",
+          "date": "2026-12-25T23:52:36Z",
+          "downloadURL": "https://github.com/Xiaobumoxie/oreui-patcher-ios/releases/download/v1.9.8/OreUI-Patcher-1.9.8.ipa",
+          "size": 2494149,
+          "localizedDescription": "## 去OreUI打包 v1.9.8\n\n这一版回退了「关于」和「从其他 App 分享导入」面板里标题与按钮同一行的布局；恢复标题在上、底部整宽「完成」按钮，同时保留 1.9.7 的 iPad 面板适配和其他界面调整。\n\n### 界面调整\n\n- **关于 / 分享导入帮助**：标题「关于」/「从其他 App 分享导入」不再和「完成」按钮放在同一行；按钮回到面板底部、恢复整宽显示\n- **保留 1.9.7 的改动**：导入区旧 App 文件夹提示已移除；鸣谢卡片底部说明已移到「关于」；iPad 上面板仍为 480pt 宽、按内容高度收紧；分享导入帮助仍使用自定义面板，不再用系统 Alert\n- 五种语言词条与 v1.9.7 相同；处理核心无变化\n\n### 安装\n\n1. 下载 `OreUI-Patcher-1.9.8.ipa`\n2. **未越狱的 iPhone / iPad**：用你自己的证书重签（Sideloadly / AltStore / ESign）\n3. 已装 **TrollStore** 的设备：可以直接安装\n\n---\n\n## English\n\nOreUI Patcher for iOS v1.9.8\n\nThis release reverts the layout that placed the title and button on one row in the Abou",
+          "minOSVersion": "12.0",
+          "buildVersion": "71",
+          "buildNumber": "71"
+        },
+        {
+          "version": "1.9.7",
+          "date": "2026-12-25T16:08:01Z",
+          "downloadURL": "https://github.com/Xiaobumoxie/oreui-patcher-ios/releases/download/v1.9.7/OreUI-Patcher-1.9.7.ipa",
+          "size": 2493685,
+          "localizedDescription": "## 去OreUI打包 v1.9.7\n\n这一版主要整理界面：去掉导入区已废弃的 App 文件夹提示，重做「关于」/「鸣谢」布局，并让「从其他 App 分享导入」说明与「关于」面板风格一致。\n\n### 界面调整\n\n- **导入区**：删除旧版「也可以把 .ipa 放进「文件」里本应用的文件夹」提示，只保留「从「文件」选择 IPA」和仍有效的「也可以长按 IPA 分享到本应用」；没有 IPA 时的空列表提示同步更新\n- **鸣谢 / 关于**：鸣谢卡片底部那行说明移到「关于」面板末尾；关于标题和「完成」按钮放在同一行；iPad 上的关于面板按 480pt 宽、内容高度自适应，不再是一整块很高的空白面板\n- **分享导入帮助**：导入区 (i) 的「从其他 App 分享导入」从系统 Alert 改为与「关于」一致的自定义面板，标题与按钮同一行、正文可滚动；iPad 上同样按内容高度收紧\n- 五种语言词条清理并同步；README 删除 App 文件夹导入步骤\n- 处理核心与 v1.9.6 相同\n\n### 安装\n\n1. 下载 `OreUI-Patcher-1.9.7.ipa`\n2. **未越狱的 iPhone / iPad**：用你自己的证书重签（Sideloadly / AltStore / ESign）\n3. 已装 **TrollStore** 的设备：可以直接安装\n\n---\n\n## E",
+          "minOSVersion": "12.0"
+        },
+        {
+          "version": "1.9.6",
+          "date": "2026-12-20T18:22:00Z",
+          "downloadURL": "https://github.com/Xiaobumoxie/oreui-patcher-ios/releases/download/v1.9.6/OreUI-Patcher-1.9.6.ipa",
+          "size": 2490257,
+          "localizedDescription": "## 去OreUI打包 v1.9.6\n\n这一版只修复一个问题：处理中「预计剩余」时间在进度推进时不再停在原位，会随进度及时下降。\n\n### 修复\n\n- **大包重打包阶段接入字节级进度**：主程序解包和重新压缩/写入都会按已处理字节上报进度，进度条在大包或压缩较慢时也会持续前进，不再在 45% 附近停留 5～6 秒\n- **预计剩余时间及时下降**：新的剩余时间估算比当前值小时立即采用，只有估算变大时才做平滑；处理到 99.5% 以上时剩余显示 00:00\n- 其余界面和行为与 v1.9.5 相同\n\n### 安装\n\n1. 下载 `OreUI-Patcher-1.9.6.ipa`\n2. **未越狱的 iPhone / iPad**：用你自己的证书重签（Sideloadly / AltStore / ESign）\n3. 已装 **TrollStore** 的设备：可以直接安装\n\n---\n\n## English\n\nOreUI Patcher for iOS v1.9.6\n\nThis release fixes one issue: the estimated time remaining no longer stays stuck while progress advances; it now updates and counts down as the work progresses.",
+          "minOSVersion": "12.0"
         }
       ]
     },
@@ -12507,6 +12745,66 @@
       ]
     },
     {
+      "name": "文言阅",
+      "bundleIdentifier": "com.yijkehjd.wenyanreader",
+      "developerName": "yijkehjd",
+      "subtitle": "文言文对照翻译朗读",
+      "localizedDescription": "文言文古籍读书软件，逐段现代汉语对照翻译加拟人情感朗读，带书架与书源管理。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/yijkehjd.png?size=256",
+      "tintColor": "#C3BB2C",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T02:09:04Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/yijkehjd/WenyanReader-iOS/releases/download/ipa-build-4/WenyanReader.ipa",
+          "size": 430836,
+          "minOSVersion": "15.0",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
+      "name": "星坞 StarDock",
+      "bundleIdentifier": "com.mystar.htmlshell",
+      "developerName": "xiaoyuzhou21",
+      "subtitle": "本地HTML停靠运行",
+      "localizedDescription": "在 iPhone 上导入本地 HTML 文件或整站压缩包直接打开运行，多开隔离存储，带精选库；源码开放、非商业许可。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xiaoyuzhou21.png?size=256",
+      "tintColor": "#65C024",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.17.1",
+          "date": "2026-12-25T17:42:37Z",
+          "downloadURL": "https://github.com/xiaoyuzhou21/htmlshell-ios/releases/download/v3.17.1/StarDock-3.17.1-unsigned.ipa",
+          "size": 960217,
+          "localizedDescription": "安全审计第一批：身份边界。四端+PWA 内容能力桥只属于本配置自己的源与主框架，远程页/子框架/弹窗/精选页无桥。\n\n- iOS：原生桥绑定 profile+app:// 源+主 WebView+主框架+导航代次；弹窗与精选页为独立身份（弹窗剥离继承 handler/脚本，精选页仅本地文件）；session 批准键含 profile+源+权限。\n- Android：每导航铸 256 位令牌只进本地源主框架闭包（不挂 window），全部桥方法验令牌；异步回执绑 profile+源+代次；远程顶层页从不注入，远程子框架继承不到桥。\n- 桌面/PWA：桥绑 profile+sdock 源+partition，导航到远程 https/file/data 后不暴露 StarDock/StarDockLAN；跨配置 sdock 读取/导航拒绝；PWA 权限记录改以内容 SHA-256 为键，manifest.id/标题自报不再继承授权，postMessage 绑随机 token+iframe 来源，新增敏感权限默认不授予。\n- tier 下沉原生/主进程：once/session/always 在能力真正执行处裁决（直调 sdCall、剪贴板、定位、下载、LAN、媒体/传感器等），JS authorize() 仅为预问；剪贴板读取统一确认门，无静默读取。\n- CORS/跨站收紧：本地站点文件",
+          "minOSVersion": "15.0",
+          "buildVersion": "3171",
+          "buildNumber": "3171"
+        },
+        {
+          "version": "3.17.0",
+          "date": "2026-12-25T17:34:34Z",
+          "downloadURL": "https://github.com/xiaoyuzhou21/htmlshell-ios/releases/download/v3.17.0/StarDock-3.17.0-unsigned.ipa",
+          "size": 954849,
+          "localizedDescription": "完整备份 + 小组件四端 + 联邦签名。\n\n- 完整备份（stardock-full-backup v1，规范 docs/full-backup.md）：站点文件 + localStorage + IndexedDB + Cookie + 配置元数据一包可移植，iOS / Android / 桌面 / PWA 导出与导入恢复，共享核心四端同份。包内含登录数据，导出/恢复前明示确认，请妥善保管。诚实边界：Android 须当前配置已打开站点、Cookie 按站点源采集；PWA 读不到 HttpOnly Cookie；iOS 16 及以下非当前配置须先切换。往返测试（桌面 Node / Android JVM / 工具 CLI）全过，真机互导待实测。\n- 小组件四端：Android 真 AppWidget、桌面置顶小窗、PWA manifest widgets、iOS WidgetKit 扩展源码（需 App Group 签名，Linux 包如实标注）；iOS 快捷方式/NFC、系统级后台同步（BGTask/JobScheduler/桌面常驻/PWA SW）。\n- 联邦签名：官方签名信任锚与客户端验签强制/警告分级（docs/federation-signing.md）。\n\niOS 未签名需自签；Android 正式签名，仅经模拟器轻度验证；桌面 DMG/EXE 未签名（macOS 隐",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.16.1",
+          "date": "2026-12-25T17:12:32Z",
+          "downloadURL": "https://github.com/xiaoyuzhou21/htmlshell-ios/releases/download/v3.16.1/StarDock-3.16.1-unsigned.ipa",
+          "size": 920098,
+          "localizedDescription": "出于安全原因，公开上传与投稿审核通道已关闭展示：精选页/安装页/README/App 内精选页隐藏投稿与订阅第三方源入口并标注暂停，精选内容仅通过官方渠道发布。普通自用/分享包照常不限制，反馈通道照常。iOS 未签名需自签；Android 正式签名，仅经模拟器轻度验证。桌面 DMG/EXE 构建完成后补传。个人自用免费，商业使用需联系作者书面授权（源码开放，非商业许可）。\n\n---\n<!-- stardock-official-watermark -->\n© 2026 xiaoyuzhou21 / 星坞 StarDock · 个人自用免费，商业使用须书面授权（PolyForm Noncommercial 1.0.0）。\n官方源 Official source: https://github.com/xiaoyuzhou21/htmlshell-ios · 安装页 https://xiaoyuzhou21.github.io/htmlshell-ios/ · 精选库 https://github.com/xiaoyuzhou21/stardock-games\n精选目录与加密密钥只走官方渠道；非官方搬运/去水印/冒充官方将按 DMCA 投诉下架，见 docs/dmca-takedown.md。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "晨群聚合",
       "bundleIdentifier": "com.xiaoqun.chenqun",
       "developerName": "xiaoqun666",
@@ -12538,6 +12836,36 @@
           "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.18-b23/Chenqun-unsigned.ipa",
           "size": 3994600,
           "localizedDescription": "1. 信号页卡片、筛选条与主图 K 线气泡清晰区分「已入场」与「未入场」：未入场单改显「差 X.XX%」与虚线进度条，距入场 <1% 暖橙高亮「快到位」，并在待入场筛选下自动按最接近入场排序\n2. 历史已结算订单详情页 K 线补全贯穿发单时间竖线、KOL 头像气泡与结算点浮标，自动拉取覆盖发单~结算的历史区间并居中定焦，支持一键「定位发单」\n3. 详情页头部新增发单时间 / 结算时间（或入场状态） / 持仓耗时信息条，并修复 entry_touched 默认值与数值型布尔解码",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "本地汐音",
+      "bundleIdentifier": "com.wonteddiscovery.shionlocal",
+      "developerName": "WontedDiscovery",
+      "subtitle": "本地大模型聊天",
+      "localizedDescription": "在 iPhone 本地用 llama.cpp 运行 Qwen3.5-4B 量化模型聊天，模型首次打开时在应用内下载（约 2.5GB），对话与记忆只存本机。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/WontedDiscovery.png?size=256",
+      "tintColor": "#CA7A25",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-25T18:45:37Z",
+          "downloadURL": "https://github.com/WontedDiscovery/ShionLocal-iOS/releases/download/v1.0.1/ShionLocal-unsigned.ipa",
+          "size": 5339371,
+          "localizedDescription": "本地汐音 1.0.1 — 修復聊天頁鍵盤無法收起（下滑訊息列表／點訊息區／鍵盤工具列收起鈕，記憶頁同步）；新增上傳檔案（文字檔、PDF 本機抽字、圖片 OCR 繁中+英文，附件卡顯示字數與截斷）；新增思考模式開關（思考過程可收合顯示，較慢）；模型目錄新增 Q5_K_M（約 3.14GB）與 Q6_K（約 3.53GB，高品質、較慢、長對話可能記憶體不足）。覆蓋安裝即可，模型、聊天紀錄與記憶筆記都會保留。\n\n首次開啟請到「模型」頁下載推薦的 Qwen3.5-4B IQ4_XS（約 2.5GB，建議 Wi-Fi、預留 3GB 以上空間），下載後自動驗證 SHA-256。也可以匯入自己的 .gguf。\n\n⚠️ unsigned IPA，需 AltStore / SideStore 側載簽名，iOS 17 以上（目標裝置 iPhone 15 Pro Max）。1.0.0 已實機確認 Q4_K_S 載入與中文聊天正常；1.0.1 的鍵盤收起已在模擬器實測，實機手感待安裝後確認。\n\n模型：Qwen3.5-4B（Alibaba Cloud Qwen，Apache-2.0），GGUF 量化由 Unsloth 提供；推論引擎 llama.cpp v1.2.0（MIT）。",
+          "minOSVersion": "17.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-25T17:12:42Z",
+          "downloadURL": "https://github.com/WontedDiscovery/ShionLocal-iOS/releases/download/v1.0.0/ShionLocal-unsigned.ipa",
+          "size": 5265519,
+          "localizedDescription": "本地汐音 1.0.0 — 在 iPhone 上以 llama.cpp（Metal）本地推論 Qwen3.5-4B，套用汐音性格與自寫短記憶。聊天、模型管理、記憶筆記、生成設定與診斷頁皆為真功能；除主動下載模型外不連網。\n\n首次開啟請到「模型」頁下載推薦的 Qwen3.5-4B IQ4_XS（約 2.5GB，建議 Wi-Fi、預留 3GB 以上空間），下載後自動驗證 SHA-256。也可以匯入自己的 .gguf。\n\n⚠️ unsigned IPA，需 AltStore / SideStore 側載簽名，iOS 17 以上（目標裝置 iPhone 15 Pro Max）。模擬器已驗證介面、單元測試與 tiny 模型推論管線；4B 模型實機載入、速度與發熱待安裝後確認。\n\n模型：Qwen3.5-4B（Alibaba Cloud Qwen，Apache-2.0），GGUF 量化由 Unsloth 提供；推論引擎 llama.cpp v1.2.0（MIT）。",
           "minOSVersion": "17.0"
         }
       ]
@@ -12615,6 +12943,42 @@
           "size": 12179199,
           "localizedDescription": "kongtiao",
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "流动性雷达",
+      "bundleIdentifier": "com.liquidityradar.app",
+      "developerName": "2297603524",
+      "subtitle": "全球与中国流动性终端",
+      "localizedDescription": "原生宏观与资金面终端，全球流动性与中国流动性多因子拆解，带汇率、商品、A股与港股等行情数据，需联网取数。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/2297603524.png?size=256",
+      "tintColor": "#AAC62E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "8.0.18",
+          "date": "2026-12-26T02:26:36Z",
+          "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v8.0.18/LiquidityRadar-v8.0.0.ipa",
+          "size": 25742551,
+          "localizedDescription": "v8.0 APEX 全面重塑（纯原生 SwiftUI + 64.7MB 内嵌真离线全市场 SQLite）：1) 全局强类型多级路由 AppRouter（5 独立 NavigationPath 栈 + 24 条 Push 路由 + Bottom Sheet + Full-Screen Modal，0 死链 0 TODO）；2) 完整 L1→L2→L3→L4→L5 多级下钻（50 行业/30 概念板块成分股→个股 10 年 K 线→策略回测、30 危机全案深度页、60 章投研百科深度页、全屏横竖屏沉浸 K 线）；3) 全关键二级页补齐多条件筛选面板与空状态/骨架屏/错误重试横幅；4) 20 路原生并发防停更实时引擎（含 7×24 财经快讯流、全A精确涨跌/涨停跌停宽度、SHIBOR/GDP/新增信贷、50 港股旗舰全量补齐、美股前复权修正、实时多市场盘口叠加与 K 线尾盘自动拼接、数据保鲜健康巡检中心）。未签名纯原生 SwiftUI ARM64 .ipa。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "7.0.16",
+          "date": "2026-12-25T10:35:51Z",
+          "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v7.0.16/LiquidityRadar-v7.0.0.ipa",
+          "size": 24479200,
+          "localizedDescription": "v7.0 OMEGA 史诗级扩容（原生内嵌 60MB+ 真实离线 SQLite 全市场金融数据库）：1) 全市场 5,500+ A股 + 2,100+ ETF/LOF 毫秒级多因子选股器（7大师策略+全量真K线）；2) 全球 420+ 旗舰龙头（A股160+美股135+港股50+60ETF+18商品外汇）超 100 万根 10-16 年真实日OHLCV离线K线；3) 单标的量化策略回测工坊（双均线/RSI/MACD/海龟20-10+逐笔交割单）；4) 多币种实盘持仓与盈亏账本；5) 华尔街6合1计算器（DCF敏感性矩阵/期权Black-Scholes五大Greeks/FIRE/凯利/债券久期/补仓摊薄）；6) 全球30大历史金融危机博物馆(1929-2026) + 28项全球央行宏观日历 + 60章离线机构投研书库。未签名纯原生 SwiftUI ARM64 .ipa。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "6.1.14",
+          "date": "2026-12-25T09:55:12Z",
+          "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v6.1.14/LiquidityRadar-v6.1.0.ipa",
+          "size": 2845138,
+          "localizedDescription": "v6.1 TITAN 全卡片交互升级：App 内每一张卡片（市场时段/恐贪情绪5维拆解/A股宽度与60日南向流水/15全球盘口全量/GLI-CLI四维支柱与全21因子/美元净流动性4子项/中国货币4子项/48行业与30概念主力/40个股主力龙头/港股通十大活跃股/两融4指标/6板块ETF/5588股筹码明细/27公募重仓行业/中国PMI-CPI-PPI-LPR/TIPS期限结构/美联储14拐点/组合6风控指标/宏观时钟四象限胜率/定投逐年明细/24章手册精读）均可一键点入查看细分图表与历史明细数据。未签名纯原生 SwiftUI ARM64 .ipa。",
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -12898,6 +13262,66 @@
           "size": 1934208,
           "minOSVersion": "15.0",
           "buildNumber": "16"
+        }
+      ]
+    },
+    {
+      "name": "羊城出行",
+      "bundleIdentifier": "com.ipo207.yangchengtransit",
+      "developerName": "Ipo207",
+      "subtitle": "广州地铁公交时刻表",
+      "localizedDescription": "广州地铁公交出行应用，内置 19 条地铁线与公交时刻表，支持到站倒计时、换乘规划、地图与灵动岛实时活动，数据来自羊城腕行快应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Ipo207.png?size=256",
+      "tintColor": "#CA9B2F",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-25T18:32:12Z",
+          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.2.0/YangchengTransit-1.2.0-unsigned.ipa",
+          "size": 3095306,
+          "localizedDescription": "羊城出行 v1.2.0 · iOS 原生版（未签名 IPA）。按苹果人机界面指南（HIG）重做界面并适配 iOS 26 原生 Liquid Glass（glassEffect 卡片/返回键/分段控件/glassProminent 主按钮/系统悬浮玻璃标签栏，iOS 17–25 自动回退系统分组卡片）。新增功能：① 首页「常用站点 · 下一班」实时倒计时卡片（系统 Text(timerInterval:)）；② 广州天气与出行建议卡片（Open-Meteo 公开接口，免密钥）；③ 换乘 / 公交 / 首末班沿用；④ Apple 地图站点探索升级：站点坐标 Apple 地图优先、缺失回退 OpenStreetMap Nominatim，附近同时检索地铁站与公交站，点按条目调用 Apple 地图步行导航；⑤ 新增主屏小组件「下一班到站」（WidgetKit），外加灵动岛 / 锁屏倒计时（ActivityKit）。内置 19 条地铁线 / 21 条运行路径 / 317 站、6 条公交线路。安装方式：使用 Sideloadly / AltStore / 爱思助手等工具用自己的 Apple ID 自签安装。",
+          "minOSVersion": "17.0",
+          "buildVersion": "3",
+          "buildNumber": "3"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-25T17:59:06Z",
+          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.1.0/YangchengTransit-1.1.0-unsigned.ipa",
+          "size": 2913272,
+          "localizedDescription": "羊城出行 v1.1.0 · iOS 原生版（未签名 IPA）。本版改版：iOS 原生简约界面（纯黑背景 + 系统分组卡片 + 原生系统标签栏），大号到站倒计时改用苹果官方 Text(timerInterval:countsDown:) 系统计时器。内置 19 条地铁线 / 21 条运行路径 / 317 站、6 条公交线路；SwiftUI 液态玻璃界面 + 流动极光、站点右侧实时到站倒计时、换乘规划、Apple 地图站点探索（MapKit + CoreLocation）、灵动岛 / 锁屏倒计时（ActivityKit）。安装方式：使用 Sideloadly / AltStore / 爱思助手等工具用自己的 Apple ID 自签安装，或在已越狱 / TrollStore 设备上直接安装。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-25T17:00:29Z",
+          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.0.0/YangchengTransit-1.0.0-unsigned.ipa",
+          "size": 2986703,
+          "localizedDescription": "羊城出行 v1.0.0 · iOS 原生版（未签名 IPA）。内置 19 条地铁线 / 21 条运行路径 / 317 站、6 条公交线路；SwiftUI 液态玻璃界面 + 流动极光、站点右侧实时到站倒计时、换乘规划、Apple 地图站点探索（MapKit + CoreLocation）、灵动岛 / 锁屏倒计时（ActivityKit）。安装方式：使用 Sideloadly / AltStore / 爱思助手等工具用自己的 Apple ID 自签安装，或在已越狱 / TrollStore 设备上直接安装。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "觅声",
+      "bundleIdentifier": "top.izuna.misheng.full",
+      "developerName": "Tsengpets",
+      "subtitle": "多音源聚合音乐播放器",
+      "localizedDescription": "原生音乐播放器，本机直连 QQ、咪咕、酷我、网易云公开接口搜索播放，支持歌词、歌单导入、下载离线与 QQ 日推，也可连接电脑上的觅声后端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Tsengpets.png?size=256",
+      "tintColor": "#BF30C9",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "buildVersion": "3",
+          "date": "2026-12-25T21:35:32Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/Tsengpets/misheng-ios/releases/download/ci-latest-full/MishengFull.ipa",
+          "size": 15460858,
+          "minOSVersion": "17.0",
+          "buildNumber": "3"
         }
       ]
     },
