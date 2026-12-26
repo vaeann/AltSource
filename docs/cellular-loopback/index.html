@@ -5,40 +5,52 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>蜂窝回环快捷指令</title>
 <style>
-:root{--bg:#f2f2f7;--card:#fff;--text:#111;--muted:#6b6b70;--line:#e5e5ea;--accent:#f5b301}
-@media(prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--text:#f5f5f7;--muted:#98989f;--line:#2c2c2e}}
+:root{--bg:#f2f2f7;--card:#fff;--text:#111;--muted:#6b6b70;--line:#e5e5ea;--accent:#f5b301;--soft:#fff6d6}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--text:#f5f5f7;--muted:#98989f;--line:#2c2c2e;--soft:#332a08}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
 main{max-width:560px;margin:0 auto;padding:28px 18px 40px}
-h1{font-size:28px;margin:0 0 8px}.sub{color:var(--muted);line-height:1.6;margin:0 0 20px}
+h1{font-size:28px;margin:0 0 8px}h2{font-size:19px;margin:0 0 6px}
+.sub{color:var(--muted);line-height:1.65;margin:0 0 18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px;margin-bottom:16px}
-.step{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6}
-.step:last-child{border-bottom:0}
-.num{flex:0 0 28px;height:28px;border-radius:50%;background:var(--accent);color:#111;font-weight:700;display:flex;align-items:center;justify-content:center}
-b.name{white-space:nowrap}
+.step{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);line-height:1.65}
+.step:last-child{border-bottom:0;padding-bottom:2px}
+.num{flex:0 0 28px;height:28px;border-radius:50%;background:var(--accent);color:#111;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.warn{background:var(--soft);border-radius:16px;padding:14px 16px;line-height:1.65;margin-bottom:16px}
+ul{margin:8px 0 0;padding-left:22px;line-height:1.75}
 img{width:100%;border-radius:18px;display:block}
-.btn{display:block;text-align:center;background:var(--accent);color:#111;text-decoration:none;font-size:18px;font-weight:700;border-radius:16px;padding:16px;margin-top:4px}
-.note{color:var(--muted);font-size:14px;line-height:1.6;margin:14px 2px 0}
+.btn{display:block;text-align:center;background:var(--accent);color:#111;text-decoration:none;font-size:18px;font-weight:700;border-radius:16px;padding:16px}
+.note{color:var(--muted);font-size:14px;line-height:1.65;margin:12px 2px 0}
+b.name{white-space:nowrap}
 </style>
 </head>
 <body>
 <main>
 <h1>蜂窝回环快捷指令</h1>
-<p class="sub">导入后把三处应用重新选成你自己手机上的，名字不要改。导出的指令绑的是导出者手机上的应用，别人导入后不重选会显示未知操作。</p>
-
-<div class="card">
-<div class="step"><div class="num">1</div><div>点下面按钮导入快捷指令。</div></div>
-<div class="step"><div class="num">2</div><div><b>Enable LocalDevVPN</b> 和 <b>Disable LocalDevVPN</b> 两处，重新选你手机上的 LocalDevVPN。</div></div>
-<div class="step"><div class="num">3</div><div>最后打开应用那一步，重新选你手机上的 LiveContainer。</div></div>
-<div class="step"><div class="num">4</div><div>名字保持 <b class="name">「蜂窝回环控制」</b>，不要改，SideStore 按这个名字调用。</div></div>
-</div>
-
-<div class="card">
-<img src="shortcut.jpg" alt="快捷指令动作示意">
-<p class="note">示意：关蜂窝先开 LocalDevVPN 再关蜂窝数据，一次跳完；开蜂窝打开蜂窝数据再关 LocalDevVPN。</p>
-</div>
-
+<p class="sub">先导入，再把指令里的应用换成你自己手机上的。导出的指令绑的是导出者手机上的应用，不换会出现「未知操作」，SideStore 调用时也开不了回环。</p>
 <a class="btn" href="https://www.icloud.com/shortcuts/3dcaa760aec54bbeac59c0073ae30519">导入快捷指令</a>
-<p class="note">含开回环、关回环、关蜂窝、开蜂窝、开热点五支。</p>
+<p class="note">导入前先确认手机上已经装好 LocalDevVPN 和 LiveContainer。</p>
+<div class="card" style="margin-top:16px">
+<h2>导入后这样改</h2>
+<div class="step"><div class="num">1</div><div>打开刚导入的<b class="name">「蜂窝回环控制」</b>，进入编辑页面，对照下面长图从上往下检查。</div></div>
+<div class="step"><div class="num">2</div><div>把 <b>LocalDevVPN 的四处动作</b>全部换成你手机上的 LocalDevVPN：
+<ul>
+<li>「开回环」下面：<b>Enable LocalDevVPN</b></li>
+<li>「关回环」下面：<b>Disable LocalDevVPN</b></li>
+<li>「关蜂窝」下面：<b>Enable LocalDevVPN</b></li>
+<li>「开蜂窝」下面：<b>Disable LocalDevVPN</b></li>
+</ul></div></div>
+<div class="step"><div class="num">3</div><div>滑到最下面，把<b>「打开 LiveContainer」</b>换成你手机上的 LiveContainer。</div></div>
+<div class="step"><div class="num">4</div><div>哪一处显示<b>「未知操作」</b>，就删掉那一步，在原来的位置重新添加对应动作。不要挪到「如果」外面，顺序也不要改。</div></div>
+<div class="step"><div class="num">5</div><div>名字保持<b class="name">「蜂窝回环控制」</b>，不要改名。SideStore 按这个名字调用，改了就找不到。</div></div>
+<div class="step"><div class="num">6</div><div>改完回到 SideStore，在设置里确认快捷指令名字也是<b class="name">「蜂窝回环控制」</b>。</div></div>
+</div>
+<div class="warn"><b>不用改的：</b>关闭蜂窝数据、打开蜂窝数据、打开个人热点，这三处是系统动作，导入后直接能用。</div>
+<div class="card">
+<h2>完整动作图</h2>
+<p class="sub" style="margin-bottom:14px">一共五支：开回环、关回环、关蜂窝、开蜂窝、开热点。关蜂窝是先开 LocalDevVPN、再关蜂窝数据，一次跳完；开蜂窝是先打开蜂窝数据、再关 LocalDevVPN。</p>
+<img src="shortcut.jpg" alt="蜂窝回环控制快捷指令完整动作图">
+</div>
+<a class="btn" href="https://www.icloud.com/shortcuts/3dcaa760aec54bbeac59c0073ae30519">导入快捷指令</a>
 </main>
 </body>
 </html>
