@@ -92,9 +92,9 @@ b.name{white-space:nowrap}
 </ul></div></div>
 <div class="step"><div class="num">3</div><div>把 <b>LocalDevVPN 的三处动作</b>全部换成你手机上的 LocalDevVPN，三处都是 <b>Enable LocalDevVPN</b>：开头「要开回环」下面一处、重复里面「已结束」下「要开回环」下面一处、最下面「开始 Wi-Fi 续签」后「要开回环」下面一处。</div></div>
 <div class="step"><div class="num">4</div><div>哪一处显示<b>「未知操作」</b>，就删掉那一步，在原来的位置重新添加对应动作。不要挪到「如果」外面，变量、如果、重复这些结构也不要动，顺序不要改。</div></div>
-<div class="step"><div class="num">5</div><div>自己添加定时运行：打开<b class="name">「LC+SS后台续签」</b>，点<b>「编辑」</b>，再点<b>「自动化」</b>，添加触发条件选<b>「特定时间」</b>，设每天和一个时间（比如每天凌晨），保存。再点编辑页顶部<b>「i」→「隐私」</b>，打开<b>「允许在锁定时运行」</b>。之后每天到点自动运行续签应用，不用手动点。旧版系统没有这个入口的：快捷指令下面点「自动化」→ + →「特定时间」→ 选「立即运行」→ 选这条快捷指令。</div></div>
+<div class="step"><div class="num">5</div><div>自己添加定时运行：打开<b class="name">「LC+SS后台续签」</b>，点<b>「编辑」</b>，再点<b>「自动化」</b>，添加触发条件选<b>「特定时间」</b>，设每天和一个时间（比如每天凌晨），保存。之后每天到点自动运行续签应用，不用手动点。旧版系统没有这个入口的：快捷指令下面点「自动化」→ + →「特定时间」→ 选「立即运行」→ 选这条快捷指令。</div></div>
 </div>
-<div class="warn"><b>不用改的：</b>打开个人热点、蜂窝数据开关、等待、变量、如果、重复，这些是系统动作，导入后直接能用。</div>
+<div class="warn"><b>注意：</b>定时运行前，打开「LC+SS后台续签」编辑页，点顶部<b>「i」→「隐私」</b>，打开<b>「允许在锁定时运行」</b>，不然到点锁屏时只会弹通知问你，不会自动跑。<br><b>不用改的：</b>打开个人热点、蜂窝数据开关、等待、变量、如果、重复，这些是系统动作，导入后直接能用。</div>
 <details class="card fold">
 <summary><span class="foldtitle">完整动作图</span><span class="foldhint"><span class="when-closed">点击展开</span><span class="when-open">点击收起</span><span class="chev">›</span></span></summary>
 <div class="foldbody">
