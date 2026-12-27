@@ -37,6 +37,12 @@ img{width:100%;border-radius:18px;display:block}
 .btn{display:block;text-align:center;background:var(--accent);color:#111;text-decoration:none;font-size:18px;font-weight:700;border-radius:16px;padding:16px}
 .note{color:var(--muted);font-size:14px;line-height:1.65;margin:12px 2px 0}
 b.name{white-space:nowrap}
+
+.shot{cursor:zoom-in}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:99;display:none;overflow:auto;-webkit-overflow-scrolling:touch}
+#lb.open{display:block}
+#lb img{width:100%;height:auto;border-radius:0;transform-origin:0 0}
+#lb .x{position:fixed;top:14px;right:14px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center;z-index:2}
 </style>
 </head>
 <body>
@@ -104,5 +110,19 @@ b.name{white-space:nowrap}
 </div>
 </details>
 </main>
+
+<div id="lb"><div class="x">✕</div><img alt=""></div>
+<script>
+(function(){var lb=document.getElementById('lb'),im=lb.querySelector('img'),scale=1,last=0;
+function open(src){im.src=src;scale=1;im.style.transform='';lb.classList.add('open');document.body.style.overflow='hidden'}
+function close(){lb.classList.remove('open');document.body.style.overflow=''}
+document.querySelectorAll('.shot img,a.zoom img').forEach(function(i){i.addEventListener('click',function(e){e.preventDefault();open(i.src)})});
+lb.querySelector('.x').addEventListener('click',close);
+im.addEventListener('dblclick',function(){scale=scale>1?1:2.2;im.style.transform='scale('+scale+')'});
+var d0=0,s0=1;
+im.addEventListener('touchstart',function(e){if(e.touches.length===2){d0=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);s0=scale}},{passive:true});
+im.addEventListener('touchmove',function(e){if(e.touches.length===2&&d0){var d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);scale=Math.min(4,Math.max(1,s0*d/d0));im.style.transform='scale('+scale+')'}},{passive:true});
+})();
+</script>
 </body>
 </html>
