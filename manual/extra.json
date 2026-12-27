@@ -4377,6 +4377,286 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "TVS",
+      "bundleIdentifier": "com.example.tvs",
+      "developerName": "yuluoos",
+      "subtitle": "TVBox空壳聚合播放器",
+      "localizedDescription": "TVBox 类空壳聚合播放器，Flutter 跨平台，支持订阅与直播源导入，应用内不含内容、需自备订阅和直播源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/yuluoos.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "5",
+          "date": "2026-12-26T18:28:05Z",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa",
+          "size": 35723153,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "轻抖 LiteDouyin",
+      "bundleIdentifier": "com.litedouyin.app",
+      "developerName": "888hcf-spec",
+      "subtitle": "第三方短视频客户端",
+      "localizedDescription": "原生 SwiftUI 第三方短视频客户端，带 AI Agent、无广告；视频来自抖音授权作品、本地导入与自加直链，抖音推荐流官方未开放、不冒充。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/888hcf-spec.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "buildVersion": "11",
+          "date": "2026-12-26T06:03:52Z",
+          "downloadURL": "https://github.com/888hcf-spec/LiteDouyin/releases/download/v1.4.1/LiteDouyin-v1.4.1-unsigned.ipa",
+          "size": 1812382,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "LibreTV",
+      "bundleIdentifier": "com.pandatv.ios",
+      "developerName": "panda-cat819",
+      "subtitle": "免部署影音聚合播放",
+      "localizedDescription": "原生 SwiftUI 影音聚合播放器，免自架后端，兼容 LibreTV 片源订阅与 TVBox 配置，支持多源聚合搜索、离线下载、画中画与倍速。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/panda-cat819.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "8",
+          "date": "2026-12-26T07:12:07Z",
+          "downloadURL": "https://github.com/panda-cat819/LibreTV-iOS/releases/download/v1.5.0/PandaTV-unsigned.ipa",
+          "size": 3411270,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "BatSign",
+      "bundleIdentifier": "app.batsign.ios",
+      "developerName": "8yy",
+      "subtitle": "本机签名安装管理",
+      "localizedDescription": "在本机浏览软件源、导入 IPA 并用自己的证书签名安装，管理证书、描述文件与安装记录；签名用自有证书，应用本身不卖证书。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/8yy.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.0.6",
+          "buildVersion": "66",
+          "date": "2026-12-26T15:02:59Z",
+          "downloadURL": "https://github.com/8yy/BatSign/releases/download/v0.0.6/BatSign.ipa",
+          "size": 17674241,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "随身工具",
+      "bundleIdentifier": "com.ouerjia.toolbox",
+      "developerName": "ouerjia",
+      "subtitle": "蓝牙扫描与视频转GIF",
+      "localizedDescription": "四个本地小工具：蓝牙扫描、设备档案、视频转 GIF、节日日历，全部在本机运行、不联网。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ouerjia.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "4",
+          "date": "2026-12-26T06:33:02Z",
+          "downloadURL": "https://github.com/ouerjia/ipa_app/releases/download/latest/ToolBox.ipa",
+          "size": 407571,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "OpenCode Mobile",
+      "bundleIdentifier": "app.opencodemob.ios",
+      "developerName": "SanekYo-tech",
+      "subtitle": "手机上的AI编程代理",
+      "localizedDescription": "原生 SwiftUI 的 OpenCode 移动客户端，带工作区、终端、Git 与 Python，在 iPhone 上直接让 AI 改代码，第三方构建、非官方。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/SanekYo-tech.png?size=256",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "139",
+          "date": "2026-12-27T00:39:34Z",
+          "downloadURL": "https://github.com/SanekYo-tech/ocm-ios/releases/download/ios-build-139/OpenCode-iOS-1.1.0-139.ipa",
+          "size": 16511818,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Hvrizxn",
+      "bundleIdentifier": "com.hvrizxn.velvet",
+      "developerName": "nyushagn12",
+      "subtitle": "iOS27半越狱工具箱",
+      "localizedDescription": "基于 Terminus 漏洞的半越狱工具，面向 iOS 27.0.1-27.2.1，带插件包管理器与注入层，只动移动进程、不是完整越狱，实验性、慎用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/nyushagn12.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-27T01:32:39Z",
+          "downloadURL": "https://github.com/nyushagn12/Hvrizxn/releases/download/hvrizxn-1/hvrizxn-version-1.ipa",
+          "size": 617226,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Paper Comic Reader",
+      "bundleIdentifier": "de.wiredframe.comicreader",
+      "developerName": "Wiredframe",
+      "subtitle": "纸感漫画阅读器",
+      "localizedDescription": "原生漫画阅读器，打开 CBZ 压缩包本地阅读，带纸张质感效果、书库、阅读进度与书签，全部在本机、无账号无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Wiredframe.png?size=256",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.4.7",
+          "buildVersion": "36",
+          "date": "2026-12-26T18:46:03Z",
+          "downloadURL": "https://github.com/Wiredframe/paper-comic-reader/releases/download/v1.4.7/PaperComicReader-1.4.7.ipa",
+          "size": 6676600,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "粒子实验室",
+      "bundleIdentifier": "com.antigravity.physicslab",
+      "developerName": "xiaominghelilaoshi-create",
+      "subtitle": "元素沙盒与黑洞模拟",
+      "localizedDescription": "双模式物理实验应用：元素炼金沙盒（流沙、岩浆、火焰等互相反应，带倾斜重力）与引力黑洞多体模拟。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xiaominghelilaoshi-create.png?size=256",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T11:30:40Z",
+          "downloadURL": "https://github.com/xiaominghelilaoshi-create/PhysicsLab/releases/download/build-1/PhysicsLab-unsigned.ipa",
+          "size": 701260,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "轻刻专注",
+      "bundleIdentifier": "com.antigravity.focuspulse",
+      "developerName": "xiaominghelilaoshi-create",
+      "subtitle": "专注计时与习惯打卡",
+      "localizedDescription": "原生 SwiftUI 专注计时与每日习惯打卡应用，支持自定义专注事项、触觉反馈、屏幕常亮与历史统计，数据存本机。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xiaominghelilaoshi-create.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T09:31:44Z",
+          "downloadURL": "https://github.com/xiaominghelilaoshi-create/FocusPulse/releases/download/build-1/FocusPulse-unsigned.ipa",
+          "size": 373859,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Hoardy",
+      "bundleIdentifier": "io.github.a126800.hoardy",
+      "developerName": "a126800",
+      "subtitle": "链接收藏与草稿管理",
+      "localizedDescription": "把桌面收藏工具 Hoardy 用原生 SwiftUI 重写到 iPhone：收藏链接、按合集标签整理、隐私空间与四平台草稿，数据存本机可导出备份，第三方重写版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/a126800.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-26T09:49:25Z",
+          "downloadURL": "https://github.com/a126800/hoardy-ios/releases/download/v1.0.1/hoardy-1.0.1-unsigned.ipa",
+          "size": 613371,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "keneI Nest",
+      "bundleIdentifier": "com.fangge.kernelisu",
+      "developerName": "pjfbdjpb5r-alt",
+      "subtitle": "设备内核信息面板",
+      "localizedDescription": "纯离线设备信息面板，看系统版本、CPU、内存、存储、电池等数据，iOS 版为同一套界面的移植。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/pjfbdjpb5r-alt.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "5",
+          "date": "2026-12-26T03:36:26Z",
+          "downloadURL": "https://github.com/pjfbdjpb5r-alt/keneI-Nest/releases/download/ios-v1.4/keneINest-ios-v1.4-unsigned.ipa",
+          "size": 268046,
+          "minOSVersion": "14.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "SpeedBreaker",
+      "bundleIdentifier": "io.github.speedbreakerproject.SpeedBreaker",
+      "developerName": "SpeedBreakerProject",
+      "subtitle": "极品飞车原生移植",
+      "localizedDescription": "Xbox 360 版极品飞车最高通缉的非官方静态重编译原生移植、不是模拟器，应用内不含游戏文件，需自备正版游戏备份导入。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/SpeedBreakerProject.png?size=256",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.2.9",
+          "buildVersion": "25",
+          "date": "2026-12-26T03:54:03Z",
+          "downloadURL": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-0.2.9-ios.ipa",
+          "size": 27826815,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "GitStore",
+      "bundleIdentifier": "com.webrap.gitstore",
+      "developerName": "batmanut801-sketch",
+      "subtitle": "在手机找GitHub应用",
+      "localizedDescription": "在 iPhone 上浏览 GitHub 开源 iOS 应用与发行包，收藏应用、追踪新版，并把 IPA 发给侧载工具或用内置下载器下载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/batmanut801-sketch.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T10:19:24Z",
+          "downloadURL": "https://github.com/batmanut801-sketch/GitStore/releases/download/ipa-1/GitStore.ipa",
+          "size": 22169526,
+          "minOSVersion": "16.4",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []

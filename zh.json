@@ -1414,5 +1414,61 @@
   "com.mystar.htmlshell": {
     "subtitle": "本地HTML停靠运行",
     "description": "在 iPhone 上导入本地 HTML 文件或整站压缩包直接打开运行，多开隔离存储，带精选库；源码开放、非商业许可。未签名 IPA，需签名后安装。"
+  },
+  "com.example.tvs": {
+    "subtitle": "TVBox空壳聚合播放器",
+    "description": "TVBox 类空壳聚合播放器，Flutter 跨平台，支持订阅与直播源导入，应用内不含内容、需自备订阅和直播源。未签名 IPA，需签名后安装。"
+  },
+  "com.litedouyin.app": {
+    "subtitle": "第三方短视频客户端",
+    "description": "原生 SwiftUI 第三方短视频客户端，带 AI Agent、无广告；视频来自抖音授权作品、本地导入与自加直链，抖音推荐流官方未开放、不冒充。未签名 IPA，需签名后安装。"
+  },
+  "com.pandatv.ios": {
+    "subtitle": "免部署影音聚合播放",
+    "description": "原生 SwiftUI 影音聚合播放器，免自架后端，兼容 LibreTV 片源订阅与 TVBox 配置，支持多源聚合搜索、离线下载、画中画与倍速。未签名 IPA，需签名后安装。"
+  },
+  "app.batsign.ios": {
+    "subtitle": "本机签名安装管理",
+    "description": "在本机浏览软件源、导入 IPA 并用自己的证书签名安装，管理证书、描述文件与安装记录；签名用自有证书，应用本身不卖证书。未签名 IPA，需签名后安装。"
+  },
+  "com.ouerjia.toolbox": {
+    "subtitle": "蓝牙扫描与视频转GIF",
+    "description": "四个本地小工具：蓝牙扫描、设备档案、视频转 GIF、节日日历，全部在本机运行、不联网。未签名 IPA，需签名后安装。"
+  },
+  "app.opencodemob.ios": {
+    "subtitle": "手机上的AI编程代理",
+    "description": "原生 SwiftUI 的 OpenCode 移动客户端，带工作区、终端、Git 与 Python，在 iPhone 上直接让 AI 改代码，第三方构建、非官方。未签名 IPA，需签名后安装。"
+  },
+  "com.hvrizxn.velvet": {
+    "subtitle": "iOS27半越狱工具箱",
+    "description": "基于 Terminus 漏洞的半越狱工具，面向 iOS 27.0.1-27.2.1，带插件包管理器与注入层，只动移动进程、不是完整越狱，实验性、慎用。未签名 IPA，需签名后安装。"
+  },
+  "de.wiredframe.comicreader": {
+    "subtitle": "纸感漫画阅读器",
+    "description": "原生漫画阅读器，打开 CBZ 压缩包本地阅读，带纸张质感效果、书库、阅读进度与书签，全部在本机、无账号无追踪。未签名 IPA，需签名后安装。"
+  },
+  "com.antigravity.physicslab": {
+    "subtitle": "元素沙盒与黑洞模拟",
+    "description": "双模式物理实验应用：元素炼金沙盒（流沙、岩浆、火焰等互相反应，带倾斜重力）与引力黑洞多体模拟。未签名 IPA，需签名后安装。"
+  },
+  "com.antigravity.focuspulse": {
+    "subtitle": "专注计时与习惯打卡",
+    "description": "原生 SwiftUI 专注计时与每日习惯打卡应用，支持自定义专注事项、触觉反馈、屏幕常亮与历史统计，数据存本机。未签名 IPA，需签名后安装。"
+  },
+  "io.github.a126800.hoardy": {
+    "subtitle": "链接收藏与草稿管理",
+    "description": "把桌面收藏工具 Hoardy 用原生 SwiftUI 重写到 iPhone：收藏链接、按合集标签整理、隐私空间与四平台草稿，数据存本机可导出备份，第三方重写版。未签名 IPA，需签名后安装。"
+  },
+  "com.fangge.kernelisu": {
+    "subtitle": "设备内核信息面板",
+    "description": "纯离线设备信息面板，看系统版本、CPU、内存、存储、电池等数据，iOS 版为同一套界面的移植。未签名 IPA，需签名后安装。"
+  },
+  "io.github.speedbreakerproject.SpeedBreaker": {
+    "subtitle": "极品飞车原生移植",
+    "description": "Xbox 360 版极品飞车最高通缉的非官方静态重编译原生移植、不是模拟器，应用内不含游戏文件，需自备正版游戏备份导入。未签名 IPA，需签名后安装。"
+  },
+  "com.webrap.gitstore": {
+    "subtitle": "在手机找GitHub应用",
+    "description": "在 iPhone 上浏览 GitHub 开源 iOS 应用与发行包，收藏应用、追踪新版，并把 IPA 发给侧载工具或用内置下载器下载。未签名 IPA，需签名后安装。"
   }
 }
