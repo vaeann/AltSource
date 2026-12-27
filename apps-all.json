@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，376 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，390 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1293,6 +1293,28 @@
           "size": 32031310,
           "localizedDescription": "Automated unsigned IPA build for Bangumi tag `8.42.0`.\r\n\r\nSource: https://github.com/czy0729/Bangumi/tree/8.42.0\r\n\r\nSource archive: https://github.com/czy0729/Bangumi/archive/refs/tags/8.42.0.zip\r\n\r\nThe IPA is intentionally unsigned and should be signed by your sideloading tool or a later signing workflow.\r\n\r\nBuild run: https://github.com/czy0729/Bangumi/actions/runs/43896232150",
           "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "BatSign",
+      "bundleIdentifier": "app.batsign.ios",
+      "developerName": "8yy",
+      "subtitle": "本机签名安装管理",
+      "localizedDescription": "在本机浏览软件源、导入 IPA 并用自己的证书签名安装，管理证书、描述文件与安装记录；签名用自有证书，应用本身不卖证书。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/8yy.png?size=256",
+      "tintColor": "#C9BC30",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.0.6",
+          "date": "2026-12-26T15:02:59Z",
+          "downloadURL": "https://github.com/8yy/BatSign/releases/download/v0.0.6/BatSign.ipa",
+          "size": 17674241,
+          "localizedDescription": "BatSign 0.0.6\n\nLibrary app options sheet, import recovery with retry/dismiss, and picker presentation fixes.\n\nAssets:\n- BatSign.ipa (iOS 16.0+)",
+          "minOSVersion": "16.0",
+          "buildVersion": "66",
+          "buildNumber": "66"
         }
       ]
     },
@@ -3909,6 +3931,28 @@
       ]
     },
     {
+      "name": "GitStore",
+      "bundleIdentifier": "com.webrap.gitstore",
+      "developerName": "batmanut801-sketch",
+      "subtitle": "在手机找GitHub应用",
+      "localizedDescription": "在 iPhone 上浏览 GitHub 开源 iOS 应用与发行包，收藏应用、追踪新版，并把 IPA 发给侧载工具或用内置下载器下载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/batmanut801-sketch.png?size=256",
+      "tintColor": "#44D52E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T10:19:24Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/batmanut801-sketch/GitStore/releases/download/ipa-1/GitStore.ipa",
+          "size": 22169526,
+          "minOSVersion": "16.4",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "GlassData",
       "bundleIdentifier": "com.tyty97299.glassdata",
       "developerName": "Tyty97299",
@@ -4466,6 +4510,36 @@
       ]
     },
     {
+      "name": "Hoardy",
+      "bundleIdentifier": "io.github.a126800.hoardy",
+      "developerName": "a126800",
+      "subtitle": "链接收藏与草稿管理",
+      "localizedDescription": "把桌面收藏工具 Hoardy 用原生 SwiftUI 重写到 iPhone：收藏链接、按合集标签整理、隐私空间与四平台草稿，数据存本机可导出备份，第三方重写版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/a126800.png?size=256",
+      "tintColor": "#8DD42A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-26T09:49:25Z",
+          "downloadURL": "https://github.com/a126800/hoardy-ios/releases/download/v1.0.1/hoardy-1.0.1-unsigned.ipa",
+          "size": 613371,
+          "localizedDescription": "未签名 IPA，供 TrollStore / 自签使用。CI 用 `CODE_SIGNING_ALLOWED=NO` 构建，不含描述文件与 `_CodeSignature`。\n\n安装：把 `hoardy-1.0.1-unsigned.ipa` 传到设备，用 TrollStore 打开 → Install。\n\n\n**Full Changelog**: https://github.com/a126800/hoardy-ios/compare/v1.0.0...v1.0.1",
+          "minOSVersion": "15.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-26T08:33:55Z",
+          "downloadURL": "https://github.com/a126800/hoardy-ios/releases/download/v1.0.0/hoardy-1.0.0-unsigned.ipa",
+          "size": 612914,
+          "localizedDescription": "未签名 IPA，供 TrollStore / 自签使用。CI 用 `CODE_SIGNING_ALLOWED=NO` 构建，不含描述文件与 `_CodeSignature`。\n\n安装：把 `hoardy-1.0.0-unsigned.ipa` 传到设备，用 TrollStore 打开 → Install。\n\n\n**Full Changelog**: https://github.com/a126800/hoardy-ios/commits/v1.0.0",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "HuaSideload",
       "bundleIdentifier": "com.example.huasideload",
       "developerName": "burak4arslan",
@@ -4561,6 +4635,28 @@
         "https://raw.githubusercontent.com/Leviidev/Husk/main/Screenshots/library.png",
         "https://raw.githubusercontent.com/Leviidev/Husk/main/Screenshots/minecraft-dungeons.jpeg",
         "https://raw.githubusercontent.com/Leviidev/Husk/main/Screenshots/settings.png"
+      ]
+    },
+    {
+      "name": "Hvrizxn",
+      "bundleIdentifier": "com.hvrizxn.velvet",
+      "developerName": "nyushagn12",
+      "subtitle": "iOS27半越狱工具箱",
+      "localizedDescription": "基于 Terminus 漏洞的半越狱工具，面向 iOS 27.0.1-27.2.1，带插件包管理器与注入层，只动移动进程、不是完整越狱，实验性、慎用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/nyushagn12.png?size=256",
+      "tintColor": "#2C7AC8",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-27T01:32:39Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/nyushagn12/Hvrizxn/releases/download/hvrizxn-1/hvrizxn-version-1.ipa",
+          "size": 617226,
+          "minOSVersion": "17.0",
+          "buildNumber": "1"
+        }
       ]
     },
     {
@@ -5417,6 +5513,28 @@
       ]
     },
     {
+      "name": "keneI Nest",
+      "bundleIdentifier": "com.fangge.kernelisu",
+      "developerName": "pjfbdjpb5r-alt",
+      "subtitle": "设备内核信息面板",
+      "localizedDescription": "纯离线设备信息面板，看系统版本、CPU、内存、存储、电池等数据，iOS 版为同一套界面的移植。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/pjfbdjpb5r-alt.png?size=256",
+      "tintColor": "#C68024",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-26T03:36:26Z",
+          "downloadURL": "https://github.com/pjfbdjpb5r-alt/keneI-Nest/releases/download/ios-v1.4/keneINest-ios-v1.4-unsigned.ipa",
+          "size": 268046,
+          "localizedDescription": "## keneI Nest v1.4 · iOS（Build 5，未签名 IPA）\n\n- 图标换成红蓝配色（iPhone / iPad 全尺寸重绘）\n- 支持 iPad（大屏居中版式、横竖屏、50 款 iPad 机型对照）、只读越狱检测、推荐优化、更新公告、开发者权限\n- Bundle ID：`com.fangge.kernelisu`，最低 iOS 14.0，iPhone + iPad 通用\n\n**安装说明**：这是未签名 IPA，需要自己重签（Windows 10 用 Sideloadly + 免费 Apple ID，7 天有效；或手机上用全能签重签）。\n\n**下载文件**：`keneINest-ios-v1.4-unsigned.ipa`（约 262 KB）",
+          "minOSVersion": "14.0",
+          "buildVersion": "5",
+          "buildNumber": "5"
+        }
+      ]
+    },
+    {
       "name": "Kite Maps",
       "bundleIdentifier": "app.kitemaps.ios",
       "developerName": "MatteoFX1",
@@ -5719,6 +5837,44 @@
           "size": 51377958,
           "localizedDescription": "## 新功能\n- 用了不支持插件的账本现在可以只读打开，页面会写明哪些插件没有运行（#900）\n- Pilot 附件支持预览，图片直接显示缩略图（#897）\n- 新建账本后，Pilot 用卡片介绍能做什么（#899）\n## 改进\n- 账本助手更名为 Pilot（#896）\n- 重做 Pilot 和「更多」页，统一全 App 的字号、间距和配色（#898）\n- 底部标签栏不再透出后面的内容，过渡更柔和（#895）\n## 修复\n- 启动画面淡出时，点击首页按钮不再没反应（#901）\n- 导入时编辑的输入框不再被键盘挡住（#892）\n- 批量打标签时不再丢失已输入的内容（#892）\n- 从外部链接打开的页面不再被「更多」首页盖掉（#892）\n\n## 安装包\n`LedgerMobile-0.2.25-225-SideStore.ipa`：0.2.25（build 225），ad-hoc 签名，用 SideStore / AltStore 安装时会用你自己的 Apple ID 重签。SideStore 源：https://raw.githubusercontent.com/qiaoborui/beancount-ledger-releases/main/sidestore/source.json",
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "LibreTV",
+      "bundleIdentifier": "com.pandatv.ios",
+      "developerName": "panda-cat819",
+      "subtitle": "免部署影音聚合播放",
+      "localizedDescription": "原生 SwiftUI 影音聚合播放器，免自架后端，兼容 LibreTV 片源订阅与 TVBox 配置，支持多源聚合搜索、离线下载、画中画与倍速。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/panda-cat819.png?size=256",
+      "tintColor": "#3645D2",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-26T07:12:07Z",
+          "downloadURL": "https://github.com/panda-cat819/LibreTV-iOS/releases/download/v1.5.0/PandaTV-unsigned.ipa",
+          "size": 3411270,
+          "localizedDescription": "**Full Changelog**: https://github.com/panda-cat819/LibreTV-iOS/compare/v1.4.1...v1.5.0",
+          "minOSVersion": "16.0",
+          "buildVersion": "8",
+          "buildNumber": "8"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2026-12-17T12:48:56Z",
+          "downloadURL": "https://github.com/panda-cat819/LibreTV-iOS/releases/download/v1.4.1/PandaTV-unsigned.ipa",
+          "size": 3367695,
+          "localizedDescription": "**Full Changelog**: https://github.com/panda-cat819/LibreTV-iOS/compare/v1.4.0...v1.4.1",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-12-17T12:44:16Z",
+          "downloadURL": "https://github.com/panda-cat819/LibreTV-iOS/releases/download/v1.4.0/PandaTV-unsigned.ipa",
+          "size": 3338434,
+          "localizedDescription": "**Full Changelog**: https://github.com/panda-cat819/LibreTV-iOS/compare/v1.3.0...v1.4.0",
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -7725,6 +7881,28 @@
       ]
     },
     {
+      "name": "OpenCode Mobile",
+      "bundleIdentifier": "app.opencodemob.ios",
+      "developerName": "SanekYo-tech",
+      "subtitle": "手机上的AI编程代理",
+      "localizedDescription": "原生 SwiftUI 的 OpenCode 移动客户端，带工作区、终端、Git 与 Python，在 iPhone 上直接让 AI 改代码，第三方构建、非官方。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/SanekYo-tech.png?size=256",
+      "tintColor": "#33A1D0",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-27T00:39:34Z",
+          "downloadURL": "https://github.com/SanekYo-tech/ocm-ios/releases/download/ios-build-139/OpenCode-iOS-1.1.0-139.ipa",
+          "size": 16511818,
+          "buildVersion": "139",
+          "buildNumber": "139",
+          "localizedDescription": "**OpenCode Mobile для iPhone — нативный интерфейс SwiftUI + Liquid Glass.**\n\nВнутри: нативный SwiftUI-интерфейс с Liquid Glass (iOS 26), локальный workspace, файловый агент, терминал ios_system, **git (libgit2)**, **Python 3.13**, OpenCode Zen и редактируемый `config.json`.\n\n**Что нового относительно ios-build-120**\n\n- **Бесплатные модели OpenCode отвечают.** Шлюз выдаёт их только запросу, который неотличим от запроса официального клиента: его системный промпт со схемами инструментов, его заголовки и его TLS-рукопожатие. Приложение теперь отправляет ровно такой запрос (снятое с провода OpenCod",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "OpenParsec",
       "bundleIdentifier": "com.aigch.OpenParsec",
       "developerName": "hugeBlack",
@@ -7865,6 +8043,44 @@
           "size": 22370370,
           "localizedDescription": "## 变化\n- 字幕列表改用内嵌标题，能直接看出「特效」「公映·国语」等区别；详情页和播放器都是如此，以前选过的字幕会继续沿用\n- 「我的」页底部显示 App 版本号\n\n其他功能与 v0.3.1 相同。\n\n## 安装\n需要 iOS / iPadOS 17.4 或更高版本。IPA 未签名，请用 SideStore、AltStore、TrollStore 或 Sideloadly 等工具签名安装。第三方组件许可见附件 `THIRD_PARTY_NOTICES.md`。",
           "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "Paper Comic Reader",
+      "bundleIdentifier": "de.wiredframe.comicreader",
+      "developerName": "Wiredframe",
+      "subtitle": "纸感漫画阅读器",
+      "localizedDescription": "原生漫画阅读器，打开 CBZ 压缩包本地阅读，带纸张质感效果、书库、阅读进度与书签，全部在本机、无账号无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Wiredframe.png?size=256",
+      "tintColor": "#D72D51",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.4.7",
+          "date": "2026-12-26T18:46:03Z",
+          "downloadURL": "https://github.com/Wiredframe/paper-comic-reader/releases/download/v1.4.7/PaperComicReader-1.4.7.ipa",
+          "size": 6676600,
+          "localizedDescription": "Unsigned `.ipa` for sideloading (AltStore / Sideloadly / TrollStore).\n\n**Requires iOS 26 or later.** On anything older the install fails with an unhelpful error rather than saying why.\n\niOS can't install this directly — see the README for how to sideload it and re-sign it with your own Apple ID.\n\n### What changed\n\n- Group the library by series, in the gallery and the list\n- Land a pinch zoom in the third (half on iPad) between the fingers\n- Keep the carousel on a neighbour when the centred comic leaves the deck\n\n**Full Changelog**: https://github.com/Wiredframe/paper-comic-reader/compare/v1.4.",
+          "minOSVersion": "26.0",
+          "buildVersion": "36",
+          "buildNumber": "36"
+        },
+        {
+          "version": "1.4.6",
+          "date": "2026-12-04T18:34:48Z",
+          "downloadURL": "https://github.com/Wiredframe/paper-comic-reader/releases/download/v1.4.6/PaperComicReader-1.4.6.ipa",
+          "size": 6646519,
+          "localizedDescription": "Unsigned `.ipa` for sideloading (AltStore / Sideloadly / TrollStore).\n\n**Requires iOS 26 or later.** On anything older the install fails with an unhelpful error rather than saying why.\n\niOS can't install this directly — see the README for how to sideload it and re-sign it with your own Apple ID.\n\n### What changed\n\n- Peek at details with a pinch past the closest zoom\n- Controller left and right only change the page\n- Keep the third (half on iPad) when zooming out\n- Land a double-tap zoom in the third (half on iPad) that was tapped\n- Control the reader with a game controller\n\n**Full Changelog**:",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.4.5",
+          "date": "2026-11-11T10:51:26Z",
+          "downloadURL": "https://github.com/Wiredframe/paper-comic-reader/releases/download/v1.4.5/PaperComicReader-1.4.5.ipa",
+          "size": 6612788,
+          "localizedDescription": "Unsigned `.ipa` for sideloading (AltStore / Sideloadly / TrollStore).\n\n**Requires iOS 26 or later.** On anything older the install fails with an unhelpful error rather than saying why.\n\niOS can't install this directly — see the README for how to sideload it and re-sign it with your own Apple ID.\n\n### What changed\n\n- Retry a folder download while the file server mounts, instead of failing the first open\n- Smooth the Library and Recents carousel: settle the detail page once the deck rests\n\n**Full Changelog**: https://github.com/Wiredframe/paper-comic-reader/compare/v1.4.4...v1.4.5",
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -9986,6 +10202,44 @@
       ]
     },
     {
+      "name": "SpeedBreaker",
+      "bundleIdentifier": "io.github.speedbreakerproject.SpeedBreaker",
+      "developerName": "SpeedBreakerProject",
+      "subtitle": "极品飞车原生移植",
+      "localizedDescription": "Xbox 360 版极品飞车最高通缉的非官方静态重编译原生移植、不是模拟器，应用内不含游戏文件，需自备正版游戏备份导入。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/SpeedBreakerProject.png?size=256",
+      "tintColor": "#313AB9",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.2.9",
+          "date": "2026-12-26T03:54:03Z",
+          "downloadURL": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-0.2.9-ios.ipa",
+          "size": 27826815,
+          "localizedDescription": "## What's new\n\n- **Android (beta)** (GitHub issue #7, asked for by abhayap): SpeedBreaker for Android 10 or later, on 64-bit phones and tablets with Vulkan 1.2 graphics, as `SpeedBreaker-android-arm64.apk`. You install the game from your own disc image, picked in Android's file picker, and play with a controller. It aims for 60 fps; a phone that can't keep up runs it at a lower frame rate, at the game's normal speed. It's a beta, tested on one phone so far: a Pixel 7 Pro, at about 45 fps at first and about 30 once the phone is hot. Newer phones are expected to get closer to 60.\n- **Catch Up** ",
+          "minOSVersion": "17.0",
+          "buildVersion": "25",
+          "buildNumber": "25"
+        },
+        {
+          "version": "0.2.8",
+          "date": "2026-12-04T20:50:23Z",
+          "downloadURL": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-0.2.8-ios.ipa",
+          "size": 27798059,
+          "localizedDescription": "## What's new\n\n- **Controller remapping** (GitHub issue #27, asked for by m9cy884mv6-a11y): Settings > Controls >\n  Controller has a row for each driving action, under the keyboard's rows. Press A on a row, then\n  the button you want for it: any button, a trigger, a stick click, a push of the right stick or\n  the D-pad. The action that had that button takes the row's old one. Start cancels, X puts a row\n  back, and Reset to Default puts them all back to the game's own controls. A change applies at\n  once, even in a race, and the game's own controls pictures, on the loading screens and in\n  Opt",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.2.7",
+          "date": "2026-11-25T13:25:32Z",
+          "downloadURL": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7/SpeedBreaker-0.2.7-ios.ipa",
+          "size": 27580872,
+          "localizedDescription": "## What's new\n\n- **Black Edition content** (GitHub issue #100): Settings > Game > Black Edition (off by default)\n  turns on the Black Edition content the original disc already holds, with no mod: ten more bonus\n  cars, a circuit, two sprints and the Black Edition Challenge. It takes effect the next time the\n  game starts. A save made with it on still loads with it off; that content is hidden again.\n  Thanks to tuhana, whose research and Xenia patch found the switch.\n- **Steam Frame: faster drawing.** The launcher asks the Frame's graphics driver to draw straight\n  to memory instead of through ",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Spektra Cam",
       "bundleIdentifier": "io.github.hlyu3.spektracam",
       "developerName": "HLyu3",
@@ -10768,6 +11022,44 @@
           "size": 27001778,
           "localizedDescription": "# TumoCompanion 1.13.2 (294)\n\n- Исправлены неоднозначные названия в Firmware → Firmware releases: теперь **Dev 012-001** и **Stable 012** различимы даже при единственной сборке в списке.\n- В группах Dev сохраняется полный номер каждой сборки, включая старые трёхкомпонентные форматы. Группы также подписаны явно как Dev или Stable.\n- Верхняя карточка по-прежнему показывает фактически установленный идентификатор Flipper. Эта подпись не подменяется выбранным каналом каталога.\n\nИзменено только отображение. Теги/файлы прошивки, группировка, скачивание, подготовка установки, выбранный канал и совмест",
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "TVS",
+      "bundleIdentifier": "com.example.tvs",
+      "developerName": "yuluoos",
+      "subtitle": "TVBox空壳聚合播放器",
+      "localizedDescription": "TVBox 类空壳聚合播放器，Flutter 跨平台，支持订阅与直播源导入，应用内不含内容、需自备订阅和直播源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/yuluoos.png?size=256",
+      "tintColor": "#CF2A4B",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-26T18:28:05Z",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa",
+          "size": 35723153,
+          "localizedDescription": "- 直播会记住每个频道上次播放成功的线路。再次打开时优先使用这条线路，若播放失败，会从第一条线路开始依次尝试。\n- 修复部分 Android TV 和电视盒子播放直播或点播时，视频画面被界面遮挡的问题。\n- 修复退出直播全屏后，频道预览偶尔黑屏的问题。\n- 修复手机端直播频道列表底部被悬浮导航栏遮挡的问题，最后几个频道也能完整显示。\n- **Android 升级须知**　官方 1.2.8 起使用同一签名，可覆盖安装并保留本地数据。1.2.7 及更早官方版本的签名密钥已丢失，升级前请先保存订阅地址和需要保留的信息，再卸载旧版、安装新版。卸载会清除本机订阅配置、播放记录和设置。\n\n## 下载\n\nGitHub 下载慢时可尝试第三方加速；速度因地区和运营商而异，失败可切换线路。下载后请核对 SHA-256。\n\n| 平台 | 文件 / 下载线路 | SHA-256 |\n| --- | --- | --- |\n| Android / Android TV（多数设备） | [tvs-1.3.0-arm64-v8a.apk（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64-v8a.apk) · [GHFast（第三方加速）](https://ghfast.top/https:",
+          "minOSVersion": "15.0",
+          "buildVersion": "5",
+          "buildNumber": "5"
+        },
+        {
+          "version": "1.2.11",
+          "date": "2026-12-26T14:40:16Z",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-selfsign-1.2.11.ipa",
+          "size": 35719780,
+          "localizedDescription": "- 更新手机、平板、电视和 Mac 的首页、分类、搜索及播放界面。搜索时可同时查看本地和在线片名建议。\n- 修复电视端从分类和直播页面返回时遥控器焦点丢失的问题，优化选集操作和弹幕显示，减少滚动闪烁。\n- 改进点播在切回前台、网络中断和长时间暂停后的播放恢复。竖屏视频可预加载下一集，修复 iOS 上偶发的画面停住、进度仍在走的问题。\n- 优化网盘播放缓冲和解码恢复，保留百度网盘视频接近片尾时的续播位置。改进 Mac 上 HLS 直播启动及中断后的恢复。\n- 优化长歌名显示，修复歌词滚动时点击定位不准的问题。\n- **Android 升级须知**　官方 1.2.8 起使用同一签名，可覆盖安装并保留本地数据。1.2.7 及更早官方版本的签名密钥已丢失，升级前请先保存订阅地址和需要保留的信息，再卸载旧版、安装新版。卸载会清除本机订阅配置、播放记录和设置。\n\n## 下载\n\nGitHub 下载慢时可尝试第三方加速；速度因地区和运营商而异，失败可切换线路。下载后请核对 SHA-256。\n\n| 平台 | 文件 / 下载线路 | SHA-256 |\n| --- | --- | --- |\n| Android / Android TV（多数设备） | [tvs-1.2.11-arm64-v8a.apk（GitHub）](https://github.com/yuluoos/TVBox-tvs/rel",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.2.10",
+          "date": "2026-12-02T11:50:43Z",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.10/tvs-selfsign-1.2.10.ipa",
+          "size": 35825052,
+          "localizedDescription": "- 新增 Intel Mac（x86_64）安装包。M 系列 Mac 请下载 arm64 版，两种安装包均内置对应架构的 Node 运行时。\n- 点播支持蓝光和 DVD ISO 播放，可用遥控器切换音轨。改进哔哩哔哩 DASH 音视频播放和字幕加载失败提示。\n- 修复电视盒子上订阅二维码访问和遥控器焦点问题，修复 Android 媒体通知图标在发布版中缺失的问题。\n- 修复 iPhone 从横屏点播或直播退出后偶尔无法恢复竖屏的问题。平板全屏切换按钮移至播放器底部控制栏。\n- 改进直播源错误提示、切换点播源时的连接清理，以及音频重试时的缓冲提示。\n- **Android 升级须知**　官方 1.2.8 起使用同一签名，可覆盖安装并保留本地数据。1.2.7 及更早官方版本的签名密钥已丢失，升级前请先保存订阅地址和需要保留的信息，再卸载旧版、安装新版。卸载会清除本机订阅配置、播放记录和设置。\n\n## 下载\n\nGitHub 下载慢时可尝试第三方加速；速度因地区和运营商而异，失败可切换线路。下载后请核对 SHA-256。\n\n| 平台 | 文件 / 下载线路 | SHA-256 |\n| --- | --- | --- |\n| Android / Android TV（多数设备） | [tvs-1.2.10-arm64-v8a.apk（GitHub）](https://github.com/y",
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -13212,6 +13504,28 @@
       ]
     },
     {
+      "name": "粒子实验室",
+      "bundleIdentifier": "com.antigravity.physicslab",
+      "developerName": "xiaominghelilaoshi-create",
+      "subtitle": "元素沙盒与黑洞模拟",
+      "localizedDescription": "双模式物理实验应用：元素炼金沙盒（流沙、岩浆、火焰等互相反应，带倾斜重力）与引力黑洞多体模拟。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xiaominghelilaoshi-create.png?size=256",
+      "tintColor": "#BE273D",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T11:30:40Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/xiaominghelilaoshi-create/PhysicsLab/releases/download/build-1/PhysicsLab-unsigned.ipa",
+          "size": 701260,
+          "minOSVersion": "17.0",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "红旗LINK",
       "bundleIdentifier": "com.hqlink.ios",
       "developerName": "WhyWhySeeYa",
@@ -13413,6 +13727,66 @@
       ]
     },
     {
+      "name": "轻刻专注",
+      "bundleIdentifier": "com.antigravity.focuspulse",
+      "developerName": "xiaominghelilaoshi-create",
+      "subtitle": "专注计时与习惯打卡",
+      "localizedDescription": "原生 SwiftUI 专注计时与每日习惯打卡应用，支持自定义专注事项、触觉反馈、屏幕常亮与历史统计，数据存本机。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xiaominghelilaoshi-create.png?size=256",
+      "tintColor": "#81D435",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T09:31:44Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/xiaominghelilaoshi-create/FocusPulse/releases/download/build-1/FocusPulse-unsigned.ipa",
+          "size": 373859,
+          "minOSVersion": "17.0",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
+      "name": "轻抖 LiteDouyin",
+      "bundleIdentifier": "com.litedouyin.app",
+      "developerName": "888hcf-spec",
+      "subtitle": "第三方短视频客户端",
+      "localizedDescription": "原生 SwiftUI 第三方短视频客户端，带 AI Agent、无广告；视频来自抖音授权作品、本地导入与自加直链，抖音推荐流官方未开放、不冒充。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/888hcf-spec.png?size=256",
+      "tintColor": "#ACD72D",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-26T06:03:52Z",
+          "downloadURL": "https://github.com/888hcf-spec/LiteDouyin/releases/download/v1.4.1/LiteDouyin-v1.4.1-unsigned.ipa",
+          "size": 1812382,
+          "localizedDescription": "真实抖音账号登录与视频浏览：官方 OAuth 登录完善、多账号隔离、授权作品真实内容流、互动三类标注、Agent 真实数据工具；三份可行性报告见 docs/。推荐 Feed 官方未开放，如实标注。v1.4.0 构建失败无 IPA，由本版取代。源码导入 commit 88f4cdcfd70681d88dbe5ae3e989b2678ced6e49。",
+          "minOSVersion": "17.0",
+          "buildVersion": "11",
+          "buildNumber": "11"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-12-26T05:28:40Z",
+          "downloadURL": "https://github.com/888hcf-spec/LiteDouyin/releases/download/v1.3.1/LiteDouyin-v1.3.1-unsigned.ipa",
+          "size": 1706398,
+          "localizedDescription": "App 图标 Swift 原生重绘：tools/render_icon.swift（Core Graphics 分层玻璃绘制）生成黑底透明 Liquid Glass 音符图标，CI 构建时运行。源码导入 commit d54bc6bc06aac78e4d4cb621ecea307f51936d1f。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-26T04:59:19Z",
+          "downloadURL": "https://github.com/888hcf-spec/LiteDouyin/releases/download/v1.3.0/LiteDouyin-v1.3.0-unsigned.ipa",
+          "size": 1868323,
+          "localizedDescription": "导航重构：底部四 Tab 首页/朋友/消息/我的，Agent 整合进消息页「小轻 AI 助手」，顶部三横线侧边栏，朋友页新建。原生 Liquid Glass 全面核查，图标与三外观保持。源码导入 commit f7f5d51195bea5e38164f291ed0e6e11a597a665。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "轻驭 LeapLite",
       "bundleIdentifier": "cn.imartin.leaplite",
       "developerName": "DaZuiZZZZ",
@@ -13469,6 +13843,28 @@
           "size": 9136578,
           "localizedDescription": "## 铲研所 · JCC Lab v1.6.0（全端离线优先 OTA 热更新 + Android APK 正式上线）\n\n- **在线网页版（PWA 全离线）**：https://jcc.74759809.xyz\n- **全端免重装热更新（OTA）**：**Android APK**、**iOS IPA** 与 **Windows 桌面端** 均已内置离线优先 OTA 热更引擎（自动校验 SHA-256、异常启动自动回退），安装本版后，后续所有 UI、功能与新工具更新将直接通过 `https://jcc.74759809.xyz/ota/` 后台静默同步，不再需要反复重新安装。\n\n### 核心能力一览\n- **热门上分阵容 & 版主推荐**：每日同步金铲铲大数据实时榜单、官方 `【阵容码】`、4×7 六边形推荐站位、官方前期过渡与中文运营攻略、推荐海克斯符文；新增 **「版主推荐」** 全端秒级同步与 **2× 高清阵容分享图一键生成**（Android APK 与新版 iOS IPA 支持一键直接存入系统相册）。\n- **国内同步边缘加速**：榜单与官网公告同步优先走 Cloudflare 边缘缓存加速，告别直连卡顿。\n- **史密奇 9 羁绊求解器**：双策略（强度优先 / 好凑优先）、补牌与改阵双模式，精确覆盖 40 组「合奏」、K/DA 星级计数、纳什男爵占 2 格与 22 ",
           "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "随身工具",
+      "bundleIdentifier": "com.ouerjia.toolbox",
+      "developerName": "ouerjia",
+      "subtitle": "蓝牙扫描与视频转GIF",
+      "localizedDescription": "四个本地小工具：蓝牙扫描、设备档案、视频转 GIF、节日日历，全部在本机运行、不联网。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ouerjia.png?size=256",
+      "tintColor": "#B53046",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "4",
+          "date": "2026-12-26T06:33:02Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/ouerjia/ipa_app/releases/download/latest/ToolBox.ipa",
+          "size": 407571,
+          "minOSVersion": "17.0",
+          "buildNumber": "4"
         }
       ]
     },
