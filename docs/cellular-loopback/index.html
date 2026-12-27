@@ -76,22 +76,33 @@ b.name{white-space:nowrap}
 </div>
 </details>
 <h2 id="background" style="font-size:23px;margin:26px 0 8px">后台续签</h2>
-<p class="sub">「LiveContainer二合一后台续签」，可以后台无感自动续签，Wi-Fi 和蜂窝都能用。</p>
-<a class="btn" href="https://www.icloud.com/shortcuts/56494e2917ed4217a434ad605f6d4070">导入后台续签快捷指令</a>
+<p class="sub">「SS+LC后台续签」，可以后台无感自动续签，Wi-Fi 和蜂窝都能用。运行时先检查续签模式，再按要不要开热点、要不要开回环、走不走蜂窝循环自动分路。</p>
+<a class="btn" href="https://www.icloud.com/shortcuts/68598dc1dc964b08ba8a536f1b8695a0">导入后台续签快捷指令</a>
+<p class="note">导入前先确认手机上已经装好 LocalDevVPN 和 LiveContainer 二合一。</p>
 <div class="card" style="margin-top:16px">
 <h2>导入后这样改</h2>
-<div class="step"><div class="num">1</div><div>打开刚导入的<b class="name">「LiveContainer二合一后台续签」</b>，进入编辑页面。</div></div>
-<div class="step"><div class="num">2</div><div>把 LiveContainer 的续签动作全部换成你手机上 LiveContainer 里的同名动作，一共六处：
+<div class="step"><div class="num">1</div><div>打开刚导入的<b class="name">「SS+LC后台续签」</b>，进入编辑页面，点开下面「完整动作图」对照着从上往下检查。</div></div>
+<div class="step"><div class="num">2</div><div>把 LiveContainer 的续签动作全部换成你手机上 LiveContainer 里的同名动作，一共五处：
 <ul>
-<li><b>检查续签网络</b></li>
-<li><b>开始蜂窝续签</b></li>
-<li><b>下一步蜂窝续签</b></li>
-<li><b>结束蜂窝续签</b>（有两处）</li>
-<li><b>开始 Wi-Fi 续签</b></li>
+<li>最上面：<b>检查续签模式</b></li>
+<li>「走蜂窝循环」里面：<b>开始蜂窝续签</b></li>
+<li>重复里面：<b>下一步蜂窝续签</b></li>
+<li>重复里面「已结束」下面：<b>结束蜂窝续签</b></li>
+<li>最下面「否则」里面：<b>开始 Wi-Fi 续签</b></li>
 </ul></div></div>
-<div class="step"><div class="num">3</div><div>哪一处显示<b>「未知操作」</b>，就删掉那一步，在原来的位置重新添加对应动作。变量、如果、重复这些结构不要动，顺序也不要改。</div></div>
-<div class="step"><div class="num">4</div><div>蜂窝数据开关、等待、输出这些系统动作不用改，导入后直接能用。</div></div>
+<div class="step"><div class="num">3</div><div>把 <b>LocalDevVPN 的三处动作</b>全部换成你手机上的 LocalDevVPN，三处都是 <b>Enable LocalDevVPN</b>：开头「要开回环」下面一处、重复里面「已结束」下「要开回环」下面一处、最下面「开始 Wi-Fi 续签」后「要开回环」下面一处。</div></div>
+<div class="step"><div class="num">4</div><div>哪一处显示<b>「未知操作」</b>，就删掉那一步，在原来的位置重新添加对应动作。不要挪到「如果」外面，变量、如果、重复这些结构也不要动，顺序不要改。</div></div>
+<div class="step"><div class="num">5</div><div>名字保持<b class="name">「SS+LC后台续签」</b>，不要改名。</div></div>
 </div>
+<div class="warn"><b>不用改的：</b>打开个人热点、蜂窝数据开关、等待、变量、如果、重复，这些是系统动作，导入后直接能用。</div>
+<details class="card fold">
+<summary><span class="foldtitle">完整动作图</span><span class="foldhint"><span class="when-closed">点击展开</span><span class="when-open">点击收起</span><span class="chev">›</span></span></summary>
+<div class="foldbody">
+<p class="sub" style="margin-bottom:14px">先检查续签模式：要开热点就先打开个人热点，要开回环就先打开 LocalDevVPN。走蜂窝循环时在重复里按步骤开关蜂窝数据续签；不走蜂窝循环就直接开始 Wi-Fi 续签。</p>
+<a class="zoom" href="background-shortcut.jpg" target="_blank" rel="noopener"><img src="background-shortcut.jpg" alt="SS+LC后台续签快捷指令完整动作图" loading="lazy" decoding="async"></a>
+<p class="zoomhint">点击图片查看大图</p>
+</div>
+</details>
 </main>
 </body>
 </html>
