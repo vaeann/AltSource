@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，391 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，405 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -938,6 +938,44 @@
       ]
     },
     {
+      "name": "Apparition",
+      "bundleIdentifier": "com.illixion.apparition",
+      "developerName": "illixion",
+      "subtitle": "本机签名续签与JIT",
+      "localizedDescription": "在本机给侧载应用签名、续签并带 JIT 启动的工具，支持软件源、GitHub 发行与本地 IPA；免费 Apple ID 登录需要一台 Mac 提供 anisette，第三方工具、非官方。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/illixion.png?size=256",
+      "tintColor": "#2D8EC7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-27T18:05:08Z",
+          "downloadURL": "https://github.com/illixion/Apparition/releases/download/v1.3.0/Apparition-1.3.0-iOS.ipa",
+          "size": 15781088,
+          "localizedDescription": "**New**\n- Android devices, Quest included: `apparition android` and a new desktop page to install APKs, open and stop apps, read logs, take screenshots and turn on Wi-Fi ADB.\n- `apparition provision` makes App IDs with push, and profiles for an app and its extensions, from an App Store Connect API key.\n- Agents can manage apps over MCP: build, install, update, check status and remove. Removing needs your approval.\n- Change Store and project settings in the app without editing `config.json`, or stop tracking a project.\n\n**Changed**\n- The Store keeps running when the desktop app is closed. On ma",
+          "minOSVersion": "17.4",
+          "buildVersion": "763",
+          "buildNumber": "763"
+        },
+        {
+          "version": "1.2.3",
+          "date": "2026-12-05T08:09:08Z",
+          "downloadURL": "https://github.com/illixion/Apparition/releases/download/v1.2.3/Apparition-1.2.3-iOS.ipa",
+          "size": 15653321,
+          "localizedDescription": "- When signing stops because another device already has your Apple ID's certificate, your iPhone, iPad or Mac can now ask your Macs for it. You allow it on the Mac, and it signs with the same certificate without using one of your two slots. A Mac or the command line can ask another Mac too, pairing with it first.\n- Clearer messages when signing stops over certificates, and a new \"Fix a common problem\" section in the desktop Settings.\n- The repair button can pair an iPhone over USB when it can't be reached, and finds the right Apparition when a phone has several copies.\n- Installing no longer a",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "1.2.2",
+          "date": "2026-12-04T19:59:52Z",
+          "downloadURL": "https://github.com/illixion/Apparition/releases/download/v1.2.2/Apparition-1.2.2-iOS.ipa",
+          "size": 15580827,
+          "localizedDescription": "- **Signing in from a real Mac works again.** Sign-in now works on Macs running macOS 13 and newer.\n- **The anisette VM is more reliable**, which is what newer Macs use to sign in.\n- **Private GitHub repositories** can now be added as app sources.",
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
       "name": "Applesauce",
       "bundleIdentifier": "io.github.johnny901901901.applesauce",
       "developerName": "Unofficial iOS port contributors",
@@ -1235,6 +1273,36 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "Awe",
+      "bundleIdentifier": "com.huami.awe",
+      "developerName": "huami1314",
+      "subtitle": "第三方抖音客户端",
+      "localizedDescription": "huami1314 出品的第三方抖音客户端，适配 iPhone Duo 与普通 iPhone，带推荐/关注/同城/直播视频流、弹幕倍速、清屏画中画、听抖音歌单与私信互动，需登录抖音、需 iOS 26 以上。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/huami1314.png?size=256",
+      "tintColor": "#C96F26",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-27T20:30:52Z",
+          "downloadURL": "https://github.com/huami1314/Awe/releases/download/v1.1.0/Awe.ipa",
+          "size": 8134554,
+          "localizedDescription": "- 修复带耳机看视频时的回音\n- 倍速锁定后可以恢复正常速度\n- 弹幕可以自选颜色，还有随机色、彩虹色，也能调显示行数\n- 数据流和作者主页能手动刷新\n- 主页作品显示点赞数，标出刚看过的那条\n- 私信显示对方头像",
+          "minOSVersion": "26.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-27T18:19:01Z",
+          "downloadURL": "https://github.com/huami1314/Awe/releases/download/v1.0/Awe.ipa",
+          "size": 8089573,
+          "localizedDescription": "第一个版本。\n\n- 推荐、关注、同城、直播，左右滑切换\n- 评论、弹幕、点赞、收藏、分享、私信\n- 听抖音：把视频流或搜索结果当歌单放，锁屏能切上一条下一条\n- 双指放大清屏，清屏时回桌面是画中画\n- 适配 iPhone Duo 的外屏、内屏和半折",
+          "minOSVersion": "26.0"
+        }
+      ]
     },
     {
       "name": "AZCar 零控",
@@ -1877,6 +1945,36 @@
       ]
     },
     {
+      "name": "CarLyrics",
+      "bundleIdentifier": "com.example.CarLyrics",
+      "developerName": "ItsDavit",
+      "subtitle": "CarPlay同步歌词小组件",
+      "localizedDescription": "给 Apple Music 与 Spotify 显示同步歌词的 iPhone 应用与小组件，iOS 26 以上小组件还会出现在 CarPlay 小组件屏，歌词来自 LRCLIB。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ItsDavit.png?size=256",
+      "tintColor": "#37D18E",
+      "category": "music",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-28T02:12:05Z",
+          "downloadURL": "https://github.com/ItsDavit/carlyrics/releases/download/v1.1/CarLyrics.ipa",
+          "size": 213537,
+          "localizedDescription": "**Fixed: Connect Spotify did nothing.** You now paste your own Spotify Client ID in the app, and the login page opens.\n\n- Finds the shared storage when a sideloading tool renames it, so the widget can see your settings and Spotify sign-in.\n- Closing the Spotify login page no longer counts as an error, and real problems show right under the button.\n\n**Install:** needs iOS 26. Download `CarLyrics.ipa` below and sideload it with your own Apple ID (for example with Sideloadly).\n\n**Spotify setup:** choose Spotify in the app and follow steps 1 to 4. Needs Spotify Premium.\n\n**Not yet tested:** a full",
+          "minOSVersion": "26.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-27T23:37:51Z",
+          "downloadURL": "https://github.com/ItsDavit/carlyrics/releases/download/v1.0/CarLyrics.ipa",
+          "size": 179407,
+          "localizedDescription": "Lyrics widget for iPhone and CarPlay. Needs **iOS 26 or later**.\n\n**Install:** download `CarLyrics.ipa` below and sideload it with your own Apple ID (for example with Sideloadly). With a free Apple ID it has to be reinstalled every 7 days.\n\n**Known limits**\n- Not yet tested on a real iPhone or in CarPlay. It builds with Xcode 26 and passes its tests on an iOS 26 simulator.\n- Spotify doesn't work in this file, because it has no Spotify Client ID. To use Spotify, add your own ID in `Shared/NowPlaying.swift` and build it yourself.\n- Sideloading may rename the App Group. If it does, the widget can",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "CarWithin",
       "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
       "developerName": "xmz28",
@@ -2067,6 +2165,28 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/images/play.webp"
+      ]
+    },
+    {
+      "name": "Clash回环版",
+      "bundleIdentifier": "org.example.clash",
+      "developerName": "Lon99rainRice",
+      "subtitle": "恢复回环地址的Clash构建",
+      "localizedDescription": "Clash 客户端 1.0.22 的第三方云端构建版，把官方在 iOS 上移除的回环地址功能恢复回来，其余功能跟 1.0.22 一致，非官方发行。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Lon99rainRice.png?size=256",
+      "tintColor": "#27C282",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.22",
+          "date": "2026-12-27T07:01:48Z",
+          "downloadURL": "https://github.com/Lon99rainRice/clash-loopback-build/releases/download/loopback-1.0.22/Clash-1.0.22-loopback-unsigned.ipa",
+          "size": 67576029,
+          "localizedDescription": "Unsigned iOS IPA built from `ProjectClash/Clash-Client` commit `58383bddf4ee3ff72976a70274bb4f575afe2423` (1.0.22) with `loopback-port.patch`, which restores the 1.0.20-era iOS `tun.loopback-address` loopback feature.\n\nThis IPA is not code-signed. Sign it with your own certificate and provisioning profile before installing.",
+          "minOSVersion": "15.0",
+          "buildVersion": "22",
+          "buildNumber": "22"
+        }
       ]
     },
     {
@@ -2426,6 +2546,28 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "Cutiepy",
+      "bundleIdentifier": "com.cutiepy.cutiepy",
+      "developerName": "muuushfique",
+      "subtitle": "无广告高清音乐播放器",
+      "localizedDescription": "跨平台音乐播放器，液态玻璃界面，支持 Audius、Internet Archive 无损曲库、Navidrome 自建服务器与本地高清音频文件，无广告、无限切歌。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/muuushfique.png?size=256",
+      "tintColor": "#C56934",
+      "category": "music",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28T01:56:59Z",
+          "downloadURL": "https://github.com/muuushfique/Cutiepy/releases/download/v1.0.0/Cutiepy-iOS-unsigned.ipa",
+          "size": 12623316,
+          "localizedDescription": "## Cutiepy v1.0.0 — Obsidian Liquid Glass Hi-Res Music Player\n\n### Downloads\n- **Android (Modern 64-bit phones — Recommended):** `Cutiepy-Android-arm64.apk`\n- **Android (All devices / Universal):** `Cutiepy-Android-universal.apk`\n- **iOS (Unsigned IPA for AltStore / SideStore / Sideloadly / TrollStore):** `Cutiepy-iOS-unsigned.ipa`\n\n### Highlights\n- **Zero Ads & Unlimited Skips** — instant streaming & swipe-to-skip with no restrictions\n- **Obsidian Liquid Glass UI** — Spotify-familiar dark layout elevated with floating iOS-style frosted glass navigation, floating mini-player, and dynamic album",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
     },
     {
       "name": "CyIME",
@@ -3338,6 +3480,34 @@
       ]
     },
     {
+      "name": "eLoader",
+      "bundleIdentifier": "com.pczmok.eloader",
+      "developerName": "czmoku",
+      "subtitle": "极简本机侧载安装器",
+      "localizedDescription": "极简版 SideStore 分叉：在本机登录自己的 Apple ID、选 IPA 直接签名安装，走 LocalDevVPN 或 WireGuard 隧道与配对文件。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/czmoku.png?size=256",
+      "tintColor": "#D03854",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-27T11:39:32Z",
+          "downloadURL": "https://github.com/czmoku/eLoader/releases/download/v0.2.0/eLoader.ipa",
+          "size": 8556731,
+          "localizedDescription": "**Full Changelog**: https://github.com/czmoku/eLoader/compare/v0.1.0...v0.2.0",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-07T17:17:18Z",
+          "downloadURL": "https://github.com/czmoku/eLoader/releases/download/v0.1.0/eLoader.ipa",
+          "size": 8531610,
+          "localizedDescription": "**Full Changelog**: https://github.com/czmoku/eLoader/commits/v0.1.0",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "EmuPC",
       "bundleIdentifier": "io.github.emupc.EmuPC",
       "developerName": "EmuPC",
@@ -3657,6 +3827,28 @@
           "downloadURL": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
           "size": 14242031,
           "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for Catalyst targets.\r\n* Added ability to rename existing certificates.\r\n* Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\r\n\r\n## New Contributors\r\n* @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624\r\n\r\n**Full Changelog**: https://gith"
+        }
+      ]
+    },
+    {
+      "name": "Ferro",
+      "bundleIdentifier": "com.lisdass.ferrophone",
+      "developerName": "lisdassdasdasd",
+      "subtitle": "FerroOS路由器管理",
+      "localizedDescription": "FerroOS 路由器管理客户端，连接路由器的接口看概览、终端、Wi-Fi 与服务状态并重启设备，需自备 FerroOS 路由器。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/lisdassdasdasd.png?size=256",
+      "tintColor": "#AB28CC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-27T21:46:14Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/lisdassdasdasd/ferro-phone-ios/releases/download/ios-unsigned/ferro-unsigned.ipa",
+          "size": 245993,
+          "minOSVersion": "16.0",
+          "buildNumber": "1"
         }
       ]
     },
@@ -7557,6 +7749,28 @@
       ]
     },
     {
+      "name": "NHShelf",
+      "bundleIdentifier": "dev.nhshelf.reader",
+      "developerName": "styxyyc",
+      "subtitle": "跨平台漫画阅读器",
+      "localizedDescription": "跨平台漫画阅读器，打开 CBZ 或图片 ZIP 本地阅读、记住上次页码，在线目录可能含成人内容、仅限成年人，需 iOS 27 以上。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/styxyyc.png?size=256",
+      "tintColor": "#9BC32C",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-27T11:52:21Z",
+          "downloadURL": "https://github.com/styxyyc/NHShelf/releases/download/ios-v1.5.0-6/NHshelf-1.5.0-6-unsigned.ipa",
+          "size": 31523571,
+          "buildVersion": "6",
+          "buildNumber": "6",
+          "localizedDescription": "**18+ · 仅限成年人 / Adults only**  \r\n在线模式可能显示成人内容。未满 18 周岁或未达到所在地更高年龄要求者请勿查看、下载或使用。Online mode may display adult material. Do not view, download or use this app if you are under 18 or below a higher local age requirement.\r\n\r\n## 简体中文\r\n\r\n**仅支持 iOS 27.0 或 iPadOS 27.0 及以上版本。IPA 未签名，不能直接安装，需要自行重签后侧载。** 界面为简体中文。首次启动进入离线演示书库，日常阅读无需电脑。\r\n\r\n- 「我的」去掉重复标题，搜索框上移，修复顶部白条、返回后的清除操作和大字号截字。\r\n- 「探索」左右滑动时只移动封面，保留阅读按钮的位置。平板跨批次时仍可能短暂停顿。\r\n- 点继续阅读卡片看详情，点右侧书形键续读。试读不改进度，确认从此页开始阅读后才切换。\r\n- 支持本机 CBZ 和图片 ZIP、文件夹挂载、部分离线、备份校验与恢复预览。可选的双向同步通过自选共享文件夹交换加密记录。\r\n- 日文原样保留时，打开「译文对照」检查。可补识本页漏字、框选或校正一段。系统语言资源、识别率和翻译质量因设备和内容而异。\r\n\r\n**安装与更新**　",
+          "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
       "name": "NinebotMirror",
       "bundleIdentifier": "com.zyfzsi.ninebotmirror",
       "developerName": "caihm98",
@@ -9312,6 +9526,26 @@
       ]
     },
     {
+      "name": "RemoteDesk",
+      "bundleIdentifier": "com.remotedesk.viewer",
+      "developerName": "2cn79nfpnb-png",
+      "subtitle": "手机看电脑远程画面",
+      "localizedDescription": "极简远程画面显示器：填自己电脑的地址和密码，全屏显示电脑画面，轻点左键、长按右键、拖动移动鼠标，需自备 Windows 服务端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/2cn79nfpnb-png.png?size=256",
+      "tintColor": "#C62860",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-27T10:37:30Z",
+          "downloadURL": "https://github.com/2cn79nfpnb-png/RemoteDesk-iOS/releases/download/ios-v1.0-build1/RemoteDesk-unsigned.ipa",
+          "size": 91453,
+          "localizedDescription": "RemoteDesk 手机端 iOS 版（未签名 IPA，需自签工具安装：AltStore / SideStore / 爱思助手 / TrollStore 等）。\n\n- 自己填写电脑的地址：公网 IPv6（如 `[240e:3a3:...:c4b8:11]:8765`）或局域网 `192.168.x.x:8765`，再填密码\n- 连接后全屏显示电脑画面（JPEG 流，最高 4K / 请求 30fps，实际帧率看服务端）\n- 轻点 = 左键点击，长按 = 右键，拖动 = 移动鼠标；顶部小按钮可断开/重连\n- 已写 `CADisableMinimumFrameDurationOnPhone=true`，在 ProMotion 机型上尝试放开 120Hz 刷新上限（能否到 120 取决于 iOS 版本与真机）\n- 明文 HTTP/WS 直连（`NSAllowsArbitraryLoads`），仅供自己的电脑直连使用",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "RepoPocket",
       "bundleIdentifier": "com.wm0104.RepoPocket",
       "developerName": "wm0104",
@@ -9578,6 +9812,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.4.0",
+          "date": "2026-12-28T02:37:38Z",
+          "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.4.0/RoyM-Music-2.4.0-unsigned.ipa",
+          "size": 16068401,
+          "localizedDescription": "**Full Changelog**: https://github.com/roysion/RoyM-Music/compare/v2.3.0...v2.4.0",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.3.0",
           "date": "2026-12-27T16:41:12Z",
           "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.3.0/RoyM-Music-2.3.0-unsigned.ipa",
@@ -9591,14 +9833,6 @@
           "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.2.0/RoyM-Music-2.2.0-unsigned.ipa",
           "size": 15586841,
           "localizedDescription": "## RoyM音乐 v2.2.0\n\n### 锁屏 / 灵动岛歌词修复\n- **不再把歌曲标题当歌词**：移除了无歌词时用 `trackTitle` / `artist` 充当主副歌词的旧逻辑，锁屏不再重复标题 / 歌手；无同步歌词显示「暂无同步歌词」。\n- **当前行 / 下一行更准确**：同步歌词的间奏、前奏空行显示「♪」，下一行会跳过空行；翻译开启时副行优先显示当前行翻译，否则显示下一行。\n- **锁屏进度自动推进**：新增 `duration` 字段与基于 `updatedAt` 的 `ProgressView(timerInterval:)`，暂停 / 时长未知时回退静态进度；每次状态更新重新锚定。\n- **灵动岛紧凑 / 展开重做**：紧凑尾部只显示有上限的当前歌词片段（无歌词显示场景符号），不再截到标题；展开视图保持标题 / 歌手和当前 / 副行，避免重复。\n- **后台与刷新**：播放时钟刷新从 500ms 缩短到 250ms；增加播放中的 1 秒低开销心跳、前后台切换推送、翻译开关推送；旧版本 Activity 状态可兼容解码。\n- 仍受 ActivityKit 限制：后台更新需要运行中的音频 App；挂起进程无法启动 / 更新活动；本地更新可能被系统延后。\n\n### JS 远程源「检查更新」\n- 远程 JS 源菜单新增「检查更新」：只下载并校验元数据，不替换、不初",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-12-23T07:56:52Z",
-          "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.1.0/RoyM-Music-2.1.0-unsigned.ipa",
-          "size": 15544501,
-          "localizedDescription": "## RoyM音乐 v2.1.0\n\n### 全应用流畅度与交互优化\n- **极光背景**：移除常驻 16 秒 `repeatForever` 的三层全屏径向渐变动画，改为按尺寸 / 主题色 / 明暗缓存一次的静态位图。Root 与多个 sheet 共享缓存，滚动和切页时不再 60fps 重绘。\n- **玻璃材质**：`lxGlass`、`lxCard` 与 38 处功能页 `.ultraThinMaterial` 改为快速渐变 / 半透明填充，仅保留底部浮动标签栏的材质；全应用阴影半径收窄。首页卡片封面移除大半径投影。\n- **懒加载**：首页、搜索（含分组与筛选）、音乐库（收藏 / 最近 / 歌单 / 下载 / 本地 / 存储）、排行榜、设置、歌词、播放队列、分类详情等长列表改为 `LazyVStack`；首页横向货架与分类货架按可见范围创建（不再一次构建 11×10 张分类卡）。\n- **状态隔离**：下载进度不再触发首页、音乐库或设置整页重算，只刷新下载计数 / 存储 / 列表叶子视图；音乐库存储统计改为后台计算并缓存；首页推荐池 / 批次 / 理由 / 去重只计算一次；首页标签首次访问才挂载，隐藏标签暂停轮播与播放指示器。\n- **图片**：本地封面异步读取并缓存，远程与本地封面按 1024px 长边下采样（ImageIO，后台缩放）；缓存按解码后的像素计成本。播放器、Li",
           "minOSVersion": "17.0"
         }
       ]
@@ -10106,6 +10340,28 @@
           "size": 16194589,
           "minOSVersion": "27.0",
           "buildNumber": "76"
+        }
+      ]
+    },
+    {
+      "name": "Smart Reminder",
+      "bundleIdentifier": "com.smartreminder.app",
+      "developerName": "Misaki-again",
+      "subtitle": "中文智能提醒清单",
+      "localizedDescription": "用一句中文记待办，把短信和聊天里的取件码、会议、账单变提醒卡片，支持重复提醒、批量导入预览与偏好过滤，默认在本机处理文字。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Misaki-again.png?size=256",
+      "tintColor": "#B729D0",
+      "category": "productivity",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27T14:20:10Z",
+          "downloadURL": "https://github.com/Misaki-again/smart-reminder/releases/download/v1.0.0-build.2/SmartReminder-unsigned.ipa",
+          "size": 16904066,
+          "localizedDescription": "## Smart Reminder 独立 iOS 安装包 (`SmartReminder-unsigned.ipa`)\n\n由 GitHub Actions 云端 macOS 自动编译生成，内置完整离线 JS Bundle 与原生 iOS 能力（无需 Expo Go）。\n\n### 如何装到自己的 iPhone（零费用方案）\n1. 下载下方附件 **`SmartReminder-unsigned.ipa`** 到电脑。\n2. 在 Windows / Mac 安装免费的 [Sideloadly](https://sideloadly.io/) 或 [AltStore](https://altstore.io/)。\n3. 数据线连接 iPhone，拖入 `.ipa` 文件并用自己的普通 Apple ID 完成签名安装。\n4. 首次打开前在 iPhone **「设置 → 通用 → VPN与设备管理」** 中点击信任开发者证书即可使用！",
+          "minOSVersion": "16.4",
+          "buildVersion": "1",
+          "buildNumber": "1"
         }
       ]
     },
@@ -12592,6 +12848,44 @@
       ]
     },
     {
+      "name": "听歌能弹",
+      "bundleIdentifier": "com.yu.tinggenengtan",
+      "developerName": "ys97",
+      "subtitle": "练耳听音训练",
+      "localizedDescription": "练耳应用，从辨别音高、认音符到双音三音与短旋律听写，带中文歌曲旋律库与真实钢琴采样，训练内容来自开源项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ys97.png?size=256",
+      "tintColor": "#CE2B41",
+      "category": "education",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-27T13:35:11Z",
+          "downloadURL": "https://github.com/ys97/tingge-ios/releases/download/v1.5.0/TingGe-v1.5.0-unsigned.ipa",
+          "size": 5786724,
+          "localizedDescription": "TrollStore 用的未签名 IPA。训练主体为 GitHub 现成项目 bunny-house/ear_training 的 Level 0-9 关卡、中文提示与中文歌曲旋律库；v1.4.2 起全页面排版修复、相邻两局首题不重复。v1.5.0 将发声采样整体换成 GitHub 公有领域音源 sfzinstruments/SplendidGrandPiano（AKAI Steinway 音乐会三角钢琴，MF 力度层）：MIDI 48-96 共 37 个 48kHz/192kbps M4A 采样，37 个半音零变速精确播放、12 个仅 +1 半音微调，转码预留 3 dB 余量避免 AAC 削波，彻底替换旧 30 个低码率 MP3 大幅变速方案，消除杂音。",
+          "minOSVersion": "14.0",
+          "buildVersion": "10",
+          "buildNumber": "10"
+        },
+        {
+          "version": "1.4.2",
+          "date": "2026-12-27T13:18:19Z",
+          "downloadURL": "https://github.com/ys97/tingge-ios/releases/download/v1.4.2/TingGe-v1.4.2-unsigned.ipa",
+          "size": 1808096,
+          "localizedDescription": "TrollStore 用的未签名 IPA。训练主体全部改用 GitHub 现成项目 bunny-house/ear_training 的源码：Level 0 高低音辨别起步，Level 1 C 大调单音，逐步到双音/三音序列与短旋律听写，内置《小星星》《两只老虎》《生日快乐》《送别》《茉莉花》等中文歌曲旋律库；题目与提示沿用原项目中文文案。彻底移除 functional-ear-trainer 的 48 关和弦定调与自写教学层。仅做两处工程适配：发声接到 Swift 原生 AVAudioPlayer（30 个真实钢琴采样），以及 App 风格大字号外观。v1.4.2 修复菜单节点文字溢出、介绍页返回键跑出屏幕、顶栏换行错乱、半音阶琴键标签裁切；并让相邻两局首题不重复。",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-12-27T10:41:27Z",
+          "downloadURL": "https://github.com/ys97/tingge-ios/releases/download/v1.4.0/TingGe-v1.4.0-unsigned.ipa",
+          "size": 1807211,
+          "localizedDescription": "TrollStore 用的未签名 IPA。训练主体全部改用 GitHub 现成项目 bunny-house/ear_training 的源码：Level 0 高低音辨别起步，Level 1 C 大调单音，逐步到双音/三音序列与短旋律听写，内置《小星星》《两只老虎》《生日快乐》《送别》《茉莉花》等中文歌曲旋律库；题目与提示沿用原项目中文文案。彻底移除 functional-ear-trainer 的 48 关和弦定调与自写教学层。仅做两处工程适配：发声接到 Swift 原生 AVAudioPlayer（30 个真实钢琴采样），以及 App 风格大字号外观。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "哈威工具箱",
       "bundleIdentifier": "dev.hitwh.toolbox.ios",
       "developerName": "yiqun07",
@@ -13369,6 +13663,26 @@
       ]
     },
     {
+      "name": "清爽助手",
+      "bundleIdentifier": "com.autoskip.adskip.ios",
+      "developerName": "look-book777",
+      "subtitle": "Safari广告过滤与链接净化",
+      "localizedDescription": "给未越狱 iPhone 的小工具：Safari 网页广告过滤扩展加分享链接追踪参数净化，全程本机处理；不能跳过其他应用内部的开屏广告。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/look-book777.png?size=256",
+      "tintColor": "#B62F6B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27T12:55:56Z",
+          "downloadURL": "https://github.com/look-book777/AutoSkipAdIOS/releases/download/v1.0.0/AutoSkipAd-unsigned.ipa",
+          "size": 85454,
+          "localizedDescription": "**清爽助手 v1.0.0** 首个正式版发布。\n\n### 主要功能\n- **Safari 网页过滤**：内置 Content Blocker 扩展，拦截网页弹窗、悬浮广告和常见追踪脚本。\n- **链接净化**：一键去除分享链接中的 `utm_*`、`spm` 等追踪参数。\n\n### 安装须知\n- 点击下方附件 `AutoSkipAd-unsigned.ipa` 下载安装包（**未签名 IPA**，iOS 不能直接安装）。请在电脑上使用 **Sideloadly** 搭配自己的 Apple ID 签名安装（免费签名有效期 7 天，过期重签即可），详细步骤见仓库 README.md。\n- 受 iOS 沙盒限制，本工具仅过滤 Safari 网页广告，**无法跳过第三方 App 内部的开屏广告**。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "澄影 Lucida",
       "bundleIdentifier": "com.lucida.rebuild.ios",
       "developerName": "Tiontec",
@@ -13888,6 +14202,36 @@
       ]
     },
     {
+      "name": "阿鸿水印",
+      "bundleIdentifier": "com.ahongtools.AhongWatermark",
+      "developerName": "zhoubuhong",
+      "subtitle": "多平台无水印解析",
+      "localizedDescription": "多平台视频无水印解析工具，支持抖音、小红书等平台的实况与图文解析，仅发布包、无源码，需 iOS 18.2 以上。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zhoubuhong.png?size=256",
+      "tintColor": "#2DC7B2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-27T09:03:44Z",
+          "downloadURL": "https://github.com/zhoubuhong/ahong-watermark-releases/releases/download/v1.5.1-build.4/AhongWatermark-unsigned.ipa",
+          "size": 22351813,
+          "localizedDescription": "阿鸿水印（AhongWatermark）v1.5.1（CFBundleVersion 2），未签名 IPA，直接下载后用 SideStore / Sideloadly 自签安装。\n\n- Bundle ID：`com.ahongtools.AhongWatermark`\n- 最低系统：iOS 18.2（arm64）\n- 本版更新（只改解析器，未动 App 界面/源码仓库）：\n  - Mori 本地解析引擎：scraperVersion 8 → 23（上游 coflyn/Mori `36eb7a86c0`，修正小红书分享链接、抖音等下载解析；6 个本地补丁已重新应用到新 bundle）\n  - Python 本地解析器：抖音、小红书解析器合并上游 ucmao/media-parser 最新 main（`3bba2d58`），保留端上适配（Cookie 注入 key、`/explore` 链接归一化、OG meta 兜底、html.parser、native_crypto）\n- 已通过：Python 语法/导入校验、Mori 运行时垫片回归（7/7）、IPA 包结构与 arm64 检查\n- 未做：真机运行验证（需装到手机实测解析抖音/小红书/微博/豆包）\n- 用 GitHub Actions 的 macOS 机器从 Gitee 源码自动构建；免费账号签一次 7 天过期，过期在 SideS",
+          "minOSVersion": "18.2",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-12-27T08:32:16Z",
+          "downloadURL": "https://github.com/zhoubuhong/ahong-watermark-releases/releases/download/v1.5.0-build.3/AhongWatermark-unsigned.ipa",
+          "size": 22344346,
+          "localizedDescription": "阿鸿水印（AhongWatermark）v1.5.0，未签名 IPA，直接下载后用 SideStore / Sideloadly 自签安装。\n\n- Bundle ID：`com.ahongtools.AhongWatermark`\n- 最低系统：iOS 18.2（arm64）\n- 用 GitHub Actions 的 macOS 机器从 Gitee 源码自动构建\n- 免费账号签一次 7 天过期，过期在 SideStore 里重签即可",
+          "minOSVersion": "18.2"
+        }
+      ]
+    },
+    {
       "name": "随身工具",
       "bundleIdentifier": "com.ouerjia.toolbox",
       "developerName": "ouerjia",
@@ -13906,6 +14250,26 @@
           "size": 407571,
           "minOSVersion": "17.0",
           "buildNumber": "4"
+        }
+      ]
+    },
+    {
+      "name": "雪境狂飙",
+      "bundleIdentifier": "com.snowrush.game",
+      "developerName": "2cn79nfpnb-png",
+      "subtitle": "3D开放雪山极限运动",
+      "localizedDescription": "原创 3D 开放雪山极限运动游戏，单板、双板、雪橇、滑板、雪地摩托五种载具，离线内置游戏内容、网页壳封装版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/2cn79nfpnb-png.png?size=256",
+      "tintColor": "#8B2BB4",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-27T15:32:06Z",
+          "downloadURL": "https://github.com/2cn79nfpnb-png/SnowRush-iOS/releases/download/ios-v1.1-build6/SnowRush-unsigned.ipa",
+          "size": 5918201,
+          "localizedDescription": "《雪境狂飙 SNOWRUSH》iOS 版（未签名 IPA，需自签工具安装：AltStore / SideStore / 爱思助手 / TrollStore 等）。\n\n- 全屏 WKWebView 宿主，离线加载随包内置的单文件 Three.js 写实版《雪境狂飙》v1.1\n- 横屏锁定、隐藏状态栏/Home 指示条、防误触缩放、触控控件轻震动反馈、游玩时不锁屏\n- 已写 `CADisableMinimumFrameDurationOnPhone=true`，在 ProMotion 机型上尝试放开 120Hz（能否到 120 取决于 iOS 版本与真机，游戏内右上角 FPS 面板可直接看）\n- 包内自带网页与安卓版同源：`dist/index.html` md5 `ab516afce11e17a032cd195f6fe70a54`",
+          "minOSVersion": "15.0"
         }
       ]
     },
