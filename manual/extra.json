@@ -4859,26 +4859,6 @@
       ]
     },
     {
-      "name": "Clash回环版",
-      "bundleIdentifier": "org.example.clash",
-      "developerName": "Lon99rainRice",
-      "subtitle": "恢复回环地址的Clash构建",
-      "localizedDescription": "Clash 客户端 1.0.22 的第三方云端构建版，把官方在 iOS 上移除的回环地址功能恢复回来，其余功能跟 1.0.22 一致，非官方发行。未签名 IPA，需签名后安装。",
-      "iconURL": "https://github.com/Lon99rainRice.png?size=256",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.22",
-          "buildVersion": "22",
-          "date": "2026-12-27T07:01:48Z",
-          "downloadURL": "https://github.com/Lon99rainRice/clash-loopback-build/releases/download/loopback-1.0.22/Clash-1.0.22-loopback-unsigned.ipa",
-          "size": 67576029,
-          "minOSVersion": "15.0",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
-        }
-      ]
-    },
-    {
       "name": "Ferro",
       "bundleIdentifier": "com.lisdass.ferrophone",
       "developerName": "lisdassdasdasd",

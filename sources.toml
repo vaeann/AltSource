@@ -9,6 +9,7 @@ include_prerelease = true
 
 # 不收录的应用（按 bundle id）。想恢复某个应用，把对应行删掉再重跑即可
 exclude = [
+  "org.example.clash",   # Clash回环版：Ann 2026-12-28 令删，免费 Apple ID 签名开不了 VPN 回环，永不再加
   # A 档：长期停更或功能完全重复
   "me.oatmealdome.dolphinios-njb",   # DolphiniOS：稳定版停在 2022 年
   "com.rileytestut.Clip",            # Clip：1.4 年没更新，系统自带够用

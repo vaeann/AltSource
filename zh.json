@@ -1511,10 +1511,6 @@
     "subtitle": "Safari广告过滤与链接净化",
     "description": "给未越狱 iPhone 的小工具：Safari 网页广告过滤扩展加分享链接追踪参数净化，全程本机处理；不能跳过其他应用内部的开屏广告。未签名 IPA，需签名后安装。"
   },
-  "org.example.clash": {
-    "subtitle": "恢复回环地址的Clash构建",
-    "description": "Clash 客户端 1.0.22 的第三方云端构建版，把官方在 iOS 上移除的回环地址功能恢复回来，其余功能跟 1.0.22 一致，非官方发行。未签名 IPA，需签名后安装。"
-  },
   "com.lisdass.ferrophone": {
     "subtitle": "FerroOS路由器管理",
     "description": "FerroOS 路由器管理客户端，连接路由器的接口看概览、终端、Wi-Fi 与服务状态并重启设备，需自备 FerroOS 路由器。未签名 IPA，需签名后安装。"
