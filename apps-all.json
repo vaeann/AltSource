@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，405 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，404 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -908,7 +908,7 @@
         {
           "version": "3.3.5",
           "date": "2026-12-28T04:15:36Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
           "size": 69128217,
           "localizedDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />",
           "minOSVersion": "16.4"
@@ -1284,6 +1284,14 @@
       "tintColor": "#C96F26",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-28T07:14:58Z",
+          "downloadURL": "https://github.com/huami1314/Awe/releases/download/v1.1.1/Awe.ipa",
+          "size": 8308533,
+          "localizedDescription": "- 新增：横屏视频可以转横屏全屏看，带弹幕\n- 新增：顶部频道栏，显示当前频道，左右滑动展开切换\n- 新增：第一次进来有手势引导（双指清屏、左右换频道）\n- 新增：长按画面出轮盘，快速切清晰度、听抖音、保存、不感兴趣\n- 新增：回桌面后画中画看完自动接下一条\n- 新增：自动连播，一条看完自动放下一个（设置里开）\n- 新增：推荐来源可切换 App（竖屏短视频）/ Web\n- 新增：登录支持非 +86 手机号\n- 新增：评论里的图片可以下拉关闭\n- 优化：弹幕默认排在画面上方，竖屏画面上移一点不贴正中\n- 优化：流里的直播卡片按比例留边，不再放大裁切\n- 优化：清屏时双指捏合可退出，长按倍速提示更明显\n- 优化：高码率视频更流畅，个人主页加载更快\n- 修复：更新页空白、用不了 LCSign 安装\n- 修复：弹幕行数显示不正确、直播间按钮连点后失效\n- 修复：直板机横屏视频没有居中",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-27T20:30:52Z",
@@ -2168,28 +2176,6 @@
       ]
     },
     {
-      "name": "Clash回环版",
-      "bundleIdentifier": "org.example.clash",
-      "developerName": "Lon99rainRice",
-      "subtitle": "恢复回环地址的Clash构建",
-      "localizedDescription": "Clash 客户端 1.0.22 的第三方云端构建版，把官方在 iOS 上移除的回环地址功能恢复回来，其余功能跟 1.0.22 一致，非官方发行。未签名 IPA，需签名后安装。",
-      "iconURL": "https://github.com/Lon99rainRice.png?size=256",
-      "tintColor": "#27C282",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.22",
-          "date": "2026-12-27T07:01:48Z",
-          "downloadURL": "https://github.com/Lon99rainRice/clash-loopback-build/releases/download/loopback-1.0.22/Clash-1.0.22-loopback-unsigned.ipa",
-          "size": 67576029,
-          "localizedDescription": "Unsigned iOS IPA built from `ProjectClash/Clash-Client` commit `58383bddf4ee3ff72976a70274bb4f575afe2423` (1.0.22) with `loopback-port.patch`, which restores the 1.0.20-era iOS `tun.loopback-address` loopback feature.\n\nThis IPA is not code-signed. Sign it with your own certificate and provisioning profile before installing.",
-          "minOSVersion": "15.0",
-          "buildVersion": "22",
-          "buildNumber": "22"
-        }
-      ]
-    },
-    {
       "name": "Cloudn",
       "bundleIdentifier": "com.mengangs.Cloudn",
       "developerName": "mengangs",
@@ -2516,14 +2502,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.37",
+          "date": "2026-12-28T08:01:49Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
+          "size": 17045685,
+          "localizedDescription": "## 更新亮点\n\n- **修复 iOS 自签版 DLNA 投屏无法自动发现设备**：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。\n- **大幅提升手动输入 IP 投屏成功率**：输入投影仪或电视 IP 时优先直接向 `:1900` 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\n- **优化投屏弹窗提示**：清晰展示连接状态，并明确提示电视/投影仅需开启自带投屏或乐播/当贝等 DLNA 服务即可接收，无需安装 CupO-X。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.36...v1.0.37",
+          "minOSVersion": "15.0",
+          "buildVersion": "38",
+          "buildNumber": "38"
+        },
+        {
           "version": "1.0.36",
           "date": "2026-12-28T05:52:08Z",
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.36/CupO-X-v1.0.36-ios-unsigned.ipa",
           "size": 17039623,
           "localizedDescription": "## 更新亮点\n\n- **Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）**：设置页支持在默认 `GPU 渲染 (vo=gpu)` 与 `硬件直出 (vo=mediacodec_embed)` 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\n- **软解渲染真正生效**：Android 端在 GPU 渲染下关闭硬件解码时同步启用 `gpu-dumb-mode=yes`，跳过复杂着色器管线提供真实软解兜底。\n- **本地崩溃诊断黑匣子增强**：记录播放首帧渲染快照（`vo` / `hwdec` / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.35...v1.0.36",
-          "minOSVersion": "15.0",
-          "buildVersion": "37",
-          "buildNumber": "37"
+          "minOSVersion": "15.0"
         },
         {
           "version": "1.0.35",
@@ -2531,14 +2525,6 @@
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.35/CupO-X-v1.0.35-ios-unsigned.ipa",
           "size": 17035161,
           "localizedDescription": "## 更新亮点\n\n- **彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧**：Android 端硬解切换为零拷贝直出（`hwdec=mediacodec,mediacodec-copy`）并启用轻量化渲染参数（`bilinear` + `framedrop=vo`），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。\n- **修复 Android 端多路下载加速偶发退化为 1 路的问题**：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.34...v1.0.35",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.34",
-          "date": "2026-12-24T11:05:18Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
-          "size": 17035032,
-          "localizedDescription": "## 更新亮点\n\n- **彻底修复直播页面退出死循环**：固定 `CupoShell` 导航页面状态，防止手机横竖屏切换跨越 `840dp` 断点时重建 `LivePage` 进而再次触发自动进入直播。\n- **彻底修复播放页无法返回与自锁**：顶部返回按钮直接退出播放页、不再被控制栏焦点拦截；移动端系统返回手势与 iOS 侧滑返回恢复畅通，并补齐直播遥控器 `goBack` 键路由。\n- **优化横竖屏方向管理**：手机退出播放器后自动恢复竖屏、不再卡死横屏，同时新增手机端横竖屏切换按钮，并排除平板与非标 Android TV 盒子以避免误触发强制转屏。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.33...v1.0.34",
           "minOSVersion": "15.0"
         }
       ],
@@ -7242,8 +7228,8 @@
           "version": "0.12.2",
           "date": "2026-12-26T13:43:53Z",
           "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.2/MOM-0.12.2.ipa",
-          "size": 23037129,
-          "localizedDescription": "MOM 0.12.2 更新内容：\n1. 新增“MOM-Cloud”开关：开启后可通过云端加载 JAV、LTX 的列表、搜索、详情与封面，关闭后继续使用本机原有方式。\n2. 开启后 JAV 的 JavPlayPro、123AV 播放地址改由云端获取，无需在手机上重复过门；LTX 支持云端分页浏览和搜索。\n3. 优化云端与本机缓存隔离，切换开关后会自动刷新当前内容，避免旧数据混用。",
+          "size": 23037945,
+          "localizedDescription": "MOM 0.12.2 更新内容：\n1. 开启 MOM-Cloud 后，LTX 详情现在可以直接获取磁力与 ed2k 链接；缺少链接时打开详情会自动补全，领取次数用尽时会给出清晰提示。\n2. LTX 云端目录改为自动更新：定时拉取站点最新条目与总数，及时补充新增内容，并定期核对已下架内容，不再固定停留在旧数量。\n3. 云端封面加载提速，列表与详情封面显示更快；后台新增链接就绪数量、领取额度显示和手动刷新入口，日常管理更方便。",
           "minOSVersion": "15.0"
         },
         {
@@ -7756,12 +7742,12 @@
       "versions": [
         {
           "version": "1.5.0",
-          "buildVersion": "6",
-          "date": "2026-12-27T11:52:21Z",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
-          "downloadURL": "https://github.com/styxyyc/NHShelf/releases/download/ios-v1.5.0-6/NHshelf-1.5.0-6-unsigned.ipa",
-          "size": 31523571,
+          "date": "2026-12-28T07:35:57Z",
+          "downloadURL": "https://github.com/styxyyc/NHShelf/releases/download/ios-v1.5.0-6-r2/NHshelf-1.5.0-6-unsigned.ipa",
+          "size": 16871612,
+          "localizedDescription": "**18+ · [按系统下载](https://github.com/styxyyc/NHShelf#按系统下载) · [All platforms](https://github.com/styxyyc/NHShelf/blob/main/README.en.md#downloads-by-platform)**\r\n\r\n[Windows](https://github.com/styxyyc/NHShelf/releases/tag/v5.6.2) · [Android](https://github.com/styxyyc/NHShelf/tree/main/Android) · [iPhone / iPad](https://github.com/styxyyc/NHShelf/tree/main/iOS) · [HarmonyOS](https://github.com/styxyyc/NHShelf/tree/main/HarmonyOS)\r\n\r\n**本版下载 / This release**　[iOS / iPadOS 27+ IPA](https://github.com/styxyyc/NHShelf/releases/download/ios-v1.5.0-6-r2/NHshelf-1.5.0-6-unsigned.ipa) · [SHA-256](https:/",
           "minOSVersion": "27.0",
+          "buildVersion": "6",
           "buildNumber": "6"
         }
       ]
@@ -9062,6 +9048,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.5.1",
+          "date": "2026-12-28T07:24:46Z",
+          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.5.1/polaris-v0.5.1-unsigned.ipa",
+          "size": 2219518,
+          "localizedDescription": "## 版本信息\n\n- 应用名称：Polaris（开源应用与侧载雷达）\n- 版本号：`v0.5.1`（Tag：`ipa-v0.5.1`）\n- 附件：`polaris-v0.5.1-unsigned.ipa`（未签名 IPA）\n- 文件大小：2.12 MB（2219518 字节）\n- SHA-256：`e3111b7910df33658ccf676da92bdc9f266f28ec69e1a8c69d9330e0345789c8`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.5.1）\n\n- **收藏页更新自动置顶**：打开收藏页即可在最上方直接看到「有新版本」区块，单手操作无需伸到顶部切换，有更新的应用一目了然。\n- **设置页收纳通知与提醒**：将「应用更新提醒」与「6 天重签提醒」收拢为单行「通知与提醒」半屏抽屉，默认关闭不打扰，按需开启且随时可关。\n- **全局搜索区分「本地 / GitHub」**：输入关键词秒出本地结果，单个分组超过 5 条默认折叠避免刷屏；点击「搜 GitHub」自动切到独立视图，从第一行直接看结果，告别翻到底部。\n\n\n## 签名与安装方法\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.5.0",
           "date": "2026-12-28T03:47:34Z",
           "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.5.0/polaris-v0.5.0-unsigned.ipa",
@@ -9075,14 +9069,6 @@
           "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.4.4/polaris-v0.4.4-unsigned.ipa",
           "size": 2217362,
           "localizedDescription": "## 版本信息\n\n- 应用名称：Polaris（开源应用与侧载雷达）\n- 版本号：`v0.4.4`（Tag：`ipa-v0.4.4`）\n- 附件：`polaris-v0.4.4-unsigned.ipa`（未签名 IPA）\n- 文件大小：2.11 MB（2217362 字节）\n- SHA-256：`71e136a9b83be9e8b8bfcde04f17a53782c35289ba5a8a66a8fbe7112b2c7bc9`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.4.4）\n\n> **从 v0.2.x 及更早版本升级的迁移指南**：由于包名已收口为 `app.polaris.ios`，老版本用户需先在旧 App 的『设置 → 备份与恢复』导出 JSON，卸载旧包后安装新包，再导入 JSON 恢复收藏与配置。\n\n- **[P0] 修复 iOS 16/17（含 iOS 16.6 巨魔设备）启动秒闪退**：\n  - `ios/App/App.xcodeproj/project.pbxproj` 中为 `App` Target（Debug / Release）显式配置 `OTHER_LDFLAGS` 独立数组项 `$(inherite",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.4.3",
-          "date": "2026-12-25T14:17:44Z",
-          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.4.3/polaris-v0.4.3-unsigned.ipa",
-          "size": 2214660,
-          "localizedDescription": "## 版本信息\n\n- 应用名称：Polaris（开源应用与侧载雷达）\n- 版本号：`v0.4.3`（Tag：`ipa-v0.4.3`）\n- 附件：`polaris-v0.4.3-unsigned.ipa`（未签名 IPA）\n- 文件大小：2.11 MB（2214660 字节）\n- SHA-256：`f57047dd8a2d989514de2d0817bf0da1d6877de365a215cff176299d16a81e0b`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.4.3）\n\n> **从 v0.2.x 及更早版本升级的迁移指南**：由于包名已收口为 `app.polaris.ios`，老版本用户需先在旧 App 的『设置 → 备份与恢复』导出 JSON，卸载旧包后安装新包，再导入 JSON 恢复收藏与配置。\n\n- **iOS 精选库中文简介与管线防呆闸门**：\n  - 新增 `scripts/pipeline/ios-summaries-zh.json`（88 款英文/截断应用的精炼中文一句话映射），`sync-ios.mjs` 按 `canonicalId`（回退 `ios:${bundleId}`）优先写入，同步无损更新现",
           "minOSVersion": "16.0"
         }
       ]
@@ -9221,13 +9207,13 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11840",
+          "buildVersion": "11843",
           "date": "2026-12-28",
-          "localizedDescription": "🧪 预发布 alpha（2026-12-28）\n\nAlpha Build c7fd52c\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | c7fd52c |\n| Built | 2026-12-28 04:38 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\nc7fd52c4c update changelog.md\nb74bb6584 udpate mds\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the Provenance Alpha app (separate from stable) by adding the\nsideload feed — or tap\nAd",
+          "localizedDescription": "🧪 预发布 alpha（2026-12-28）\n\nAlpha Build d8e0c92\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | d8e0c92 |\n| Built | 2026-12-28 08:28 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\nd8e0c92f7 [Agent] build(cores): update core engines (#4178)\ncc886ac37 [Agent] build: drop MBProgressHUD for the shared themed PVProgressHUD (#4176)\ndca0caa2e [Agent] build: align PVUI and PVLibraryServices for large ECS snapshots ",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827948080,
+          "size": 827945921,
           "minOSVersion": "17.0",
-          "buildNumber": "11840"
+          "buildNumber": "11843"
         }
       ],
       "appPermissions": {
@@ -11060,6 +11046,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.12.0",
+          "date": "2026-12-28T07:57:56Z",
+          "downloadURL": "https://github.com/wedfkewn/tamio-app/releases/download/v0.12.0/TamioMobile-v0.12.0.ipa",
+          "size": 39064239,
+          "localizedDescription": "### Added\n- **External app connectivity and latency card on the iOS / iPadOS Home overview.** Pick any monitored SSH server as the exit node and probe major external services (Google, YouTube, GitHub, Cloudflare, Apple, Netflix, Discord, Wikipedia, Telegram DC1–DC5, plus ChatGPT / Claude / Gemini web reachability domains) agentlessly over the existing monitor session in a single throttled remote script. Results report TCP handshake, TLS handshake, TTFB, total duration, real HTTP status codes (distinguishing 2xx/3xx reachable from 403/429/451/5xx restricted), and honest failure classes (`DNS`, ",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.11.0",
           "date": "2026-12-19T03:54:14Z",
           "downloadURL": "https://github.com/wedfkewn/tamio-app/releases/download/v0.11.0/TamioMobile-v0.11.0.ipa",
@@ -11076,14 +11070,6 @@
           "minOSVersion": "17.0",
           "buildVersion": "0.10.2",
           "buildNumber": "0.10.2"
-        },
-        {
-          "version": "0.10.1",
-          "date": "2026-12-18T06:40:57Z",
-          "downloadURL": "https://github.com/wedfkewn/tamio-app/releases/download/v0.10.1/TamioMobile-v0.10.1.ipa",
-          "size": 37035115,
-          "localizedDescription": "### Fixed\n- **Fixed a crash when the last reference to a terminal session was released on an SSH worker thread.** The session now hands its main-actor presentation back to the main actor before releasing it, so Ghostty's surface teardown never runs off the main thread.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.10.1.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.10.1-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)",
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -11359,13 +11345,23 @@
     {
       "name": "TwinDesk",
       "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "Inuka Asith",
+      "developerName": "InukaAsith",
       "subtitle": "手机与电脑共用键鼠",
       "localizedDescription": "TwinDesk 让一套鼠标键盘同时控制多台电脑和 iPhone，屏幕、文件、剪贴板、通知、摄像头与短信互通。开源免费，不需要账号也不经过云端。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
+      "iconURL": "https://github.com/InukaAsith.png",
       "tintColor": "#B1BB2A",
       "category": "utilities",
       "versions": [
+        {
+          "version": "3.6.3",
+          "date": "2026-12-28T08:34:19Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.3/TwinDesk.ipa",
+          "size": 7249501,
+          "localizedDescription": "## Introducing Flick\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v36-flick.gif\" alt=\"A photo pulled off the phone flies onto the computer, three more go with Send, and one comes back\" width=\"100%\"></p>\n\nThrow a photo off your phone and watch it land on your computer. **Flick** moves files between computers, phones and the browser, and you see them leave one screen and come in on the other. [Watch the video](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.3/TwinDesk-3.6.3-Flick.mp4)\n\n- **From the phone:** pull a photo or f",
+          "minOSVersion": "16.0",
+          "buildVersion": "222",
+          "buildNumber": "222"
+        },
         {
           "version": "3.5.1",
           "date": "2026-12-26T00:15:36Z",
@@ -11381,23 +11377,12 @@
           "size": 5762227,
           "localizedDescription": "## TwinDesk 3.4.2: Make it yours. Plugins, Automations, themes and a fully customizable TwinDesk\n\nEverything in TwinDesk is now yours to change. A **plugin store** adds whole features: **Notchie** at your screen’s edge, **AI agents** that use your phone as far as you allow, a **command palette** for everything, eight new **crossing animations**, **phone games on your keyboard**, **automations** and more. **Themes** change the look. **Home, the sidebar and the pages** are yours to arrange, on the computer and on the phone. And **Share by QR code** sends files to any device on your network, even",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.4.1",
-          "date": "2026-12-24T02:10:38Z",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-          "size": 5708407,
-          "localizedDescription": "## TwinDesk 3.4.1: Make it yours. Plugins, Automations, themes and a fully customizable TwinDesk\n\nEverything in TwinDesk is now yours to change. A **plugin store** adds whole features: **AI agents** that use your phone as far as you allow, a **command palette** for everything, eight new **crossing animations**, **phone games on your keyboard**, **automations** and more. **Themes** change the look. **Home, the sidebar and the pages** are yours to arrange, on the computer and on the phone. And **Share by QR code** sends files to any device on your network, even one without TwinDesk.\n\n> [!IMPORTA",
-          "minOSVersion": "16.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-1.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-2.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-3.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-4.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-6.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "TwitchAdBlock",
@@ -11629,10 +11614,20 @@
       "developerName": "venera-app",
       "subtitle": "Venera 次世代重写版",
       "localizedDescription": "原版 Venera 的重写版本，Flutter 与 Rust 构建。支持本地漫画与网络图源、用 JavaScript 编写自定义漫画源、收藏管理、下载、评论与标签查看，中文标签翻译来自 EhTagTranslation 项目。",
-      "iconURL": "https://raw.githubusercontent.com/venera-app/venera-prime/v2.8.7/assets/app_icon.png",
+      "iconURL": "https://raw.githubusercontent.com/venera-app/venera-prime/v2.8.8/assets/app_icon.png",
       "tintColor": "#84C52F",
       "category": "books",
       "versions": [
+        {
+          "version": "2.8.8",
+          "date": "2026-12-28T07:02:40Z",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.8/venera-prime-ios-2.8.8%2B288.ipa",
+          "size": 16959784,
+          "buildVersion": "288",
+          "buildNumber": "288",
+          "localizedDescription": "# Venera Prime 2.8.8\n\n## 本次更新\n\n- **冷启动本地 SAF 封面缓存与初始化门控 #92**（@JieZhiF，`634aa13`）：新增 `ensureSafInitialized()` 并加固 `SAFTaskWorker` 初始化、执行与销毁生命周期，避免冷启动首帧触发 `LateInitializationError` 与 2 秒退避重试；`android://` 本地封面接入 `CacheManager`（独立前缀键 `local_cover:`，共用 `cache.db` 与「清除缓存」入口），消除双重 `exists()` 扫描并在删除漫画时失效缓存。\n- **导入弹窗卡死修复、取消支持与原生 SAF 目录扫描 #93**（@JieZhiF，`aea98cb`）：修复点击「在后台继续」后外层 `_ImportComicsWidget` 弹窗卡死及关闭按钮禁用的问题（补充 `PopScope` 与启动防护）；6 条导入路径统一支持取消与后台继续（`X`／返回键保持最小化到后台）；Android SAF 目录扫描改为原生 4 线程 `scanComicDirectory`（`flutter_saf/metadata`），复用首章封面，显著缩短多章节 SAF 导入耗时。\n- **全应用统一错误提示并保留原始错误内容 #94**（@JieZhiF",
+          "minOSVersion": "14.0"
+        },
         {
           "version": "2.8.7",
           "date": "2026-12-27T12:38:25Z",
@@ -11651,16 +11646,6 @@
           "buildVersion": "286",
           "buildNumber": "286",
           "localizedDescription": "# Venera Prime 2.8.6\n\n## 本次更新\n\n- **页面销毁后状态更新与章节拖选修复 #81**（@suppermanzero；实现贡献：@JieZhiF）：在漫画详情页及 `LoadingState` 页面销毁后再收到异步回调时拦截 `setState`，避免触发 `Null check operator used on a null value` 闪退；同时修复章节下载页长按拖选到列表边缘时自动滚动的回归问题。\n- **按源独立下载调度、懒预取与单条重试 #80**（@suppermanzero；实现贡献：@JieZhiF）：下载队列改为跨源并发、同源串行，单个慢源或出错任务不再阻塞其他源的下载队列；支持章节图集懒预取、失败任务单项重试及在已有本地漫画上追加下载新章节，并在下载页持久化队列与错误状态。\n- **WebDAV 安全同步与防重复上传 #80**（@suppermanzero；实现贡献：@JieZhiF）：自动同步检测到远端备份版本更新时拦截直接覆盖，提示先下载或手动强制上传，取消或失败时回滚状态；同时修复高频重复触发 WebDAV 上传的问题——新增自动上传 5 秒冷却与尾部防抖（手动上传立即执行）、在备份恢复期间拦截所有自动上传入口、移除漫画源纯 UI 态与无更新检查的误触发、消除历史封面回退刷新后的二次重复拉取，并将批量历史刷新、追更标记已读、",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.8.5",
-          "date": "2026-12-13T05:14:44Z",
-          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.5/venera-prime-ios-2.8.5%2B285.ipa",
-          "size": 16769594,
-          "buildVersion": "285",
-          "buildNumber": "285",
-          "localizedDescription": "# Venera Prime 2.8.5\n\n## 本次更新\n\n- **批量检测漫画源 #77**（@meaninglesslyy）：在漫画源管理页选择「检测全部漫画源」，勾选要检查的源。应用会逐个尝试读取样例章节和图片，可在当前源完成后停止。检测可能消耗阅读额度。\n- **自选聚合搜索源 #76**（@suppermanzero）：聚合搜索可以单独保存常用源，支持全选和取消全选。普通搜索的选择不受影响。\n- **按漫画跳过首尾页 #75**（@Placidh）：在阅读设置中打开「本漫画跳过首尾页」，分别填写开头和结尾的页数。瀑布流也会应用此设置。短章节若会被全部跳过，仍会完整显示。两项都设为 0 即可恢复。\n- **章节拖选 #71**（@JieZhiF）：在漫画详情页的下载选章窗口，长按后拖动即可连续选择章节，拖到列表边缘会自动滚动。\n- **多选批量下载 #56**（@Cid0110）：在历史记录中多选漫画后可批量下载。历史记录和本地收藏夹都会先去重，再将任务批量加入队列。\n- **收藏夹标题 #68**（@suppermanzero）：总览页的文件夹名称最多显示两行，卡片高度会随文字缩放调整。\n- **刷新本地库 #73**（@JieZhiF）：合并重复的目录扫描，异步读取文件，减少大型漫画库刷新时的界面卡顿。\n- **Android 自定义目录丢失 #69**（@JieZh",
           "minOSVersion": "14.0"
         }
       ],
@@ -13431,6 +13416,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.25.3",
+          "date": "2026-12-28T08:46:46Z",
+          "downloadURL": "https://github.com/xiaoyuzhou21/htmlshell-ios/releases/download/v3.25.3/StarDock-3.25.3-unsigned.ipa",
+          "size": 1068575,
+          "localizedDescription": "- 修复（iOS/桌面）：协议相对外链 `//cdn…/x.css`（国内 CDN 与 iconfont 示例常见写法）此前被解析成本地地址并静默 403，整表样式失效；现在自动改走 https 加载（本机地址走 http），本地文件与配置隔离不变\n- 修复（三端）：重新导入/覆盖更新后旧 CSS 粘住——ETag 改为内容哈希（≤2MB 文件），大小与时间戳相同但内容已改的样式表不再被 304/缓存误判为未变\n- 修复（三端）：入口在子目录（如 dist/index.html）且页面引用根绝对路径 `/assets/x.css` 时整页无样式——根路径未命中时自动到入口目录下查找，真实根文件优先\n- 修复（iOS）：文件名大小写与引用不一致（Style.css vs style.css）自动兜底匹配；目录索引补 index.htm；SPA 深层路由刷新时相对样式路径不再 404；反斜杠路径、含 %XX 字面序列的文件名、目录跳转缓存头修正\n- 修复（编码）：CSS 的 `@charset \"gbk\"` 现在被正确识别（此前 iOS 解析不到、Android 强制 UTF-8），GBK 样式表的中文类名/字体名/content 不再乱码失效；注释或字符串里出现 charset= 不再劫持整表解码；大文件头部截断不再误判编码\n- 修复（Android）：系统深色模式下不再算法反转改写",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.25.2",
           "date": "2026-12-28T01:50:09Z",
           "downloadURL": "https://github.com/xiaoyuzhou21/htmlshell-ios/releases/download/v3.25.2/StarDock-3.25.2-unsigned.ipa",
@@ -13444,14 +13437,6 @@
           "downloadURL": "https://github.com/xiaoyuzhou21/htmlshell-ios/releases/download/v3.25.1/StarDock-3.25.1-unsigned.ipa",
           "size": 1059171,
           "localizedDescription": "## 星坞 StarDock v3.25.1 常规更新\n\n- 精选已导入状态（三端）：对账只认 catalogId/appId/manifestId 等包标识，不再按配置名猜测；已导入显示真实已装版本，确认前保持待确认，桌面定时对账不再误删待确认状态。\n- 更新检查（三端）：竞速封顶时若仍有线路未落定，只提示「暂未发现更新（部分线路未响应）」，不再假报已是最新版；版本解析改为严格整串校验，未来日期的 stale 缓存与优选线路不再采信。\n- 目录竞速（三端）：serial 与 updatedAt 统一量纲比较，宽限改为封顶等待落定，旧目录不再胜过新目录；目录页消息增加来源校验，焦点环、高对比与强制色样式补齐（完整浅色主题未做）。\n- ZIP 与权限安全：三端压缩比上限与空 ZIP 明确拒绝；桌面校验中央目录/本地头一致性，Android 规范化重复路径，iOS 拒绝预置符号链接父级并检查写入关闭结果；权限记录缺失或损坏时回退零权限，不再静默扩权（显式确认过的未声明内容仍保留基线，损坏记录重新导入可恢复声明）。\n- 深链与导入：确认界面明示 HTTP/HTTPS 与明文风险；重定向跳入本机/局域网或由 HTTPS 降级 HTTP 时拒绝（iOS 为导入前复核最终目标）；桌面首屏主入口可直接选 ZIP/.stardock 并走包导入确认，iOS 权限/导入弹窗改走 modal queu",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.25.0",
-          "date": "2026-12-27T18:20:44Z",
-          "downloadURL": "https://github.com/xiaoyuzhou21/htmlshell-ios/releases/download/v3.25.0/StarDock-3.25.0-unsigned.ipa",
-          "size": 1054172,
-          "localizedDescription": "## 星坞 StarDock v3.25.0 — 布局与交互重构\n\n中文在前，English summary below。\n\n### 布局与交互\n\n- **桌面**：首屏双主入口（导入 HTML / 星坞精选），其余导入方式降为次级组；排序/筛选/批量收进「管理」一键展开并记住选择；发送到手机 / 局域网联机成对沉底；仓库链接移入设置；舞台空状态给出导入 / 逛精选 / 粘贴代码三条路。新手不迷路，创作者工具一键可达。\n- **精选页（三端）**：搜索与分类改为粘性玻璃工具栏，滚动常驻拇指区；卡片液态玻璃升级；仓库链接沉底为页脚；触控目标 ≥44px。\n- **PWA**：新增底部玻璃导航（导入 / 已保存 / 备份 / 性能），空状态写明下一步。\n\n### 液态玻璃\n\n- iOS 26+ 启用系统 Liquid Glass（真折射/色散/按压高光）；iOS 15–25 保持近似实现并如实标注。\n- 桌面强玻璃加边缘折射（位移贴图）+ 指针跟随镜面高光 + 色散边缘，均衡/节能档自动降档保帧率。\n- Android 加色散边缘与镜面光带（平台无系统折射材质，为近似，口径见 docs/design-refresh.md）。\n- 无障碍：减动效、降低透明度、高对比、焦点环全覆盖。\n\n### 可靠性\n\n- 更新检查（三端）：镜像缓存滞后时不再凭单个滞后镜像报「已最新」——首答后补发其余线",
           "minOSVersion": "15.0"
         }
       ]
@@ -13761,27 +13746,27 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.24.11",
+          "date": "2026-12-28T08:28:47Z",
+          "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.24.11/HeyboxCheckin-v0.24.11-unsigned.ipa",
+          "size": 2535977,
+          "localizedDescription": "版本 **0.24.11（117）**，未签名 IPA（自行用 SideStore / 同类工具签名安装）。\n\n这一版修一个反馈：**没网时点「执行」，提示跑到页面最下面一行小字。**\n\n### 修了什么\n\n- **根因不是没做弹窗，是弹窗被配额挡住了**：原来「打开 App / 回前台 / 单账号执行 / 一键执行」四个入口共用一个「整段离线只提示一次」的名额。打开 App 那一下就把名额用掉，用户接着点执行时，弹窗被跳过，提示退化成页面底部一行小字——他明明在等结果，却只看到一行字。\n- **现在配额只管自动入口**：打开 App、回前台仍然同一段离线只弹一次，切出去再回来不重复打扰；**你自己点「执行」每次都弹**，点两次弹两次。单账号执行和一键执行都是弹窗，标题「网络未连接」。\n- **文案分场景，都说清「什么都没动」**：一键执行说「这次没有开始执行，账号记录和今天的进度都没动」；单账号说「这个号这次没执行，也没记成失败」。看完点「知道了」留在当前页，按钮马上能再点，已填内容不清空。\n- **跑到一半断网仍不弹窗**：那已经跑了一部分，属于执行结果，摘要（含「已中止剩余 N 个」）留在页面里。\n- **同一个页面不再挂两个说明弹窗**：断网与「已重新登录 / 跑完汇总」共用同一个，避免两边同时要弹时谁先谁后说不清。\n\n### 真机清单\n\n1. 飞行模式打开 App → 弹",
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "0.24.10",
+          "date": "2026-12-28T07:14:38Z",
+          "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.24.10/HeyboxCheckin-v0.24.10-unsigned.ipa",
+          "size": 2536932,
+          "localizedDescription": "版本 **0.24.10（116）**，未签名 IPA（自行用 SideStore / 同类工具签名安装）。\n\n这一版两件事：**没网时先说一声，vivo 网页登录不再干等**。\n\n### 一、没网时先说一声，而且只说一次\n\n打开 App、回到前台、单账号执行、一键执行这四个入口都会先探一次网络（3 秒超时），不通就直接说明，不进入执行态。\n\n- **打开 App 就检测**：进主界面后探一次，没网弹一句「网络未连接」。回到前台也探，但只有「有网 → 没网」那次才提示，切出去再回来不会反复弹。\n- **单账号执行也预检**：单跑一个账号同样先确认有网，没网不发请求、不写当天记录、不记成失败，弹窗说明后留在当前页，按钮还能再点。\n- **一键执行不再先闪「执行中」**：开头预检，没网直接返回，不逐个平台刷错误。\n- **同一段离线只弹一次**：后面再点执行，提示写在页面里而不是重复弹窗；断一次、恢复、再断会重新提示。快捷指令没有界面，只探测、不占用这个提示名额。\n\n### 二、vivo 网页登录卡在「正在读账号信息」\n\n- **根因**：读 cookie 的匹配只认一个方向，凭据写在父域 `.vivo.com.cn` 上时整条读不到，只剩一枚 CSRF 也被当成「凭据齐了」，服务端判未登录，账号 id 永远解析不出来，界面就一直转圈。现在父域 / 子域 / 同域都认，**全平台统一*",
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "0.24.9",
           "date": "2026-12-28T04:03:08Z",
           "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.24.9/HeyboxCheckin-v0.24.9-unsigned.ipa",
           "size": 2489226,
           "localizedDescription": "## 盒签 0.24.9\n\n第二批发版：错误分类从「8 类」扩到「9 类」，并且在分类之上加了**策略层**——重试、暂停、断网三件事不再散在 14 个平台驱动里，而是集中按类处理。以后新增平台只写「怎么把错误分对类」，不用重写策略。\n\n### 新增与变化\n\n- **`verify` 独立成第 9 类（待核对）**：请求其实成功了，只是没核对到账（B 站「观看/分享未结算」、再漫画「签到积分待重领」）。这类不算失败、不给重登入口、不暂停，会在摘要里写「（待核对：X，下次执行再查）」，对应任务仍记为未完成、照进「还差几个」。\n- **自动重试（只在 network / rateLimited）**：断网、限流才重试，最多 2 次；有进度（已领到奖励或任务已执行）就不重试，避免重复提交；总预算 60 秒，超了不再等。快捷指令里**不重试**——后台每个账号只有 20 秒预算，重试会吃掉时间。\n- **风控 / 验证码当日暂停**：撞上风控或验证码，该账号当天暂停，不再反复撞。暂停到时次日 0 点自动恢复；手动执行成功后清掉暂停。手动执行时若再次撞到风控，重新暂停到当日 24:00。\n- **断网整批不执行**：执行前先探一次网络（3 秒超时）。没网就整批不跑，只弹一条「网络未连接：整批没有执行，不算失败」，不再每个平台刷一行报错。判断规则是「连续 2 个平台网络失败、且本轮一个成功都没",
-          "minOSVersion": "16.1"
-        },
-        {
-          "version": "0.24.8",
-          "date": "2026-12-28T01:46:40Z",
-          "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.24.8/HeyboxCheckin-v0.24.8-unsigned.ipa",
-          "size": 2463526,
-          "localizedDescription": "**失败不再靠一句中文猜原因：分成八类，断网不会再让你白重登一次。**\n\n本版是「失败分类（FailureKind）」第一批，没有新平台、没动界面布局：\n\n- 所有失败必须归到 **网络 / 限流 / 风控 / 登录 / 验证 / 不适用 / 服务 / 其它** 八类之一，每类绑定固定动作：只有「登录」类才给「重新登录」，只有「网络」「限流」类值得自动重试（第二批接）。\n- 「是不是登录过期」从可以随手写错的字段改成**由分类推导**，14 个平台逐个映射，断网、5xx、限流都不会再跳成「登录已过期」。\n- 顺带修掉小黑盒一个旧洞：它的「登录已过期」原来没标记成过期，重登入口只靠探测兜底。\n- 天翼云盘「换 IP 就签不上」归到网络，不再当成登录过期让你重扫码。\n\n## 安装\n\n未签名 IPA，用 SideStore / AltStore 等工具签名后安装。\n\n- 直链（CDN）：https://aka.doubaocdn.com/s/RsvlPuYYtw\n- 文件：`HeyboxCheckin-v0.24.8-unsigned.ipa`\n- 大小：2,463,526 字节\n- SHA256：`089da56cdec7dd1c5490b6b250c15ebfd1143dfe7bafb12807df3b9c425b15c4`\n- 包内版本：0.24.8（114）\n\n## 真机清单（这",
-          "minOSVersion": "16.1"
-        },
-        {
-          "version": "0.24.7",
-          "date": "2026-12-27T17:27:42Z",
-          "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.24.7/HeyboxCheckin-v0.24.7-unsigned.ipa",
-          "size": 2458237,
-          "localizedDescription": "## 0.24.7\n\n**「今天」页的账号二级页，右上角恢复「执行」**——只补跑这一个号；「账号」页进去的那一侧仍然没有。\n\n上一版把详情页的「执行」整个删掉了，删多了：\n\n- 从「今天」点某个账号 → 右上角有「执行」，跑完摘要留在页面里，失败才弹窗。\n- 从「账号」点某个账号 → 没有这个按钮。那里是调任务开关的地方，怕误触一次把整轮跑起来。\n- 同账号正在别处跑（快捷指令）时点它，不会重复打请求，页面里写一句「这个账号正在执行，已跳过本次重复触发」。\n\n其余与 0.24.6 一致（再漫画平台、同账号不重复执行、四个存储加锁）。\n\n### 安装\n未签名 IPA，需自签（SideStore 等）后安装。\n\n**SHA256**：`59c12227db6c218fceed91022809878f8ce5f395dd56484532ff5c3f24fa68ac`",
           "minOSVersion": "16.1"
         }
       ]
