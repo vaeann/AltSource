@@ -25,6 +25,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.2.14",
+          "date": "2026-12-28T04:20:48Z",
+          "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.14/3106-3.2.14-unsigned.ipa",
+          "size": 8988002,
+          "localizedDescription": "# 3106 3.2.14 (build 43) 正式版\n\n本次更新聚焦 iOS 27.3 的 hotd0g 授权失败修复（GitHub #3），并同步带上 27.3.1 / 27.3.x 支持与缓存清理修复。\n\n## 修复内容\n\n### iOS 27.3 hotd0g 授权（#3）\n\n- **可见载体文件**：本地载体从隐藏目录 `Documents/.CarrierMarker_DoNotDelete` 改为可见文件 `Documents/3106.carrier`。iOS 27.3 的 LocalStorage FileProvider 不索引隐藏 dotfile，旧载体拿不到 fp identifier，会直接导致 `xpc-interrupted`。\n- **相对路径基准**：本地载体的 `..` 遍历改为以 Documents（载体文件父目录）为基准，而不是载体文件本身。\n- **Library 改用 `fid=<inode>`**：`/private/var/mobile/Library` 及其子路径优先走 `LocalStorage fid=<inode>` 根授权（`stat` → inode 表 → 遍历回退），相对遍历降为回退。Library 子路径（`Preferences` / `SpringBoard` / `Caches`）授权后继承读写。\n- **P",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.2.13",
           "date": "2026-12-24T10:01:36Z",
           "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.13/3106-3.2.13-unsigned.ipa",
@@ -41,14 +49,6 @@
           "minOSVersion": "17.0",
           "buildVersion": "40",
           "buildNumber": "40"
-        },
-        {
-          "version": "3.2.11",
-          "date": "2026-11-26T13:59:33Z",
-          "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.11/3106-3.2.11-unsigned.ipa",
-          "size": 5984948,
-          "localizedDescription": "3106 v3.2.11 (build 38) — 更新检查迁到 Gitee\n\n## 本版要点\n\n- **更新检查整体迁到 Gitee**：静态清单改读 `gitee.com/tangzhanyuan/3106/raw/3106/update.json`，兜底接口换成 Gitee Releases API，更新弹窗与「打开下载」都指向 Gitee。旧 GitHub 账号已停用，GitHub API、raw 域名与 releases 页面三条链路均不可用，因此不再保留 GitHub 回退。\n- **适配 Gitee 的返回结构**：Gitee 的 release 响应没有 `html_url`，`ReleasePayload.html_url` 改为可选，缺失时用 `releases/tag/v<tag>` 拼出页面地址，网页链接与 IPA 直链都不再依赖该字段。\n- 设置页「仓库」入口改为 `tangzhanyuan/3106`（Gitee 地址），四语文案中的 GitHub 字样统一改为 Gitee。\n- **IOSurface UAF 可用性探测**：设置 → 沙箱诊断新增手动探测，验证 `IOSurfaceRoot` 注册表的注册 / 注销 / 重复注册状态机能否由用户态完整操控（120 轮）。结果分「可控 / 部分可控 / 不可用 / 服务不可见」四态并写入诊断报告。探测只",
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -63,14 +63,22 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.8",
+          "date": "2026-12-28T06:36:44Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
+          "size": 10494332,
+          "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.0.8.en.md)\n\n> [!WARNING]\n> **iOS 15/16 的 classic 首次授权、TLS ATC、安装取消/进度尚未真机验证。**\n> 遇到问题请及时提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.0.8\n\n## 更新内容\n\n- 支持 **3uTools（c1f2）与 i4（a775）** 双授权路线\n- 内置 LocalDevVPN 同时提供 c1f2 与 a775 版本\n- 手动导入的 IPA 会根据当前授权服务自动处理，支持 c1f2/a775 互转\n- 新增 iOS 15/16 支持：\n  - 通过任意回环（内置回环、LocalDevVPN 或其他反射方案）连接 `10.7.0.1:62078`\n  - 使用 classic pairing file 完成首次授权\n  - classic ATC 支持明文与 TLS\n  - classic AFC 上传 + installation_proxy 安装\n  - 支持安装进度、取消和失败分类\n- iOS 17/18/26/27 保",
+          "minOSVersion": "15.0",
+          "buildVersion": "5",
+          "buildNumber": "5"
+        },
+        {
           "version": "1.0.6",
           "date": "2026-12-21T16:04:17Z",
           "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
           "size": 6033058,
           "localizedDescription": "> **aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。**\n>\n> **1.0.6 默认使用 aid；已经完成 3uTools/c1f2 授权的设备，可以在「设置 → 授权服务」切换到 3uTools 模式，继续离线安装 c1f2 包。**\n\n## 重要说明：aid 通道只安装 aid 原生包\n\n本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\n\n- **aid 模式**：只安装 **aid 原生包**——原始 App Store 加密 IPA（未解密、未重包，SINF selector 不是 c1f2 `e3cfae50 / 00000002`），且 `iTunesMetadata.plist` 里有 `DSPersonID` / `PurchaserID`（支持嵌套 `downloadInfo.accountInfo.DSPersonID`）。App 自动读取 DSID，走 aid 授权，**原样安装，不重包 SINF**。\n- **3uTools 模式**：只安装 c1f2 / 3uTools 包，继续走 c1f2 重包；3uTools 授权接口仍不可用，只保留给已授权设备。\n- 通道与包类型不匹配、混合 SINF、没有 SINF 的包会直接提示并拒绝。\n\n### 上游测试仓库和示例 IPA",
-          "minOSVersion": "17.0",
-          "buildVersion": "6",
-          "buildNumber": "6"
+          "minOSVersion": "15.0"
         },
         {
           "version": "1.0.4",
@@ -78,15 +86,7 @@
           "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
           "size": 5957882,
           "localizedDescription": "> [!WARNING]\n> **重要说明（2026-12-21）：3uTools 授权接口已不可用。** v1.0.5 的 aid 替代方案因 keybag 账号不匹配已撤回；当前 v1.0.4 只能让**已经完成 3u 授权**的设备继续安装 c1f2 IPA，未授权设备暂时无法授权。详见 README。\n\n## 新增\n\n- 补全日志、状态/错误信息、隧道名称与 Live Activity（灵动岛/锁屏）的本地化文案，覆盖 6 种语言（含阿拉伯语）\n- 本地化文案扩展到 473 个 key × 6 种语言（zh-Hant / en / ja / ko / es / ar），全部通过占位符一致性检查\n- Live Activity 标题跟随 App 内当前语言（由主 App 传入）\n- 配对类型显示名称本地化（`PairingKind.displayName`，内部 rawValue 不变）\n- `L10n.swift` 移到 `Shared/`，主 App、小组件与回环扩展共用同一份语言表\n\n## 改进\n\n- CI 的 L10n 检查扩展到全部 473 个 key；IPA 测试改为用 `L()` key 断言\n- 合并贡献者 hfip 的 PR #4，并已在 iOS 27.0.1 实机验证阿拉伯语布局与文案\n- 中文（zh-Hans）显示保持原样\n\n## Added\n\n- Lo",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.3",
-          "date": "2026-12-20T08:33:12Z",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.3/3uFPSync-iOS-1.0.3-unsigned.ipa",
-          "size": 5770887,
-          "localizedDescription": "## 新增\n\n- 设置 → 源凭证：对于非 c1f2 加密的 App Store 原始加密 IPA，可填入原账号的 32 位十六进制 FairPlay 凭证（保存在本机），用源凭证解开 SINF 后再用 c1f2 重新包装\n- 配对端口自动发现：解析本机 `_remotepairing._tcp` 的 Bonjour 广播获取真实 RemotePairing 端口；端口不是 49152 时自动切换并记住实际端口\n- 日志增加配置端口 / 实际端口 / 端口来源 / Wi-Fi 状态 / 端口可达性\n\n## 修复\n\n- 修复阶段 0 连接失败 `code=16 device socket io failed`：RemotePairing 端口不可达时自动通过 Bonjour 发现真实端口，并自动重试 3 次\n- 修复内置回环显示「已连接」但配对端口实际不可达的误报：隧道状态改为以实际端口探测结果为准\n- 未连接 Wi-Fi 或端口不可达时会给出明确提示（仅蜂窝数据时 iOS 会关闭远程配对监听端口）\n- 修复 1.0.3 审计发现的问题：凭据存储、ATC 连接、3u 协议、ZIP/ImportedIPAStore 稳定性与安全加固\n- 清理已废弃的 FPSyncShare 分享扩展残留\n\n## Added\n\n- Settings → Source Credential: for or",
-          "minOSVersion": "17.0"
+          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -906,6 +906,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.3.5",
+          "date": "2026-12-28T04:15:36Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+          "size": 69128217,
+          "localizedDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "3.3.4",
           "date": "2026-12-26T09:57:05Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
@@ -919,14 +927,6 @@
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
           "size": 70289665,
           "localizedDescription": "```js\r\n\r\n1.改进：下架应用 图标显示\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/588a1955-d2ce-45a6-a906-49d069d3b5fc\" />\r\n<img width=\"1320\" height=\"2368\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bba25b82-6919-4f66-8f4a-b4a50a66d844\" />",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "3.3.2",
-          "date": "2026-12-25T17:39:02Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
-          "size": 70257601,
-          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c1215a7c-89b2-4945-bced-50abc9ba5025\" />\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9f724790-6c0f-43be-b5d6-fa94ec311e5b\" />\r\n\r\n\r\n<img width=\"382\" height=\"728\" alt=\"image\" src=\"https://github.com/user-attachments/assets/eaf27ff3-bed3-4ba6-a253-744bfa00250c\" />",
           "minOSVersion": "16.4"
         }
       ],
@@ -2516,14 +2516,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.36",
+          "date": "2026-12-28T05:52:08Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.36/CupO-X-v1.0.36-ios-unsigned.ipa",
+          "size": 17039623,
+          "localizedDescription": "## 更新亮点\n\n- **Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）**：设置页支持在默认 `GPU 渲染 (vo=gpu)` 与 `硬件直出 (vo=mediacodec_embed)` 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\n- **软解渲染真正生效**：Android 端在 GPU 渲染下关闭硬件解码时同步启用 `gpu-dumb-mode=yes`，跳过复杂着色器管线提供真实软解兜底。\n- **本地崩溃诊断黑匣子增强**：记录播放首帧渲染快照（`vo` / `hwdec` / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.35...v1.0.36",
+          "minOSVersion": "15.0",
+          "buildVersion": "37",
+          "buildNumber": "37"
+        },
+        {
           "version": "1.0.35",
           "date": "2026-12-26T16:57:53Z",
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.35/CupO-X-v1.0.35-ios-unsigned.ipa",
           "size": 17035161,
           "localizedDescription": "## 更新亮点\n\n- **彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧**：Android 端硬解切换为零拷贝直出（`hwdec=mediacodec,mediacodec-copy`）并启用轻量化渲染参数（`bilinear` + `framedrop=vo`），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。\n- **修复 Android 端多路下载加速偶发退化为 1 路的问题**：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.34...v1.0.35",
-          "minOSVersion": "15.0",
-          "buildVersion": "36",
-          "buildNumber": "36"
+          "minOSVersion": "15.0"
         },
         {
           "version": "1.0.34",
@@ -2531,14 +2539,6 @@
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
           "size": 17035032,
           "localizedDescription": "## 更新亮点\n\n- **彻底修复直播页面退出死循环**：固定 `CupoShell` 导航页面状态，防止手机横竖屏切换跨越 `840dp` 断点时重建 `LivePage` 进而再次触发自动进入直播。\n- **彻底修复播放页无法返回与自锁**：顶部返回按钮直接退出播放页、不再被控制栏焦点拦截；移动端系统返回手势与 iOS 侧滑返回恢复畅通，并补齐直播遥控器 `goBack` 键路由。\n- **优化横竖屏方向管理**：手机退出播放器后自动恢复竖屏、不再卡死横屏，同时新增手机端横竖屏切换按钮，并排除平板与非标 Android TV 盒子以避免误触发强制转屏。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.33...v1.0.34",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.33",
-          "date": "2026-12-24T08:13:35Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.33/CupO-X-v1.0.33-ios-unsigned.ipa",
-          "size": 17032975,
-          "localizedDescription": "## 更新亮点\n\n- **新增纯 Dart 零依赖 DLNA 投屏（手机 / 平板 / 桌面均可用）**：自动局域网 SSDP 发现智能电视与电视盒子（兼容酒店/民宿电视，支持手动输入 IP 兜底）；播放页遥控模式支持播放/暂停、进度拖动、音量调节、选集、切换画质/转码流，以及无缝切回本机续播。\n- **智能直连 / 局域网中转双模式与清晰状态提示**：普通公网直链由电视独立拉流（页面绿标提示可放心锁屏或退出）；网盘及防盗链片源自动按需开启临时局域网中转端口（页面琥珀标明确提示需保持本页在前台并防息屏，停投即关端口、零 Cookie 泄露）。\n- **TV 遥控器全功能 D-Pad 播控导航（修复 #10）**：点播模式下遥控器按方向键 / 菜单键即可流畅进入底部播控栏操作「下一集、选集、换源、画质、音轨/字幕、倍速、画面比例、片头片尾」等全部功能，支持频道上下键直接切集、返回键先收起控制栏再退出，并保留左右长按加速快进。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.32...v1.0.33",
           "minOSVersion": "15.0"
         }
       ],
@@ -2559,12 +2559,12 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1",
           "date": "2026-12-28T01:56:59Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
           "downloadURL": "https://github.com/muuushfique/Cutiepy/releases/download/v1.0.0/Cutiepy-iOS-unsigned.ipa",
           "size": 12623316,
-          "localizedDescription": "## Cutiepy v1.0.0 — Obsidian Liquid Glass Hi-Res Music Player\n\n### Downloads\n- **Android (Modern 64-bit phones — Recommended):** `Cutiepy-Android-arm64.apk`\n- **Android (All devices / Universal):** `Cutiepy-Android-universal.apk`\n- **iOS (Unsigned IPA for AltStore / SideStore / Sideloadly / TrollStore):** `Cutiepy-iOS-unsigned.ipa`\n\n### Highlights\n- **Zero Ads & Unlimited Skips** — instant streaming & swipe-to-skip with no restrictions\n- **Obsidian Liquid Glass UI** — Spotify-familiar dark layout elevated with floating iOS-style frosted glass navigation, floating mini-player, and dynamic album",
           "minOSVersion": "15.0",
-          "buildVersion": "1",
           "buildNumber": "1"
         }
       ]
@@ -4096,12 +4096,12 @@
       "versions": [
         {
           "version": "1.7.5",
-          "date": "2026-12-25T19:43:02Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-475/GhostRemote-1.7.5-475.ipa",
-          "size": 7140067,
-          "buildVersion": "475",
-          "buildNumber": "475",
-          "localizedDescription": "iGhostVT 1.7.5-475 loads its background service in the way iOS 27.3 asks for, keeps the tab overview readable with any theme, and can duplicate a tab; it connects to devices on any 1.7 release.\n\n- From iOS 27.3, launchd refuses to load a background service for a program without a new entitlement, and the `launchctl` of today's bootstraps does not have it. The iPhone and iPad packages now load `ighostvtd` through icli 1.2.0, which does. Irisin and other package managers install it along with iGhostVT; if you install the `.deb` by hand, install `com.icli.icli` 1.2.0 or later first.\n- After an up",
+          "date": "2026-12-28T03:16:47Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-476/GhostRemote-1.7.5-476.ipa",
+          "size": 7140320,
+          "buildVersion": "476",
+          "buildNumber": "476",
+          "localizedDescription": "iGhostVT 1.7.5-476 fixes bar buttons that appeared small and tucked into the top-left corner before iOS 26 until tapped; it connects to devices on any 1.7 release.\n\n- On iPhone and iPad below iOS 26, the bottom bar's `⋯` and tab overview buttons — and other glass bar buttons placed during an animation — could draw their blur circle and symbol small in the top-left corner of their frame until tapped. They now start at their final size and settle cleanly outside the animation block.\n\nVerified for no regression on RootHide virtual iPhone (iOS 27.3) and iPad (iOS 27.0.1); the pre-iOS 26 layout pat",
           "minOSVersion": "15.0"
         },
         {
@@ -4141,6 +4141,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.0",
+          "date": "2026-12-28T04:17:46Z",
+          "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.2.0/GitHubStore.ipa",
+          "size": 429329,
+          "localizedDescription": "## 本次更新\r\n\r\nGitHub Store v1.2.0 重点完善更新检测与中文阅读体验，并修复通知相关问题，提升日常使用的稳定性与及时性。\r\n\r\n### 新增与优化\r\n\r\n- **自动刷新与更新通知**：支持自动刷新已关注仓库的更新状态；发现新版本或更新动态时，可通过通知及时提醒，减少手动检查。\r\n- **详情介绍自动翻译为中文**：仓库详情介绍可自动翻译为中文，帮助用户更快速地了解项目功能、安装方式与更新内容。\r\n- **更新提醒体验优化**：优化更新检测与提醒逻辑，使提醒时机更合理、内容更清晰。\r\n\r\n### 问题修复\r\n\r\n- 修复通知权限状态判断不准确的问题，避免已授权时仍反复提示或未授权时无法正常提醒。\r\n- 修复同一更新可能重复发送提醒的问题，降低重复通知对使用体验的影响。\r\n- 修复其他已知稳定性问题。\r\n\r\n### 下载\r\n\r\n请在本页附件中下载 `GitHubStore.ipa`。\r\n\r\n感谢使用与反馈。",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.1",
           "date": "2026-12-27T15:16:50Z",
           "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.1/GitHubStore.ipa",
@@ -4154,14 +4162,6 @@
           "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.0/GitHubStore.ipa",
           "size": 380116,
           "localizedDescription": "GitHub商店 1.1.0：发现页集成 Alxa 源与牛哥订阅源，修复双箭头，内置仓库更新为 imusic/阅读/红果。未经手机验证。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.0",
-          "date": "2026-12-22T01:38:18Z",
-          "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.0.0/GitHubStore.ipa",
-          "size": 344529,
-          "localizedDescription": "iOS 版 GitHub 商店首版：登录 GitHub（设备码授权）后自动拉取星标+关注仓库，有新版本地通知提醒；浏览/搜索仓库，详情页列 IPA 与 Gnoix 插件资产，下载后分享给签名工具。未经手机验证。",
           "minOSVersion": "16.0"
         }
       ]
@@ -5638,6 +5638,14 @@
       "category": "books",
       "versions": [
         {
+          "version": "2.44",
+          "date": "2026-12-28T03:46:13Z",
+          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.44/JMReader-v2.44.ipa",
+          "size": 3756811,
+          "localizedDescription": "安卓阅读器上下栏重做，新增可拖动进度条\n安卓 UI 优化\n安卓书架点击先进详情页，已下载漫画同样\n安卓返回记住原频道，不再跳回推荐\n安卓个人信息进页面自动刷新\n安卓阅读器亮度调节修复\n三端首页与评论区改为简体中文\n网页版适配电脑大屏\n交流群入口在设置页，欢迎反馈问题",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.43",
           "date": "2026-12-27T19:04:41Z",
           "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.43/JMReader-v2.43.ipa",
@@ -5651,14 +5659,6 @@
           "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.42/JMReader-v2.42.ipa",
           "size": 3731107,
           "localizedDescription": "修复绅士漫画在线阅读载图失败\n绅士详情页新增评论区，支持热门与最新排序\n修复绅士排行榜无数据，分页加载优化\n优化在线阅读图片加载，超时自动换线\n修复汉化返回重置\n网页版同步修复载图、排行榜与评论区\n新增交流群入口：https://t.me/+1lH8f8b_64ljZGFl",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.41",
-          "date": "2026-12-26T05:14:11Z",
-          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.41/JMReader-v2.41.ipa",
-          "size": 3665911,
-          "localizedDescription": "优化在线阅读选线\n已下载与在线阅读进度同步\n绅士阅读器新增翻页、亮度与进度条\n连载新增集数目录，可按话跳转\n绅士详情页补齐，上传者作品与相关推荐\n下载稳定性优化",
           "minOSVersion": "16.0"
         }
       ]
@@ -6782,6 +6782,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "0.3.30",
+          "date": "2026-12-28T04:27:03Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
+          "size": 447767867,
+          "localizedDescription": "<!-- news: Madeira 0.3.30 is out, with a new Report button, rumble on the iPhone, an up-to-date JIT helper and fixes for many games. -->\n## What's new\n- **Report button:** Get Help is now Report. Say what happened in a sentence or two and send it with your log. If a setting is known to help, one tap adds it and Madeira tries it on your next start.\n- **Rumble:** when your controller can't rumble, the iPhone does it. The first time a controller connects, Madeira gives one short buzz and asks if you felt it. You'll find it under Settings > Pointer and touch.\n- **Settings that worked:** auto run a",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.23",
           "date": "2026-12-27T03:29:03Z",
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
@@ -6795,14 +6803,6 @@
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
           "size": 437829083,
           "localizedDescription": "**New since 0.3.13** (0.3.14 to 0.3.18 were test builds: everything in them is here)\n\n<!-- news: Lossless Scaling frame generation, importing your own games, and Vulkan games that show FPS and can be paused. -->\n\n**The app**\n- Lossless Scaling frame generation, 2x, 3x or 4x, for DirectX 10, 11 and 12 games. You need your own copy of Lossless Scaling on the Steam account you use in Madeira. Set it up in Settings > Display and Graphics, then choose it on a game's page under Display\n- Madeira has its own VPN for JIT (needs a paid certificate and a signer that allows it), so you may not need Local",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.13",
-          "date": "2026-12-26T06:40:43Z",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.13/Madeira-0.3.13.ipa",
-          "size": 435385145,
-          "localizedDescription": "**New since 0.3.6** (0.3.7 to 0.3.12 were test builds: everything in them is here)\n\n**The app**\n- A new look for the Library and the game page, with wide art and the game's own pictures. Settings > Appearance > New Library look turns it off\n- A controller now works on the starting screen and in the in-game menu\n- Mods: picking a file once is enough\n- JIT setup explains the free WireGuard app when LocalDevVPN is not installed, because LocalDevVPN left the App Store. It needs SideStore 0.7.0 or newer and Wi-Fi. If you already have LocalDevVPN, keep it: nothing changes for you\n- Touch: with Point",
           "minOSVersion": "17.0"
         }
       ],
@@ -6823,6 +6823,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.9.21",
+          "date": "2026-12-28T04:51:38Z",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122807_unsigned.ipa",
+          "size": 22683228,
+          "localizedDescription": "# MambaKey v1.9.21 · 空调调温和定时更顺手，首页只留一个哨兵开关\n\n点首页的温度打开「空调与座舱」。车内外温度、设定温度和空调状态放在一起。拖动刻度调温，点时长按钮设置运行时间。座椅加热、通风和两组预约各有入口，调整后可以回到空调面板。即使关闭空调，首页「全车座椅」也能看到还有几席在加热或通风。\n\n保存预约时，提示会说明这条预约是否已启用。保存或切换预约后，首页立即显示已开启的预约中最早的时间。关闭全部预约，首页就不再显示时间。\n\n把哨兵放进快捷栏后，下方的「车辆与安全」就不再重复显示开关。把它移出快捷栏，开关会回到列表里。离车自动开启哨兵的设置保持不变。\n\n首页去掉了快捷栏下方的两条分隔线。快捷键超过四个时，左右滑动就能看到其余按键。车况与胎压仍可从车模旁或「车辆与安全」打开。\n\n## 如何升级到 v1.9.21\n\n**安卓旧版请先覆盖安装 v1.9.21 完整版**，包括已更新到 v1.9.20-h1 的用户。打开「我的 → 应用与设置 → 关于 MambaKey」，按提示下载并安装。保留原应用和数据，安装前请备份重要记录。\n\n旧版安卓同时调整屏幕分辨率和显示大小时，页面可能只显示一部分。这次修复需要更新安卓安装包，热更新无法替换这部分代码。调整显示大小前请先保存正在编辑的内容，调整后页面会重新打开。\n\n**iOS 和鸿蒙已安装 v1.9.20 正式完整版的",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.9.20",
           "date": "2026-12-27T12:24:28Z",
           "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.20/MambaKey_v1.9.20_iOS_b26122704_unsigned.ipa",
@@ -6836,14 +6844,6 @@
           "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_iOS_b26122702_unsigned.ipa",
           "size": 22686466,
           "localizedDescription": "# MambaKey v1.9.19 · 修复停车耗电漏记，找桩地图下直接看全部站点\n\n**停车后**，在「行程」刷新车况。拿到有效读数后，应用会记下起点。下次收到新的停车电量时，若里程未变、期间没有行驶或充电，就能按电量变化估算停车耗电。车辆休眠后补到的有效读数也可以用。两次读数最多相隔 24 小时。连续刷新得到的短间隔读数会合并显示。\n\n**读数还没到时**，卡片会说明正在等什么。只有行车记录时，先显示行车耗电和费用。缺电池容量时可以先看电量下降了几个百分点，点「设置电池容量」即可补齐。缺少零点读数时，跨夜掉电单独列出。\n\n**找桩时往下滑**，就能在地图下方看到所有匹配的站点。点地图编号看对应站点，点站名展开详情。想回到地图，再点一次已选的「全部站点」或「智己合作站」。站点密集时可以放大地图看更多编号。搜索后能看到当前关键词，没空枪的站点会标明「无空闲」。\n\n**查看费用时**，行程明细标明只算行驶，日汇总里可以看到停车耗电。充电账本按日期排列，同一天的多笔充电合成一根趋势柱。演示模式下切换深浅色后，重新打开应用会保留选择。\n\n## 如何升级到 v1.9.19\n\n- **v1.9.16 至 v1.9.18**（含 v1.9.16-h1）可在「我的」里打开「关于 MambaKey」检查更新。v1.9.18 的入口在「应用与设置」里。三端热更新最低原生构建号均为 26122601",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.9.18",
-          "date": "2026-12-26T14:20:06Z",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.18/MambaKey_v1.9.18_iOS_b26122606_unsigned.ipa",
-          "size": 22686247,
-          "localizedDescription": "# MambaKey v1.9.18 · 行程、充电和我的改版，修复停车后仍显示 D 挡\n\n收到当前车辆上报的 P 挡后，首页会切回驻车视图。迟到的旧 D 挡不会再把页面切回行驶中。车速降到 0 时，应用仍等车辆报告实际挡位。车况过期会提示「挡位待更新」。如果蓝牙和云端信息暂时不一致，部分操作会显示「控制待同步」，请等车况确认后再操作。\n\n**行程**页可按日期查看行驶和停车的用电情况，展开时间轴看每一段记录。周视图和日历都不能选未来日期。\n\n**充电**页的地图只展开选中站的详情，点开就能看枪位，切到列表能比较附近的站。账本可按全部、家充或公充分别看电量、费用和曲线。手动补记时，负数和填反的起止电量会提示改正后再保存。\n\n「**我的**」里的常用设置分成六类，支持搜索后直达。进入「应用与设置 → 关于 MambaKey」可以检查更新，有新版时才会显示「立即更新」。\n\n## 如何升级到 v1.9.18\n\n- **v1.9.16、v1.9.16-h1 和 v1.9.17** 可在旧版「我的」中打开「关于 MambaKey」更新页面，获取三页改版和挡位显示修复。三端热更新都要求原安装包的构建号至少为 26122601。\n- **安卓建议用 APK 覆盖安装**，无需卸载。完整版还修复了蓝牙挡位恢复有效时可能漏刷的问题，并在保存账单时再次核对输入。只热更新页面不会改变这两处处理。\n- *",
           "minOSVersion": "17.0"
         }
       ]
@@ -7242,8 +7242,8 @@
           "version": "0.12.2",
           "date": "2026-12-26T13:43:53Z",
           "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.2/MOM-0.12.2.ipa",
-          "size": 22929376,
-          "localizedDescription": "MOM 0.12.2 更新内容：\n1. 修复刮削后缺少封面、剧照，提示“刮削产物不完整”的问题。\n2. 刮削时自动收集完整图集，图片不够会继续从其他来源补齐。\n3. 旧版保存的残缺内容会自动重新获取；保存后仍缺图时会自动重新刮削补齐。",
+          "size": 23037129,
+          "localizedDescription": "MOM 0.12.2 更新内容：\n1. 新增“MOM-Cloud”开关：开启后可通过云端加载 JAV、LTX 的列表、搜索、详情与封面，关闭后继续使用本机原有方式。\n2. 开启后 JAV 的 JavPlayPro、123AV 播放地址改由云端获取，无需在手机上重复过门；LTX 支持云端分页浏览和搜索。\n3. 优化云端与本机缓存隔离，切换开关后会自动刷新当前内容，避免旧数据混用。",
           "minOSVersion": "15.0"
         },
         {
@@ -7313,12 +7313,12 @@
     {
       "name": "Mornye",
       "bundleIdentifier": "com.zarz.mornye",
-      "developerName": "mornyeapp",
+      "developerName": "zarzet",
       "subtitle": "高解析音乐播放器",
       "localizedDescription": "Flutter 与 Rust 编写的音乐应用，带全屏播放器、高解析与 bit-perfect 输出、逐字同步歌词，以及可安装的元数据与音源扩展。",
-      "iconURL": "https://raw.githubusercontent.com/mornyeapp/Mornye/main/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
       "tintColor": "#2742C8",
-      "category": "utilities",
+      "category": "entertainment",
       "versions": [
         {
           "version": "5.6.1",
@@ -7326,9 +7326,7 @@
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.1/Mornye-v5.6.1-ios-unsigned.ipa",
           "size": 44161778,
           "localizedDescription": "## What's New\n\nMost of the new pages are in the Material style.\n\n### Added\n\n- **Rewind 2026**: Your year in music as a story of moving pages, in the Library until December 31.\n- **New Home, Settings and profile**: Larger pictures, shorter pages and your own covers.\n- **New album, playlist, artist, podcast and audiobook pages**: On phones, tablets and computers.\n- **Lock screen player**: Your music over the Android lock screen in three looks. Turn it on in *Settings > Player > Lock screen*.\n- **AutoEq**: Sound correction for more than 6,000 headphones and earbuds, in a new equalizer.\n- **Audio ",
-          "minOSVersion": "15.0",
-          "buildVersion": "185",
-          "buildNumber": "185"
+          "minOSVersion": "16.0"
         },
         {
           "version": "5.6.0",
@@ -7336,7 +7334,7 @@
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.0/Mornye-v5.6.0-ios-unsigned.ipa",
           "size": 41835656,
           "localizedDescription": "## What's New\n\n### Added\n\n- **A new look for the Material style**: The Material style has been redrawn for phones, tablets and computers so that pages are less crowded. Songs, settings and actions sit in grouped boxes, the navigation bar and the mini player float over the page, the top bars let the page show through, and the colors still follow your theme. The Mornye style and Android TV keep their look.\n- **Settings you can read at a glance**: In the Material style, long Settings pages are split into shorter parts with named groups, and many options show a small drawing or a live preview of w",
-          "minOSVersion": "15.0"
+          "minOSVersion": "16.0"
         },
         {
           "version": "5.5.5",
@@ -7344,16 +7342,14 @@
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
           "size": 39977719,
           "localizedDescription": "## What's New\n\n### Added\n\n- **Automatic backups to a folder you choose**: Turn on *Back up automatically* on the Backup page and pick a folder. Mornye saves a backup there daily or weekly when you open the app, keeps the newest 3 and leaves every other file in the folder alone. A folder outside the app keeps your backups when the app is removed or reinstalled. The page shows when the last backup was saved, or why it failed.\n- **Transcripts for podcasts and audiobooks**: Episodes and books now have a *Transcript* in the player, where songs have lyrics. Mornye uses the subtitles a show publishes",
-          "minOSVersion": "15.0"
+          "minOSVersion": "16.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
       "screenshots": [
-        "https://raw.githubusercontent.com/mornyeapp/Mornye/main/assets/readme/showcase-dark.png",
-        "https://raw.githubusercontent.com/mornyeapp/Mornye/main/assets/readme/showcase-light.png"
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/nowplaying.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/lyrics.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/devices.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/settings.webp"
       ]
     },
     {
@@ -7399,7 +7395,7 @@
       "bundleIdentifier": "com.moviepilot.app",
       "developerName": "jxxghp",
       "subtitle": "影音娱乐 · 上游 jxxghp",
-      "localizedDescription": "MoviePilot 的 iOS 客户端。使用系统原生导航、搜索和快捷面板，业务页面、弹窗内容和插件界面继续复用 MoviePilot-Frontend。\n\n上游项目：https://github.com/jxxghp/MoviePilot-App\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "localizedDescription": "MoviePilot 的 iOS 客户端。使用系统原生导航、搜索和快捷面板，业务页面、弹窗内容和插件界面继续复用 MoviePilot-Frontend。\n\n本源默认收录标准 iOS IPA；较旧系统如不满足最低要求，请到对应上游 Release 手动下载 legacy 兼容包（若提供），以该版本官方系统要求为准。\n兼容包及发行说明：https://github.com/jxxghp/MoviePilot-App/releases\n\n上游项目：https://github.com/jxxghp/MoviePilot-App\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
       "iconURL": "https://github.com/jxxghp.png?size=460",
       "tintColor": "#B7C525",
       "category": "entertainment",
@@ -7410,7 +7406,7 @@
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.1/MoviePilot-2.2.1-ios-legacy-unsigned.ipa",
           "size": 31449513,
           "localizedDescription": "MoviePilot **2.2.1** 更新手机、平板和电视内置播放器。已有外部媒体服务器可以继续使用。\n\n### 本次更新\n\n- **Android 2.2.1 重新打包（12 月 28 日）**。修复点击 Emby 等媒体库条目时闪退、切集后双击和滑动手势失效、换曲后进度条无法定位，以及 Android TV 在扫码配对超时后闪退的问题。已安装旧包的用户可重新下载对应 APK 覆盖安装。\n- **播放与追剧**。多版本影片可按设备能力选版或手动切换。音轨和字幕偏好跟随账号，切集时按语言和用途重新匹配。电视端改进遥控器焦点、章节预览、跳过片段和播放诊断。\n- **Android 手机、平板和电视**。修正快速拖动后落点偏移、系统进度滞后和部分片源播放卡顿。硬解失败时可回退软解。增加双字幕、音频延迟、帧率匹配与可选 HDMI 直通，遇到无声时可切回 PCM。32 位电视盒子请选 Android TV 通用包。\n- **未加密蓝光原盘**。Android 和鸿蒙可操作支持的 HDMV 菜单。Apple 可从标题和章节列表进入正片或花絮。修复切回正片时的断点与部分原盘的章节定位问题。\n- **Apple TV、iPhone 和 iPad**。标准版增强杜比视界和多声道处理，实际输出取决于片源、系统及音响设备。Apple TV 补齐 Top Shelf 扩展配置、宽幅图片和高分辨率图标",
-          "minOSVersion": "16.0",
+          "minOSVersion": "17.4",
           "buildVersion": "54",
           "buildNumber": "54"
         },
@@ -7621,6 +7617,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.50",
+          "date": "2026-12-28T05:19:16Z",
+          "downloadURL": "https://github.com/sunshuaibo/myvpn/releases/download/v1.0.50/MyVPN-1.0.50-unsigned.ipa",
+          "size": 29683527,
+          "localizedDescription": "本次更新：\n- 修复已知问题",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.49",
           "date": "2026-12-27T07:29:37Z",
           "downloadURL": "https://github.com/sunshuaibo/myvpn/releases/download/v1.0.49/MyVPN-1.0.49-unsigned.ipa",
@@ -7634,14 +7638,6 @@
           "downloadURL": "https://github.com/sunshuaibo/myvpn/releases/download/v1.0.48/MyVPN-1.0.48-unsigned.ipa",
           "size": 29653201,
           "localizedDescription": "MyVPN iOS 1.0.48（build 54）— iOS 单独发布（仅 IPA，未签名，自行重签）\n\n本次更新：\n- 安装包瘦身：Libbox 改为动态框架由 App 与 Tunnel 扩展共享同一份（IPA 从约 54.5MB 降至约 29.6MB），功能不变\n- 修复「绕过局域网/私有网段直连」开启后 DNS 泄漏的问题：不再把 TUN 自身网段（172.19.0.0/30，含 VPN DNS 服务器）与私有网段从隧道排除；bypass 仅按目标 IP（ip_is_private）直连，DNS 查询仍走远程 DoH 经代理，不再回退到路由器/运营商 DNS；同时移除了 bypass 开启时把 DNS 改派给国内明文本地 DNS 的规则\n- 设置页所有影响隧道配置的项目（绕过局域网/私有网段、分流模式、DoH 地址、本地 DNS、IPv6 等）在 VPN 已连接/连接中修改后自动静默重启生效：显示「正在应用设置…」，不弹断开通知、不误报离线，成功后恢复连接；未连接只保存；切回原值/同值不重启\n- DoH 地址 / 本地 DNS 文本输入采用失焦或保存按钮触发 + 约 0.9 秒防抖，不会逐字符重启；统一设置变更与切节点的静默重启入口，重启进行中忽略重复请求\n- 修复 1.0.47 全部更新（测速临时核心 socket 路径、mixed 入站自检/重试、详细诊断与降级、免费节",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.47",
-          "date": "2026-12-26T15:03:45Z",
-          "downloadURL": "https://github.com/sunshuaibo/myvpn/releases/download/v1.0.47/MyVPN-1.0.47-unsigned.ipa",
-          "size": 54561418,
-          "localizedDescription": "MyVPN iOS 1.0.47（build 51）— iOS 单独发布（仅 IPA，未签名，自行重签）\n\n本次更新（在 1.0.46 基础上）：\n- 修复真机吞吐测速无法启动临时核心的问题：临时 libbox 核心的 command socket / 工作目录改到 App 自身短临时目录（保留绝对路径，完整 socket 路径 < 104 字节），不再出现 listen unix / 保存文件 \"w\" 无权限等错误\n- 临时测速核心关闭 auto_detect_interface（App 普通进程直接走系统 socket 路由，系统 VPN 连接时不受 utun 默认接口影响）；核心启动后对 mixed 入站做真实端口自检，不通过自动换端口重试\n- 吞吐测速失败时给出完整原因与错误码（URLError domain/code、HTTP 状态、实际请求地址、proxyPort）；节点页「…」→「测速诊断」显示核心启动记录（base/tmp/socketLen/mixedReady/ready/error）与最近测试详情\n- 测速核心不可用且当前节点正是已连接节点时，自动降级为经系统 VPN 直测当前节点吞吐，并明确提示；其它节点显示真实失败原因，不显示假数据\n- 平台免费节点定期同步：按后台 freeNodesRefreshMinutes（默认 60，0 关闭）启动/回前台/进节点",
           "minOSVersion": "16.0"
         }
       ]
@@ -7760,13 +7756,13 @@
       "versions": [
         {
           "version": "1.5.0",
+          "buildVersion": "6",
           "date": "2026-12-27T11:52:21Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
           "downloadURL": "https://github.com/styxyyc/NHShelf/releases/download/ios-v1.5.0-6/NHshelf-1.5.0-6-unsigned.ipa",
           "size": 31523571,
-          "buildVersion": "6",
-          "buildNumber": "6",
-          "localizedDescription": "**18+ · 仅限成年人 / Adults only**  \r\n在线模式可能显示成人内容。未满 18 周岁或未达到所在地更高年龄要求者请勿查看、下载或使用。Online mode may display adult material. Do not view, download or use this app if you are under 18 or below a higher local age requirement.\r\n\r\n## 简体中文\r\n\r\n**仅支持 iOS 27.0 或 iPadOS 27.0 及以上版本。IPA 未签名，不能直接安装，需要自行重签后侧载。** 界面为简体中文。首次启动进入离线演示书库，日常阅读无需电脑。\r\n\r\n- 「我的」去掉重复标题，搜索框上移，修复顶部白条、返回后的清除操作和大字号截字。\r\n- 「探索」左右滑动时只移动封面，保留阅读按钮的位置。平板跨批次时仍可能短暂停顿。\r\n- 点继续阅读卡片看详情，点右侧书形键续读。试读不改进度，确认从此页开始阅读后才切换。\r\n- 支持本机 CBZ 和图片 ZIP、文件夹挂载、部分离线、备份校验与恢复预览。可选的双向同步通过自选共享文件夹交换加密记录。\r\n- 日文原样保留时，打开「译文对照」检查。可补识本页漏字、框选或校正一段。系统语言资源、识别率和翻译质量因设备和内容而异。\r\n\r\n**安装与更新**　",
-          "minOSVersion": "27.0"
+          "minOSVersion": "27.0",
+          "buildNumber": "6"
         }
       ]
     },
@@ -7864,10 +7860,10 @@
       "versions": [
         {
           "version": "1.12.0",
-          "date": "2026-12-27T16:26:18Z",
-          "downloadURL": "https://github.com/tyrad/nodeseek/releases/download/ios/v1.12.0-build.20261228000521/nodeseek.ipa",
-          "size": 17639854,
-          "localizedDescription": "## Build\n\n- Version: 1.12.0\n- Build number: 20261228000521\n- Source ref: main (workflow_dispatch)\n- Previous tag: ios/v1.11.1-build.20261224175850\n- Commit: af49c5c1990f14817fb2e3697cf008c3a04c2e96\n\n## Changes\n\n### 新功能\n- **稍后阅读**：新增「稍后阅读」功能，没看完的帖子可以先存下来，下次打开会接着上次的页码继续阅读。\n- **探针**：接入哪吒面板，可查看服务器探针数据；同时修正了 CFSM 采样和小组件刷新。\n\n### 体验优化\n- **设置**：精简「剪贴板链接提示」的说明文字，更简洁易读。\n\n### 问题修复\n- **详情页**：修复极端嵌套场景下的多个问题，包括十几层以上空引用楼层一直加载不出来、约 60 层以上引用嵌套的帖子点开闪退，以及极端嵌套的 Markdown 链接、行内属性和引用分栏引发的闪退。\n- **深链**：修复剪贴板链接提示在首次布局时可能消失的问题。\n\n<details>\n<summary>完整提交记录（9 条）</summary>\n\n- `fix(deep-link)` 为剪贴板提示预留粘贴按钮宽度，避免首次布局时消失 (`af49",
+          "date": "2026-12-28T02:41:31Z",
+          "downloadURL": "https://github.com/tyrad/nodeseek/releases/download/ios/v1.12.0-build.20261228102051/nodeseek.ipa",
+          "size": 17639732,
+          "localizedDescription": "## Build\n\n- Version: 1.12.0\n- Build number: 20261228102051\n- Source ref: main (workflow_dispatch)\n- Previous tag: ios/v1.11.1-build.20261224175850\n- Commit: dfc64c5538aaa50bf098e2a8637a38bd445e61d9\n\n## Changes\n\n### 新功能\n- **稍后阅读**：新增「稍后阅读」功能，没看完的帖子可以先存下来，下次接着上次的页码继续看。\n- **探针**：接入哪吒面板，并修正 CFSM 采样与小组件刷新。\n\n### 体验优化\n- **设置**：精简「剪贴板链接提示」的说明文字。\n\n### 问题修复\n- **详情页**：修复极端情况下嵌套十几层以上空引用的楼层一直加载不出来的问题。\n- **详情页**：修复引用嵌套约 60 层以上的帖子点开闪退的问题。\n- **详情页**：修复极端嵌套的 Markdown 链接、行内属性和引用分栏引发的闪退。\n- **深链**：为剪贴板提示预留粘贴按钮宽度，避免首次布局时消失。\n- **深链**：提升回到前台时剪贴板链接提示的稳定性。\n\n<details>\n<summary>完整提交记录（10 条）</summary>\n\n- `fix(deep-link)`",
           "minOSVersion": "15.0"
         },
         {
@@ -9066,6 +9062,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.5.0",
+          "date": "2026-12-28T03:47:34Z",
+          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.5.0/polaris-v0.5.0-unsigned.ipa",
+          "size": 2218717,
+          "localizedDescription": "## 版本信息\n\n- 应用名称：Polaris（开源应用与侧载雷达）\n- 版本号：`v0.5.0`（Tag：`ipa-v0.5.0`）\n- 附件：`polaris-v0.5.0-unsigned.ipa`（未签名 IPA）\n- 文件大小：2.12 MB（2218717 字节）\n- SHA-256：`eb3689af0ff11b86306145ef10d71336083f3e75b09260ded511228c7480b41c`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.5.0）\n\n> **从 v0.2.x 及更早版本升级的迁移指南**：由于包名已收口为 `app.polaris.ios`，老版本用户需先在旧 App 的『设置 → 备份与恢复』导出 JSON，卸载旧包后安装新包，再导入 JSON 恢复收藏与配置。\n\n- **反“唯星标论”热度雷达排序算法（默认综合推荐）**：\n  - 新增 `src/lib/radar.ts` 热度雷达综合评分引擎：融合 **发版新鲜度（35%，45 天半衰期平滑重力衰减）**、**对数星标基本盘（40%）** 与 **7 日星标增速（25%）**，兼顾高口碑精品底蕴与近期活跃度，对超过 365 天",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.4.4",
           "date": "2026-12-28T01:37:15Z",
           "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.4.4/polaris-v0.4.4-unsigned.ipa",
@@ -9079,14 +9083,6 @@
           "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.4.3/polaris-v0.4.3-unsigned.ipa",
           "size": 2214660,
           "localizedDescription": "## 版本信息\n\n- 应用名称：Polaris（开源应用与侧载雷达）\n- 版本号：`v0.4.3`（Tag：`ipa-v0.4.3`）\n- 附件：`polaris-v0.4.3-unsigned.ipa`（未签名 IPA）\n- 文件大小：2.11 MB（2214660 字节）\n- SHA-256：`f57047dd8a2d989514de2d0817bf0da1d6877de365a215cff176299d16a81e0b`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.4.3）\n\n> **从 v0.2.x 及更早版本升级的迁移指南**：由于包名已收口为 `app.polaris.ios`，老版本用户需先在旧 App 的『设置 → 备份与恢复』导出 JSON，卸载旧包后安装新包，再导入 JSON 恢复收藏与配置。\n\n- **iOS 精选库中文简介与管线防呆闸门**：\n  - 新增 `scripts/pipeline/ios-summaries-zh.json`（88 款英文/截断应用的精炼中文一句话映射），`sync-ios.mjs` 按 `canonicalId`（回退 `ios:${bundleId}`）优先写入，同步无损更新现",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.4.2",
-          "date": "2026-12-25T12:11:28Z",
-          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.4.2/polaris-v0.4.2-unsigned.ipa",
-          "size": 2211680,
-          "localizedDescription": "## 版本信息\n\n- 应用名称：Polaris（开源应用与侧载雷达）\n- 版本号：`v0.4.2`（Tag：`ipa-v0.4.2`）\n- 附件：`polaris-v0.4.2-unsigned.ipa`（未签名 IPA）\n- 文件大小：2.11 MB（2211680 字节）\n- SHA-256：`55c8e5c23285aa2378bebed048c57fc0fb482263d4870607fb9ba74389a14235`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.4.2）\n\n> **从 v0.2.x 及更早版本升级的迁移指南**：由于包名已收口为 `app.polaris.ios`，老版本用户需先在旧 App 的『设置 → 备份与恢复』导出 JSON，卸载旧包后安装新包，再导入 JSON 恢复收藏与配置。\n>\n> *本包为 `ipa-v0.4.0` 后的首个 iOS 正式包，完整包含 v0.4.1 与 v0.4.2 全部升级：*\n\n- **液态玻璃视觉体系与无胶囊汤排版**：浅色模式升级为苹果冷灰 `#F2F2F7` + 纯白卡片 + 曜石黑主按钮，深色模式为 `#090B10` 暗夜质感与卡片顶部 1px 镜面高光；固定悬",
           "minOSVersion": "16.0"
         }
       ]
@@ -9225,13 +9221,13 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11836",
-          "date": "2026-12-26",
-          "localizedDescription": "🧪 预发布 alpha（2026-12-26）\n\nAlpha Build 08df5f1\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | 08df5f1 |\n| Built | 2026-12-26 17:36 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\n08df5f128 fix: distinguish the PVPlists product in Catalyst archives before signing (#4175)\n\nMerged PRs\n- #4175: [Agent] fix: give the generated PVPlists wrapper a distinct Catalyst bundle ID\n\n---\nThese builds are unsigned and int",
+          "buildVersion": "11840",
+          "date": "2026-12-28",
+          "localizedDescription": "🧪 预发布 alpha（2026-12-28）\n\nAlpha Build c7fd52c\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | c7fd52c |\n| Built | 2026-12-28 04:38 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\nc7fd52c4c update changelog.md\nb74bb6584 udpate mds\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the Provenance Alpha app (separate from stable) by adding the\nsideload feed — or tap\nAd",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827751653,
+          "size": 827948080,
           "minOSVersion": "17.0",
-          "buildNumber": "11836"
+          "buildNumber": "11840"
         }
       ],
       "appPermissions": {
@@ -9812,27 +9808,27 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.6.0",
+          "date": "2026-12-28T04:41:33Z",
+          "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.6.0/RoyM-Music-2.6.0-unsigned.ipa",
+          "size": 16184781,
+          "localizedDescription": "## RoyM音乐 v2.6.0\n\n本轮补齐 v2.5 之后仍未落实的 MusicFree 汽水插件；上一轮其余建议（检测关键词、检测结果持久化、MusicFree 用户变量）继续生效。\n\n### 1. MusicFree 汽水插件：原生 Soda 回退（补齐上一轮遗留）\n- 订阅里的 `qishui-source` v1.9.82 上游仍存在搜索返回 0、`getMediaSource` 失败；本版不再依赖它自身的损坏接口。\n- 对声明汽水平台（`qishui` / `qs` / `soda` / `汽水音乐` / 名称含汽水）的 MusicFree 插件，搜索、取流、歌词均增加原生 Soda 回退：\n  - 搜索：`api-vehicle.volcengine.com/v2/search/type`；插件自身有结果时优先使用，只有返回为空/抛错时回退。\n  - 取流：`beta-luna.douyin.com/luna/h5/seo_track` → `url_player_info` / `video_model`；实际返回 128k / 320k，不虚标 flac/hiRes。\n  - 歌词：`api-vehicle.volcengine.com/v2/custom/contents`，支持原文与翻译字段（实测未观察到翻译）。\n- 原生搜索项仅声明 128k / 320k；",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-12-28T03:23:02Z",
+          "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.5.0/RoyM-Music-2.5.0-unsigned.ipa",
+          "size": 16156397,
+          "localizedDescription": "## RoyM音乐 v2.5.0\n\n上一轮建议中可执行的部分已在本版完成；真机验证与汽水 MusicFree 上游问题单列说明。\n\n### 1. 检测关键词可配置、支持多关键词\n- 音源检测新增「检测关键词」编辑：支持用英文逗号、中文逗号、顿号、分号或换行分隔，最多 5 个，自动去重；默认「晴天, 周杰伦」。\n- 每个音源按关键词顺序逐个测试；任一关键词搜索+取流成功即健康；全部关键词都以确定性错误失败才标记不可用；只要出现网络异常/超时/取消等暂时性失败就保守标为“暂时失败”，不会自动停用。\n- 每个源仍受 2 倍基础检测时限约束；关键词很多很慢时可能以“暂时失败”结束（不会误停用）。进度按音源计数。\n- 检测关键词会持久化。\n\n### 2. 检测结果持久化\n- 每次检测结果保存到 `source-health-results.json`；重启 App 后显示上次结果与「最近检测于」时间，并在打开音源页后按会话自动重新检测、逐项替换旧结果。\n- 已删除音源的结果会自动过滤；停用音源的最后结果保留以便查看。\n- 清空数据时同时清除检测结果和关键词偏好。\n\n### 3. MusicFree 用户变量（Cookie / Token）\n- 解析插件导出的 `userVariables` 完整描述（key / name / hint / type / secure / defaultVal",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.4.0",
           "date": "2026-12-28T02:37:38Z",
           "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.4.0/RoyM-Music-2.4.0-unsigned.ipa",
           "size": 16068401,
-          "localizedDescription": "**Full Changelog**: https://github.com/roysion/RoyM-Music/compare/v2.3.0...v2.4.0",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.3.0",
-          "date": "2026-12-27T16:41:12Z",
-          "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.3.0/RoyM-Music-2.3.0-unsigned.ipa",
-          "size": 15900446,
-          "localizedDescription": "## RoyM音乐 v2.3.0\n\n### 汽水音乐（Soda Music）接入\n- LX 平台新增 `qs`（汽水音乐）；脚本声明 `sd` / `qishui` / `soda` 也会归一到 `qs`，避免重复平台。用户提供的「墨澜聚合音源 v2.4.1」现在会正确识别汽水平台，不再被忽略。\n- 新增汽水搜索适配：`api-vehicle.volcengine.com/v2/search/type`（车机开放接口）；歌曲/榜单 musicInfo 带 `id`、`songmid`、`name`、`singer`、`interval`、`img`、`source:\"qs\"` 等字段，用户源实际解析验证通过。\n- 排行榜平台列表新增「汽水音乐」：热歌榜、新歌榜使用官方榜数据；飙升榜 / 经典榜使用聚合回退并标注。官方榜数据来自 `api5-lf.qishui.com/luna/charts/{id}?charge=0`，已验证 50/50 条曲目、封面与 LX payload。\n- 平台搜索/榜单 UI、六平台适配与 18 个官方榜计数同步更新；汽水官方榜播放需要安装声明 `qs` 的洛雪 JS 音源。\n\n### JS 音源「置顶优先级」\n- JS 音源卡片菜单新增「置顶优先级」，可直接把该源移到解析优先级第一位；原有提高 / 降低优先级保留。资源顺序、启用状态和运行时不变。\n\n#",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-23T09:09:16Z",
-          "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.2.0/RoyM-Music-2.2.0-unsigned.ipa",
-          "size": 15586841,
-          "localizedDescription": "## RoyM音乐 v2.2.0\n\n### 锁屏 / 灵动岛歌词修复\n- **不再把歌曲标题当歌词**：移除了无歌词时用 `trackTitle` / `artist` 充当主副歌词的旧逻辑，锁屏不再重复标题 / 歌手；无同步歌词显示「暂无同步歌词」。\n- **当前行 / 下一行更准确**：同步歌词的间奏、前奏空行显示「♪」，下一行会跳过空行；翻译开启时副行优先显示当前行翻译，否则显示下一行。\n- **锁屏进度自动推进**：新增 `duration` 字段与基于 `updatedAt` 的 `ProgressView(timerInterval:)`，暂停 / 时长未知时回退静态进度；每次状态更新重新锚定。\n- **灵动岛紧凑 / 展开重做**：紧凑尾部只显示有上限的当前歌词片段（无歌词显示场景符号），不再截到标题；展开视图保持标题 / 歌手和当前 / 副行，避免重复。\n- **后台与刷新**：播放时钟刷新从 500ms 缩短到 250ms；增加播放中的 1 秒低开销心跳、前后台切换推送、翻译开关推送；旧版本 Activity 状态可兼容解码。\n- 仍受 ActivityKit 限制：后台更新需要运行中的音频 App；挂起进程无法启动 / 更新活动；本地更新可能被系统延后。\n\n### JS 远程源「检查更新」\n- 远程 JS 源菜单新增「检查更新」：只下载并校验元数据，不替换、不初",
+          "localizedDescription": "## RoyM音乐 v2.4.0\n\n### 关键修复：导入洛雪后全部放不了\n- 根因：每首合并歌曲的候选在 `SourceRegistry.orderedCandidates` 中被截断为前 5 个；新增洛雪源后，多平台 LX 候选排在 MusicFree 前面并占满 5 个，MusicFree 回退候选被挤掉；若这些 LX 候选解析失败，就无法继续回退，表现为“导入洛雪后全都放不了”。\n- 已移除候选数量截断。播放/下载会按 JSON → 洛雪 JS → MusicFree 的顺序尝试全部候选，并在失败时继续回退到下一个音源。这是本次“全量查修”的核心修复。\n\n### 音源检测与失效自动停用\n- 音源页新增「检测音源」与健康卡片；打开音源页每个会话自动检测一次，导入 JSON / JS / MusicFree 成功后也会自动检测新音源。\n- 检测用真实搜索 + 播放地址解析/校验，不是只看初始化状态：\n  - JSON：最多 3 条线路，任一线路搜索+取流成功即健康；只有全部确认失败才不可用。\n  - 洛雪 JS：逐个尝试声明的全部平台（每平台最多 2 个结果 × 声明音质），任一平台可播放即健康；不会因单个平台失败误停用多平台源。\n  - MusicFree：搜索后取最多 2 个候选/音质并校验播放地址；不支持音乐搜索的插件标为“不支持检测”，不会停用。\n- 结果分为健康 / ",
           "minOSVersion": "17.0"
         }
       ]
@@ -12106,6 +12102,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.30",
+          "date": "2026-12-28T03:48:04Z",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.30/WrapPin-Standard-1.0.30-build123-unsigned.ipa",
+          "size": 7318542,
+          "localizedDescription": "## WrapPin 1.0.30（Build 123）\n\n### 更新内容\n\n- 修复 [#79](https://github.com/suversal/WrapPin/issues/79) 中配对握手提前断开时误报「iPhone 拒绝了已保存的配对会话」的问题。首次握手意外断开时，WrapPin 会新建连接重试一次。\n- 连接检测收到有效的配对握手响应后才显示可达。开始定位时，iPhone 仍会验证已保存的配对。\n- 选择 Shadowrocket 时，WrapPin 固定通过 `10.7.0.1` 连接本机，避免误连同网段的其他地址。\n\n如果仍遇到 `UnexpectedEof`，请保留配对文件，确认 Shadowrocket「设置 → 其它」中的「包含路由 10.7.0.1/32」已开启，在 Wi-Fi 下重连 VPN 后重试。也可以用同一份配对文件切换到 LocalDevVPN 对比。[排查步骤](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/ShadowrocketIntegration.zh-CN.md)\n\n两版均为 iOS/iPadOS 18.0+ 未签名 IPA。使用 SideStore 请选择 Standard。Tunnel 的主 App 和内置扩展都需要匹配的 Packet Tu",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.29",
           "date": "2026-11-30T13:16:28Z",
           "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
@@ -12119,14 +12123,6 @@
           "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Standard-1.0.28-build107-unsigned.ipa",
           "size": 7290189,
           "localizedDescription": "## WrapPin 1.0.28（Build 107）\n\n### 更新内容\n\n- 修复 iOS 26+ 返回与关闭按钮失效（#70）：修复自定义线路编辑器返回按钮、选点卡片及线路预览关闭按钮在 Liquid Glass 交互下无法触发的问题，并补齐图标按钮 44×44 点击热区。\n- 适配 iPhone Duo 与横屏双栏（#71）：支持 iPhone Duo 外屏、展开内屏及书本/桌面折痕避让，同时开放 iPhone 横屏双栏侧边栏与自定义线路宽屏分栏编辑。\n- 界面与安全区优化：修复精准选点控件贴入非对称安全区、较矮窗口弹窗截断及短屏底部面板碰撞问题。\n\n### What's New\n\n- Liquid Glass Back & Close Button Fixes (#70): Fixed back and close buttons failing to trigger in the custom route editor, location selection card, and route preview card on iOS 26+, and restored full 44×44 tap targets on icon buttons.\n- iPhone Duo & Landscape Split-Sidebar Adaptation (#71): Adapte",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.27",
-          "date": "2026-11-26T14:45:47Z",
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa",
-          "size": 7254821,
-          "localizedDescription": "## WrapPin 1.0.27（Build 106）\n\n### 更新内容\n- **支持保存自定义路线**：可在“收藏与历史”中管理、重命名或删除已保存的自定义路线，一键载入路线途经点、坐标模式与速度。\n- **地图最近搜索记录**：在搜索框下方展示近期搜过的地点，点击即可快速复用。\n- **iOS 26+ Liquid Glass 与交互打磨**：适配 Liquid Glass 视觉风格，优化底部面板拖拽物理手感，以及首页地图、路线编辑和精确选点的浮层细节。\n\n### What's New\n- **Saved Custom Routes**: Save custom routes for reuse, rename or delete them in Saved Places, and reload their waypoints, coordinate mode and speed in one tap.\n- **Recent Map Searches**: Show recent searches below the map search bar for quick reuse without retyping.\n- **iOS 26+ Liquid Glass & Interaction Polish**: Refined Liquid Glass styling, sm",
           "minOSVersion": "18.0"
         }
       ],
@@ -12149,12 +12145,12 @@
       "versions": [
         {
           "version": "1.7.1",
+          "buildVersion": "17",
           "date": "2026-12-08T02:01:11Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
           "downloadURL": "https://github.com/Lorroin/WTMate/releases/download/v1.7.1/WTMate-unsigned.ipa",
           "size": 892193,
-          "localizedDescription": "未签名 IPA，**不能直接安装**。装之前先选一种方式：\n\n- **TrollStore**（iOS 14.0–16.6.1 / 17.0）：传到手机直接用 TrollStore 打开，无需签名\n- **爱思助手 / Sideloadly**：拖入 ipa，填 Apple ID，Start\n- **自己 codesign**：仓库里有 sign.sh\n\n`WTMate-unsigned.ipa` · 872K · SHA256 `70f306ad683ccebd49b3429c391ba87fd1785d2d5579fc458877127ecf21a17a`\n\n完整说明见 https://github.com/Lorroin/WTMate#二把-ipa-装到-iphone",
           "minOSVersion": "16.0",
-          "buildVersion": "17",
           "buildNumber": "17"
         }
       ]
@@ -12192,6 +12188,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.1.3",
+          "date": "2026-12-28T05:56:50Z",
+          "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.3/XMGO.ipa",
+          "size": 29118138,
+          "localizedDescription": "## 本次更新\n\n- 修复部分账号凭据异常导致应用无法启动的问题。保留原账号和收听记录，核对原设备后可用短信恢复登录。同一账号使用不同设备登录时，会先询问是否单独添加。\n- 减少登录失败时记录的网络信息，导出旧日志时过滤敏感字段。请勿直接分享旧版原始日志。\n- 恢复备份前检查下载设置，修复已保存的异常选项。加载失败时可重试，导出前会说明备份范围。\n- iOS 更换应用目录后，重新关联能确认归属的已下载音频。切到后台时及时保存下载偏好。\n- 减少收听历史较多时保存播放进度造成的界面停顿。\n- 修复横屏搜索时键盘遮挡分类的问题，统一分类筛选、登录方式和 iPad 导航的选中样式。\n\n## 安装与校验\n\n支持 iOS 15.0 及以上。下载附件 `XMGO.ipa` 后，请使用自己的签名安装。覆盖安装前建议先导出备份，并沿用原来的应用标识和签名配置。备份不含登录凭据和音频文件。\n\n在 macOS 上，可将 IPA 和 `XMGO.ipa.sha256` 放在同一目录，运行 `shasum -a 256 -c XMGO.ipa.sha256` 核对文件。\n\n**SHA-256**\n\n```text\nd252754e447c7c52eed57c923ab8d65c59f5f05176fb5a5c0339313c64b1a4f1\n```",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.2",
           "date": "2026-12-23T02:31:24Z",
           "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.2/XMGO.ipa",
@@ -12206,16 +12210,6 @@
           "size": 29110128,
           "localizedDescription": "## 本次更新\n\n- 修复游客登录后从播放队列选集时仍提示导入登录信息的问题。\n- 改进连续播放和音频中断后的重试，保留续播位置，移除出错章节后清除旧提示。\n- 统一播放倍速步长为 0.05 倍。调整片头、片尾和快进后退秒数时，加减按钮使用刚输入的数字。\n- 修复播放设置滚动跳动和下载设置自动保存时输入框失去焦点的问题。\n- 优化 iPad 分栏、账号页面和专辑标签。恢复备份时可选择是否替换播放队列。\n- 在「关于」页显示当前安装的版本号和构建号。\n\n## 下载与安装\n\n- 适用于 iOS 15.0 及以上版本。下载 `XMGO.ipa` 后需自行签名安装。\n- 校验文件为 `XMGO.ipa.sha256`。在 macOS 下将两个文件放在同一目录中，运行 `shasum -a 256 -c XMGO.ipa.sha256`。\n- 安装后可在侧边栏的「关于」页查看版本 **0.1.1（Build 11）**。\n\n[历史版本](https://github.com/juzinailao/XMGO/releases)",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0",
-          "date": "2026-12-08T01:51:22Z",
-          "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
-          "size": 27988910,
-          "localizedDescription": "# XMGO 0.1.0（Build 7）\n\nXMGO 是一个独立的 iOS 音频客户端，基于 XMPlus 开源源码。提供内容发现、搜索、书架、收听历史和离线下载。\n\n- iOS 26 支持原生 Liquid Glass，较早系统使用兼容材质。支持亮色、暗色及跟随系统。\n- 底部导航保留首页、搜索和书架。点击首页头像可打开个人侧栏，页面随横向拖动联动。\n- 统一榜单、分类、播放器、下载、偏好设置和弹层的视觉样式。\n\n## 下载与安装\n\n下载 **XMGO.ipa**。此为 arm64 真机版，最低支持 iOS 15.0。IPA 未包含开发者签名，安装时请使用支持 IPA 自签的工具及你自己的签名。**XMGO.ipa.sha256** 用于核对下载完整性。\n\n源码采用 AGPL-3.0-or-later，第三方内容保留各自的许可。应用内可通过「关于 → 开源许可证」查看署名。",
-          "minOSVersion": "15.0",
-          "buildVersion": "7",
-          "buildNumber": "7"
         }
       ]
     },
@@ -13167,7 +13161,9 @@
           "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.30/legado-ios-v0.1.30-build45-unsigned.ipa",
           "size": 33691930,
           "localizedDescription": "小浣熊阅读 0.1.30（构建 45），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复部分书源在搜索时触发的闪退。书源较多时限制并发，降低内存占用。（#58）\n- 修复部分文件提供器中无法选择 `.legadobackup` 备份的问题。选中后先校验并显示预览，确认后再合并书库。（#59）\n- 测试书源时可以离开页面，重启后可继续未完成的任务。支持按结果分组，同章比对可标记疑似错章、缺节和重复内容。\n- 「文件管理」支持将本地书或已缓存的网络书导出为 TXT 或 EPUB。可选择章节，导出前可预览缺章、缺图和疑似推广段落。\n- 长按书架上的网络文字书可打开离线副本。可在「其他设置」中开启追更后自动缓存新章，默认仅在 Wi-Fi 下下载。\n- 多人朗读会结合对白前后的动作判断说话者。离线朗读新增多种可选语音包。切换 EPUB 原排版和文字朗读时，结合上下文定位阅读进度。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 `SHA256SUMS` 校验文件。本版尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "buildVersion": "45",
+          "buildNumber": "45"
         },
         {
           "version": "0.1.29",
@@ -13175,9 +13171,7 @@
           "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.29/legado-ios-v0.1.29-build44-unsigned.ipa",
           "size": 33499879,
           "localizedDescription": "小浣熊阅读 0.1.29（构建 44），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 优化书源解析与大列表流畅度：规则表达式、JSONPath 与 CSS 选择器新增有界 LRU 缓存，同页多字段提取复用线程亲和的已解析 HTML/XPath 文档，将正文/评论/HTTP 朗读请求构建与登录检测中的同步 JS 移出 Swift 协作线程池，复用共享网络传输配置；发现页与书源管理共用预计算索引及查询缓存，改善海量书源场景下的列表响应速度。\n- 升级换源交互并新增失效书源自动切源：换源页展示当前来源状态、实时探测进度与候选响应延迟标签，支持按书源名/分组/最新章筛选、按响应速度排序、同作者过滤、按分组探测及长按候选项快捷置顶、编辑、停用或删除书源；阅读设置新增「书源失效时自动切换可用源」（默认开启），原书源已停用、被删或目录不可读时自动匹配健康同名源并对齐章节进度。\n- 新增后台悬浮听书与边听边自由浏览：退出阅读页后朗读可在后台继续并自动跨章续播，底栏上方浮现带封面缩略图与快捷控制的迷你听书条，点击随时回到当前听书章节；听书期间在阅读页内手动翻页或滚动浏览时不再强制拉回，底部弹出「回到朗读处」与「从此处续播」双键定位条。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成 913 项核心与模型测试及 iOS 15 模拟器",
-          "minOSVersion": "15.0",
-          "buildVersion": "44",
-          "buildNumber": "44"
+          "minOSVersion": "15.0"
         },
         {
           "version": "0.1.28",
@@ -13323,10 +13317,18 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.5.5",
+          "date": "2026-12-28T06:10:23Z",
+          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.5.5/Shiyun-1.5.5-iOS-unsigned.ipa",
+          "size": 9210350,
+          "localizedDescription": "# 拾云 Shiyun 1.5.5 三端修复版\r\n\r\n## 1.5.5 更新\r\n\r\n- 修复 Android 百度网盘单文件（>300MB）在「限速提示」确认后不下载的问题：限速提示弹出时文件操作弹窗会先关闭并清空选中文件，确认后下载逻辑直接静默返回。现在确认后会正常取链并弹出下载确认弹窗。\r\n- 三端对齐百度网盘 >300MB 限速提示：Windows 桌面端/窄屏移动端与 iOS 均新增确认提示（iOS 可在「设置 → 传输 → 百度大文件限速提示」关闭），确认后正常开始下载。\r\n- 三端持久化限流退让档位：迅雷等严格限流网盘触发 429/503 后按来源把降并发档位保存到本机（30 分钟内有效，下载成功后清除），应用重启或恢复任务时仍从低并发起步，不再重新按高覆盖并发拉满；Windows 首次限流退让算法同步对齐 Android（先收敛到安全上限再逐轮减半）。\r\n- 三端同步升级到 1.5.5（Android versionCode 83，iOS build 83）；下载引擎保持 TurboDL 0.8.2。\r\n\r\n## 1.5.4 更新（沿用）\r\n\r\n- iOS 设置页视觉与交互优化：\r\n  - 重新整理为品牌头部、通用、下载、传输、账号、支持与关于、诊断与日志、隐私与开源等清晰分组。\r\n  - 统一彩色渐变图标与行式排版，补充当前设置摘要与说明文案；网盘与 GitHub ",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.5.4",
           "date": "2026-12-26T03:30:24Z",
           "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.5.4/Shiyun-1.5.4-iOS-unsigned.ipa",
-          "size": 9196246,
+          "size": 9210363,
           "localizedDescription": "# 拾云 Shiyun 1.5.4 设置页优化版\r\n\r\n## 1.5.4 更新\r\n\r\n- iOS 设置页视觉与交互优化：\r\n  - 重新整理为品牌头部、通用、下载、传输、账号、支持与关于、诊断与日志、隐私与开源等清晰分组。\r\n  - 统一彩色渐变图标与行式排版，补充当前设置摘要与说明文案；网盘与 GitHub 账号收进「账号与平台」二级页并显示已登录数量。\r\n  - 「官方公告」入口新增重要公告未读角标；修正「最大同时下载任务数」设置页默认显示与引擎实际默认值不一致的问题。\r\n  - iOS 26 Liquid Glass 现代界面与 iOS 15–25 经典界面共用同一套设置内容，避免设置项分叉；「分网盘并发」页同步优化图标、状态与档位样式。\r\n- 三端同步升级到 1.5.4（Android versionCode 82，iOS build 82）；下载引擎保持 TurboDL 0.8.2，其余功能与 1.5.3 相同。\r\n\r\n## 1.5.3 更新（沿用）\r\n\r\n- 三端下载引擎升级到 **TurboDL 0.8.2 正式版**（2026-12-25 发布，上游已结束 beta）：\r\n  - 高并发 HTTPS 下载加入全尺寸 TLS 波次节流与预热连接复用，消除冷 TLS 握手停顿（512 并发基准快至 4.62x，峰值 socket 数减半）。\r\n  - 分片级 HTTP ",
           "minOSVersion": "15.0"
         },
@@ -13336,14 +13338,6 @@
           "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.5.3/Shiyun-1.5.3-iOS-unsigned.ipa",
           "size": 9097684,
           "localizedDescription": "# 拾云 Shiyun 1.5.3 下载引擎升级版\r\n\r\n## 1.5.3 更新\r\n\r\n- 三端下载引擎升级到 **TurboDL 0.8.2 正式版**（2026-12-25 发布，上游已结束 beta）：\r\n  - 高并发 HTTPS 下载加入全尺寸 TLS 波次节流与预热连接复用，消除冷 TLS 握手停顿（512 并发基准快至 4.62x，峰值 socket 数减半）。\r\n  - 分片级 HTTP 403/404 有限恢复：已通过并行身份校验的单分片瞬时 403/404 不再直接中断整任务；持续失效或过期直链仍快速失败。\r\n  - 静默尾部批次回收：已提交 ≥75% 数据后按批次回收卡住的尾部慢分片（hang:64:32 快 2.85x，请求数减少 43%）。\r\n  - RFC 9112 §9.8 keep-alive 失效保护：复用 HTTP/1.1 连接遇到零字节 EOF/重置时自动新建连接重试一次，不消耗任务重试次数，403/404 响应标记禁止复用。\r\n  - 遥测指标扩展：CLI JSON 与原生 metrics API 新增 `new_connections`、`finished_requests`、`task_first_byte_us`、`tls_us_sum`。\r\n- 保留拾云 fork 的 iOS 原生构建支持与「限流并发上限自动恢复」补丁，并合并到 0.",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.5.2",
-          "date": "2026-12-25T12:48:26Z",
-          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.5.2/Shiyun-1.5.2-iOS-unsigned.ipa",
-          "size": 9085603,
-          "localizedDescription": "# 拾云 Shiyun 1.5.2 修复版\r\n\r\n## 1.5.2 修复\r\n\r\n- 修复 UC / 夸克网盘登录保存不校验真实登录态：游客 Cookie 也带 `__pus`/`__puus`，旧版会兜底保存成「UC用户 / 夸克用户」，账号显示已登录，但打开网盘全部 401 / `require login [guest]`。\r\n- `saveUCAccount` / `saveQuarkAccount` 现在必须通过 `/account/info` 验证为真实登录态（拿到昵称，或有效账号 ID/容量）才落库；游客/未登录 Cookie 会直接提示“未检测到登录态，请先完成登录”，不再产生假账号。\r\n- 刷新会话 `refreshSession` 不再把 401/403 当成功；Cloud 列表遇到 HTTP 401 直接提示“登录已过期，请重新登录（HTTP 401）”。\r\n- 已存在旧版保存的“UC用户/夸克用户”假账号需要到「我的网盘 → 账号管理」退出/删除后重新登录一次；重新登录后的账号在 1.5.2 下不会再出现该问题。\r\n\r\n## 1.5.1 修复（沿用）\r\n\r\n- 修复 Android 跨 600dp 宽度断点（手机竖屏 ↔ 横屏、折叠屏展开/折叠、分屏/自由窗口拖拽）时，解析页已输入链接、提取码及页面内可保存状态丢失的问题。\r\n- 统一 Rail 与悬浮底栏两套",
           "minOSVersion": "15.0"
         }
       ]
@@ -13767,6 +13761,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.24.9",
+          "date": "2026-12-28T04:03:08Z",
+          "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.24.9/HeyboxCheckin-v0.24.9-unsigned.ipa",
+          "size": 2489226,
+          "localizedDescription": "## 盒签 0.24.9\n\n第二批发版：错误分类从「8 类」扩到「9 类」，并且在分类之上加了**策略层**——重试、暂停、断网三件事不再散在 14 个平台驱动里，而是集中按类处理。以后新增平台只写「怎么把错误分对类」，不用重写策略。\n\n### 新增与变化\n\n- **`verify` 独立成第 9 类（待核对）**：请求其实成功了，只是没核对到账（B 站「观看/分享未结算」、再漫画「签到积分待重领」）。这类不算失败、不给重登入口、不暂停，会在摘要里写「（待核对：X，下次执行再查）」，对应任务仍记为未完成、照进「还差几个」。\n- **自动重试（只在 network / rateLimited）**：断网、限流才重试，最多 2 次；有进度（已领到奖励或任务已执行）就不重试，避免重复提交；总预算 60 秒，超了不再等。快捷指令里**不重试**——后台每个账号只有 20 秒预算，重试会吃掉时间。\n- **风控 / 验证码当日暂停**：撞上风控或验证码，该账号当天暂停，不再反复撞。暂停到时次日 0 点自动恢复；手动执行成功后清掉暂停。手动执行时若再次撞到风控，重新暂停到当日 24:00。\n- **断网整批不执行**：执行前先探一次网络（3 秒超时）。没网就整批不跑，只弹一条「网络未连接：整批没有执行，不算失败」，不再每个平台刷一行报错。判断规则是「连续 2 个平台网络失败、且本轮一个成功都没",
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "0.24.8",
           "date": "2026-12-28T01:46:40Z",
           "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.24.8/HeyboxCheckin-v0.24.8-unsigned.ipa",
@@ -13780,14 +13782,6 @@
           "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.24.7/HeyboxCheckin-v0.24.7-unsigned.ipa",
           "size": 2458237,
           "localizedDescription": "## 0.24.7\n\n**「今天」页的账号二级页，右上角恢复「执行」**——只补跑这一个号；「账号」页进去的那一侧仍然没有。\n\n上一版把详情页的「执行」整个删掉了，删多了：\n\n- 从「今天」点某个账号 → 右上角有「执行」，跑完摘要留在页面里，失败才弹窗。\n- 从「账号」点某个账号 → 没有这个按钮。那里是调任务开关的地方，怕误触一次把整轮跑起来。\n- 同账号正在别处跑（快捷指令）时点它，不会重复打请求，页面里写一句「这个账号正在执行，已跳过本次重复触发」。\n\n其余与 0.24.6 一致（再漫画平台、同账号不重复执行、四个存储加锁）。\n\n### 安装\n未签名 IPA，需自签（SideStore 等）后安装。\n\n**SHA256**：`59c12227db6c218fceed91022809878f8ce5f395dd56484532ff5c3f24fa68ac`",
-          "minOSVersion": "16.1"
-        },
-        {
-          "version": "0.24.6",
-          "date": "2026-12-27T16:09:47Z",
-          "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.24.6/HeyboxCheckin-v0.24.6-unsigned.ipa",
-          "size": 2442163,
-          "localizedDescription": "## 0.24.6\n\n含两批改动：**同一账号不再被执行两次**，以及**新增再漫画平台**。\n\n### 新增平台：再漫画\n- 登录只走网页登录（照上游：手机版登录页 `m.zaimanhua.com/pages/user/user-login`，账号密码或手机验证码都行）。App 盯着 Cookie 里的 `lginfo` / `addinfo` / `token`，任一出现就用里面的 JWT 去问一次账号信息，读到 uid 就写账号。\n- 签到 `task/sign_in`；成功后拉任务列表，签到任务（id=8）处于「可领取」时再领一笔积分。任务列表读不到**不算签到失败**，摘要写「积分领取待重试」，下次执行再查。\n- 登录过期按 `errno 99` / HTTP 401·403 / 失效文案判；断网与 5xx 不判失效。\n- 今日完成态要打开 App 后跑一次才显示（跟 vivo 一样），不在详情页猜。\n- 说明：上游自己也标注该协议「尚未用真实账号验证」，**本版同样未真机验证**。首次执行请看一眼运行日志里的 `errno` / `errmsg`，有异常把那段贴出来。\n\n### 同一个账号不会被执行两次\n- 一键执行、快捷指令、后台刷新最后都走同两个执行入口，现在那里有一层「这个账号正在跑」的占位。再触发不排队、不重复打请求、不写当天记录。**App 内点一键执行后按",
           "minOSVersion": "16.1"
         }
       ]
@@ -13976,27 +13970,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.15.0",
-          "date": "2026-12-27T12:11:55Z",
-          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.15.0/YangchengTransit-1.15.0-unsigned.ipa",
-          "size": 4308217,
-          "localizedDescription": "羊城出行 v1.15.0 · iOS 原生版（未签名 IPA）。本版更新：① 站点详情页新增「近五班列车」：展示该站该方向即将到达的五班车（到达时刻、剩余分钟、终到 / 快车 / 小交路标签），点「追踪」即可把这班车放到灵动岛 / 锁屏，显示到这班车到达本站的逐秒倒计时，到站后显示「已到站」，每 12 秒联网刷新，断线保留目标时刻继续倒计时并提示重试。② 追踪灵动岛改版：紧凑态左侧显示列车即将到达（或停靠）车站的广州地铁药丸编号（线路徽标 + 站号），右侧只显示剩余到达倒计时，不再显示车号；展开态与锁屏同步改为药丸 + 站名 + 倒计时。③ 线路页「追踪」与站点「近五班列车」追踪共用同一套灵动岛布局，互不覆盖，停止按钮与后台恢复逻辑保留。安装：Sideloadly / AltStore / 爱思助手等自签，或 TrollStore。",
+          "version": "1.18.0",
+          "date": "2026-12-28T04:11:45Z",
+          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.18.0/YangchengTransit-1.18.0-unsigned.ipa",
+          "size": 4533975,
+          "localizedDescription": "羊城出行 v1.18.0 · iOS 原生版（未签名 IPA）。本版更新：① 主屏小组件全部升级为联网实时数据：直接请求 metro-trace 拉取所选站点/方向的实时到站时刻，显示绿色「实时 HH:mm」角标；网络失败或接口无数据时自动回退时刻表并标注「时刻表」。② 新增「近五班列车」小组件（中号/大号）：显示接下来五班车的到站时刻与等待时间，大号带大倒计时与完整列表。③ 新增「车站总览」小组件（大号）：双方向实时倒计时、近三班时刻、首末班车一屏看完。④ 时间线在每班车到站后自动切到下一条，并约每 2 分钟请求刷新；无实时数据时继续显示时刻表倒计时兜底。安装：Sideloadly / AltStore / 爱思助手等自签，或 TrollStore。",
           "minOSVersion": "17.0"
         },
         {
-          "version": "1.14.0",
-          "date": "2026-12-27T10:41:52Z",
-          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.14.0/YangchengTransit-1.14.0-unsigned.ipa",
-          "size": 4255991,
-          "localizedDescription": "羊城出行 v1.14.0 · iOS 原生版（未签名 IPA）。本版更新：① 新增「追踪列车」：在线路详情页「实时列车」卡片点击任一列车的「追踪」按钮，灵动岛 / 锁屏常驻显示该列车实时位置（所在区间 / 停靠站）、到下一站或发车的系统逐秒倒计时、区间进度条与更新时间；展开灵动岛与锁屏均带「停止」按钮，不用打开 App 即可结束追踪。② 追踪期间每 12 秒联网刷新列车位置，断线保留最后位置并提示重试，连续两次找不到列车提示已结束运营；App 被系统挂起期间保留最后状态与倒计时，回到 App 自动续刷；重开 App 自动接续系统里仍存在的追踪活动。③ 追踪中不会被最近地铁站双方向灵动岛覆盖。安装：Sideloadly / AltStore / 爱思助手等自签，或 TrollStore。",
+          "version": "1.17.0",
+          "date": "2026-12-28T03:45:42Z",
+          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.17.0/YangchengTransit-1.17.0-unsigned.ipa",
+          "size": 4388846,
+          "localizedDescription": "羊城出行 v1.17.0 · iOS 原生版（未签名 IPA）。本版更新：① 「下一班到站」小组件新增中号尺寸，左侧显示线路徽标、站名与方向，右侧显示大号倒计时与后续班次时刻。② 新增「双方向到站」中号小组件：任选一个地铁站，同时查看上行/下行两个方向的下一班到站倒计时与后两班时间。③ 新增「首末班车」小组件（小号/中号）：任选站点与方向，查看首班车、末班车时间、当前运营状态与行车间隔。④ 所有小组件均支持长按编辑选择站点/方向，默认 5 号线淘金，倒计时随时间线自动刷新。安装：Sideloadly / AltStore / 爱思助手等自签，或 TrollStore。",
           "minOSVersion": "17.0"
         },
         {
-          "version": "1.13.5",
-          "date": "2026-12-27T09:02:19Z",
-          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.13.5/YangchengTransit-1.13.5-unsigned.ipa",
-          "size": 4143454,
-          "localizedDescription": "羊城出行 v1.13.5 · iOS 原生版（未签名 IPA）。本版更新：① 修复 11 号线（环线）获取不到联网实时列车：接口环线方向返回「外环·下一站 / 内环·下一站」而不是普通终点站名，旧版按终点站名过滤把 11 号线全部列车误过滤；环线时刻表末尾的「外环 / 内环」伪站也已适配为回到起点，闭环区间和各站到站时间正常计算。现在 11 号线双向实时列车、左侧轨道区间与各站联网等待时间可正常显示。② 修正 11 号线内环 / 外环方向标签反了：外环为赤沙→琶洲→员村→…→龙潭→赤沙（大金钟路下一站中医药大学），内环为反方向（大金钟路下一站云台花园），线路页、站点详情、首末班总表与运行区间标签均与站台导向一致，并同步修正环线兜底时刻表方向对应。③ 延续 v1.13.4 实时提速与时刻表兜底。安装：Sideloadly / AltStore / 爱思助手等自签，或 TrollStore。",
+          "version": "1.16.0",
+          "date": "2026-12-28T03:10:41Z",
+          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.16.0/YangchengTransit-1.16.0-unsigned.ipa",
+          "size": 4336868,
+          "localizedDescription": "羊城出行 v1.16.0 · iOS 原生版（未签名 IPA）。本版更新：① 主屏「下一班到站」小组件支持自选线路、站点与方向（长按小组件 → 编辑小组件即可切换，默认仍为 5 号线淘金），到站倒计时自动刷新。② 追踪到站的列车时新增本地到站通知：到站前约 3 分钟与到站时各提醒一次，首次追踪会请求通知权限；App 在前台也会弹出横幅并响铃。③ 到站约 60 秒后自动结束追踪并收起灵动岛 / 锁屏活动，也可以随时手动停止。安装：Sideloadly / AltStore / 爱思助手等自签，或 TrollStore。",
           "minOSVersion": "17.0"
         }
       ]
