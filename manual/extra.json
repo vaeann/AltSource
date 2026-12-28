@@ -4657,6 +4657,286 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "Awe",
+      "bundleIdentifier": "com.huami.awe",
+      "developerName": "huami1314",
+      "subtitle": "第三方抖音客户端",
+      "localizedDescription": "huami1314 出品的第三方抖音客户端，适配 iPhone Duo 与普通 iPhone，带推荐/关注/同城/直播视频流、弹幕倍速、清屏画中画、听抖音歌单与私信互动，需登录抖音、需 iOS 26 以上。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/huami1314.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-27T20:30:52Z",
+          "downloadURL": "https://github.com/huami1314/Awe/releases/download/v1.1.0/Awe.ipa",
+          "size": 8134554,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Cutiepy",
+      "bundleIdentifier": "com.cutiepy.cutiepy",
+      "developerName": "muuushfique",
+      "subtitle": "无广告高清音乐播放器",
+      "localizedDescription": "跨平台音乐播放器，液态玻璃界面，支持 Audius、Internet Archive 无损曲库、Navidrome 自建服务器与本地高清音频文件，无广告、无限切歌。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/muuushfique.png?size=256",
+      "category": "music",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-28T01:56:59Z",
+          "downloadURL": "https://github.com/muuushfique/Cutiepy/releases/download/v1.0.0/Cutiepy-iOS-unsigned.ipa",
+          "size": 12623316,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "CarLyrics",
+      "bundleIdentifier": "com.example.CarLyrics",
+      "developerName": "ItsDavit",
+      "subtitle": "CarPlay同步歌词小组件",
+      "localizedDescription": "给 Apple Music 与 Spotify 显示同步歌词的 iPhone 应用与小组件，iOS 26 以上小组件还会出现在 CarPlay 小组件屏，歌词来自 LRCLIB。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ItsDavit.png?size=256",
+      "category": "music",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "2",
+          "date": "2026-12-28T02:12:05Z",
+          "downloadURL": "https://github.com/ItsDavit/carlyrics/releases/download/v1.1/CarLyrics.ipa",
+          "size": 213537,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Smart Reminder",
+      "bundleIdentifier": "com.smartreminder.app",
+      "developerName": "Misaki-again",
+      "subtitle": "中文智能提醒清单",
+      "localizedDescription": "用一句中文记待办，把短信和聊天里的取件码、会议、账单变提醒卡片，支持重复提醒、批量导入预览与偏好过滤，默认在本机处理文字。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Misaki-again.png?size=256",
+      "category": "productivity",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-27T14:20:10Z",
+          "downloadURL": "https://github.com/Misaki-again/smart-reminder/releases/download/v1.0.0-build.2/SmartReminder-unsigned.ipa",
+          "size": 16904066,
+          "minOSVersion": "16.4",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Apparition",
+      "bundleIdentifier": "com.illixion.apparition",
+      "developerName": "illixion",
+      "subtitle": "本机签名续签与JIT",
+      "localizedDescription": "在本机给侧载应用签名、续签并带 JIT 启动的工具，支持软件源、GitHub 发行与本地 IPA；免费 Apple ID 登录需要一台 Mac 提供 anisette，第三方工具、非官方。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/illixion.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "763",
+          "date": "2026-12-27T18:05:08Z",
+          "downloadURL": "https://github.com/illixion/Apparition/releases/download/v1.3.0/Apparition-1.3.0-iOS.ipa",
+          "size": 15781088,
+          "minOSVersion": "17.4",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "eLoader",
+      "bundleIdentifier": "com.pczmok.eloader",
+      "developerName": "czmoku",
+      "subtitle": "极简本机侧载安装器",
+      "localizedDescription": "极简版 SideStore 分叉：在本机登录自己的 Apple ID、选 IPA 直接签名安装，走 LocalDevVPN 或 WireGuard 隧道与配对文件。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/czmoku.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-27T11:39:32Z",
+          "downloadURL": "https://github.com/czmoku/eLoader/releases/download/v0.2.0/eLoader.ipa",
+          "size": 8556731,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "NHShelf",
+      "bundleIdentifier": "dev.nhshelf.reader",
+      "developerName": "styxyyc",
+      "subtitle": "跨平台漫画阅读器",
+      "localizedDescription": "跨平台漫画阅读器，打开 CBZ 或图片 ZIP 本地阅读、记住上次页码，在线目录可能含成人内容、仅限成年人，需 iOS 27 以上。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/styxyyc.png?size=256",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "6",
+          "date": "2026-12-27T11:52:21Z",
+          "downloadURL": "https://github.com/styxyyc/NHShelf/releases/download/ios-v1.5.0-6/NHshelf-1.5.0-6-unsigned.ipa",
+          "size": 31523571,
+          "minOSVersion": "27.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "雪境狂飙",
+      "bundleIdentifier": "com.snowrush.game",
+      "developerName": "2cn79nfpnb-png",
+      "subtitle": "3D开放雪山极限运动",
+      "localizedDescription": "原创 3D 开放雪山极限运动游戏，单板、双板、雪橇、滑板、雪地摩托五种载具，离线内置游戏内容、网页壳封装版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/2cn79nfpnb-png.png?size=256",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "6",
+          "date": "2026-12-27T15:32:06Z",
+          "downloadURL": "https://github.com/2cn79nfpnb-png/SnowRush-iOS/releases/download/ios-v1.1-build6/SnowRush-unsigned.ipa",
+          "size": 5918201,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "听歌能弹",
+      "bundleIdentifier": "com.yu.tinggenengtan",
+      "developerName": "ys97",
+      "subtitle": "练耳听音训练",
+      "localizedDescription": "练耳应用，从辨别音高、认音符到双音三音与短旋律听写，带中文歌曲旋律库与真实钢琴采样，训练内容来自开源项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ys97.png?size=256",
+      "category": "education",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "10",
+          "date": "2026-12-27T13:35:11Z",
+          "downloadURL": "https://github.com/ys97/tingge-ios/releases/download/v1.5.0/TingGe-v1.5.0-unsigned.ipa",
+          "size": 5786724,
+          "minOSVersion": "14.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "清爽助手",
+      "bundleIdentifier": "com.autoskip.adskip.ios",
+      "developerName": "look-book777",
+      "subtitle": "Safari广告过滤与链接净化",
+      "localizedDescription": "给未越狱 iPhone 的小工具：Safari 网页广告过滤扩展加分享链接追踪参数净化，全程本机处理；不能跳过其他应用内部的开屏广告。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/look-book777.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-27T12:55:56Z",
+          "downloadURL": "https://github.com/look-book777/AutoSkipAdIOS/releases/download/v1.0.0/AutoSkipAd-unsigned.ipa",
+          "size": 85454,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Clash回环版",
+      "bundleIdentifier": "org.example.clash",
+      "developerName": "Lon99rainRice",
+      "subtitle": "恢复回环地址的Clash构建",
+      "localizedDescription": "Clash 客户端 1.0.22 的第三方云端构建版，把官方在 iOS 上移除的回环地址功能恢复回来，其余功能跟 1.0.22 一致，非官方发行。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Lon99rainRice.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.22",
+          "buildVersion": "22",
+          "date": "2026-12-27T07:01:48Z",
+          "downloadURL": "https://github.com/Lon99rainRice/clash-loopback-build/releases/download/loopback-1.0.22/Clash-1.0.22-loopback-unsigned.ipa",
+          "size": 67576029,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Ferro",
+      "bundleIdentifier": "com.lisdass.ferrophone",
+      "developerName": "lisdassdasdasd",
+      "subtitle": "FerroOS路由器管理",
+      "localizedDescription": "FerroOS 路由器管理客户端，连接路由器的接口看概览、终端、Wi-Fi 与服务状态并重启设备，需自备 FerroOS 路由器。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/lisdassdasdasd.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-27T21:46:14Z",
+          "downloadURL": "https://github.com/lisdassdasdasd/ferro-phone-ios/releases/download/ios-unsigned/ferro-unsigned.ipa",
+          "size": 245993,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "RemoteDesk",
+      "bundleIdentifier": "com.remotedesk.viewer",
+      "developerName": "2cn79nfpnb-png",
+      "subtitle": "手机看电脑远程画面",
+      "localizedDescription": "极简远程画面显示器：填自己电脑的地址和密码，全屏显示电脑画面，轻点左键、长按右键、拖动移动鼠标，需自备 Windows 服务端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/2cn79nfpnb-png.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-27T10:37:30Z",
+          "downloadURL": "https://github.com/2cn79nfpnb-png/RemoteDesk-iOS/releases/download/ios-v1.0-build1/RemoteDesk-unsigned.ipa",
+          "size": 91453,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "阿鸿水印",
+      "bundleIdentifier": "com.ahongtools.AhongWatermark",
+      "developerName": "zhoubuhong",
+      "subtitle": "多平台无水印解析",
+      "localizedDescription": "多平台视频无水印解析工具，支持抖音、小红书等平台的实况与图文解析，仅发布包、无源码，需 iOS 18.2 以上。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zhoubuhong.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "buildVersion": "2",
+          "date": "2026-12-27T09:03:44Z",
+          "downloadURL": "https://github.com/zhoubuhong/ahong-watermark-releases/releases/download/v1.5.1-build.4/AhongWatermark-unsigned.ipa",
+          "size": 22351813,
+          "minOSVersion": "18.2",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []

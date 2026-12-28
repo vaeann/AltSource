@@ -1470,5 +1470,61 @@
   "com.webrap.gitstore": {
     "subtitle": "在手机找GitHub应用",
     "description": "在 iPhone 上浏览 GitHub 开源 iOS 应用与发行包，收藏应用、追踪新版，并把 IPA 发给侧载工具或用内置下载器下载。未签名 IPA，需签名后安装。"
+  },
+  "com.huami.awe": {
+    "subtitle": "第三方抖音客户端",
+    "description": "huami1314 出品的第三方抖音客户端，适配 iPhone Duo 与普通 iPhone，带推荐/关注/同城/直播视频流、弹幕倍速、清屏画中画、听抖音歌单与私信互动，需登录抖音、需 iOS 26 以上。未签名 IPA，需签名后安装。"
+  },
+  "com.cutiepy.cutiepy": {
+    "subtitle": "无广告高清音乐播放器",
+    "description": "跨平台音乐播放器，液态玻璃界面，支持 Audius、Internet Archive 无损曲库、Navidrome 自建服务器与本地高清音频文件，无广告、无限切歌。未签名 IPA，需签名后安装。"
+  },
+  "com.example.CarLyrics": {
+    "subtitle": "CarPlay同步歌词小组件",
+    "description": "给 Apple Music 与 Spotify 显示同步歌词的 iPhone 应用与小组件，iOS 26 以上小组件还会出现在 CarPlay 小组件屏，歌词来自 LRCLIB。未签名 IPA，需签名后安装。"
+  },
+  "com.smartreminder.app": {
+    "subtitle": "中文智能提醒清单",
+    "description": "用一句中文记待办，把短信和聊天里的取件码、会议、账单变提醒卡片，支持重复提醒、批量导入预览与偏好过滤，默认在本机处理文字。未签名 IPA，需签名后安装。"
+  },
+  "com.illixion.apparition": {
+    "subtitle": "本机签名续签与JIT",
+    "description": "在本机给侧载应用签名、续签并带 JIT 启动的工具，支持软件源、GitHub 发行与本地 IPA；免费 Apple ID 登录需要一台 Mac 提供 anisette，第三方工具、非官方。未签名 IPA，需签名后安装。"
+  },
+  "com.pczmok.eloader": {
+    "subtitle": "极简本机侧载安装器",
+    "description": "极简版 SideStore 分叉：在本机登录自己的 Apple ID、选 IPA 直接签名安装，走 LocalDevVPN 或 WireGuard 隧道与配对文件。未签名 IPA，需签名后安装。"
+  },
+  "dev.nhshelf.reader": {
+    "subtitle": "跨平台漫画阅读器",
+    "description": "跨平台漫画阅读器，打开 CBZ 或图片 ZIP 本地阅读、记住上次页码，在线目录可能含成人内容、仅限成年人，需 iOS 27 以上。未签名 IPA，需签名后安装。"
+  },
+  "com.snowrush.game": {
+    "subtitle": "3D开放雪山极限运动",
+    "description": "原创 3D 开放雪山极限运动游戏，单板、双板、雪橇、滑板、雪地摩托五种载具，离线内置游戏内容、网页壳封装版。未签名 IPA，需签名后安装。"
+  },
+  "com.yu.tinggenengtan": {
+    "subtitle": "练耳听音训练",
+    "description": "练耳应用，从辨别音高、认音符到双音三音与短旋律听写，带中文歌曲旋律库与真实钢琴采样，训练内容来自开源项目。未签名 IPA，需签名后安装。"
+  },
+  "com.autoskip.adskip.ios": {
+    "subtitle": "Safari广告过滤与链接净化",
+    "description": "给未越狱 iPhone 的小工具：Safari 网页广告过滤扩展加分享链接追踪参数净化，全程本机处理；不能跳过其他应用内部的开屏广告。未签名 IPA，需签名后安装。"
+  },
+  "org.example.clash": {
+    "subtitle": "恢复回环地址的Clash构建",
+    "description": "Clash 客户端 1.0.22 的第三方云端构建版，把官方在 iOS 上移除的回环地址功能恢复回来，其余功能跟 1.0.22 一致，非官方发行。未签名 IPA，需签名后安装。"
+  },
+  "com.lisdass.ferrophone": {
+    "subtitle": "FerroOS路由器管理",
+    "description": "FerroOS 路由器管理客户端，连接路由器的接口看概览、终端、Wi-Fi 与服务状态并重启设备，需自备 FerroOS 路由器。未签名 IPA，需签名后安装。"
+  },
+  "com.remotedesk.viewer": {
+    "subtitle": "手机看电脑远程画面",
+    "description": "极简远程画面显示器：填自己电脑的地址和密码，全屏显示电脑画面，轻点左键、长按右键、拖动移动鼠标，需自备 Windows 服务端。未签名 IPA，需签名后安装。"
+  },
+  "com.ahongtools.AhongWatermark": {
+    "subtitle": "多平台无水印解析",
+    "description": "多平台视频无水印解析工具，支持抖音、小红书等平台的实况与图文解析，仅发布包、无源码，需 iOS 18.2 以上。未签名 IPA，需签名后安装。"
   }
 }
