@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，404 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，410 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -296,6 +296,28 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/images/main.webp"
+      ]
+    },
+    {
+      "name": "AirBridge",
+      "bundleIdentifier": "com.airbridge.ios.n6p67629k6",
+      "developerName": "mixsad",
+      "subtitle": "安卓备用机消息转发",
+      "localizedDescription": "把安卓备用机的短信、验证码、App 通知和未接来电转发到 iPhone、另一台安卓或电脑；iOS 侧载客户端可当发送端、内置 ntfy 接收端，也能局域网传文件与跨设备快投，需配合安卓端使用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/mixsad.png?size=256",
+      "tintColor": "#D32B87",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.12",
+          "date": "2026-12-28T08:27:39Z",
+          "downloadURL": "https://github.com/mixsad/AirBridge/releases/download/v0.15.23/AirBridge-iOS-0.4.12-unsigned.ipa",
+          "size": 3782928,
+          "localizedDescription": "<!--ab-phone-notes:start-->\n### 本次更新\n\n- 跨设备快投：在「传输」页扫码绑定电脑后，同一 Wi-Fi 下电脑拖入的文件会自动保存到手机。\n- 从相册、文件管理等应用把文件或文字分享到 AirBridge，可快投给已绑定的电脑。\n- 深色 / 浅色切换加入柔和过渡动画，界面颜色平滑渐变。\n- 浏览器传输页换成粒子界面；电脑端同步到 0.15.23，新增粒子界面与跨设备快投。\n- 0.15.14 及更早版本请用浏览器打开下方地址，下载新版覆盖安装\n- https://airbridge.traesite.cn\n<!--ab-phone-notes:end-->\n\n### 新增\n\n- 电脑端全新粒子界面：左侧「智能体」用一组连续信号波呈现实时状态，监听、接收、发送与重连各有不同形态和节奏；窗口改为顶部导航，右上角可一键切换深浅色。\n- 跨设备快投（电脑端 + 安卓）：电脑端「传输 → 主力机快投」出示二维码，手机「传输 → 跨设备快投」扫码绑定后，电脑上拖入的文件会直接保存到手机，同一 Wi-Fi 内自动接收，可随时暂停或解除绑定；手机扫码绑定电脑后自动保存电脑投来的文件并显示进度，收到的文件点一下就能打开。\n- 安卓系统分享支持快投：在相册、文件管理等任意应用里把文件或文字「分享」到 AirBridge，即可快投给已绑定的电脑。\n- 深浅色切换柔和过",
+          "minOSVersion": "16.0",
+          "buildVersion": "16",
+          "buildNumber": "16"
+        }
       ]
     },
     {
@@ -2912,6 +2934,28 @@
       ]
     },
     {
+      "name": "Dots Bridge",
+      "bundleIdentifier": "com.dotsbridge.client",
+      "developerName": "Justintunsday",
+      "subtitle": "OpenAI Dot独立客户端",
+      "localizedDescription": "基于开源 dots-bridge 的非官方独立客户端，不依赖 ChatGPT 网页，直接与自己授权连接的 OpenAI Dot 双向通信，需自备运行 dots-bridge 的电脑宿主机。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Justintunsday.png?size=256",
+      "tintColor": "#39CA9A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-28T17:14:02Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/Justintunsday/dots-bridge-client/releases/download/latest-ipa/DotsBridge-iOS.ipa",
+          "size": 826242,
+          "minOSVersion": "16.0",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "DouDuo",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
@@ -3411,6 +3455,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/05-downloads.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/06-filters.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/07-more.webp"
+      ]
+    },
+    {
+      "name": "Eider",
+      "bundleIdentifier": "io.github.ayush5harma.EideriOS",
+      "developerName": "ayush5harma",
+      "subtitle": "用自有证书签名安装应用",
+      "localizedDescription": "Eider 的 iPhone/iPad 伴侣版，用自己的证书给应用签名安装；同仓库还有把 IPA 装成 Mac 应用的桌面版，应用包需已解密、只装自己有权运行的应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ayush5harma.png?size=256",
+      "tintColor": "#3054D9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.3",
+          "date": "2026-12-28T21:47:28Z",
+          "downloadURL": "https://github.com/ayush5harma/eider/releases/download/v0.2.3/Eider-iOS-0.2.3.ipa",
+          "size": 13644726,
+          "localizedDescription": "# Eider 0.2.3\n\n## What is fixed (Eider for iOS)\n\n- Installing apps, and Eider's own update, now work on mobile data with no Wi-Fi, and with a VPN on.\n- Eider's own update could not be signed by earlier versions (\"Can't parse BundleExecute file!\"). It now can, and so can any app that ships read-only files.\n- \"Local Network Is Off\" is shown only when that is the cause.\n- When Eider updates itself, it tells you to go to the Home Screen.\n\n## New: a setup file from your Mac\n\nA Mac that sets up an iPhone or iPad can hand Eider its sources, the signing certificate with its profile, a pairing file and",
+          "minOSVersion": "17.0",
+          "buildVersion": "20",
+          "buildNumber": "20"
+        },
+        {
+          "version": "0.2.2",
+          "date": "2026-12-28T03:13:27Z",
+          "downloadURL": "https://github.com/ayush5harma/eider/releases/download/v0.2.2/Eider-iOS-0.2.2.ipa",
+          "size": 13563509,
+          "localizedDescription": "Eider for iPad now uses the whole screen, in portrait and landscape.\n\n- Library, Updates, Sources and Certificates show cards in as many columns as fit, instead of one narrow list in the middle.\n- App, source and certificate pages put their sections side by side, and Settings and Install show two columns.\n- Browse shows two lines of each description, and the search field's hint is no longer cut off.\n- Small fixes: the sidebar title has room, \"1 versions\" reads \"1 version\", and the pairing status reads as two sentences.\n- Cards do not swipe: touch and hold one to remove or delete it, or to make",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.2.1",
+          "date": "2026-12-27T17:48:59Z",
+          "downloadURL": "https://github.com/ayush5harma/eider/releases/download/v0.2.1/Eider-iOS-0.2.1.ipa",
+          "size": 13458792,
+          "localizedDescription": "Large downloads are faster. GitHub's release host limits each connection (30 to 45 KB/s measured on one home line on 27 Dec 2026), so Eider now fetches a file of 4 MB or more in up to 16 parallel parts and resumes each part where it stopped. At the end it checks the whole file's SHA-256 against the one the source publishes, if any, and against the first one that address served. A host that does not serve ranges still gets one stream, as before.\n\nAlso in this release: the documentation pass for the open-source repository.\n\nNot run before release: the Mac app and the iOS app were built but not o",
+          "minOSVersion": "17.0"
+        }
       ]
     },
     {
@@ -4370,6 +4452,28 @@
           "size": 34555936,
           "localizedDescription": "- **Choose what is in the menu and on Home.** Customize menu is at the top right of Discover, Customize Home is at the bottom of Home. Both are in the settings too.\n- **Auto select best source** now starts the video directly when you press Play or Resume. If the best source doesn't open, Pier tries the next one. Turn it off to choose from the list yourself, or hold an episode to choose a stream just for that one.\n- **The player stays open.** It could close after a few seconds and start again when a slow add-on answered late.\n- **Episode pictures** load more reliably, and the player's episode l",
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "HarvestBill",
+      "bundleIdentifier": "com.pocket.autoledger.ios",
+      "developerName": "suakitsu",
+      "subtitle": "开源本地记账与共享账本",
+      "localizedDescription": "开源双端记账应用的 iOS 原生伴侣版：本地优先、无自建服务器无广告，支持多人共享账本与 AA 结算、坚果云或 WebDAV 端到端加密同步、离线中文 OCR 与定时记账，需 iOS 17 以上。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/suakitsu.png?size=256",
+      "tintColor": "#37D15E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-12-21T03:39:36Z",
+          "downloadURL": "https://github.com/suakitsu/harvestbill/releases/download/v2.4.0/HarvestBill-unsigned.ipa",
+          "size": 549563,
+          "localizedDescription": "## 更新内容  - **多人共享账本与端到端加密同步**：新增独立多账本底座与 Room v6 -> v7 无损迁移，支持通过坚果云及通用 HTTPS WebDAV 同步共享账单。所有数据先在本机 GZIP 压缩并通过 AES-256-GCM 加密，再按设备分片上传，多端互不覆盖。 - **3 步引导创建与一键口令加入**：适配坚果云最新客户端路径（下载客户端 -> 设置 -> 第三方应用管理生成应用密码），支持粘贴整段分享文案自动提取口令并立即拉取，新增剪贴板检测与弹窗内联错误提示。 - **成员支出与 AA 结算**：账单页顶部新增账本切换栏与手动同步按钮，流水卡片显示成员署名；统计页新增成员支出占比（四舍五入）与最少转账次数的 AA 结算建议。 - **同步安全与一致性加固**：引入严格全序合并（不依赖可变业务记账时间）、跨设备自定义分类自动创建、退出共享账本未同步改动保护、同源地址变更密码重验、上传/下载对称大小限制，以及按账本独立防抖与排队补跑。 - **首页滑动流畅度优化**：优化常规金额绘制避免重复子组合测量，延迟长按按压态触发以减少滑动误重绘，左滑操作栏改为按需组合并补齐列表项复用类型。  ## 升级说明  - 本版本与旧版同签名，下载 harvestbill.apk 直接覆盖安装即可保留全部本地数据。 - 实测验证：已通过双独立安卓模拟器连接真实坚果云完成双向新",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
         }
       ]
     },
@@ -7623,6 +7727,36 @@
       ]
     },
     {
+      "name": "n2n LAN",
+      "bundleIdentifier": "com.zgs7157.n2n-lan-share-ios",
+      "developerName": "zgs7157",
+      "subtitle": "房间码互传与局域网代理",
+      "localizedDescription": "免付费开发者账号接入 n2n 房间码网络：同局域网同房间码加密互传文件，也可经超级节点打洞接入房间并在本机开 SOCKS5 代理让其他应用访问房间网段；免费 Apple ID 侧载可用，切后台会挂起。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zgs7157.png?size=256",
+      "tintColor": "#BE5627",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-29T00:10:39Z",
+          "downloadURL": "https://github.com/zgs7157/n2n-lan-ios/releases/download/v1.1.0/N2NLanShare-unsigned.ipa",
+          "size": 371520,
+          "localizedDescription": "## 安装说明\n1. 下载 `N2NLanShare-unsigned.ipa`（**未签名**）\n2. 用 SideStore / AltStore / Sideloadly 登录自己的免费 Apple ID 重签并安装\n3. 打开 App，允许「本地网络」，填 8 位房间码 → 开启房间\n4. 需要接入别人的 10.x 房间时，进「房间代理」并给自己的 App 设置 SOCKS5 代理\n\n## 更新日志\n- 新增：房间代理——n2n v3 引擎 + lwIP 2.2 用户态协议栈，免 NetworkExtension 接入同一 8 位房间码网络\n- 新增：App 内本地 SOCKS5 代理端口（默认 127.0.0.1:1080），其他 App 可通过代理访问房间 10.x 网段\n- 新增：内置 6 个公共超级节点，支持打洞 / 中继，跨网络也能进同一房间\n- 新增：房间码派生面板，实时显示 community / 网段 / 本机虚拟 IP / AES key\n- 新增：引擎日志面板与一键复制代理地址\n- 新增：socketpair 唤醒 + 帧队列的 iOS tuntap 后端（无 tun 设备也能驱动 n2n 引擎）\n- 修复了一些已知问题",
+          "minOSVersion": "16.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28T10:44:33Z",
+          "downloadURL": "https://github.com/zgs7157/n2n-lan-ios/releases/download/v1.0.0/N2NLanShare-unsigned.ipa",
+          "size": 182856,
+          "localizedDescription": "## 安装说明\n1. 下载 `N2NLanShare-unsigned.ipa`（**未签名**）\n2. 用 SideStore / AltStore / Sideloadly 登录自己的免费 Apple ID 重签并安装（7 天有效期）\n3. 打开 App，允许「本地网络」，填 8 位房间码 → 开启房间\n4. Windows 端跑 `companion/windows/n2n_share.py`，填同一个房间码即可互传\n\n## 新增功能\n- 8 位房间码配对：和电脑端同一套字母表，不含 0/1/I/O\n- 局域网广播自动发现：UDP 255.255.255.255:47655，不申请 multicast entitlement\n- 端到端加密：X25519 临时密钥 + HKDF-SHA256 + AES-GCM，房间码当口令，广播只带 4 字节指纹\n- 文件传输：48 KB 分片、实时进度、接收前确认，落盘到「文件」App 可见的 Documents/Received\n- Windows 配套端 + 协议自测脚本（同房间 300 KB 数据字节级一致、错房间码拒绝握手）\n\n## 修复问题\n- 修复了一些已知问题",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "NeoFreeBird",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "NeoFreeBird",
@@ -9812,6 +9946,44 @@
           "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.5.0/RoyM-Music-2.5.0-unsigned.ipa",
           "size": 16156397,
           "localizedDescription": "## RoyM音乐 v2.5.0\n\n上一轮建议中可执行的部分已在本版完成；真机验证与汽水 MusicFree 上游问题单列说明。\n\n### 1. 检测关键词可配置、支持多关键词\n- 音源检测新增「检测关键词」编辑：支持用英文逗号、中文逗号、顿号、分号或换行分隔，最多 5 个，自动去重；默认「晴天, 周杰伦」。\n- 每个音源按关键词顺序逐个测试；任一关键词搜索+取流成功即健康；全部关键词都以确定性错误失败才标记不可用；只要出现网络异常/超时/取消等暂时性失败就保守标为“暂时失败”，不会自动停用。\n- 每个源仍受 2 倍基础检测时限约束；关键词很多很慢时可能以“暂时失败”结束（不会误停用）。进度按音源计数。\n- 检测关键词会持久化。\n\n### 2. 检测结果持久化\n- 每次检测结果保存到 `source-health-results.json`；重启 App 后显示上次结果与「最近检测于」时间，并在打开音源页后按会话自动重新检测、逐项替换旧结果。\n- 已删除音源的结果会自动过滤；停用音源的最后结果保留以便查看。\n- 清空数据时同时清除检测结果和关键词偏好。\n\n### 3. MusicFree 用户变量（Cookie / Token）\n- 解析插件导出的 `userVariables` 完整描述（key / name / hint / type / secure / defaultVal",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "ryP0",
+      "bundleIdentifier": "com.ry0.ryP0",
+      "developerName": "Sami-Wali",
+      "subtitle": "侧载应用发现与更新商店",
+      "localizedDescription": "面向侧载用户的应用商店：按分类发现独立 iOS 应用、直接下载 IPA 并自动跟更新，可一键交给 LiveContainer、AltStore、SideStore 等安装，也能添加外部软件源离线浏览。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Sami-Wali.png?size=256",
+      "tintColor": "#B82DC7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.2",
+          "date": "2026-11-12T18:39:43Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
+          "size": 16554800,
+          "localizedDescription": "## 🌟 What's New\r\n\r\n### 🛠️ Bug Fixes & Improvements\r\n* **Update Tracker:** Resolved issues where app updates were not tracking or displaying properly.\r\n  > **New Setting:** Added **\"Track All Releases\"** — enable this to track the newest versions, even if they are Action builds.\r\n\r\n* **Installation Methods:** Fixed app installation failures and improved overall stability.",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "2.3",
+          "date": "2026-11-10T20:28:12Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3/ryP0-2.3.ipa",
+          "size": 16533197,
+          "localizedDescription": "## 🌟 What's New\r\n\r\n### ❄️ Interactive Winter Theme\r\n* Snow now settles dynamically on cards and category tabs.\r\n* **Shake it loose:** Simply swipe across the category bar or long-press any card to shake the snow off.\r\n\r\n### 🎵 Background Music\r\n* Supports importing and playing your own local `.mp3` files.\r\n\r\n### 🧩 Strata & Kagura Support\r\n* Full compatibility to install apps and monitor updates directly through Strata and Kagura.\r\n\r\n### 🌸 Sakura Accent\r\n* Added a new soft-pink accent palette to refresh your interface aesthetics.\r\n\r\n### 📚 Multi-Source Unified Catalog\r\n* Combine multiple reposito",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.2",
+          "date": "2026-10-23T20:45:34Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.2/ryP0-unsigned.ipa",
+          "size": 14531954,
+          "localizedDescription": "# What’s New\r\n\r\n- Install Apps Directly on LiveContainer 1 Without LiveContainer 2 (Thats include any Container App)\r\n- Improved background downloads and Live Activity handling (only for Sideload not work with Containers).\r\n- Added built-in file picker compatibility for **LiveContainer**, without requiring the **Fix File Picker** option.\r\n- Added the new **PS3** theme with and Colors.\r\n- Added Installation Location to track updates for installed apps \r\n- Improved download count and progress indicators on the **Downloads** tab.\r\n- Fix Sign-in with Google Account \r\n- Add sections for Port Catego",
           "minOSVersion": "17.0"
         }
       ]
