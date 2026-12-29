@@ -926,6 +926,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.3.7",
+          "date": "2026-12-29T06:59:28Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
+          "size": 69202904,
+          "localizedDescription": "```js\r\n\r\n1.改进：“玻璃”的效果\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ea73982-0074-4477-a789-fd6a841dbd79\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4e20142e-e2f9-401e-976f-f6be4484fbd3\" />",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "3.3.6",
           "date": "2026-12-28T14:57:59Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
@@ -939,14 +947,6 @@
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
           "size": 69128217,
           "localizedDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "3.3.4",
-          "date": "2026-12-26T09:57:05Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
-          "size": 70370411,
-          "localizedDescription": "```js\r\n\r\n1.改进：TF页的ipa下载器，从 Swift 改成 Rust\r\n\r\n```",
           "minOSVersion": "16.4"
         }
       ],
@@ -4160,12 +4160,12 @@
       "versions": [
         {
           "version": "1.7.7",
-          "date": "2026-12-28T16:31:25Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-479/GhostRemote-1.7.7-479.ipa",
-          "size": 7144413,
-          "buildVersion": "479",
-          "buildNumber": "479",
-          "localizedDescription": "iGhostVT 1.7.7-479 lets you change the terminal's font on iPhone and iPad, and lets an AI app you allowed use every terminal; it connects to devices on any 1.7 release. It takes the place of 1.7.5-477 and 478, which were never published.\n\n- The terminal had one font. Install a font package, and Font appears in Settings under Display; tabs that are already open change with it. The first package is Maple Mono CN, with Chinese characters exactly two columns wide and its own bold and italic. It is `wiki.qaq.igvt-font-maple-mono-cn` in the OwnGoal source.\n- A font can also be installed without a pa",
+          "date": "2026-12-29T07:20:09Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-480/GhostRemote-1.7.7-480.ipa",
+          "size": 7195059,
+          "buildVersion": "480",
+          "buildNumber": "480",
+          "localizedDescription": "iGhostVT 1.7.7-480 lets you change the terminal's font on a Mac and in Ghost Remote, as 1.7.7-479 did on iPhone and iPad; it connects to devices on any 1.7 release.\n\n- The terminal on a Mac had one font. Open a `.igvtfont` file and iGhostVT asks to install it; Font is then in Settings under Appearance, and tabs that are already open change with it. The button beside it removes the font. Maple Mono CN, with Chinese characters exactly two columns wide and its own bold and italic, is the `maple-mono-cn.igvtfont.zip` of [igvt-font-maple-mono-cn](https://github.com/owngoal-dev/igvt-font-maple-mono-",
           "minOSVersion": "15.0"
         },
         {
@@ -7310,6 +7310,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.12.5",
+          "date": "2026-12-29T06:51:10Z",
+          "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.5/MOM-0.12.5.ipa",
+          "size": 23196712,
+          "localizedDescription": "MOM 0.12.5 更新内容：\n1. 修复开启 MOM-Cloud 后打开 JAV 偶发提示 TLS 连接失败的问题，网络异常时会自动切换可用线路。\n2. JAV 详情页评论支持长按复制整条评论，并显示复制结果提示。\n3. 评论中的磁力与 ed2k 链接会以蓝色带下划线显示，点击即可复制链接。",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.12.4",
           "date": "2026-12-29T01:29:12Z",
           "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.4/MOM-0.12.4.ipa",
@@ -7323,14 +7331,6 @@
           "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.3/MOM-0.12.3.ipa",
           "size": 23106345,
           "localizedDescription": "MOM 0.12.3 更新内容：\n1. 云端模式新增支持 JavPlayPro、JavDay、Jable、123AV 四个播放源，打开详情即可自动解析并切换线路。\n2. 优化云端播放线路的播放列表与分片缓存，热门线路首段起播更快、重复播放更顺畅。\n3. 修复部分番号在云端补抓播放源后不返回作品信息的问题。\n4. 优化 123AV 云端播放兼容性，手机端会自动带上播放所需的请求信息。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.12.2",
-          "date": "2026-12-26T13:43:53Z",
-          "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.2/MOM-0.12.2.ipa",
-          "size": 23105110,
-          "localizedDescription": "MOM 0.12.2 更新内容：\n1. 修复 115 只挂载部分目录时，扫描不会读取 115 根目录下 STRM 映射单的问题；现在扫描会自动发现并读取 MOM_STRM。\n2. 修复增量扫描或断点续扫后，新上传的 STRM 映射单不生效的问题；未变化的映射单会直接复用，不再重复下载。\n3. 修复自定义视频扩展名不含 strm 时映射单被过滤，以及部分映射单缺少取链信息导致读取变慢或卡住的问题。\n4. 任务中心 STRM 索引面板新增「扫描并读取 STRM」入口，普通扫描也会自动读取。",
           "minOSVersion": "15.0"
         }
       ]
@@ -9325,13 +9325,13 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11843",
-          "date": "2026-12-28",
-          "localizedDescription": "🧪 预发布 alpha（2026-12-28）\n\nAlpha Build d8e0c92\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | d8e0c92 |\n| Built | 2026-12-28 08:28 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\nd8e0c92f7 [Agent] build(cores): update core engines (#4178)\ncc886ac37 [Agent] build: drop MBProgressHUD for the shared themed PVProgressHUD (#4176)\ndca0caa2e [Agent] build: align PVUI and PVLibraryServices for large ECS snapshots ",
+          "buildVersion": "11864",
+          "date": "2026-12-29",
+          "localizedDescription": "🧪 预发布 alpha（2026-12-29）\n\nAlpha Build 04de91b\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | 04de91b |\n| Built | 2026-12-29 07:19 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\n04de91b99 [Agent] Drop HexColors and remove the EmuSkins macro approval (#4199)\ne921b836b feat: open Game Boy cartridges from Finder in the native Mac host (#4200)\ne75d62392 fix: respect gamepad priority in the native Mac host (#4",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827945921,
+          "size": 827880737,
           "minOSVersion": "17.0",
-          "buildNumber": "11843"
+          "buildNumber": "11864"
         }
       ],
       "appPermissions": {
@@ -10100,6 +10100,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.1",
+          "date": "2026-12-29T06:55:45Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
+          "size": 19092895,
+          "localizedDescription": "# Samae 3.1\r\n\r\nBlock OS updates with an Apple TV profile, a new Control Center tool, Home Screen layout sorting with real icons, a System Caches cleaner, and WebClips fixes — plus a reliability pass so every change applies live, full localization across all 14 languages, and a reworked Terminus engine.\r\n\r\n## Software Updates\r\n- **Block updates with an Apple TV profile** — the OTA tool can point MobileAsset at a tvOS seed catalog (with the matching seed and audience keys) so iOS finds no applicable update.\r\n- Every key in the profile — MobileAsset audience, the four asset server URLs, seed grou",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "3.0.2",
           "date": "2026-12-27T13:17:34Z",
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
@@ -10113,14 +10121,6 @@
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
           "size": 17784926,
           "localizedDescription": "## What’s changed in 3.0.1\r\n\r\n- **Installed Wallpapers** now resolves the newest versioned PosterBoard snapshot and can save or share the original HEIC files.\r\n- **App Caches** shows real app names and icons from the LaunchServices records instead of UUIDs.\r\n- **hotd0g** no longer requires the Siri entitlement; the iOS 27.3 App Group limits are documented.\r\n- The **Cloud** gallery’s Camlo Official channel loads from the public Camlo wallpaper repository again, alongside CAPlayground, Nugget, and the built-in landscapes.\r\n- The new **Wallpapers, Studio, Cloud, and Settings** screens are fully t",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.7.1",
-          "date": "2026-12-22T15:27:07Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
-          "size": 8638961,
-          "localizedDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
           "minOSVersion": "26.0"
         }
       ]
