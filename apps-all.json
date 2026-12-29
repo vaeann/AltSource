@@ -2349,6 +2349,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "1.52.0",
+          "date": "2026-12-29T01:39:34Z",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0/coolapk-v1.52.0-ios-arm64-unsigned.ipa",
+          "size": 9403058,
+          "localizedDescription": "## v1.52.0 更新日志\r\n\r\n比较范围：`v1.51.3 → v1.52.0`\r\n\r\n### 新增\r\n- **更新包下载线路与加速代理配置**：在“启动与更新”设置中支持选择更新包下载线路（自动 / 加速代理优先 / 仅 GitHub 直连）、切换内置代理节点与自定义 HTTPS 加速代理地址，并在节点不可用时自动回退。\r\n\r\n\r\n### 优化\r\n- **桌面窄窗口半透明渐进模糊标题栏**：Windows / Linux 窄窗口顶部自绘窗口控制栏改为浮层半透明渐进模糊；首页、搜索、话题聚合详情、挂件页与动态详情页在顶栏收起或滚动时，正文可平滑延伸至控制栏后方并渐进模糊，顶栏展开时无缝衔接原有底色或液态玻璃。\r\n- **动态详情页顶栏自动收起**：移动布局（含桌面窄窗口）在动态详情页向下阅读时，顶部作者栏随底部操作栏同步上滑收起，评论排序栏同步上移贴齐顶部安全区并保留渐进模糊，反向滚动或回顶自动恢复；关闭官方移动详情样式时也支持随滚动自动收起移动顶栏。\r\n- **桌面端看图栏防误触布局**：在启用自绘窗口控制栏的桌面端，将“退出看图”按钮改为左上角「返回」入口，避免与右上角窗口关闭按钮相邻造成误关软件，同时优化窄窗口下图片操作按钮居中排布。\r\n\r\n### 修复\r\n- **登录窗口 567 拦截问题**：修复打开登录窗口直接导航被酷安 567 安全策略拦截的问题，改为先经由酷安",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.51.3",
           "date": "2026-12-24T06:16:57Z",
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa",
@@ -2362,14 +2370,6 @@
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
           "size": 9382083,
           "localizedDescription": "## v1.51.2\r\n\r\n比较范围：`v1.51.1` → `v1.51.2`\r\n\r\n### 修复\r\n\r\n- 修复移动端长按评论时操作菜单遮挡选中文字的问题。\r\n- 修复个人主页的动态列表混入其他作者帖子的问题。\r\n- 修复返回浏览历史时列表不更新、刚看过的帖子未及时显示的问题。\r\n- 修复个人主页的有效等级被空值覆盖，导致等级徽标消失的问题。\r\n- 恢复用户屏蔽和取消屏蔽功能，屏蔽管理与官方名单同步。",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.51.1",
-          "date": "2026-12-09T01:28:30Z",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.1/coolapk-v1.51.1-ios-arm64-unsigned.ipa",
-          "size": 9374442,
-          "localizedDescription": "## v1.51.1 更新日志\r\n\r\n比较范围 `v1.51.0 → v1.51.1`\r\n\r\n### 新增\r\n\r\n- 移动端新增震动反馈，覆盖点赞、收藏、关注、投票等互动，以及下拉达到刷新阈值时。可在外观设置中开启「按钮震动反馈」，默认关闭。\r\n\r\n### 修复\r\n\r\n- 修复 Android 从动态详情返回首页时闪白的问题。\r\n- 修复评论菜单的复制行为。选中文字时只复制当前评论的选中内容，未选中时复制整条评论的纯文本并保留换行。",
           "minOSVersion": "14.0"
         }
       ],
@@ -3873,27 +3873,27 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.23",
+          "date": "2026-12-28T23:24:16Z",
+          "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.23/FlyEQ-0.9.23.ipa",
+          "size": 8715533,
+          "localizedDescription": "## FlyEQ 0.9.23\n\n**Mac**\n\n- **Uses far less power:** with no earbuds connected, FlyEQ kept drawing in the background although its menu was closed, at about 18 % CPU. Now it rests. If you use FlyEQ on the Mac, please update.\n- **Shorter menu:** \"New EQ\", \"Find My Sound\" and \"Import Preset\" are behind a \"+\" next to \"Custom Equalizer\", like on the iPhone.\n- The menu's shadow no longer ends in a hard line at the bottom.\n\n**iPhone**\n\n- The headphone colour (Max V3 TB) is picked with the system's own control, with the Liquid Glass lens on iOS 26.\n\n**iPhone and Mac**\n\n- Changing texts, such as the no",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.9.22",
+          "date": "2026-12-28T22:43:48Z",
+          "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.22/FlyEQ-0.9.22.ipa",
+          "size": 8713018,
+          "localizedDescription": "## FlyEQ 0.9.22\n\n**BES2600 earbuds** (HBluetooth app, iPhone and Mac)\n\n- **They now work in the normal app:** battery, your own EQs, and noise control (off, ANC, transparency). The earbuds keep your EQ, so it also plays without FlyEQ.\n- \"Original EQ\" brings the sound they came with back. FlyEQ saves it before it changes anything.\n- Experimental: tested on one pair of earbuds so far. Wear detection and low latency are only shown. If FlyEQ gets no answer, close HBluetooth, put the earbuds in the closed case for a moment and connect again.\n\n**Max V3 TB** (iPhone and Mac)\n\n- **Clean Bass:** plays ",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.9.21",
           "date": "2026-12-26T01:21:55Z",
           "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.21/FlyEQ-0.9.21.ipa",
           "size": 8171830,
           "localizedDescription": "## FlyEQ 0.9.21\n\n**Describe your sound**\n\n- **Say it in plain words:** \"too much bass\", \"vocals too shrill\", \"S sounds too sharp\", in English or German. FlyEQ shows what it understood, plays it on your earbuds before you keep it, and lets you make the change gentler or stronger. Works for a new EQ and for changing an existing one; find it in the EQ editor.\n- **Name a preset as the starting point:** \"I like Pure Voice, but less shrill\" builds on Pure Voice. If you are editing an EQ with another base, that one stays as it is and you get a new EQ.\n- Everything is understood on the device, nothing",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.9.20",
-          "date": "2026-12-22T13:16:46Z",
-          "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.20/FlyEQ-0.9.20.ipa",
-          "size": 7885930,
-          "localizedDescription": "## FlyEQ 0.9.20\n\n- **BES2600 earbuds (HBluetooth clones):** the read test now actively finds and\n  connects to the earbuds instead of only checking ones already connected over\n  BLE, so it can reach buds that are connected as audio. Read-only as always;\n  still unverified on real BES hardware.\n- **Pro 3 SE (Bluetrum):** reads are now confirmed on real hardware, and there's\n  a guided noise-control (ANC) test on macOS. The reader scans past the buds'\n  debug-log chatter.\n- **Huilian & HR clones:** added guided noise-control tests on macOS.\n- **Unknown-earbuds report:** with several earbuds conn",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.9.19",
-          "date": "2026-12-20T23:24:02Z",
-          "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.19/FlyEQ-0.9.19.ipa",
-          "size": 7853691,
-          "localizedDescription": "# FlyEQ 0.9.19\n\nA fix to the read-only test for earbuds that aren't Airoha. Nothing is ever written to the earbuds — every command passes an allowlist.\n\n- **macOS:** the serial-port read test for unsupported earbuds now identifies the chip itself. A Huilian chip and a Bluetrum one (Pro 3 SE / XiaoBai) can't be told apart from the serial port alone, so FlyEQ used to show two separate tests — and running the wrong one just returned \"no answer\". There is now a single test that probes both and reports the chip from whichever answers. Still read-only.\n\nCredits: Bluetrum (Pro 3 SE / XiaoBai) read co",
           "minOSVersion": "18.0"
         }
       ]
@@ -4810,7 +4810,7 @@
           "date": "2026-12-27T22:20:24Z",
           "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
           "size": 316418382,
-          "localizedDescription": "## What's new?\n\n3.5.1 fixes the in-app file importer on iOS 27. Picking files never called back when the sheet listed files and folders together, so APKs and other files chosen that way never arrived.\n\n### File importer on iOS 27\n- The in-app picker finishes when you pick files from a sheet that also lists folders\n- Importing APKs and other files through that picker works again on iOS 27\n\n## Known Issues\n- Android 17 can't share a session with JIT. If JIT is on or still turning on, Husk asks you to close it. Open it again and Android 17 starts by itself, without JIT\n- Android 17 can hit a GPU ",
+          "localizedDescription": "## What's new?\r\n\r\n3.5.1 fixes the in-app file importer on iOS 27. Picking files never called back when the sheet listed files and folders together, so APKs and other files chosen that way never arrived.\r\n\r\n### File importer on iOS 27\r\n- The in-app picker finishes when you pick files from a sheet that also lists folders\r\n- Importing APKs and other files through that picker works again on iOS 27\r\n\r\n## Known Issues\r\n- Android 17 can't share a session with JIT. If JIT is on or still turning on, Husk asks you to close it. Open it again and Android 17 starts by itself, without JIT\r\n- Android 17 can ",
           "minOSVersion": "15.5",
           "buildVersion": "151",
           "buildNumber": "151"
@@ -7122,6 +7122,13 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.7.1",
+          "date": "2026-12-29T02:14:14Z",
+          "downloadURL": "https://github.com/xmgzxmgz/mios-flasher-ios/releases/download/v1.7.1/MiOSFlasher-1.7.1-adhoc-hotspot.ipa",
+          "size": 9426503,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.7.0",
           "date": "2026-12-28T01:25:27Z",
           "downloadURL": "https://github.com/xmgzxmgz/mios-flasher-ios/releases/download/v1.7.0/MiOSFlasher-1.7.0-adhoc-hotspot.ipa",
@@ -7134,15 +7141,6 @@
           "downloadURL": "https://github.com/xmgzxmgz/mios-flasher-ios/releases/download/v1.6.4/MiOSFlasher-1.6.4-adhoc-hotspot.ipa",
           "size": 9364903,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.6.2",
-          "date": "2026-12-21T08:24:40Z",
-          "downloadURL": "https://github.com/xmgzxmgz/mios-flasher-ios/releases/download/v1.6.2/MiOSFlasher-1.6.2-adhoc-hotspot.ipa",
-          "size": 9025876,
-          "minOSVersion": "15.0",
-          "buildVersion": "16",
-          "buildNumber": "16"
         }
       ]
     },
@@ -7221,6 +7219,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.12.4",
+          "date": "2026-12-29T01:29:12Z",
+          "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.4/MOM-0.12.4.ipa",
+          "size": 23124686,
+          "localizedDescription": "MOM 0.12.4 更新内容：\n1. 修复 JAV 内置播放线路误包含 PikPak 的问题，内置线路面板更清晰。\n2. 在「115 云播」下方新增独立的「PikPak 播放」按钮，按需解析磁力/ed2k 后起播。\n3. JAV 磁力与 ed2k 资源列表新增显示「LTX 去码」等原始标签。\n4. 云端管理后台新增展示 JAV 磁力 / ed2k 链接、标签与一键复制。",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.12.3",
           "date": "2026-12-28T16:51:24Z",
           "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.3/MOM-0.12.3.ipa",
@@ -7234,14 +7240,6 @@
           "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.2/MOM-0.12.2.ipa",
           "size": 23105110,
           "localizedDescription": "MOM 0.12.2 更新内容：\n1. 修复 115 只挂载部分目录时，扫描不会读取 115 根目录下 STRM 映射单的问题；现在扫描会自动发现并读取 MOM_STRM。\n2. 修复增量扫描或断点续扫后，新上传的 STRM 映射单不生效的问题；未变化的映射单会直接复用，不再重复下载。\n3. 修复自定义视频扩展名不含 strm 时映射单被过滤，以及部分映射单缺少取链信息导致读取变慢或卡住的问题。\n4. 任务中心 STRM 索引面板新增「扫描并读取 STRM」入口，普通扫描也会自动读取。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.12.1",
-          "date": "2026-12-25T08:13:06Z",
-          "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.1/MOM-0.12.1.ipa",
-          "size": 22876262,
-          "localizedDescription": "MOM 0.12.1 更新内容（同版本重建）：\n1. 扫描结果跨轮次持久化合并：再次扫描（含升级后首次全量）只对当前结果做 upsert 合并，不再清空上一轮未刮削与失败记录；日志记录合并前后条数。\n2. 产物齐全条目直接入库：扫描完成后点「入库」不再进入在线刮削队列，改为 8 路并发读取 115 产物；NFO 仅下载到内存解析元数据并写入媒体库，成功即标记「已入库」。\n3. 封面/剧照改为 115 在线预览：新增 mom115:// 在线产物地址与内存缓存加载器（240 张 / 96MB，4 路取链并发，inflight 去重），列表封面、详情剧照与全屏、模糊背景、封面裁切均按需直读 115，不落盘。\n4. 任务卡与计数语义修正：区分「扫描」「入库读取」「在线刮削」阶段；入库显示已读取 115 产物 X/Y 与失败数，暂停显示已读取/失败/剩余保留待读，继续时只重试仍需读取产物的条目；状态由「已刮削」改为「已入库」，概览显示待刮削/已入库/待读 115 产物，首页入库/刮削按钮启用条件分别按待读与未刮削判断。\n5. 入库失败与续接：普通失败保留 needsMetadataHydration 与旧错误，可再次点「入库」或「继续」只补剩余；登录失效/风控/冷却/频率限制标记 fatal 并停止派发、取消剩余 worker、保留待读；旧的刮削断点若包含待读条目自动跳过并记日志。\n6. ",
           "minOSVersion": "15.0"
         }
       ]
@@ -7383,14 +7381,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.2.2",
+          "date": "2026-12-28T23:56:38Z",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-legacy-unsigned.ipa",
+          "size": 31546834,
+          "localizedDescription": "MoviePilot **2.2.2** 更新手机、平板与电视的媒体库浏览和连接体验。\n\n### 本次更新\n\n- 发现页与媒体库可从右上角切换媒体来源，支持在已配置的存储实例中为本地媒体库分配目录。电视端可从发现详情直接打开当前成员已入库的作品。\n- 手机端简化登录页。电视端记住手动登录凭据，方便下次连接。\n- 修复 Android 媒体库详情、切集手势和电视配对超时问题。Android TV 通用包支持 Android 9。\n- 更新 Apple TV 应用图标与顶部货架图片，修复鸿蒙部分分库在来源切换菜单中不显示的问题。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.2` | `MoviePilot-2.2.2-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.2` | `MoviePilot-2.2.2-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17",
+          "minOSVersion": "17.4",
+          "buildVersion": "61",
+          "buildNumber": "61"
+        },
+        {
           "version": "2.2.1",
           "date": "2026-12-27T11:46:45Z",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.1/MoviePilot-2.2.1-ios-legacy-unsigned.ipa",
           "size": 31449513,
           "localizedDescription": "MoviePilot **2.2.1** 更新手机、平板和电视内置播放器。已有外部媒体服务器可以继续使用。\n\n### 本次更新\n\n- **Android 2.2.1 重新打包（12 月 28 日）**。修复点击 Emby 等媒体库条目时闪退、切集后双击和滑动手势失效、换曲后进度条无法定位，以及 Android TV 在扫码配对超时后闪退的问题。已安装旧包的用户可重新下载对应 APK 覆盖安装。\n- **播放与追剧**。多版本影片可按设备能力选版或手动切换。音轨和字幕偏好跟随账号，切集时按语言和用途重新匹配。电视端改进遥控器焦点、章节预览、跳过片段和播放诊断。\n- **Android 手机、平板和电视**。修正快速拖动后落点偏移、系统进度滞后和部分片源播放卡顿。硬解失败时可回退软解。增加双字幕、音频延迟、帧率匹配与可选 HDMI 直通，遇到无声时可切回 PCM。32 位电视盒子请选 Android TV 通用包。\n- **未加密蓝光原盘**。Android 和鸿蒙可操作支持的 HDMV 菜单。Apple 可从标题和章节列表进入正片或花絮。修复切回正片时的断点与部分原盘的章节定位问题。\n- **Apple TV、iPhone 和 iPad**。标准版增强杜比视界和多声道处理，实际输出取决于片源、系统及音响设备。Apple TV 补齐 Top Shelf 扩展配置、宽幅图片和高分辨率图标",
-          "minOSVersion": "17.4",
-          "buildVersion": "54",
-          "buildNumber": "54"
+          "minOSVersion": "17.4"
         },
         {
           "version": "2.2.0",
@@ -7398,14 +7404,6 @@
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.0/MoviePilot-2.2.0-ios-legacy-unsigned.ipa",
           "size": 31295845,
           "localizedDescription": "MoviePilot **2.2.0** 正式发布 **Apple TV（tvOS）、Android TV 与鸿蒙智慧屏（HarmonyOS NEXT TV）三大电视端独立全原生客户端**，同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 手机/平板客户端。\n\n### 本次更新\n\n- 修复 Android 电视在显示表面就绪前起播导致的黑屏，改善软解设备的画面输出。三端电视均可在设置里切换自动解码和强制软解。\n- Android 手机和电视在拖动进度后如持续大量丢帧，会自动减轻画面渲染负载，保留精确定位和原有音轨。\n- 修复媒体库搜索和部分来源的详情跳转，补充最近搜索、电视合集与订阅入口。\n- 调整浅色模式对比度、移动端悬浮控件和电视遥控器焦点，修复智慧屏订阅操作及扫码配对地址。\n\n### 本版本核心亮点\n\n- **三大电视端全原生客户端齐发（Apple TV / Android TV / 鸿蒙智慧屏）**：\n  - **统一客厅影院设计语言**：全系采用暗夜光学液态玻璃胶囊顶栏、官方同源 BrandMark 标识、100% 全出血实时羽化海报动态背景与无边框 6 列海报墙；聚焦客厅观影体验，完整提供影院首页（继续观看 / 最近入库 / 我的收藏 / 正在追剧）、媒体库海报墙、剧集 / 单季 / 单集三层详情与「你可能喜欢」关联推荐、精简订阅（零",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.1.6",
-          "date": "2026-12-25T09:51:54Z",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-legacy-unsigned.ipa",
-          "size": 31195254,
-          "localizedDescription": "MoviePilot **2.1.6** 同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 三端客户端。\n\n### 本版本核心亮点\n\n- **修复 STRM 蓝光原盘播放问题**，解决部分影片只播放片头、时长异常或无法拖动的问题。三端会按正片播放列表读取章节和跨片段进度。远程蓝光 ISO 需支持分段读取且未加密，Android 需使用 arm64 设备。\n- **简化播放设置**，Android 统一使用 MPV，鸿蒙统一使用 IJK。播放视频、音乐和语音时无需选择内核，视频仍可调整软硬解码、画质、音轨和字幕。\n- **新增媒体收藏**，在详情页收藏影片后，可从发现页「我的收藏」查看全部并翻页。修复了多台媒体服务器条目混淆、取消收藏后条目重新出现和 iOS 列表漏页的问题。\n- **优化发现页和底部导航**，优先展示已绑定媒体服务器的内容。修正 iOS 继续观看进度和底栏手动展开后的收起行为，改进鸿蒙的媒体库统计、音乐播放入口和观看标记刷新。\n- **改善连续播放**，修复 Android 和鸿蒙长时间播放 HLS 视频可能中断的问题，鸿蒙自动切换线路后会继续匹配弹幕。\n- **修复站点编辑和助手会话问题**，三端可以编辑部分选项留空的站点。Android 和鸿蒙查看只读助手会话时会提示新建对话。\n\n### 安装包说明\n\n| 平台 | 版本 | ",
           "minOSVersion": "17.4"
         }
       ],
@@ -9793,6 +9791,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.7.0",
+          "date": "2026-12-29T00:51:01Z",
+          "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.7.0/RoyM-Music-2.7.0-unsigned.ipa",
+          "size": 16239700,
+          "localizedDescription": "## RoyM音乐 v2.7.0\n\n### 1. 汽水榜单与 JSON / MusicFree 音源\n- 修复官方榜单曲目只认洛雪 JS 的 bug：此前榜单曲目只带 `LXTrackPayload`，可播放判断与播放解析只看洛雪平台，已启用的 JSON / MusicFree 音源完全不参与。\n- 现在播放榜单曲目时，会按歌名 / 歌手在已启用的 JSON 音源与匹配的 MusicFree 插件中搜索并合成候选；匹配不到时，用榜单歌曲 ID 直连 JSON 源。候选顺序为 **JSON → 洛雪 JS → MusicFree**，即使洛雪可用也会合成 JSON / MusicFree 候选。\n- 候选结果按曲目缓存，音源配置 / 启用状态变化后自动失效；歌词也使用同一组候选。\n- 榜单页可播放判断与提示改为 **JSON / 洛雪 JS / MusicFree**，不再只提示洛雪 JS；首页榜单快照与榜单缓存会随音源变更刷新。\n\n### 2. 播放界面音源显示与切换\n- 播放页音源标签显示当前解析成功的音源，并可展开候选列表（JSON / 洛雪 JS / MusicFree），显示音质与延迟，不可用候选置灰。\n- 播放失败时，失败标签可展开：重试、自动选择音源、候选音源、管理音源。\n- AVPlayer 解析成功但播放失败，或加载超过 20 秒时，会自动尝试下一个候选，最多自动切",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.6.0",
           "date": "2026-12-28T04:41:33Z",
           "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.6.0/RoyM-Music-2.6.0-unsigned.ipa",
@@ -9806,14 +9812,6 @@
           "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.5.0/RoyM-Music-2.5.0-unsigned.ipa",
           "size": 16156397,
           "localizedDescription": "## RoyM音乐 v2.5.0\n\n上一轮建议中可执行的部分已在本版完成；真机验证与汽水 MusicFree 上游问题单列说明。\n\n### 1. 检测关键词可配置、支持多关键词\n- 音源检测新增「检测关键词」编辑：支持用英文逗号、中文逗号、顿号、分号或换行分隔，最多 5 个，自动去重；默认「晴天, 周杰伦」。\n- 每个音源按关键词顺序逐个测试；任一关键词搜索+取流成功即健康；全部关键词都以确定性错误失败才标记不可用；只要出现网络异常/超时/取消等暂时性失败就保守标为“暂时失败”，不会自动停用。\n- 每个源仍受 2 倍基础检测时限约束；关键词很多很慢时可能以“暂时失败”结束（不会误停用）。进度按音源计数。\n- 检测关键词会持久化。\n\n### 2. 检测结果持久化\n- 每次检测结果保存到 `source-health-results.json`；重启 App 后显示上次结果与「最近检测于」时间，并在打开音源页后按会话自动重新检测、逐项替换旧结果。\n- 已删除音源的结果会自动过滤；停用音源的最后结果保留以便查看。\n- 清空数据时同时清除检测结果和关键词偏好。\n\n### 3. MusicFree 用户变量（Cookie / Token）\n- 解析插件导出的 `userVariables` 完整描述（key / name / hint / type / secure / defaultVal",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-12-28T02:37:38Z",
-          "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.4.0/RoyM-Music-2.4.0-unsigned.ipa",
-          "size": 16068401,
-          "localizedDescription": "## RoyM音乐 v2.4.0\n\n### 关键修复：导入洛雪后全部放不了\n- 根因：每首合并歌曲的候选在 `SourceRegistry.orderedCandidates` 中被截断为前 5 个；新增洛雪源后，多平台 LX 候选排在 MusicFree 前面并占满 5 个，MusicFree 回退候选被挤掉；若这些 LX 候选解析失败，就无法继续回退，表现为“导入洛雪后全都放不了”。\n- 已移除候选数量截断。播放/下载会按 JSON → 洛雪 JS → MusicFree 的顺序尝试全部候选，并在失败时继续回退到下一个音源。这是本次“全量查修”的核心修复。\n\n### 音源检测与失效自动停用\n- 音源页新增「检测音源」与健康卡片；打开音源页每个会话自动检测一次，导入 JSON / JS / MusicFree 成功后也会自动检测新音源。\n- 检测用真实搜索 + 播放地址解析/校验，不是只看初始化状态：\n  - JSON：最多 3 条线路，任一线路搜索+取流成功即健康；只有全部确认失败才不可用。\n  - 洛雪 JS：逐个尝试声明的全部平台（每平台最多 2 个结果 × 声明音质），任一平台可播放即健康；不会因单个平台失败误停用多平台源。\n  - MusicFree：搜索后取最多 2 个候选/音质并校验播放地址；不支持音乐搜索的插件标为“不支持检测”，不会停用。\n- 结果分为健康 / ",
           "minOSVersion": "17.0"
         }
       ]
@@ -9984,7 +9982,9 @@
           "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2304/ServerBox_v1.0.2304_NoSign.ipa",
           "size": 76177467,
           "localizedDescription": "### Added\n\n- **Paste clipboard images into remote terminals:** pasting an image from the clipboard uploads it to the remote server and inserts its path into the terminal, with upload progress feedback when the connection is slow.\n- **Route setup guidance:** the server editor now includes guided flows for setting up HTTP/SOCKS proxies, SSH jump hosts, Tailscale, and multi-route connections.\n- **Add this iOS device as a Monitor push channel:** add the current iOS device directly as an APNs push target in Monitor alert settings.\n- **Double-tap modifier lock and scrollback setting:** double-tap Ct",
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "buildVersion": "2304",
+          "buildNumber": "2304"
         },
         {
           "version": "1.0.2209",
@@ -9992,9 +9992,7 @@
           "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2209/ServerBox_v1.0.2209_NoSign.ipa",
           "size": 75423945,
           "localizedDescription": "Hotfix for v1.0.2205:\n\n- **macOS crash:** the app no longer quits when it connects to a server and a plugin runs.\n- **Local Linux systems:** a system with read-only directories, such as Rocky Linux, can be deleted, and updating one no longer leaves the old system in the list.\n\nEverything below is from v1.0.2205.\n\n### Added\n\n- **Plugins:** cron, users, services, firewall, storage, sensors, GPU, battery, shares, iperf, processes and benchmark are now signed plugins that ship with the app and can be turned off or updated on their own. Browse the catalog under Settings → Plugins, add other catalog",
-          "minOSVersion": "15.0",
-          "buildVersion": "2209",
-          "buildNumber": "2209"
+          "minOSVersion": "15.0"
         },
         {
           "version": "1.0.2155",
@@ -11182,9 +11180,9 @@
       "developerName": "infinityf4p",
       "subtitle": "原生贴吧客户端",
       "localizedDescription": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持未登录浏览、登录后互动、屏蔽关键词与 iPad 双栏布局。",
-      "iconURL": "https://github.com/infinityf4p.png?size=460",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp",
       "tintColor": "#2D3BB7",
-      "category": "entertainment",
+      "category": "social",
       "versions": [
         {
           "version": "1.5.0",
@@ -11192,9 +11190,7 @@
           "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
           "size": 9640960,
           "localizedDescription": "## 这次更新\n\n- 修复去广告误删正常回复和楼中楼的问题。楼中楼缺少子楼号时仍可翻页，图片可以点开看大图。\n- 首页增加热点、分区和话题。左右滑动切换，点击工具栏或再点一次当前首页即可刷新。\n- 「登录百度账号」支持百度网页提供的多种方式。也可以用另一台设备上的百度 App 扫码确认。\n- 阅读设置可选「看图时自动加载原图」。修复横屏、单侧安全区、大字号下的错位，关图后保留首页阅读位置。\n- 视频使用系统全屏播放器，加载或失败时也能直接退出。下载期间切到后台，回来后不会自行播放。\n- 在帖子主楼或「更多」菜单可找到「开启回帖」。回帖仍默认关闭，发帖和点赞开关默认开启。修复部分吧页加载失败、草稿恢复、离线保存和账号切换问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.0-unsigned.ipa** 后需自行签名。构建号 60。\n\nSHA-256 为 `0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba`。\n\n[版本说明和测试边界](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.0/docs/release-1.5.0.md) · [全部代码变更](https://github.com",
-          "minOSVersion": "16.4",
-          "buildVersion": "60",
-          "buildNumber": "60"
+          "minOSVersion": "16.4"
         },
         {
           "version": "1.4.15",
@@ -11213,14 +11209,10 @@
           "minOSVersion": "16.4"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
       "screenshots": [
-        "https://raw.githubusercontent.com/infinityf4p/TiebaPure-iOS/main/docs/images/home-light.png",
-        "https://raw.githubusercontent.com/infinityf4p/TiebaPure-iOS/main/docs/images/search-light.png",
-        "https://raw.githubusercontent.com/infinityf4p/TiebaPure-iOS/main/docs/images/thread-guest-light.png"
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/thread.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/search.webp"
       ]
     },
     {
@@ -11929,7 +11921,7 @@
       "developerName": "kolbicz",
       "subtitle": "文件浏览器与 App 数据管理器",
       "localizedDescription": "面向 iOS 26 与 27 的文件浏览器、应用数据管理器与缓存清理工具，基于 worse_query 沙盒技术实现，无需越狱也无需内核漏洞。可浏览每个应用的数据容器、App Group、扩展与守护进程目录。",
-      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "tintColor": "#27D7D7",
       "category": "utilities",
       "versions": [
@@ -11939,9 +11931,7 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
           "size": 4448155,
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-",
-          "minOSVersion": "15.0",
-          "buildVersion": "164",
-          "buildNumber": "164"
+          "minOSVersion": "26.0"
         },
         {
           "version": "0.9.94",
@@ -11949,9 +11939,7 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
           "size": 4429123,
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-",
-          "minOSVersion": "15.0",
-          "buildVersion": "163",
-          "buildNumber": "163"
+          "minOSVersion": "26.0"
         },
         {
           "version": "0.9.93",
@@ -11959,17 +11947,12 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
           "size": 4409193,
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-",
-          "minOSVersion": "15.0",
-          "buildVersion": "162",
-          "buildNumber": "162"
+          "minOSVersion": "26.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/images/home.webp"
+      ]
     },
     {
       "name": "WQGuard",
@@ -12974,6 +12957,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.4.2",
+          "date": "2026-12-29T02:08:43Z",
+          "downloadURL": "https://github.com/TY-hub8220/shenglang-ios-dist/releases/download/v3.4.2/ShenglangMusic-iOS-v3.4.2-unsigned.ipa",
+          "size": 3140207,
+          "localizedDescription": "iOS v3.4.2 (Build 29): AI chat UI + relevance filter",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "3.4.1",
           "date": "2026-12-28T20:40:50Z",
           "downloadURL": "https://github.com/TY-hub8220/shenglang-ios-dist/releases/download/v3.4.1/ShenglangMusic-iOS-v3.4.1-unsigned.ipa",
@@ -12987,14 +12978,6 @@
           "downloadURL": "https://github.com/TY-hub8220/shenglang-ios-dist/releases/download/v3.4.0/ShenglangMusic-iOS-v3.4.0-unsigned.ipa",
           "size": 3135998,
           "localizedDescription": "声浪音乐 iOS v3.4.0（Build 27）：首页左侧新增「AI找歌」标签（硅基流动 API + 本地词库兜底 + 五平台聚合 + B 站现场线索）+ 设置 → AI 找歌",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.2",
-          "date": "2026-12-27T20:28:35Z",
-          "downloadURL": "https://github.com/TY-hub8220/shenglang-ios-dist/releases/download/v3.3.2/ShenglangMusic-iOS-v3.3.2-unsigned.ipa",
-          "size": 3124791,
-          "localizedDescription": "声浪音乐 iOS v3.3.2（Build 26）未签名 IPA：原生消息通道读取曲库修复「曲库读取失败：Load failed」，曲库读取失败时保留首页左侧切换标签，本地服务启动失败端口兜底",
           "minOSVersion": "16.0"
         }
       ]
@@ -13733,6 +13716,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.26.1",
+          "date": "2026-12-29T01:50:00Z",
+          "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.26.1/HeyboxCheckin-v0.26.1-unsigned.ipa",
+          "size": 2760148,
+          "localizedDescription": "0.26.1 (122) 修 0.26.0 真机打回的三处：\n\n- 网易云黑胶乐签补资格检测：没开黑胶 VIP → 「不适用 · 需要黑胶 VIP」，开关关闭置灰点不动、不进分母、自动执行跳过；执行时同样先判一次，不是黑胶 VIP 记 skip。\n- 百度网盘资格误判：不再拿 signinlist 的 error_code == 0 当「超级会员已开通」（非超会也回 0），改用会员身份接口（gettemplatevariable 的 is_svip / is_evip，查不到再看 membership/user 的 vip_type / detail_cluster / product_infos）判超会；成长值签到非超会 → 不适用。每日答题不是超会门槛（0.25.1 真机非超会照常完成 2/2），按题目接口自己的回应判。\n- 资格卡片只在没资格时显示（全平台统一）：只列没资格的行说明原因，有资格整张卡不显示；去掉「还没检测过 + 检测一下」空态，留「重新检测」。\n- 资格检测说不适用的槽一律显示「不适用」（哪怕今天记录里还有上一版跑出来的 finish）。\n\nCI run 52425095405 success（attempt 1），222 例 0 失败；IPA 2,760,148 字节，SHA256 5f01c90fbccd53323d22c7bc7574c88c38af5f",
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "0.26.0",
           "date": "2026-12-28T17:45:42Z",
           "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.26.0/HeyboxCheckin-v0.26.0-unsigned.ipa",
@@ -13746,14 +13737,6 @@
           "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.25.1/HeyboxCheckin-v0.25.1-unsigned.ipa",
           "size": 2699027,
           "localizedDescription": "## 0.25.1 (120) — 百度网盘「未开放」不再画绿勾（分母修复）\n\n### 修了什么\n\n- **现象**：百度网盘三个任务行都是绿的，但「今日已完成」显示 **2/2**，用户以为应该是 3/3。\n- **根因**：不是分母算错。三条通道里有一条对当前账号是「未开放」（成长值签到 / 每日答题是超级会员的任务），执行时记为 skip，**本来就不进分母**（2 项能做的做完就是 2/2）。错的是任务行：`TaskStateMark` 把 `.skipped` 也画成了绿勾，于是看起来「三项全做了却只算 2/2」。\n- **现在**：跳过的槽在详情页任务行写「**未开放**」，百度网盘再在标题下带一行「**需要超级会员**」（照上游 `BaiduPanTaskRows` 的写法），不再画绿勾。分母口径不变。\n- 其它平台今天判了 skip 的槽（B 站没开大会员、米游社没绑角色等）同一处一起改，都不再画绿勾。\n- 单元测试新增 `ProgressDenominatorTests.testSkippedSlotIsNotDone`。\n\n### 真机看什么\n\n1. 百度网盘详情页：不是超级会员的号，那一项应显示「**未开放**」+「需要超级会员」，不再打绿勾；「今日已完成」应写成 **2/2**，和两个绿勾对得上。\n2. 如果那行仍然是绿勾、或者显示「未开放」但你的账号确实是",
-          "minOSVersion": "16.1"
-        },
-        {
-          "version": "0.25.0",
-          "date": "2026-12-28T14:50:58Z",
-          "downloadURL": "https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.25.0/HeyboxCheckin-v0.25.0-unsigned.ipa",
-          "size": 2697572,
-          "localizedDescription": "## 0.25.0 (119) — 三个新平台：百度网盘、起点读书、WorkBuddy\n\n平台从 14 个到 17 个。三个平台都照上游 `huututu939/heybox-checkin` 的实现 1:1 移植，上游自述尚未用真实账号验证，**首次真机跑不通就按日志改协议**。\n\n### 百度网盘\n\n- 登录：和贴吧共用的百度通行证网页登录（`wappass.baidu.com/passport/?login&u=pan.baidu.com`），凭据只有 `BDUSS`。\n- 三条签到通道：**成长值签到**（超会每日 14 点）、**每日答题**（答案在题面里，取题即答）、**积分签到**（要求 PC 客户端 UA 与金币页 Referer）。\n- 没权限的那条（如普通账号的成长值）按业务码 421003 判「今天没这项任务」跳过，不计入完成度、不当失败。\n- 今日完成度直接读服务端 `today_signed` / `answer_status` / `signed_today`，不靠跑一次猜。\n\n### 起点读书\n\n- 登录方式：**粘贴凭据**（抓包）。添加账号页粘贴一段文本即可，整条 cURL、整段请求头、单行 Cookie 三种形态都能解析，App 自己拆出 `QDInfo` / `SDKSign` / `ywkey` / `ywguid`。\n- 解析后先调 `ge",
           "minOSVersion": "16.1"
         }
       ]
@@ -14177,6 +14160,14 @@
       "tintColor": "#2DC7B2",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.5.2",
+          "date": "2026-12-29T02:32:50Z",
+          "downloadURL": "https://github.com/zhoubuhong/ahong-watermark-releases/releases/download/v1.5.2-build.5/AhongWatermark-unsigned.ipa",
+          "size": 22351556,
+          "localizedDescription": "阿鸿水印（AhongWatermark）v1.5.2（CFBundleVersion 3），未签名 IPA，直接下载后用 SideStore / Sideloadly 自签安装。\n\n- Bundle ID：`com.ahongtools.AhongWatermark`\n- 最低系统：iOS 18.2（arm64）\n- 本版更新（只改解析器，未动 App 界面）：\n  - 上游复查：Mori（coflyn/Mori）没有新版本，仍是 scraperVersion 23（`36eb7a86c0`），所以 JS 引擎不动\n  - Python 本地解析器跟进 ucmao/media-parser 最新 main（`3bfac8452e`，12-28）：\n    - 抖音：新增 `get_video_variants()`，用作品 VID 生成 `ratio=default` 原画 / 4K 备用入口（供接口层客户端跟随跳转；端上解析结果字段不变）\n    - 小红书：图片地址不再强制 `w/1920` 限宽和转 JPG，直接给原图地址（图片更清晰，链接里的签名参数保留）\n  - 保留原有端上适配（Cookie 注入 key、`/explore` 链接归一化、OG meta 兜底、html.parser、native_crypto）\n- 已通过：Python 语法/导入校验（含新方法单测）",
+          "minOSVersion": "18.2"
+        },
         {
           "version": "1.5.1",
           "date": "2026-12-27T09:03:44Z",
