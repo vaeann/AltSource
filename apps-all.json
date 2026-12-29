@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，410 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，409 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -63,14 +63,22 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.1.0",
+          "date": "2026-12-29T09:43:28Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
+          "size": 9889565,
+          "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)\n\n> [!WARNING]\n> **iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.1.0（build 2）\n\n## 修复内容\n\n### iOS 15/16 授权与安装\n- 修复 iOS 15/16「设备授权 / 重新授权」报 `code=15 InvalidService`（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示\n- classic `com.apple.atc` 不再发送 RSDCheckin（该消息只属于 iOS 17+ 的 `.shim.remote` 服务），修复 ATC 帧错位\n- 重新授权完成后直接结束，不再进入 IPA 处理阶",
+          "minOSVersion": "15.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
           "version": "1.0.9",
           "date": "2026-12-28T17:03:14Z",
           "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.9/3uFPSync-iOS-1.0.9-unsigned.ipa",
           "size": 9883592,
           "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.0.9.en.md)\n\n> [!WARNING]\n> **iOS 15/16 的 classic 首次授权、TLS ATC、安装取消/进度尚未真机验证。**\n> 遇到问题请及时提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.0.9\n\n## 修复内容\n\n- 修复上传安装包中途卡住（常见于进度 80% 附近）的问题\n- 修复取消安装时显示「写入失败」的问题，改为「已取消」\n- 修复连接已断开时 staging 清理误报「文件已由系统清理」的问题\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径\n- iOS 17/18/26/27：RSD/RemotePairing\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限；无权限时使用 LocalDevVPN 或外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- 若上传仍中断，续传 3 次仍失败会报错，重试即可",
-          "minOSVersion": "15.0",
-          "buildVersion": "5",
-          "buildNumber": "5"
+          "minOSVersion": "15.0"
         },
         {
           "version": "1.0.8",
@@ -78,14 +86,6 @@
           "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
           "size": 10494332,
           "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.0.8.en.md)\n\n> [!WARNING]\n> **iOS 15/16 的 classic 首次授权、TLS ATC、安装取消/进度尚未真机验证。**\n> 遇到问题请及时提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.0.8\n\n## 更新内容\n\n- 支持 **3uTools（c1f2）与 i4（a775）** 双授权路线\n- 内置 LocalDevVPN 同时提供 c1f2 与 a775 版本\n- 手动导入的 IPA 会根据当前授权服务自动处理，支持 c1f2/a775 互转\n- 新增 iOS 15/16 支持：\n  - 通过任意回环（内置回环、LocalDevVPN 或其他反射方案）连接 `10.7.0.1:62078`\n  - 使用 classic pairing file 完成首次授权\n  - classic ATC 支持明文与 TLS\n  - classic AFC 上传 + installation_proxy 安装\n  - 支持安装进度、取消和失败分类\n- iOS 17/18/26/27 保",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.6",
-          "date": "2026-12-21T16:04:17Z",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
-          "size": 6033058,
-          "localizedDescription": "> **aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。**\n>\n> **1.0.6 默认使用 aid；已经完成 3uTools/c1f2 授权的设备，可以在「设置 → 授权服务」切换到 3uTools 模式，继续离线安装 c1f2 包。**\n\n## 重要说明：aid 通道只安装 aid 原生包\n\n本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\n\n- **aid 模式**：只安装 **aid 原生包**——原始 App Store 加密 IPA（未解密、未重包，SINF selector 不是 c1f2 `e3cfae50 / 00000002`），且 `iTunesMetadata.plist` 里有 `DSPersonID` / `PurchaserID`（支持嵌套 `downloadInfo.accountInfo.DSPersonID`）。App 自动读取 DSID，走 aid 授权，**原样安装，不重包 SINF**。\n- **3uTools 模式**：只安装 c1f2 / 3uTools 包，继续走 c1f2 重包；3uTools 授权接口仍不可用，只保留给已授权设备。\n- 通道与包类型不匹配、混合 SINF、没有 SINF 的包会直接提示并拒绝。\n\n### 上游测试仓库和示例 IPA",
           "minOSVersion": "15.0"
         }
       ],
@@ -1668,6 +1668,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.3.1",
+          "date": "2026-12-29T08:38:25Z",
+          "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3.1/BitChord-1.3.1-11.ipa",
+          "size": 58272974,
+          "localizedDescription": "Fixed\n- Songs that wouldn't load, with BitChord skipping from one to the next. YouTube had started refusing the ways 1.3 asks for songs. This version adds one that works and repairs another.\n\nNothing else has changed since 1.3.\n\nInstall over the previous app. Downloads, Library & Settings are kept.\n\nInstall from the sideload source `https://bitchord.zolsia.com/source.json`. The attached IPA is build 11, the same file as on the source. SHA-256: 3a786631ed4c031dcada2b8d197c530374529f80566d8a9f5fff14cc16b76f94.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.3",
           "date": "2026-12-18T00:13:37Z",
           "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3/BitChord-1.3-10.ipa",
@@ -2336,8 +2344,8 @@
           "version": "0.1.8",
           "date": "2026-12-27T15:44:51Z",
           "downloadURL": "https://github.com/xexel-dev/code2video/releases/download/v0.1.8-beta/Code2Video-0.1.8-beta.ipa",
-          "size": 1411429,
-          "localizedDescription": "## Perubahan\r\n\r\n- Aset disimpan di disk untuk mencegah OOM (anti-OOM).\r\n- Preview dilepas saat render.\r\n\r\n## SHA-256\r\n\r\n- `Code2Video-0.1.8-beta.ipa`: `4ca6ace44679d2660eec186e3e3e1ead1842f11b65fb655a2cca39c71d35093a`\r\n- `Code2Video-0.1.8-beta.apk`: `6325a98e3bad96fd693bcfa116f4b27f524d7949dbdc90302611b9e271487c46`",
+          "size": 1415033,
+          "localizedDescription": "## Perubahan\r\n\r\n- Aset disimpan di disk untuk mencegah OOM (anti-OOM).\r\n- Preview dilepas saat render.\r\n- Aset web publik `player.html`.\r\n\r\n## SHA-256\r\n\r\n- `Code2Video-0.1.8-beta.ipa`: `44cf33720fa4e0ead02e5e0534e102019d8cbdced930ef66f949028c6ee70f24`\r\n- `Code2Video-0.1.8-beta.apk`: `4d21e4164321cc96a3ed9c93c841f95484a1669f514ccd6bff87c19cc4440c77`",
           "minOSVersion": "17.0"
         },
         {
@@ -3466,6 +3474,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.2.4",
+          "date": "2026-12-29T10:14:35Z",
+          "downloadURL": "https://github.com/ayush5harma/eider/releases/download/v0.2.4/Eider-iOS-0.2.4.ipa",
+          "size": 13662119,
+          "localizedDescription": "# Eider 0.2.4\n\n## What is fixed (Mac, command line and iOS)\n\n- Updates now finds the next release of a tweak when its source lists every release under a new name. An app installed from \"Facebook (Plus 1.1.5)\" is offered \"Facebook (Plus 1.1.6)\", even when Facebook's own version is the same in both.\n- Such an update shows the versions from the names (1.1.5 → 1.1.6). `eider list` shows the new entry's name.\n- Different builds are not mixed: \"NFB\" and \"NFB+TWI\", \"no plugins\", \"iOS 15\" and \"iOS 16\", a beta and a release, or builds made on different versions of the app.\n- A lower app version is neve",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.3",
           "date": "2026-12-28T21:47:28Z",
           "downloadURL": "https://github.com/ayush5harma/eider/releases/download/v0.2.3/Eider-iOS-0.2.3.ipa",
@@ -3481,14 +3497,6 @@
           "downloadURL": "https://github.com/ayush5harma/eider/releases/download/v0.2.2/Eider-iOS-0.2.2.ipa",
           "size": 13563509,
           "localizedDescription": "Eider for iPad now uses the whole screen, in portrait and landscape.\n\n- Library, Updates, Sources and Certificates show cards in as many columns as fit, instead of one narrow list in the middle.\n- App, source and certificate pages put their sections side by side, and Settings and Install show two columns.\n- Browse shows two lines of each description, and the search field's hint is no longer cut off.\n- Small fixes: the sidebar title has room, \"1 versions\" reads \"1 version\", and the pairing status reads as two sentences.\n- Cards do not swipe: touch and hold one to remove or delete it, or to make",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.2.1",
-          "date": "2026-12-27T17:48:59Z",
-          "downloadURL": "https://github.com/ayush5harma/eider/releases/download/v0.2.1/Eider-iOS-0.2.1.ipa",
-          "size": 13458792,
-          "localizedDescription": "Large downloads are faster. GitHub's release host limits each connection (30 to 45 KB/s measured on one home line on 27 Dec 2026), so Eider now fetches a file of 4 MB or more in up to 16 parallel parts and resumes each part where it stopped. At the end it checks the whole file's SHA-256 against the one the source publishes, if any, and against the first one that address served. A host that does not serve ranges still gets one stream, as before.\n\nAlso in this release: the documentation pass for the open-source repository.\n\nNot run before release: the Mac app and the iOS app were built but not o",
           "minOSVersion": "17.0"
         }
       ]
@@ -3690,27 +3698,27 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.11.0",
+          "date": "2026-12-29T10:08:19Z",
+          "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.11.0/Eroko-0.11.0.ipa",
+          "size": 20913787,
+          "localizedDescription": "## 中文\n\n### 改进\n- 在「我的」中统一从「应用设置」进入设置。「录制分卷」移至「下载」，订阅检查和通知选项移至「应用设置 → 隐私与安全」。\n- 批量选择收藏、下载或浏览历史时，滚动列表也能看到已选数量和操作按钮。站点批量选择改用勾选标记，方便区分选中和启用状态。\n- 调整搜索栏、筛选菜单和设置弹窗的布局，让窄屏和大字号下的文字与按钮更易辨认。\n- 软件和站点检查确认已是最新版本时，显示绿色对勾。\n\n### 修复\n- 排行榜支持点按整行切换站点，修复菜单收起后出现空白圆形背景或图标被裁切的问题。\n- 「下载并发设置」补全三个选项的名称，分别显示同时下载的站点数、每站作品数和每个任务的并发页数。\n- 修复书库更新没有新章节时重复显示提示的问题。\n\n### 注意事项\n- 升级前请备份书库。手动下载的 IPA 需要自行签名安装，覆盖安装时请保持应用标识和签名身份一致。\n\n## English\n\n### Improvements\n- Open App settings from the More tab. Recording parts is now under Download. Subscription checks and notifications are under App settings → Privacy & security.\n- Selection count",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.10.13",
+          "date": "2026-12-29T07:26:28Z",
+          "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.10.13/Eroko-0.10.13.ipa",
+          "size": 20708119,
+          "localizedDescription": "## 中文\n\n### 新功能\n- 在「我的 → 应用设置 → 关于」轻点「检查软件更新」，即可查看 Eroko 是否有新版本。发现新版后，可以展开更新说明，在符合系统要求的 iPhone 和 iPad 上下载 IPA。\n- 可开启「启动时检查软件更新」。发现新版时，「应用设置」和「关于」入口会标出新版本号。此选项默认关闭，无痕模式下会跳过自动检查。\n- Eroko 官方软件源随稳定版发布自动更新，可在项目首页复制订阅地址。站点插件仍可在「站点管理」中单独更新。\n\n### 注意事项\n- 升级前请备份书库。手动下载的 IPA 需要自行签名安装，覆盖安装时请保持应用标识和签名身份一致。\n\n## English\n\n### New\n- Go to More → App settings → About and select Check app updates to see whether a new version of Eroko is available. You can read the release notes and download the IPA on compatible iPhones and iPads.\n- Turn on Check app updates at startup to see the latest version number next to App",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.12",
           "date": "2026-12-29T05:31:04Z",
           "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.10.12/Eroko-0.10.12.ipa",
           "size": 20674150,
           "localizedDescription": "## 中文\n\n### 改进\n- 在各站点打开只有一张图片的章节时，图片会按原比例完整居中显示。轻点画面可收起或唤出工具栏，双击或双指捏合可缩放。\n- 单图没有相邻章节时，底部不再显示无法使用的翻页按钮。有相邻章节时仍可直接切换，收起工具栏后也会隐藏单图页码。\n\n### 修复\n- 修复了从「开始阅读」「继续阅读」或「原图」打开单图时，图片顶部被导航栏遮挡的问题。\n- 修复了开启「拆分宽页」后单张横图被切成两半的问题。多图章节仍可按原设置拆分宽页或连续滚动。\n\n## English\n\n### Improvements\n- Single-image chapters now open with the entire image centered at its original aspect ratio across all sites. Tap to show or hide the controls, and double-tap or pinch to zoom.\n- Single images no longer show disabled page buttons when there are no adjacent chapters. Chapter navigation stays available when needed, and hiding the controls ",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.10.11",
-          "date": "2026-12-29T04:29:43Z",
-          "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.10.11/Eroko-0.10.11.ipa",
-          "size": 20673254,
-          "localizedDescription": "## 中文\n\n### 新功能\n- 在「站点管理」左滑站点，轻点垃圾桶或继续左滑，再确认删除。收藏、阅读进度和下载都会保留。要恢复内置站点，请打开右上角的「更多」菜单。\n- 新增 Konachan.com，默认显示最新上传，可切换日榜、周榜和月榜，也可以按标签搜索，或选择官网排序和最高评分。\n\n### 改进\n- 在发现页点开 Konachan.com 的「查看全部」时，可继续浏览已加载的列表。遇到原站验证时，完成验证后可直接返回对应列表或作品详情。\n\n### 插件更新\n- Reddit 0.0.20 和 X 0.0.32 分别将「红迪」和「推特（X）」更名为 Reddit 和 X，原有站点设置保持不变。\n\n### 注意事项\n- 删除站点会清除该站点的设置、登录信息和标签词包。重新安装第三方站点需要原插件地址。\n- 仅更新站点插件无法获得 Konachan.com 的验证改进，请同时升级客户端。若仍在使用旧版个人插件，可在站点设置中选择「改用内置版本」。\n\n## English\n\n### New\n- In Site Management, swipe left on a site and tap the trash icon or keep swiping, then confirm deletion. Favorites, reading progress and downloads",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.10.10",
-          "date": "2026-12-28T21:11:34Z",
-          "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.10.10/Eroko-0.10.10.ipa",
-          "size": 20601259,
-          "localizedDescription": "## 中文\n\n### 新功能\n- 竖屏播放时，在画面中间左右滑动即可预览目标时间，松手跳转。多附件帖子保留左右翻页，可拖动进度条或进入全屏调整进度。\n\n### 改进\n- 全屏按钮换用系统图标。双击画面左右两侧时，对应一侧显示后退或前进 10 秒的图标。双击中间时显示暂停或播放图标。\n- 在 iPhone 和 iPhone Duo 外屏上，竖屏时轻点全屏会优先转到横屏，竖版视频也适用。\n- 在 iPhone Duo 外屏全屏播放时直接展开，内屏会跟随系统方向。横向半折时视频在上、控制栏在下，竖向半折时控制栏避开折痕。\n\n### 修复\n- 修复视频在暂停状态下加载完成后，进度条有时仍无法拖动的问题。\n\n## English\n\n### New\n- Swipe horizontally across a video in portrait to preview a time, then lift your finger to seek. In posts with multiple attachments, swiping still switches items. Use the timeline or enter full screen to seek.\n\n### Improvements\n- The full-screen button now uses system icons. ",
           "minOSVersion": "17.0"
         }
       ]
@@ -3836,27 +3844,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.4.0",
-          "date": "2026-12-29T05:34:22Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
-          "size": 3953348,
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.0/CHANGELOG_ZH-CN.md)\n\n## [0.4.0] - 2026-12-29\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Real App Icon** (Tools → Real App Icon): replace an app's actual Home Screen icon, with separate **light and dark** icons — set a dark icon even for apps that don't ship one. Automatic backup and one-tap restore. Apps that use the new iOS 26 layered icon are detected and flagged as possibly unsupported.\n- **WeType (微信输入法) Skin** (Tools → WeType Input Method Skin): recolor the keyboard and replace its key and toolbar icons, import `.zip` ",
+          "version": "0.4.3",
+          "date": "2026-12-29T10:08:10Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
+          "size": 4102909,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Custom path replacement (advanced)**: in System Font, replace the font at any system path you specify with a font you pick.\n- **Auto target on import**: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot.\n- **Sort apps by icon color**: a new ",
           "minOSVersion": "16.0"
         },
         {
-          "version": "0.2.6",
-          "date": "2026-12-20T17:15:54Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "size": 2621336,
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all re",
+          "version": "0.4.2",
+          "date": "2026-12-29T09:46:02Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa",
+          "size": 4098356,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.2/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Import a font by path**: in System Font, import a `.ttf` / `.ttc` / `.otf` directly from a file path, in addition to the file picker.\n- **Sort apps by icon color**: a new Home Organizer option that arranges apps into a color order.\n\n### Fixed\n\n- Fixed initialization and \"Apply\" failures/crashes on more device models.\n",
           "minOSVersion": "16.0"
         },
         {
-          "version": "0.2.5",
-          "date": "2026-12-16T08:44:08Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-          "size": 1621341,
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+          "version": "0.4.1",
+          "date": "2026-12-29T08:39:36Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.1/Facet_0.4.1.ipa",
+          "size": 3954234,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.1/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed known issues.",
           "minOSVersion": "16.0"
         }
       ]
@@ -4418,28 +4426,6 @@
       ]
     },
     {
-      "name": "Harbor",
-      "bundleIdentifier": "io.github.dynnx.harbor",
-      "developerName": "dynnx",
-      "subtitle": "Stremio 影音客户端",
-      "localizedDescription": "iPhone/iPad 影音应用：用自己的 Stremio 插件看电影、剧集、动漫与直播，需 iOS 26。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/dynnx/Harbor-iOS/main/docs/images/icon.png",
-      "tintColor": "#27D72D",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.2.0",
-          "buildVersion": "3",
-          "date": "2026-12-16T00:00:00Z",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
-          "downloadURL": "https://github.com/dynnx/Harbor-iOS/releases/download/v1.2.0/Harbor-iOS.ipa",
-          "size": 24411522,
-          "minOSVersion": "26.0",
-          "buildNumber": "3"
-        }
-      ]
-    },
-    {
       "name": "HarvestBill",
       "bundleIdentifier": "com.pocket.autoledger.ios",
       "developerName": "suakitsu",
@@ -4661,22 +4647,30 @@
     {
       "name": "HentaiPark",
       "bundleIdentifier": "com.hentaipark.hentaiPark",
-      "developerName": "twobirdsfly",
+      "developerName": "drdon1234",
       "subtitle": "图集与视频聚合客户端",
       "localizedDescription": "跨平台内容聚合客户端，把图集、视频、音声、小说等资源集中到一处，支持聚合搜索、排行榜、订阅追更与离线下载。内容面向成年人，请自行确认所在地法律法规与年龄限制。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/twobirdsfly/Hentai-Park@main/assets/branding/app_icon.png",
+      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/v0.19.0/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#38AFD0",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "0.19.0",
+          "date": "2026-12-29T10:22:43Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.0/HentaiPark-0.19.0-105-ios-arm64-unsigned.ipa",
+          "size": 22183602,
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- Web 启动时可自动更新随镜像提供的内置插件。需要新增权限的更新会留待审阅，手动回滚的版本和自行安装的插件会保留。\n- Apple 端的酒馆会话会自动保存输入中的草稿。无痕模式和临时会话不保存草稿。\n\n### 改进\n\n- 收藏操作更清楚地区分本地书架和原站账号。向原站提交收藏、点赞或评分前，可核对站点、作品和当前账号。\n- Android 改进了窄屏和大字体下的导航、书架与下载页面。Apple 端优化了分栏浏览、图片预览和视频播放控制。\n- Windows 和 Linux 改进了音视频定位、续播和系统媒体控制。长时间播放、暂停和切换曲目时会保存进度。\n- Web 搜索栏在窄屏上更方便操作。列表会等封面接近屏幕时再申请加载，封面授权过期后可重新获取。\n\n### 修复\n\n- 跨站迁移进度时，只匹配两站都能唯一确定的完整章节标题，避免混淆同章的上、下篇。目录不完整或有进度无法匹配时会保留原收藏。\n- 修复了反复导入备份可能导致较新进度回退、第一页阅读状态丢失或部分章节进度遗漏的问题。\n- 修复了下载过程中追加的章节可能被跳过、暂停的任务被误报为存储错误，以及 Web 重新下载章节后无法再次删除的问题。\n- 修复了 Web 部分视频拖动进度后播放异常的问题，粘贴站点 Cookie 时也能识别末尾或连续出现的分号。\n- 修复了 Android 7 阅读器的",
+          "minOSVersion": "15.0",
+          "buildVersion": "105",
+          "buildNumber": "105"
+        },
         {
           "version": "0.18.6",
           "date": "2026-12-27T19:14:19Z",
           "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
           "size": 21905095,
           "localizedDescription": "## 中文\n\n### 新功能\n\n- 聚合搜索可按站点语言自动补充译词，同时保留原词。此选项默认关闭，无痕模式下暂停自动翻译。\n- 发现页可开启“优先最新”。有最新列表的站点会优先展示新作品，其他站点保留原来的入口。\n- 支持原站收藏的站点可在书架切换查看本地收藏和原站收藏。部分点播视频可显示原站弹幕。\n- 网络设置新增自定义 DoH。Windows 需重启应用后生效，Web 管理员可通过 WEB_DOH_URL 配置。\n\n### 改进\n\n- 聚合搜索优先显示精确匹配的作品，再显示标题或标签包含关键词的作品。已隐藏的结果不参与排序。\n- Android 首页预览会沿用对应频道保存的筛选条件，支持记住日期范围和部分目录多选项。\n- Apple 端可从直播详情封面直接播放。Android 横屏打开部分旧版网页游戏时，画面会按屏幕大小缩放。\n- Android 和 Apple 端导入 Cookie 后会显示导入状态，格式错误和保存失败分别提示。\n\n### 修复\n\n- 修复了 iPhone 和 iPad 在全屏、画中画与页面内播放之间切换时可能丢失画面的问题。\n- 修复了 Android 小说阅读时段落间距过大和复制时换行异常的问题。翻译失败时会区分限额和保存错误。\n- 视频下载续传时，同一线路仅更新播放列表签名或过期时间后，仍可复用校验通过的分片。\n\n### 插件更新\n\n- 每日大赛 0.",
-          "minOSVersion": "15.0",
-          "buildVersion": "104",
-          "buildNumber": "104"
+          "minOSVersion": "15.0"
         },
         {
           "version": "0.18.5",
@@ -4684,27 +4678,12 @@
           "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
           "size": 21642850,
           "localizedDescription": "## 中文\n\n### 新功能\n\n- Windows 小说阅读器新增双栏分页，左右两页连续排版，调整窗口大小后会重新分页并保留阅读位置。\n- Android 12 及以上版本可在外观设置中选择跟随系统强调色。Android 11 及以上版本可用生物识别或设备凭据解锁应用。\n- Web 端可按 Ctrl+K、⌘K 或斜杠键聚焦搜索框。\n- Android、Apple、Windows 和 Linux 可在网络设置中手动填写 HTTP 代理，留空则跟随系统。Windows 和 Linux 需要重启应用才能生效。\n\n### 改进\n\n- Android 应用内更新支持断点续传，网络中断后会自动重试。下载失败时会提示检查网络、存储空间或安装包。\n- 再次打开书库或发现页时，已缓存的封面更容易复用。浏览发现页时，后续内容会接着已加载的位置显示。\n- iPhone 各标签页分别保留导航路径，iPad 和 macOS 宽屏支持分栏设置。macOS 新增独立设置窗口和搜索、刷新快捷键。\n- Windows 可用标签页切换工作区。Linux 改进了侧栏导航、主题跟随和下载列表。手机和桌面 Web 现在共用一套主题配色。\n- Android 手机上多选收藏或下载后，批量操作会显示在屏幕底部。\n\n### 修复\n\n- 修复了 Web 与原生端互相恢复备份时，音视频播放进度和小说阅读位置可能出错的问题。已导入的错",
-          "minOSVersion": "15.0",
-          "buildVersion": "103",
-          "buildNumber": "103"
-        },
-        {
-          "version": "0.18.4",
-          "date": "2026-12-26T21:14:34Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
-          "size": 21482863,
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- Android 站点列表和搜索结果会显示当前页码。点按页码即可跳到指定页，加载下一页时仍能看到正在浏览的页码。\n- 站点自动验证时会显示当前步骤，方便区分人机验证、站点确认和重新加载。\n\n### 改进\n\n- 从作品列表打开详情或返回列表时，已加载的封面可以直接复用。清理缓存空间时会优先保留近期看过的封面。\n- 向后跳页时可从已加载的位置继续，减少重复等待。Android 和 Web 还可以直接定位到已加载的页面。\n\n### 修复\n\n- 修复 Android 站点列表、书库和历史记录有时无法完全回到顶部的问题。\n\n### 插件更新\n\n- PixiBB 0.0.12 加快了推荐列表的首次加载和翻页速度。\n\n## English\n\n### New\n\n- Android now shows the current page in site listings and search results. Tap the page number to jump to another page. The number stays visible while the next page loads.\n- Automatic site verification now shows which step is in progress, including human ve",
-          "minOSVersion": "15.0",
-          "buildVersion": "102",
-          "buildNumber": "102"
+          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
-          "NSPhotoLibraryAddUsageDescription": "Save the selected page to your photo library."
-        }
+        "privacy": {}
       }
     },
     {
@@ -7310,27 +7289,27 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.12.7",
+          "date": "2026-12-29T09:53:00Z",
+          "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.7/MOM-0.12.7.ipa",
+          "size": 23291496,
+          "localizedDescription": "MOM 0.12.7 更新内容：\n1. 修复云端资源链接偶发提示任务较忙、无法领取磁力或 ed2k 的问题，等待后可直接返回链接。\n2. 修复 SupJav FC2 分类一直卡在自动过门的问题，需要人工验证时可直接打开验证页，通过后自动继续加载。\n3. 优化云模式与 SupJav 的等待体验，减少长时间转圈。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.12.6",
+          "date": "2026-12-29T08:05:13Z",
+          "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.6/MOM-0.12.6.ipa",
+          "size": 23281814,
+          "localizedDescription": "MOM 0.12.6 更新内容：\n1. 修复开启 MOM-Cloud 后 JAV 详情页剧照全部显示为同一张的问题。\n2. JAV 详情页剧照默认显示前 4 张，超过 4 张可点“更多”查看全部并左右滑动浏览。\n3. JAV 新增 SupJav 与 MissAV 播放线路，本机和云端模式都支持自动解析。\n4. JAV 首页新增 SupJav FC2 分类入口，自动归集标题含 FC2 的作品。",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.12.5",
           "date": "2026-12-29T06:51:10Z",
           "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.5/MOM-0.12.5.ipa",
           "size": 23196712,
           "localizedDescription": "MOM 0.12.5 更新内容：\n1. 修复开启 MOM-Cloud 后打开 JAV 偶发提示 TLS 连接失败的问题，网络异常时会自动切换可用线路。\n2. JAV 详情页评论支持长按复制整条评论，并显示复制结果提示。\n3. 评论中的磁力与 ed2k 链接会以蓝色带下划线显示，点击即可复制链接。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.12.4",
-          "date": "2026-12-29T01:29:12Z",
-          "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.4/MOM-0.12.4.ipa",
-          "size": 23178166,
-          "localizedDescription": "MOM 0.12.4 更新内容：\n1. JAV 详情新增 JavRanking 源站评论，可查看评分、点赞与全部评论并展开收起。\n2. JAV 磁力 / ed2k 列表默认只显示 2 条，超过 2 条支持展开全部与收起。\n3. 云端后台改用邮箱密码登录，安全性提升。\n4. 云端 JAV 支持 JavRanking 剧照与评论，后台封面按原图比例自适应显示。\n5. 云端刮削源已清理无法访问的站点，并移除 javplaypro。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.12.3",
-          "date": "2026-12-28T16:51:24Z",
-          "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.12.3/MOM-0.12.3.ipa",
-          "size": 23106345,
-          "localizedDescription": "MOM 0.12.3 更新内容：\n1. 云端模式新增支持 JavPlayPro、JavDay、Jable、123AV 四个播放源，打开详情即可自动解析并切换线路。\n2. 优化云端播放线路的播放列表与分片缓存，热门线路首段起播更快、重复播放更顺畅。\n3. 修复部分番号在云端补抓播放源后不返回作品信息的问题。\n4. 优化 123AV 云端播放兼容性，手机端会自动带上播放所需的请求信息。",
           "minOSVersion": "15.0"
         }
       ]
@@ -10590,6 +10569,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.2.0",
+          "date": "2026-12-29T08:54:14Z",
+          "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v3.2.0/Sonora.ipa",
+          "size": 1177848,
+          "localizedDescription": "Sonora v3.2.0 (Build 23) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.1.1",
           "date": "2026-12-26T20:39:32Z",
           "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v3.1.1/Sonora.ipa",
@@ -10603,14 +10590,6 @@
           "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v3.1.0/Sonora.ipa",
           "size": 1169500,
           "localizedDescription": "Sonora v3.1.0 (Build 21) — Apple Music UI + Ad-Free YouTube Music backend for iOS (SideStore IPA).",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.1",
-          "date": "2026-12-26T19:39:41Z",
-          "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v3.0.1/Sonora.ipa",
-          "size": 1169640,
-          "localizedDescription": "Sonora v3.0.1 (Build 20) — Apple Music UI + Ad-Free YouTube Music backend for iOS (SideStore IPA).",
           "minOSVersion": "17.0"
         }
       ]
@@ -12283,12 +12262,12 @@
       "versions": [
         {
           "version": "1.7.1",
-          "buildVersion": "17",
           "date": "2026-12-08T02:01:11Z",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
           "downloadURL": "https://github.com/Lorroin/WTMate/releases/download/v1.7.1/WTMate-unsigned.ipa",
           "size": 892193,
+          "localizedDescription": "未签名 IPA，**不能直接安装**。装之前先选一种方式：\n\n- **TrollStore**（iOS 14.0–16.6.1 / 17.0）：传到手机直接用 TrollStore 打开，无需签名\n- **爱思助手 / Sideloadly**：拖入 ipa，填 Apple ID，Start\n- **自己 codesign**：仓库里有 sign.sh\n\n`WTMate-unsigned.ipa` · 872K · SHA256 `70f306ad683ccebd49b3429c391ba87fd1785d2d5579fc458877127ecf21a17a`\n\n完整说明见 https://github.com/Lorroin/WTMate#二把-ipa-装到-iphone",
           "minOSVersion": "16.0",
+          "buildVersion": "17",
           "buildNumber": "17"
         }
       ]
@@ -12420,6 +12399,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.23.3",
+          "date": "2026-12-29T08:19:53Z",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.3-96/app.yorin.ios.friends.ipa",
+          "size": 69280622,
+          "buildVersion": "96",
+          "buildNumber": "96",
+          "localizedDescription": "## Yorin 0.23.3 (96)\n\nSteadier streaming and a source health fix.\n\n### Fixed\n\n- **Sources:** a source is no longer marked broken over one stored series, and a failed health check is ignored when real browsing just worked.\n- **Streaming:** a stream that hiccups is retried, or recovered mid-play, before the player moves to another one. Add-ons get more time to answer, anime add-on lookups try another id when one finds nothing, TorBox picks the right episode in a season pack, and links that aren't cached yet are never autoplayed.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.23.2",
           "date": "2026-12-28T22:08:48Z",
           "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.2-95/app.yorin.ios.friends.ipa",
@@ -12437,16 +12426,6 @@
           "buildVersion": "94",
           "buildNumber": "94",
           "localizedDescription": "## Yorin 0.23.1 (94)\n\nFixes for streams and translation.\n\n### Improved\n\n- **Translation:** with your own AI key, translations read more naturally in the target language, and words the text recognition misread are translated instead of left as they were.\n\n### Fixed\n\n- **Streams:** some streams from debrid links that don't show a file type spun forever at 0:00. They now start playing.",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.23.0",
-          "date": "2026-12-24T17:29:44Z",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.0-93/app.yorin.ios.friends.ipa",
-          "size": 68728386,
-          "buildVersion": "93",
-          "buildNumber": "93",
-          "localizedDescription": "## Yorin 0.23.0 (93)\n\nTranslation for subtitles, books and manga, plus Pin to top, Recently added and an Update errors screen.\n\n### New\n\n- **Translation:** translate subtitles in the player, chapters in the book reader, and manga and comic pages in the reader, with the text recognised and lettered right into the balloons. Caption boxes and screentone text are lettered as one block.\n- **Three ways to translate:** Online, On device (download an AI model, from fast to best quality, and delete it again when you like) or My AI key (your own OpenAI, Claude, Gemini, DeepL or compatible key). Serbian ",
           "minOSVersion": "17.0"
         }
       ]
@@ -13442,7 +13421,7 @@
           "version": "1.5.7",
           "date": "2026-12-29T04:35:59Z",
           "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v1.5.7/Shiyun-1.5.7-iOS-unsigned.ipa",
-          "size": 9225036,
+          "size": 9225083,
           "localizedDescription": "# 拾云 Shiyun 1.5.7 GitHub 配额与移动云盘修复版\r\n\r\n## 1.5.7 更新\r\n\r\n- 三端 GitHub API 配额优化：请求改为带 `If-None-Match` 的 ETag 条件请求（304 不消耗匿名 60 次/小时配额），增加 15 分钟本地缓存与 403/429 限流冷却，失败时回退缓存/镜像；GitHub 个人令牌统一用于更新检查（Android 设置新增「GitHub 个人令牌」弹窗，Windows/iOS 使用已登录的 GitHub 凭证）。\r\n- 修复移动云盘（c139）分享链接识别：补齐 `/m/s/`、`/s/` 等短路径格式（Android Kotlin 与 Windows/iOS Go 解析核心同步），并拦截未识别的已知网盘分享页域名，避免误把分享网页当成文件下载成几 KB 的 HTML。\r\n- 三端同步升级到 1.5.7（Android versionCode 85，iOS build 85），下载引擎保持 TurboDL 0.8.3-beta.2。\r\n\r\n## 1.5.6 更新（沿用）\r\n\r\n\r\n- 三端下载引擎升级到 **TurboDL 0.8.3-beta.2**：恢复手动高并发满额直跑（64–512 路不再跑不满、吞吐回退），改进分片对齐与慢连接尾段接管；新增多波次 GSS 引导队列与 512 路热连接池、99% 尾",
           "minOSVersion": "15.0"
         },
@@ -13731,27 +13710,27 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "11.0.54",
+          "date": "2026-12-29T09:02:18Z",
+          "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v11.0.54/GuanChao-v11.0.54.ipa",
+          "size": 120436054,
+          "localizedDescription": "观潮 v11.0.54 重构国家队 12 大宽基 ETF 实时份额与多年历史走势追踪（覆盖沪深300/上证50/中证500/中证1000/科创50/创业板，含成立至今季报、2024–2026 上交所官方日频历史与当日实时份额，支持合计总份额曲线、单期净申赎柱状图、6 大宽基占比分布、单只历史明细表与每日自动刷新）。IPA 未签名，覆盖安装前请先导出持仓、预警和自选。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "11.0.51",
+          "date": "2026-12-29T08:08:46Z",
+          "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v11.0.51/GuanChao-v11.0.51.ipa",
+          "size": 120054924,
+          "localizedDescription": "观潮 v11.0.51 重构国家队 12 大宽基 ETF 实时份额与多年历史走势追踪（覆盖沪深300/上证50/中证500/中证1000/科创50/创业板，含成立至今季报、2024–2026 上交所官方日频历史与当日实时份额，支持合计总份额曲线、单期净申赎柱状图、6 大宽基占比分布、单只历史明细表与每日自动刷新）。IPA 未签名，覆盖安装前请先导出持仓、预警和自选。",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "11.0.46",
           "date": "2026-12-29T05:46:27Z",
           "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v11.0.46/GuanChao-v11.0.46.ipa",
           "size": 119969771,
           "localizedDescription": "观潮 v11.0.46 120Hz 滑动流畅度专项优化。消除全 App 外层与内层 LazyVStack 嵌套及卡片包裹导致的滚动高度跳变；拆分底部悬浮玻璃 Dock 阴影避免逐帧离屏重绘，并预渲染缓存主题背景图；补齐各类走势图缓存并将 K 线重采样与指标计算移至后台线程；为估值引擎增加整表与组合缓存，清除 5 处 SwiftUI 视图内同步 SQLite 查询并替换多处滚动区 GeometryReader。IPA 未签名，覆盖安装前请先导出持仓、预警和自选。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "11.0.43",
-          "date": "2026-12-29T03:24:12Z",
-          "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v11.0.43/GuanChao-v11.0.43.ipa",
-          "size": 120329668,
-          "localizedDescription": "观潮 v11.0.43 更新。日线技术分析展示因子权重、贡献及历史同档表现，量化雷达增加本地日线排名。回测支持九种策略，新增滑点压力测试与分段对比。补充 28 个指数历史日线，优化行情图表、持仓账本、自选与数据质量检查。历史模拟不代表未来收益。IPA 未签名，覆盖安装前请先导出持仓、预警和自选。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "11.0.39",
-          "date": "2026-12-28T10:58:31Z",
-          "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v11.0.39/GuanChao-v11.0.39.ipa",
-          "size": 118094376,
-          "localizedDescription": "观潮 v11.0.39 更新。支持拼音首字母和全拼搜索，长按可取消自选，新增返回手势和玻璃透明度设置。扩展日、周、月 K 线，历史范围取决于标的和数据源。更新技术指标、指数关联基金、定投对比和八种策略回测。新增机构披露持仓与宽基 ETF 跟踪，优化财经快讯、持仓账本和预警。修复自选恢复和异常行情处理，增强备份校验。建议覆盖安装前先导出数据。",
           "minOSVersion": "16.0"
         }
       ]
@@ -14408,6 +14387,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.6",
+          "date": "2026-12-29T07:57:26Z",
+          "downloadURL": "https://github.com/levi19831005/qldock-ios/releases/download/v1.0.6/QLDock.ipa",
+          "size": 1305829,
+          "localizedDescription": "本次修复：\n\n- 面板不支持 /api/dashboard（青龙 2.21 之前）时，仪表盘不再弹出 HTTP 404 错误\n- 自动静默回退到任务列表：任务总数 / 已启用 / 已禁用 / 置顶 + 运行中任务 + 标签统计 + 系统资源（/api/system）\n- 回退时在概览下方显示一行灰色说明\n- 其余同 1.0.5；软件版本仍为 1.0",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.5",
           "date": "2026-12-27T07:32:55Z",
           "downloadURL": "https://github.com/levi19831005/qldock-ios/releases/download/v1.0.5/QLDock.ipa",
@@ -14422,16 +14409,6 @@
           "size": 1295635,
           "localizedDescription": "本次修复：\n\n- 登录 HTTP 面板报 ATS 错误：Info.plist 去掉 NSAllowsLocalNetworking（它会让 NSAllowsArbitraryLoads 失效），现在 http/https 都可登录；端口 443 默认按 https\n- 切换 App 时图标显示占位图标：去掉 CFBundleIconName（无 Assets.car 时 iOS 会去找不存在的 asset icon），改用松散 AppIcon PNG\n- 多账号设置：每条服务器支持编辑备注/地址/账号/密码（改备注无需重新登录）和删除（删除当前账号自动切到下一个）\n- 任务详情：立即运行/停止/启停/置顶/删除全部加二次确认；删除任务单独一张卡片并与查看日志拉开间距，行高加大防误触\n- 应用图标换成 青龙图标.png\n- 软件版本仍为 1.0",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0",
-          "date": "2026-12-20T02:55:13Z",
-          "downloadURL": "https://github.com/levi19831005/qldock-ios/releases/download/1.0/QLDock.ipa",
-          "size": 1186058,
-          "localizedDescription": "一、登录 / 多服务器\r\n面板地址 + 账号 + 密码登录，支持 http/https 与自签证书\r\n两步验证：账号开启 2FA 时自动提示输入 6 位动态码（PUT api/user/two-factor/login）\r\n记住密码（存系统钥匙串），可选不记住\r\n已保存的服务器列表：一键切换、删除；「我的 → 多账号设置」里也能切换、添加服务器\r\n令牌过期自动回到登录页；启动时自动校验令牌\r\n二、底部五个标签\r\n仪表盘 / 定时任务 / 环境变量 / 配置文件 / 我的（图标与旧客户端一致，颜色跟随主题）\r\n\r\n三、仪表盘\r\n今日概况：任务总数、已启用、已禁用、今日运行、今日成功、今日失败、成功率、平均耗时\r\n近 7 日趋势（成功 / 失败条形图）\r\n运行中任务列表\r\n耗时排行、次数排行、标签统计\r\n系统资源（CPU、内存、负载、运行时长等）\r\n右上刷新按钮 + 下拉刷新\r\n旧面板无 api/dashboard/* 时自动回退为任务统计\r\n四、定时任务\r\n分段筛选：全部 / 运行中 / 未使用 / 已禁用\r\n搜索（名称、命令、定时规则）\r\n任务行：名称、运行中/已禁用标签、上次运行时间、cron 规则、命令；置顶行灰底\r\n状态标签「运行中」实时显示：运行期间每 3 秒自动轮询，回到前台也会刷新\r\n右滑：删除 / 启用禁用 / 置顶取消置顶 / 编辑\r\n左滑：运行或停止 / 查看日志",
-          "minOSVersion": "15.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
         }
       ]
     }
