@@ -811,10 +811,6 @@
     "subtitle": "Kavita 阅读客户端",
     "description": "原生 iOS Kavita 客户端：读漫画、EPUB 与 PDF，支持离线下载。未签名 IPA，需签名后安装。"
   },
-  "io.github.dynnx.harbor": {
-    "subtitle": "Stremio 影音客户端",
-    "description": "iPhone/iPad 影音应用：用自己的 Stremio 插件看电影、剧集、动漫与直播，需 iOS 26。未签名 IPA，需签名后安装。"
-  },
   "com.roysion.tailremote": {
     "subtitle": "TailRemote iOS 客户端",
     "description": "TailRemote 的 iOS 客户端：扫码/设备码配对、局域网自动发现与在线状态。未签名 IPA，需签名后安装。"

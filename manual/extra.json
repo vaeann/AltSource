@@ -1339,26 +1339,6 @@
       ]
     },
     {
-      "name": "Harbor",
-      "bundleIdentifier": "io.github.dynnx.harbor",
-      "developerName": "dynnx",
-      "subtitle": "Stremio 影音客户端",
-      "localizedDescription": "iPhone/iPad 影音应用：用自己的 Stremio 插件看电影、剧集、动漫与直播，需 iOS 26。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/dynnx/Harbor-iOS/main/docs/images/icon.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.2.0",
-          "buildVersion": "3",
-          "date": "2026-12-16T00:00:00Z",
-          "downloadURL": "https://github.com/dynnx/Harbor-iOS/releases/download/v1.2.0/Harbor-iOS.ipa",
-          "size": 24411522,
-          "minOSVersion": "26.0",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
-        }
-      ]
-    },
-    {
       "name": "TailRemote",
       "bundleIdentifier": "com.roysion.tailremote",
       "developerName": "roysion",
