@@ -4917,6 +4917,126 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "AirBridge",
+      "bundleIdentifier": "com.airbridge.ios.n6p67629k6",
+      "developerName": "mixsad",
+      "subtitle": "安卓备用机消息转发",
+      "localizedDescription": "把安卓备用机的短信、验证码、App 通知和未接来电转发到 iPhone、另一台安卓或电脑；iOS 侧载客户端可当发送端、内置 ntfy 接收端，也能局域网传文件与跨设备快投，需配合安卓端使用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/mixsad.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.12",
+          "buildVersion": "16",
+          "date": "2026-12-28T08:27:39Z",
+          "downloadURL": "https://github.com/mixsad/AirBridge/releases/download/v0.15.23/AirBridge-iOS-0.4.12-unsigned.ipa",
+          "size": 3782928,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "HarvestBill",
+      "bundleIdentifier": "com.pocket.autoledger.ios",
+      "developerName": "suakitsu",
+      "subtitle": "开源本地记账与共享账本",
+      "localizedDescription": "开源双端记账应用的 iOS 原生伴侣版：本地优先、无自建服务器无广告，支持多人共享账本与 AA 结算、坚果云或 WebDAV 端到端加密同步、离线中文 OCR 与定时记账，需 iOS 17 以上。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/suakitsu.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "buildVersion": "1",
+          "date": "2026-12-21T03:39:36Z",
+          "downloadURL": "https://github.com/suakitsu/harvestbill/releases/download/v2.4.0/HarvestBill-unsigned.ipa",
+          "size": 549563,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "n2n LAN",
+      "bundleIdentifier": "com.zgs7157.n2n-lan-share-ios",
+      "developerName": "zgs7157",
+      "subtitle": "房间码互传与局域网代理",
+      "localizedDescription": "免付费开发者账号接入 n2n 房间码网络：同局域网同房间码加密互传文件，也可经超级节点打洞接入房间并在本机开 SOCKS5 代理让其他应用访问房间网段；免费 Apple ID 侧载可用，切后台会挂起。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zgs7157.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-29T00:10:39Z",
+          "downloadURL": "https://github.com/zgs7157/n2n-lan-ios/releases/download/v1.1.0/N2NLanShare-unsigned.ipa",
+          "size": 371520,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "ryP0",
+      "bundleIdentifier": "com.ry0.ryP0",
+      "developerName": "Sami-Wali",
+      "subtitle": "侧载应用发现与更新商店",
+      "localizedDescription": "面向侧载用户的应用商店：按分类发现独立 iOS 应用、直接下载 IPA 并自动跟更新，可一键交给 LiveContainer、AltStore、SideStore 等安装，也能添加外部软件源离线浏览。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Sami-Wali.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.2",
+          "buildVersion": "1",
+          "date": "2026-11-12T18:39:43Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
+          "size": 16554800,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Eider",
+      "bundleIdentifier": "io.github.ayush5harma.EideriOS",
+      "developerName": "ayush5harma",
+      "subtitle": "用自有证书签名安装应用",
+      "localizedDescription": "Eider 的 iPhone/iPad 伴侣版，用自己的证书给应用签名安装；同仓库还有把 IPA 装成 Mac 应用的桌面版，应用包需已解密、只装自己有权运行的应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ayush5harma.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.3",
+          "buildVersion": "20",
+          "date": "2026-12-28T21:47:28Z",
+          "downloadURL": "https://github.com/ayush5harma/eider/releases/download/v0.2.3/Eider-iOS-0.2.3.ipa",
+          "size": 13644726,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Dots Bridge",
+      "bundleIdentifier": "com.dotsbridge.client",
+      "developerName": "Justintunsday",
+      "subtitle": "OpenAI Dot独立客户端",
+      "localizedDescription": "基于开源 dots-bridge 的非官方独立客户端，不依赖 ChatGPT 网页，直接与自己授权连接的 OpenAI Dot 双向通信，需自备运行 dots-bridge 的电脑宿主机。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Justintunsday.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-28T17:14:02Z",
+          "downloadURL": "https://github.com/Justintunsday/dots-bridge-client/releases/download/latest-ipa/DotsBridge-iOS.ipa",
+          "size": 826242,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []

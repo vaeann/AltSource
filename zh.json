@@ -1522,5 +1522,29 @@
   "com.ahongtools.AhongWatermark": {
     "subtitle": "多平台无水印解析",
     "description": "多平台视频无水印解析工具，支持抖音、小红书等平台的实况与图文解析，仅发布包、无源码，需 iOS 18.2 以上。未签名 IPA，需签名后安装。"
+  },
+  "com.airbridge.ios.n6p67629k6": {
+    "subtitle": "安卓备用机消息转发",
+    "description": "把安卓备用机的短信、验证码、App 通知和未接来电转发到 iPhone、另一台安卓或电脑；iOS 侧载客户端可当发送端、内置 ntfy 接收端，也能局域网传文件与跨设备快投，需配合安卓端使用。未签名 IPA，需签名后安装。"
+  },
+  "com.pocket.autoledger.ios": {
+    "subtitle": "开源本地记账与共享账本",
+    "description": "开源双端记账应用的 iOS 原生伴侣版：本地优先、无自建服务器无广告，支持多人共享账本与 AA 结算、坚果云或 WebDAV 端到端加密同步、离线中文 OCR 与定时记账，需 iOS 17 以上。未签名 IPA，需签名后安装。"
+  },
+  "com.zgs7157.n2n-lan-share-ios": {
+    "subtitle": "房间码互传与局域网代理",
+    "description": "免付费开发者账号接入 n2n 房间码网络：同局域网同房间码加密互传文件，也可经超级节点打洞接入房间并在本机开 SOCKS5 代理让其他应用访问房间网段；免费 Apple ID 侧载可用，切后台会挂起。未签名 IPA，需签名后安装。"
+  },
+  "com.ry0.ryP0": {
+    "subtitle": "侧载应用发现与更新商店",
+    "description": "面向侧载用户的应用商店：按分类发现独立 iOS 应用、直接下载 IPA 并自动跟更新，可一键交给 LiveContainer、AltStore、SideStore 等安装，也能添加外部软件源离线浏览。未签名 IPA，需签名后安装。"
+  },
+  "io.github.ayush5harma.EideriOS": {
+    "subtitle": "用自有证书签名安装应用",
+    "description": "Eider 的 iPhone/iPad 伴侣版，用自己的证书给应用签名安装；同仓库还有把 IPA 装成 Mac 应用的桌面版，应用包需已解密、只装自己有权运行的应用。未签名 IPA，需签名后安装。"
+  },
+  "com.dotsbridge.client": {
+    "subtitle": "OpenAI Dot独立客户端",
+    "description": "基于开源 dots-bridge 的非官方独立客户端，不依赖 ChatGPT 网页，直接与自己授权连接的 OpenAI Dot 双向通信，需自备运行 dots-bridge 的电脑宿主机。未签名 IPA，需签名后安装。"
   }
 }
