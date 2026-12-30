@@ -5017,6 +5017,226 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "枫阅 Fengyue",
+      "bundleIdentifier": "com.yl.com.fengyue.reader",
+      "developerName": "youringer",
+      "subtitle": "自建小说阅读器原生版",
+      "localizedDescription": "自建小说阅读器的原生 iOS 版：书城、搜索、书架、我的四个页签，原生分页阅读、字号行距夜间模式、整本书离线缓存与进度记忆，服务器地址可配置。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/youringer.png?size=256",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.8.40",
+          "buildVersion": "0.8.40",
+          "date": "2026-12-30T01:22:25Z",
+          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.40/Fengyue.ipa",
+          "size": 2289106,
+          "minOSVersion": "6.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "OmniBox",
+      "bundleIdentifier": "com.omnibox.aio",
+      "developerName": "relatablestuff526-beep",
+      "subtitle": "五十个离线工具合一",
+      "localizedDescription": "原生 SwiftUI 全能工具箱：50 个内置工具分生产力、计算换算、财务、安全、媒体文件、传感器与开发等组，另有 7 个离线小游戏，无广告无追踪，需 iOS 17 以上。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/relatablestuff526-beep.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-30T02:43:09Z",
+          "downloadURL": "https://github.com/relatablestuff526-beep/omnibox-aio-ios/releases/download/v1.0.0/OmniBox-v1.0.0.ipa",
+          "size": 3004686,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Vela",
+      "bundleIdentifier": "com.vela.player",
+      "developerName": "alexbutcher624",
+      "subtitle": "YouTube 第三方客户端",
+      "localizedDescription": "原生 SwiftUI 的 YouTube 第三方客户端（非官方）：无广告播放、后台音频、画中画、悬浮小窗、清晰度与速度控制、纯音频模式与睡眠定时，支持 iPhone 与 iPad。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/alexbutcher624.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-29T18:06:15Z",
+          "downloadURL": "https://github.com/alexbutcher624/Vela/releases/download/v1.0.0/Vela-unsigned.ipa",
+          "size": 8751020,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "WireLens",
+      "bundleIdentifier": "io.wirelens.sideload",
+      "developerName": "alexbutcher624",
+      "subtitle": "本机抓包与接口调试工具",
+      "localizedDescription": "原生 HTTP/HTTPS 调试代理与流量查看工具：本机手动代理抓包、本机根证书、请求响应查看、接口客户端与开发工具箱，数据存本机；此为侧载版，不带网络扩展，免费 Apple ID 可签。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/alexbutcher624.png?size=256",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-29T17:38:38Z",
+          "downloadURL": "https://github.com/alexbutcher624/WireLens/releases/download/v1.0.0-build.3/WireLens-Sideload-unsigned.ipa",
+          "size": 4328008,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Mindustry",
+      "bundleIdentifier": "io.anuke.mindustry",
+      "developerName": "altRoot304",
+      "subtitle": "自动化塔防即时战略游戏",
+      "localizedDescription": "开源自动化塔防即时战略游戏 Mindustry 的第三方 iOS 构建（非官方发行）：支持 Java 模组（需 JIT 的模组可能闪退），包体约 100MB。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/altRoot304.png?size=256",
+      "category": "games",
+      "versions": [
+        {
+          "version": "8.160.9",
+          "buildVersion": "66",
+          "date": "2026-12-29T04:28:12Z",
+          "downloadURL": "https://github.com/altRoot304/mindustry-ios/releases/download/latest-ipa/Mindustry-iOS-160.9.ipa",
+          "size": 104763287,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Beacon",
+      "bundleIdentifier": "com.beaconemergency.app",
+      "developerName": "relatablestuff526-beep",
+      "subtitle": "离线应急求生工具箱",
+      "localizedDescription": "百分百离线的应急求生应用：SOS 警报与摩斯求救、离线导航、医疗与生存指南、离线信号工具等 85 个以上工具，无账号无广告无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/relatablestuff526-beep.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-29T22:51:53Z",
+          "downloadURL": "https://github.com/relatablestuff526-beep/beacon-emergency/releases/download/v1.0.1/Beacon-unsigned.ipa",
+          "size": 258078,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "花园保卫战",
+      "bundleIdentifier": "com.wanshicheng.pvzios",
+      "developerName": "wan-shi-cheng",
+      "subtitle": "五路塔防小游戏触屏版",
+      "localizedDescription": "横版五路塔防小游戏：10 波进攻、6 种植物、4 种敌人、三档难度，纯矢量原创绘制、无版权素材、完全离线，横屏游玩。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/wan-shi-cheng.png?size=256",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-29T14:17:31Z",
+          "downloadURL": "https://github.com/wan-shi-cheng/pvz-garden-ios/releases/download/ios-v1.0.5/GardenDefense-unsigned.ipa",
+          "size": 1410344,
+          "minOSVersion": "14.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "BookOrbit",
+      "bundleIdentifier": "site.angelstudio.bookorbit",
+      "developerName": "weststreetboy",
+      "subtitle": "自建书库的 iOS 壳",
+      "localizedDescription": "BookOrbit 自建书库的 iOS 壳应用：填自己 NAS 上的 BookOrbit 地址全屏使用，支持下拉刷新、手势返回与长期登录态，需自备 BookOrbit 服务。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/weststreetboy.png?size=256",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "buildVersion": "4",
+          "date": "2026-12-30T01:07:09Z",
+          "downloadURL": "https://github.com/weststreetboy/bookorbit-ios-shell/releases/download/v1.0.3/BookOrbit.ipa",
+          "size": 2243185,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "APK Lab",
+      "bundleIdentifier": "com.duckyisc00l.apklab",
+      "developerName": "duckyisc00l",
+      "subtitle": "把安卓应用转成 IPA",
+      "localizedDescription": "把安卓 APK 转成可侧载 IPA 的实验工具手机端：需配合自己复制的 GitHub 仓库与令牌，转换在 GitHub Actions 上跑、手机上不转换；早期预览版，真机效果未完全验证，只转自己有权使用的应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/duckyisc00l.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "13",
+          "date": "2026-12-29T20:07:08Z",
+          "downloadURL": "https://github.com/duckyisc00l/apk-to-ipa-lab/releases/download/phoneapp-build-13/APKLab.ipa",
+          "size": 652715,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "领克08数字钥匙",
+      "bundleIdentifier": "com.uaena.lynk08key",
+      "developerName": "uaena112",
+      "subtitle": "领克08第三方车控",
+      "localizedDescription": "领克 08 非官方第三方车控应用：车况与实时位置、里程油耗胎压、解锁上锁、闪灯鸣笛、车窗空调、哨兵模式与每日自动签到，需登录自己的领克账号。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/uaena112.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-30T01:22:09Z",
+          "downloadURL": "https://github.com/uaena112/lynk08-key/releases/download/v0.3.0/Lynk08Key-unsigned.ipa",
+          "size": 2081840,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Tunyung",
+      "bundleIdentifier": "com.green.tunyung",
+      "developerName": "mengfanzheng123-beep",
+      "subtitle": "手机上的全能智能体",
+      "localizedDescription": "iPhone 上的智能体应用早期构建版，主打 Codex 与 Coze 手机版式的能力整合，功能仍在快速迭代。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/mengfanzheng123-beep.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-29T13:08:52Z",
+          "downloadURL": "https://github.com/mengfanzheng123-beep/tunyung/releases/download/build-6/Tunyung-unsigned.ipa",
+          "size": 2638869,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []

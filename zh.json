@@ -1542,5 +1542,49 @@
   "com.dotsbridge.client": {
     "subtitle": "OpenAI Dot独立客户端",
     "description": "基于开源 dots-bridge 的非官方独立客户端，不依赖 ChatGPT 网页，直接与自己授权连接的 OpenAI Dot 双向通信，需自备运行 dots-bridge 的电脑宿主机。未签名 IPA，需签名后安装。"
+  },
+  "com.yl.com.fengyue.reader": {
+    "subtitle": "自建小说阅读器原生版",
+    "description": "自建小说阅读器的原生 iOS 版：书城、搜索、书架、我的四个页签，原生分页阅读、字号行距夜间模式、整本书离线缓存与进度记忆，服务器地址可配置。未签名 IPA，需签名后安装。"
+  },
+  "com.omnibox.aio": {
+    "subtitle": "五十个离线工具合一",
+    "description": "原生 SwiftUI 全能工具箱：50 个内置工具分生产力、计算换算、财务、安全、媒体文件、传感器与开发等组，另有 7 个离线小游戏，无广告无追踪，需 iOS 17 以上。未签名 IPA，需签名后安装。"
+  },
+  "com.vela.player": {
+    "subtitle": "YouTube 第三方客户端",
+    "description": "原生 SwiftUI 的 YouTube 第三方客户端（非官方）：无广告播放、后台音频、画中画、悬浮小窗、清晰度与速度控制、纯音频模式与睡眠定时，支持 iPhone 与 iPad。未签名 IPA，需签名后安装。"
+  },
+  "io.wirelens.sideload": {
+    "subtitle": "本机抓包与接口调试工具",
+    "description": "原生 HTTP/HTTPS 调试代理与流量查看工具：本机手动代理抓包、本机根证书、请求响应查看、接口客户端与开发工具箱，数据存本机；此为侧载版，不带网络扩展，免费 Apple ID 可签。未签名 IPA，需签名后安装。"
+  },
+  "io.anuke.mindustry": {
+    "subtitle": "自动化塔防即时战略游戏",
+    "description": "开源自动化塔防即时战略游戏 Mindustry 的第三方 iOS 构建（非官方发行）：支持 Java 模组（需 JIT 的模组可能闪退），包体约 100MB。未签名 IPA，需签名后安装。"
+  },
+  "com.beaconemergency.app": {
+    "subtitle": "离线应急求生工具箱",
+    "description": "百分百离线的应急求生应用：SOS 警报与摩斯求救、离线导航、医疗与生存指南、离线信号工具等 85 个以上工具，无账号无广告无追踪。未签名 IPA，需签名后安装。"
+  },
+  "com.wanshicheng.pvzios": {
+    "subtitle": "五路塔防小游戏触屏版",
+    "description": "横版五路塔防小游戏：10 波进攻、6 种植物、4 种敌人、三档难度，纯矢量原创绘制、无版权素材、完全离线，横屏游玩。未签名 IPA，需签名后安装。"
+  },
+  "site.angelstudio.bookorbit": {
+    "subtitle": "自建书库的 iOS 壳",
+    "description": "BookOrbit 自建书库的 iOS 壳应用：填自己 NAS 上的 BookOrbit 地址全屏使用，支持下拉刷新、手势返回与长期登录态，需自备 BookOrbit 服务。未签名 IPA，需签名后安装。"
+  },
+  "com.duckyisc00l.apklab": {
+    "subtitle": "把安卓应用转成 IPA",
+    "description": "把安卓 APK 转成可侧载 IPA 的实验工具手机端：需配合自己复制的 GitHub 仓库与令牌，转换在 GitHub Actions 上跑、手机上不转换；早期预览版，真机效果未完全验证，只转自己有权使用的应用。未签名 IPA，需签名后安装。"
+  },
+  "com.uaena.lynk08key": {
+    "subtitle": "领克08第三方车控",
+    "description": "领克 08 非官方第三方车控应用：车况与实时位置、里程油耗胎压、解锁上锁、闪灯鸣笛、车窗空调、哨兵模式与每日自动签到，需登录自己的领克账号。未签名 IPA，需签名后安装。"
+  },
+  "com.green.tunyung": {
+    "subtitle": "手机上的全能智能体",
+    "description": "iPhone 上的智能体应用早期构建版，主打 Codex 与 Coze 手机版式的能力整合，功能仍在快速迭代。未签名 IPA，需签名后安装。"
   }
 }
