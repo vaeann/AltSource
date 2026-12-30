@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，409 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，420 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -861,6 +861,28 @@
       ]
     },
     {
+      "name": "APK Lab",
+      "bundleIdentifier": "com.duckyisc00l.apklab",
+      "developerName": "duckyisc00l",
+      "subtitle": "把安卓应用转成 IPA",
+      "localizedDescription": "把安卓 APK 转成可侧载 IPA 的实验工具手机端：需配合自己复制的 GitHub 仓库与令牌，转换在 GitHub Actions 上跑、手机上不转换；早期预览版，真机效果未完全验证，只转自己有权使用的应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/duckyisc00l.png?size=256",
+      "tintColor": "#CE843B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "13",
+          "date": "2026-12-29T20:07:08Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/duckyisc00l/apk-to-ipa-lab/releases/download/phoneapp-build-13/APKLab.ipa",
+          "size": 652715,
+          "minOSVersion": "16.0",
+          "buildNumber": "13"
+        }
+      ]
+    },
+    {
       "name": "Apollo Reborn",
       "bundleIdentifier": "com.christianselig.Apollo",
       "developerName": "Christian Selig (& Apollo-Reborn contributors)",
@@ -1490,6 +1512,36 @@
       }
     },
     {
+      "name": "Beacon",
+      "bundleIdentifier": "com.beaconemergency.app",
+      "developerName": "relatablestuff526-beep",
+      "subtitle": "离线应急求生工具箱",
+      "localizedDescription": "百分百离线的应急求生应用：SOS 警报与摩斯求救、离线导航、医疗与生存指南、离线信号工具等 85 个以上工具，无账号无广告无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/relatablestuff526-beep.png?size=256",
+      "tintColor": "#B62FBF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-29T22:51:53Z",
+          "downloadURL": "https://github.com/relatablestuff526-beep/beacon-emergency/releases/download/v1.0.1/Beacon-unsigned.ipa",
+          "size": 258078,
+          "localizedDescription": "Fixes the SOS voice loop so the entire spoken message always finishes playing before pausing and repeating, prevents GPS updates from cutting speech off mid-sentence, and automatically ducks the siren during voice announcements. Sideload `Beacon-unsigned.ipa` using AltStore, SideStore, Sideloadly, or TrollStore.",
+          "minOSVersion": "15.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-29T22:38:20Z",
+          "downloadURL": "https://github.com/relatablestuff526-beep/beacon-emergency/releases/download/v1.0.0/Beacon-unsigned.ipa",
+          "size": 252112,
+          "localizedDescription": "100% offline emergency, SOS, GPS/maps, medical, survival, and off-grid signaling iOS app. Sideload `Beacon-unsigned.ipa` using AltStore, SideStore, Sideloadly, or TrollStore.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Beans Music",
       "bundleIdentifier": "com.beans.app",
       "developerName": "XIaodou0416",
@@ -1785,6 +1837,44 @@
           "minOSVersion": "18.0",
           "buildVersion": "33",
           "buildNumber": "33"
+        }
+      ]
+    },
+    {
+      "name": "BookOrbit",
+      "bundleIdentifier": "site.angelstudio.bookorbit",
+      "developerName": "weststreetboy",
+      "subtitle": "自建书库的 iOS 壳",
+      "localizedDescription": "BookOrbit 自建书库的 iOS 壳应用：填自己 NAS 上的 BookOrbit 地址全屏使用，支持下拉刷新、手势返回与长期登录态，需自备 BookOrbit 服务。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/weststreetboy.png?size=256",
+      "tintColor": "#5B23BC",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-30T01:07:09Z",
+          "downloadURL": "https://github.com/weststreetboy/bookorbit-ios-shell/releases/download/v1.0.3/BookOrbit.ipa",
+          "size": 2243185,
+          "localizedDescription": "未签名 IPA，可直接用 TrollStore（巨魔）安装。首次启动填写 NAS 上的 BookOrbit 地址。",
+          "minOSVersion": "15.0",
+          "buildVersion": "4",
+          "buildNumber": "4"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-30T01:03:37Z",
+          "downloadURL": "https://github.com/weststreetboy/bookorbit-ios-shell/releases/download/v1.0.2/BookOrbit.ipa",
+          "size": 2222337,
+          "localizedDescription": "未签名 IPA，可直接用 TrollStore（巨魔）安装。首次启动填写 NAS 上的 BookOrbit 地址。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-30T00:55:45Z",
+          "downloadURL": "https://github.com/weststreetboy/bookorbit-ios-shell/releases/download/v1.0.1/BookOrbit.ipa",
+          "size": 2222337,
+          "localizedDescription": "未签名 IPA，可直接用 TrollStore（巨魔）安装。首次启动填写 NAS 上的 BookOrbit 地址。",
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -3991,6 +4081,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.25",
+          "date": "2026-12-30T02:49:24Z",
+          "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.25/FlyEQ-0.9.25.ipa",
+          "size": 10549802,
+          "localizedDescription": "## FlyEQ 0.9.25: Your Earbuds in 3D\n\n**Android, iPhone and Mac**\n\n- **3D models:** your earbuds with their case, or your headphones in their colour, now stand next to the battery. Hold one and it comes to the middle of the page. Turn it with two fingers, pull it away with one and it flies back to its place. On the Mac: hold and drag to pull, two fingers on the trackpad to turn, Esc to put it back.\n- **Better battery estimate:** the reported level flickers by one or two percent, which spoiled the times per noise mode. FlyEQ now only counts real drain, and says so when a time is for all modes to",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.9.24",
           "date": "2026-12-29T12:05:42Z",
           "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.24/FlyEQ-0.9.24.ipa",
@@ -4004,14 +4102,6 @@
           "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.23/FlyEQ-0.9.23.ipa",
           "size": 8715533,
           "localizedDescription": "## FlyEQ 0.9.23\n\n**Mac**\n\n- **Uses far less power:** with no earbuds connected, FlyEQ kept drawing in the background although its menu was closed, at about 18 % CPU. Now it rests. If you use FlyEQ on the Mac, please update.\n- **Shorter menu:** \"New EQ\", \"Find My Sound\" and \"Import Preset\" are behind a \"+\" next to \"Custom Equalizer\", like on the iPhone.\n- The menu's shadow no longer ends in a hard line at the bottom.\n\n**iPhone**\n\n- The headphone colour (Max V3 TB) is picked with the system's own control, with the Liquid Glass lens on iOS 26.\n\n**iPhone and Mac**\n\n- Changing texts, such as the no",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.9.22",
-          "date": "2026-12-28T22:43:48Z",
-          "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.22/FlyEQ-0.9.22.ipa",
-          "size": 8713018,
-          "localizedDescription": "## FlyEQ 0.9.22\n\n**BES2600 earbuds** (HBluetooth app, iPhone and Mac)\n\n- **They now work in the normal app:** battery, your own EQs, and noise control (off, ANC, transparency). The earbuds keep your EQ, so it also plays without FlyEQ.\n- \"Original EQ\" brings the sound they came with back. FlyEQ saves it before it changes anything.\n- Experimental: tested on one pair of earbuds so far. Wear detection and low latency are only shown. If FlyEQ gets no answer, close HBluetooth, put the earbuds in the closed case for a moment and connect again.\n\n**Max V3 TB** (iPhone and Mac)\n\n- **Clean Bass:** plays ",
           "minOSVersion": "18.0"
         }
       ]
@@ -7167,6 +7257,28 @@
       ]
     },
     {
+      "name": "Mindustry",
+      "bundleIdentifier": "io.anuke.mindustry",
+      "developerName": "altRoot304",
+      "subtitle": "自动化塔防即时战略游戏",
+      "localizedDescription": "开源自动化塔防即时战略游戏 Mindustry 的第三方 iOS 构建（非官方发行）：支持 Java 模组（需 JIT 的模组可能闪退），包体约 100MB。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/altRoot304.png?size=256",
+      "tintColor": "#D1D632",
+      "category": "games",
+      "versions": [
+        {
+          "version": "8.160.9",
+          "buildVersion": "66",
+          "date": "2026-12-29T04:28:12Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/altRoot304/mindustry-ios/releases/download/latest-ipa/Mindustry-iOS-160.9.ipa",
+          "size": 104763287,
+          "minOSVersion": "15.0",
+          "buildNumber": "66"
+        }
+      ]
+    },
+    {
       "name": "MiniWatts",
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "developerName": "ResistanceTo",
@@ -8035,6 +8147,28 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/images/main.webp"
+      ]
+    },
+    {
+      "name": "OmniBox",
+      "bundleIdentifier": "com.omnibox.aio",
+      "developerName": "relatablestuff526-beep",
+      "subtitle": "五十个离线工具合一",
+      "localizedDescription": "原生 SwiftUI 全能工具箱：50 个内置工具分生产力、计算换算、财务、安全、媒体文件、传感器与开发等组，另有 7 个离线小游戏，无广告无追踪，需 iOS 17 以上。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/relatablestuff526-beep.png?size=256",
+      "tintColor": "#7ABC29",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-30T02:43:09Z",
+          "downloadURL": "https://github.com/relatablestuff526-beep/omnibox-aio-ios/releases/download/v1.0.0/OmniBox-v1.0.0.ipa",
+          "size": 3004686,
+          "localizedDescription": "## OmniBox v1.0.0 — All-in-One iOS Suite\n\nNative **SwiftUI (iOS 17.0+)** all-in-one utility app packing **50 built-in tools across 7 hubs** plus **7 offline mini-games** — zero third-party packages, zero ads, zero tracking, and no paid Apple Developer entitlements required.\n\n### Verification (Passed Before Upload)\nBuilt, tested, and verified on GitHub Actions (`macos-15-intel`, Xcode 16.4, iPhone 16 Pro / iOS 26.2 Simulator) — [CI Run #52662689093](https://github.com/relatablestuff526-beep/omnibox-aio-ios/actions/runs/52662689093):\n- **Unit Tests (`OmniBoxTests`):** 21 / 21 passed (0 failed, 0",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
       ]
     },
     {
@@ -11470,6 +11604,28 @@
       ]
     },
     {
+      "name": "Tunyung",
+      "bundleIdentifier": "com.green.tunyung",
+      "developerName": "mengfanzheng123-beep",
+      "subtitle": "手机上的全能智能体",
+      "localizedDescription": "iPhone 上的智能体应用早期构建版，主打 Codex 与 Coze 手机版式的能力整合，功能仍在快速迭代。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/mengfanzheng123-beep.png?size=256",
+      "tintColor": "#B93531",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-29T13:08:52Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/mengfanzheng123-beep/tunyung/releases/download/build-6/Tunyung-unsigned.ipa",
+          "size": 2638869,
+          "minOSVersion": "17.0",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "TVS",
       "bundleIdentifier": "com.example.tvs",
       "developerName": "yuluoos",
@@ -11753,6 +11909,28 @@
       ]
     },
     {
+      "name": "Vela",
+      "bundleIdentifier": "com.vela.player",
+      "developerName": "alexbutcher624",
+      "subtitle": "YouTube 第三方客户端",
+      "localizedDescription": "原生 SwiftUI 的 YouTube 第三方客户端（非官方）：无广告播放、后台音频、画中画、悬浮小窗、清晰度与速度控制、纯音频模式与睡眠定时，支持 iPhone 与 iPad。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/alexbutcher624.png?size=256",
+      "tintColor": "#D22C74",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-29T18:06:15Z",
+          "downloadURL": "https://github.com/alexbutcher624/Vela/releases/download/v1.0.0/Vela-unsigned.ipa",
+          "size": 8751020,
+          "localizedDescription": "### Vela — Native SwiftUI iOS YouTube Client (iOS 16+, iPhone & iPad)\n\n- **Vela-unsigned.ipa**: Ready to sign & install with **AltStore**, **SideStore**, **LiveContainer**, **eSign**, or **Xcode**.\n- **Vela-source.zip**: Complete Xcode project (`Vela.xcodeproj` + `project.yml`) and full Swift source code.\n\nSee the [README](https://github.com/alexbutcher624/Vela#sideloading-guide) for full installation instructions.",
+          "minOSVersion": "16.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "VelaIPA",
       "bundleIdentifier": "com.qiusan.velaipa",
       "developerName": "qiusan108",
@@ -12025,6 +12203,26 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/images/2.webp"
+      ]
+    },
+    {
+      "name": "WireLens",
+      "bundleIdentifier": "io.wirelens.sideload",
+      "developerName": "alexbutcher624",
+      "subtitle": "本机抓包与接口调试工具",
+      "localizedDescription": "原生 HTTP/HTTPS 调试代理与流量查看工具：本机手动代理抓包、本机根证书、请求响应查看、接口客户端与开发工具箱，数据存本机；此为侧载版，不带网络扩展，免费 Apple ID 可签。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/alexbutcher624.png?size=256",
+      "tintColor": "#2EB9D5",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-29T17:38:38Z",
+          "downloadURL": "https://github.com/alexbutcher624/WireLens/releases/download/v1.0.0-build.3/WireLens-Full-unsigned.ipa",
+          "size": 4351156,
+          "localizedDescription": "**Full Changelog**: https://github.com/alexbutcher624/WireLens/commits/v1.0.0-build.3",
+          "minOSVersion": "16.0"
+        }
       ]
     },
     {
@@ -13648,6 +13846,44 @@
       ]
     },
     {
+      "name": "枫阅 Fengyue",
+      "bundleIdentifier": "com.yl.com.fengyue.reader",
+      "developerName": "youringer",
+      "subtitle": "自建小说阅读器原生版",
+      "localizedDescription": "自建小说阅读器的原生 iOS 版：书城、搜索、书架、我的四个页签，原生分页阅读、字号行距夜间模式、整本书离线缓存与进度记忆，服务器地址可配置。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/youringer.png?size=256",
+      "tintColor": "#6C29D0",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.8.40",
+          "date": "2026-12-30T01:22:25Z",
+          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.40/Fengyue.ipa",
+          "size": 2289106,
+          "localizedDescription": "枫阅是一款面向小说阅读场景的第三方客户端，主要围绕番茄小说内容提供移动端阅读入口。应用定位为概念验证，整体设计以轻量、简洁为主，方便读者在手机上集中浏览和阅读小说内容，适合希望体验第三方小说客户端的用户。它不作复杂扩展，重点放在基础阅读体验上，对喜欢网络文学、习惯使用轻量阅读工具的人群较为友好。应用默认直连官方接口，账号与云同步默认关闭，可在官方接口限频时按需开启体验优化。支持 iOS 6.0 - 9.3.6。",
+          "minOSVersion": "6.0",
+          "buildVersion": "0.8.40",
+          "buildNumber": "0.8.40"
+        },
+        {
+          "version": "0.2.8",
+          "date": "2026-12-30T01:22:08Z",
+          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.2.8/QQClient.ipa",
+          "size": 2080143,
+          "localizedDescription": "基于 OneBot / neronet 的第三方 QQ iOS 客户端，兼容 iPhone 4s（iOS 6.1+，ARMv7）。\n由 Ubuntu + clang-18 + 自建 ld64 + iOS6.1 SDK 构建，显式框架绑定，无 dynamic_lookup。\n- 应用内登录、联系人列表（好友+群聊）、聊天收发消息（CQ 码）\n- 正向 WebSocket 连接 neronet (ws://host:3001)，HTTP API 发送消息\n- 需越狱机 + AppSync 安装",
+          "minOSVersion": "6.0"
+        },
+        {
+          "version": "0.8.39",
+          "date": "2026-12-30T01:10:51Z",
+          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.39/Fengyue.ipa",
+          "size": 2289107,
+          "localizedDescription": "枫阅是一款面向小说阅读场景的第三方客户端，主要围绕番茄小说内容提供移动端阅读入口。应用定位为概念验证，整体设计以轻量、简洁为主，方便读者在手机上集中浏览和阅读小说内容，适合希望体验第三方小说客户端的用户。它不作复杂扩展，重点放在基础阅读体验上，对喜欢网络文学、习惯使用轻量阅读工具的人群较为友好。应用默认直连官方接口，账号与云同步默认关闭，可在官方接口限频时按需开启体验优化。支持 iOS 6.0 - 9.3.6。",
+          "minOSVersion": "6.0"
+        }
+      ]
+    },
+    {
       "name": "栖核 CoreNest",
       "bundleIdentifier": "org.corenest.app",
       "developerName": "awe0io",
@@ -13734,6 +13970,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "13.2.73",
+          "date": "2026-12-30T02:52:48Z",
+          "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.73/GuanChao-v13.2.73.ipa",
+          "size": 137010457,
+          "localizedDescription": "观潮 v13.2.73 · 全面Bug修复与性能优化：修复国家队视图编译错误与云端日更合并阻断问题（改为按各模块真实数据日期比较）；升级 ~3MB 云端快照专用超时会话与离线库热更 EdgeOne 镜像兜底；移除更新中心主线程同步 SQLite 查询；修复个股详情页切股状态残留、持仓账本北京时间与调低股数盈亏缩放，缓存高频 NumberFormatter 并并发化龙虎榜/大宗请求。未签名，覆盖安装前请导出备份。",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "13.2.72",
           "date": "2026-12-30T00:53:48Z",
           "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.72/GuanChao-v13.2.72.ipa",
@@ -13747,14 +13991,6 @@
           "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.1.71/GuanChao-v13.1.71.ipa",
           "size": 129345235,
           "localizedDescription": "观潮 v13.1.71 · 新增资金流与风险筛选，修订因子回测、定投再平衡及打卡账本。通知中心增加系统诊断与锁屏测试，优化搜索与原生深浅色主题。后台刷新由 iOS 调度，退出后持续盯盘须另配电脑端与 Bark。未签名，覆盖安装前请导出备份。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "13.0.67",
-          "date": "2026-12-29T14:17:58Z",
-          "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.0.67/GuanChao-v13.0.67.ipa",
-          "size": 124828130,
-          "localizedDescription": "观潮 v13.0.67 APEX PRO 全面深度升级：1) A股数据库扩容至 40 张表（543.9万根K线），新增全市场因子IC实证、6大Top30实盘净值曲线、129申万行业RRG轮动与52指数历史温度前瞻胜率表；2) 智能指数定投升级至7大策略、微笑曲线、熊市压力体检、四象限组合回测与实盘定投打卡账本；3) 量化工作台新增5因子自定义权重实验、Walk-Forward样本外验证、月度收益热力矩阵与风险平价/最小波动配权；4) 预警中心升级三层真推送（工作日定时日历必达+后台轮询+Bark/飞书/钉钉/企微Webhook+RSI/全A宽度条件）；5) 全能搜索升级语义快搜、命中计数、关键词高亮与最近浏览；6) 升级 Apple 2列主题画廊、跟随iOS深浅色自动切换、极夜纯黑/iOS原生白精调与120Hz极致流畅度。IPA 未签名，覆盖安装前请先导出备份。",
           "minOSVersion": "16.0"
         }
       ]
@@ -14121,6 +14357,42 @@
       ]
     },
     {
+      "name": "花园保卫战",
+      "bundleIdentifier": "com.wanshicheng.pvzios",
+      "developerName": "wan-shi-cheng",
+      "subtitle": "五路塔防小游戏触屏版",
+      "localizedDescription": "横版五路塔防小游戏：10 波进攻、6 种植物、4 种敌人、三档难度，纯矢量原创绘制、无版权素材、完全离线，横屏游玩。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/wan-shi-cheng.png?size=256",
+      "tintColor": "#CF452A",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-29T14:17:31Z",
+          "downloadURL": "https://github.com/wan-shi-cheng/pvz-garden-ios/releases/download/ios-v1.0.5/GardenDefense-unsigned.ipa",
+          "size": 1410344,
+          "localizedDescription": "植物大战僵尸 · 花园保卫战（iOS 触屏版 / Capacitor 工程）未签名安装包。\n\n构建环境：GitHub Actions `macos-15`，`xcodebuild` 关闭签名（`CODE_SIGNING_ALLOWED=NO`），未做任何 Apple 签名。\n\n**Windows 自签装机步骤**\n1. 电脑安装 Apple Devices（微软商店）与 Sideloadly。\n2. iPhone 用数据线连电脑，点「信任此电脑」。\n3. 把本页 `GardenDefense-unsigned.ipa` 拖进 Sideloadly，填自己的 Apple ID（建议使用 App 专用密码），点 Start。\n4. iPhone 设置 → 隐私与安全性 → 开发者模式 → 打开并重启。\n5. iPhone 设置 → 通用 → VPN 与设备管理 → 信任你的开发者证书。\n6. 免费 Apple ID 签名的包 7 天到期，到期用 Sideloadly 重签即可。\n\n> 仅用于个人学习与自用；游戏画面与音效均为程序化绘制的原创素材，与任何官方版本无关。",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-12-29T13:59:03Z",
+          "downloadURL": "https://github.com/wan-shi-cheng/pvz-garden-ios/releases/download/ios-v1.0.4/GardenDefense-unsigned.ipa",
+          "size": 1398755,
+          "localizedDescription": "植物大战僵尸 · 花园保卫战（iOS 触屏版 / Capacitor 工程）未签名安装包。\n\n构建环境：GitHub Actions `macos-15`，`xcodebuild` 关闭签名（`CODE_SIGNING_ALLOWED=NO`），未做任何 Apple 签名。\n\n**Windows 自签装机步骤**\n1. 电脑安装 Apple Devices（微软商店）与 Sideloadly。\n2. iPhone 用数据线连电脑，点「信任此电脑」。\n3. 把本页 `GardenDefense-unsigned.ipa` 拖进 Sideloadly，填自己的 Apple ID（建议使用 App 专用密码），点 Start。\n4. iPhone 设置 → 隐私与安全性 → 开发者模式 → 打开并重启。\n5. iPhone 设置 → 通用 → VPN 与设备管理 → 信任你的开发者证书。\n6. 免费 Apple ID 签名的包 7 天到期，到期用 Sideloadly 重签即可。\n\n> 仅用于个人学习与自用；游戏画面与音效均为程序化绘制的原创素材，与任何官方版本无关。",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-12-29T13:54:43Z",
+          "downloadURL": "https://github.com/wan-shi-cheng/pvz-garden-ios/releases/download/ios-v1.0.3/GardenDefense-unsigned.ipa",
+          "size": 1398756,
+          "localizedDescription": "植物大战僵尸 · 花园保卫战（iOS 触屏版 / Capacitor 工程）未签名安装包。\n\n构建环境：GitHub Actions `macos-15`，`xcodebuild` 关闭签名（`CODE_SIGNING_ALLOWED=NO`），未做任何 Apple 签名。\n\n**Windows 自签装机步骤**\n1. 电脑安装 Apple Devices（微软商店）与 Sideloadly。\n2. iPhone 用数据线连电脑，点「信任此电脑」。\n3. 把本页 `GardenDefense-unsigned.ipa` 拖进 Sideloadly，填自己的 Apple ID（建议使用 App 专用密码），点 Start。\n4. iPhone 设置 → 隐私与安全性 → 开发者模式 → 打开并重启。\n5. iPhone 设置 → 通用 → VPN 与设备管理 → 信任你的开发者证书。\n6. 免费 Apple ID 签名的包 7 天到期，到期用 Sideloadly 重签即可。\n\n> 仅用于个人学习与自用；游戏画面与音效均为程序化绘制的原创素材，与任何官方版本无关。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "觅声",
       "bundleIdentifier": "top.izuna.misheng.full",
       "developerName": "Tsengpets",
@@ -14433,6 +14705,44 @@
           "size": 1295635,
           "localizedDescription": "本次修复：\n\n- 登录 HTTP 面板报 ATS 错误：Info.plist 去掉 NSAllowsLocalNetworking（它会让 NSAllowsArbitraryLoads 失效），现在 http/https 都可登录；端口 443 默认按 https\n- 切换 App 时图标显示占位图标：去掉 CFBundleIconName（无 Assets.car 时 iOS 会去找不存在的 asset icon），改用松散 AppIcon PNG\n- 多账号设置：每条服务器支持编辑备注/地址/账号/密码（改备注无需重新登录）和删除（删除当前账号自动切到下一个）\n- 任务详情：立即运行/停止/启停/置顶/删除全部加二次确认；删除任务单独一张卡片并与查看日志拉开间距，行高加大防误触\n- 应用图标换成 青龙图标.png\n- 软件版本仍为 1.0",
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "领克08数字钥匙",
+      "bundleIdentifier": "com.uaena.lynk08key",
+      "developerName": "uaena112",
+      "subtitle": "领克08第三方车控",
+      "localizedDescription": "领克 08 非官方第三方车控应用：车况与实时位置、里程油耗胎压、解锁上锁、闪灯鸣笛、车窗空调、哨兵模式与每日自动签到，需登录自己的领克账号。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/uaena112.png?size=256",
+      "tintColor": "#9C33C6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-30T01:22:09Z",
+          "downloadURL": "https://github.com/uaena112/lynk08-key/releases/download/v0.3.0/Lynk08Key-unsigned.ipa",
+          "size": 2081840,
+          "localizedDescription": "v0.3.0：车况全面接入车厂实时数据：真实 VIN/车牌/车型、实时位置（含地址解析+地图查看）、总里程、平均油耗、小计里程、四轮胎压、12V 电压、续航；清除所有占位假数据；重新登录自动清除旧账号车辆缓存；支持车况同步、解锁上锁、闪灯鸣笛、车窗、空调、哨兵模式与录像回看、每日自动签到。未签名 ipa，用 Sideloadly / AltStore 自签安装。",
+          "minOSVersion": "16.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "0.2.3",
+          "date": "2026-12-30T00:41:33Z",
+          "downloadURL": "https://github.com/uaena112/lynk08-key/releases/download/v0.2.3/Lynk08Key-unsigned.ipa",
+          "size": 2052823,
+          "localizedDescription": "v0.2.3：修复短信登录后网关验签失败（deviceModel 逗号编码导致 403）的问题，登录后自动绑定设备；错误提示改为展示真实原因；支持车况同步、解锁上锁、闪灯鸣笛、车窗、空调、哨兵模式与录像回看、每日自动签到。未签名 ipa，用 Sideloadly / AltStore 自签安装。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.2.2",
+          "date": "2026-12-30T00:09:28Z",
+          "downloadURL": "https://github.com/uaena112/lynk08-key/releases/download/v0.2.2/Lynk08Key-unsigned.ipa",
+          "size": 2053119,
+          "localizedDescription": "v0.2.2：安全验证改为直接载入领克官方极验 H5 页面（captcha4.geely.com），修复 v0.2.1 验证码空白加载不出的问题，支持刷新重试；支持车况同步、解锁上锁、闪灯鸣笛、车窗、空调、哨兵模式与录像回看、每日自动签到。未签名 ipa，用 Sideloadly / AltStore 自签安装。",
+          "minOSVersion": "16.0"
         }
       ]
     }
