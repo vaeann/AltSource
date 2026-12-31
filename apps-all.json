@@ -1094,11 +1094,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.7.0-nightly.20261220.1041",
-          "date": "2026-12-20T11:08:54Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
-          "size": 43185569,
+          "version": "2.6.1",
+          "date": "2026-11-25T19:03:43Z",
+          "localizedDescription": "Everything below is compared with 2.6.0.\n\n## New\n\n**Report a Problem.** (@J1coding: #1032) Settings has a new Diagnostics page and the pause menu has a Report a Problem row. They bundle recent logs, settings, crash files, a photo and the paused frame into one report, with sensitive details redacted. After a crash, a freeze or a failed start, the next launch asks once whether you want to send one.\n\n**Automatic Performance Tuning.** (@bmdhacks) A new switch in the emulator settings tries lower resolution, blending accuracy and other options on its own when a game runs slow. It keeps what helps a",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
+          "size": 41420239,
           "minOSVersion": "17.0"
         }
       ],
@@ -3758,7 +3758,9 @@
           "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.10-build.77/ePhone-2.2.10-adhoc.ipa",
           "size": 63332640,
           "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.10, build 77.\n\n- **File:** `ePhone-2.2.10-adhoc.ipa` (63,332,640 bytes)\n- **SHA-256:** `0d2450bef9696ebcb78298659a27d20602f671a71fdd7e5cd43d816638313b32`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.10\n\nVersion 2.2.10 gives ePhone and the docs a bigger app icon with no white space around it.\n\n- **App",
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "buildVersion": "77",
+          "buildNumber": "77"
         },
         {
           "version": "2.2.9",
@@ -3766,9 +3768,7 @@
           "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.9-build.76/ePhone-2.2.9-adhoc.ipa",
           "size": 63192432,
           "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.9, build 76.\n\n- **File:** `ePhone-2.2.9-adhoc.ipa` (63,192,432 bytes)\n- **SHA-256:** `2afc135c1e2c3cc768dbd5226cb3f5547d0595650a861994c0ab7c058acfbe8b`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.9\n\nVersion 2.2.9 updates the Sony and Meta tiles.\n\n- **Sony · Xperia UI 13.** The Sony tile no longer sa",
-          "minOSVersion": "15.0",
-          "buildVersion": "76",
-          "buildNumber": "76"
+          "minOSVersion": "15.0"
         },
         {
           "version": "2.2.8",
@@ -3799,6 +3799,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.12.2",
+          "date": "2026-12-30T20:53:56Z",
+          "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.12.2/Eroko-0.12.2.ipa",
+          "size": 22363495,
+          "localizedDescription": "## 中文\n\n### 新功能\n- 站点列表支持下拉刷新。也可以在右上角的「更多」菜单中点「刷新」，重新读取当前栏目或搜索结果。\n\n### 改进\n- 刷新时保留搜索词、筛选条件和原列表，并显示进度。完成后提示内容是否变化，失败时可以直接重试。\n- 「安全屏幕」与「应用锁」合并为「屏幕隐私保护」，可选关闭、仅隐藏内容或隐藏内容并锁定。升级后保留原有保护方式和锁定间隔。\n- 酒馆未配置 AI 服务时，可从创作或对话页直接打开设置。保存后自动返回，保留已输入的内容。\n\n### 修复\n- 修复酒馆创作页在未配置服务时显示空白接口地址、错误提示挤在屏幕底部的问题。\n\n### 插件更新\n- NudeCosplay 0.0.10、CosplayTele 0.0.9、GalgameX 0.0.20、Gamcore 0.0.6、Hanime.tv 0.0.13 和无码厂商 0.0.14 修复了手动刷新仍可能显示旧列表的问题。\n\n### 注意事项\n- 开启或关闭应用锁时需要验证身份。屏幕隐私保护不会阻止普通截图。\n\n## English\n\n### New\n- Pull down on a site list or choose Refresh from the top-right menu to reload the current section or search results.\n\n### Imp",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.12.1",
           "date": "2026-12-30T19:25:20Z",
           "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.12.1/Eroko-0.12.1.ipa",
@@ -3812,14 +3820,6 @@
           "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.12.0/Eroko-0.12.0.ipa",
           "size": 22193276,
           "localizedDescription": "## 中文\n\n### 新功能\n- 在「站点账号管理」集中查看已启用站点的登录状态。支持网页登录的站点可直接在原站登录，完成后继续之前的操作。\n- Telegram 支持手机号验证码和扫码登录。可从已加载的频道列表添加订阅，也可打开已加入的讨论群或私有频道，直接订阅当前聊天。\n\n### 改进\n- 减少滚动列表时重复加载和解码图片的次数，改善搜索、浏览历史和下载列表的响应速度。\n- 单页作品的图片上限提高到 24 MiB，封面和多页作品仍为每张 20 MiB。\n\n### 修复\n- 修复 91 视频登录后偶尔无法识别账号、详情打不开或仅播放片头的问题，改善长视频起播和正片接续。\n- 修复 Konachan 大图加载失败后反复请求同一地址的问题。原图不可用时自动尝试同一作品的 JPEG 和样图。\n\n### 插件更新\n- Pixiv 0.0.17 增加推荐插画、漫画和小说，以及最新插画与漫画、最新小说。\n- JavDB 0.0.7 增加网页登录。SOOP 直播、录播、短视频和 SWAG 短视频改进订阅与解锁提示。X 0.0.33 改进嵌套内容读取。\n\n### 注意事项\n- 请先更新 Eroko，再检查站点更新。Telegram 0.0.16 需要新版应用。检查讨论群或私有频道更新会在前台打开聊天，可能改变已读状态。\n\n## English\n\n### New\n- Review sign-in ",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.11.3",
-          "date": "2026-12-29T19:05:56Z",
-          "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.11.3/Eroko-0.11.3.ipa",
-          "size": 21025687,
-          "localizedDescription": "## 中文\n\n### 改进\n- 直播播放失败时，点「重试」可尝试同一清晰度的备用线路。支持原站播放的站点在媒体访问被拒绝时可手动打开原站。\n- 下载 IPA 后，可使用同名的 .sha256 文件核对安装包。\n\n### 修复\n- 修复直播弹幕被视频盖住或只显示在黑边上的问题。切换横竖屏、全屏或填充时，弹幕区域会跟随实际画面调整。\n- 修复直播清晰度菜单重复列出相同分辨率的问题。\n\n### 插件更新\n- Stripchat 亚洲直播 0.0.10 改进直播线路加载和弹幕连接。\n- CamwhoresBay 亚洲录播 0.0.10 改进原生播放，默认选择最高可用清晰度。重试时会保留手动选择的清晰度。\n\n## English\n\n### Improvements\n- If a live stream fails, Retry can switch to another stream at the same quality. If a site denies media access and supports web playback, you can open the original page manually.\n- You can verify the downloaded IPA using the matching .sha256 file.\n\n### Fixes\n- Fixed ",
           "minOSVersion": "17.0"
         }
       ]
@@ -3945,6 +3945,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.4.8",
+          "date": "2026-12-30T20:09:16Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "size": 4244344,
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分符号显示为空白的问题。",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.4.6",
           "date": "2026-12-30T15:48:10Z",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
@@ -3958,14 +3966,6 @@
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
           "size": 4176267,
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.4.4",
-          "date": "2026-12-29T13:35:18Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
-          "size": 4107636,
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.4/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n- Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\n\n### Changed\n\n- App icon changes now batch — change several apps, then refresh the Home Screen once.",
           "minOSVersion": "16.0"
         }
       ]
@@ -7493,8 +7493,8 @@
           "version": "0.13.0",
           "date": "2026-12-30T04:22:04Z",
           "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.13.0/MOM-0.13.0.ipa",
-          "size": 27765097,
-          "localizedDescription": "MOM 0.13.0 更新内容：\n1. LTX精选接入站点登录，无需开启 MOM-Cloud 也能直接浏览完整内容。\n2. LTX精选新增「最近加入」「评分最高」分类，和日热度榜、周热度榜、销量榜一起随时切换。\n3. LTX详情页改为展示源站信息和源站播放线路，打开后更容易直接播放。\n4. LTX详情页新增磁力与 ed2k 链接，可查看并复制可用资源。\n5. 发现页只保留一个 LTX精选入口；115 只扫描已挂载目录并支持每页最多 1000 条，没有可入库资源时入库按钮不可点击；播放器左右滑动调进度更稳定。\n6. 应用图标焕新：浅色为暖白极简，深色为哑光炭黑极简，警戒带上的 MOM WARNING 与 18+ 随机排列。",
+          "size": 27779511,
+          "localizedDescription": "MOM 0.13.0 更新内容：\n1. LTX精选接入站点登录，无需开启 MOM-Cloud 也能直接浏览完整内容。\n2. LTX精选新增「最近加入」「评分最高」分类，和日热度榜、周热度榜、销量榜一起随时切换。\n3. LTX详情页改为展示源站信息和源站播放线路，打开后更容易直接播放。\n4. LTX详情页新增磁力与 ed2k 链接，可查看并复制可用资源。\n5. 发现页只保留一个 LTX精选入口；115 只扫描已挂载目录并支持每页最多 1000 条，没有可入库资源时入库按钮不可点击；播放器左右滑动调进度更稳定。\n6. 应用图标焕新：浅色为暖白极简，深色为哑光炭黑极简，警戒带上的 MOM WARNING 与 18+ 随机排列。\n7. 更新下载新增多条候选线路自动并发测速，自动选择最快线路交给 LCSign 下载，安装更新更快。",
           "minOSVersion": "15.0"
         },
         {
@@ -9071,11 +9071,11 @@
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
       "developerName": "Duke486",
-      "subtitle": "插画 · 上游 Duke486",
-      "localizedDescription": "纯 Swift 编写的原生 Pixiv 客户端，支持插画、漫画、动图、轻小说双语阅读与 Pixivision 专栏。\n\n开源协议：GPL-3.0　·　上游项目：https://github.com/Duke486/PixAP\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
-      "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/main/docs/posters/pixap-logo.png",
+      "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端",
+      "localizedDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
       "tintColor": "#B94C31",
-      "category": "books",
+      "category": "entertainment",
       "versions": [
         {
           "version": "3.0.4",
@@ -9083,9 +9083,7 @@
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.4/PixAP-iOS.ipa",
           "size": 31854532,
           "localizedDescription": "## 简体中文\n\n- 桌面小组件支持长按单独切换来源（推荐 / 排行 / 关注），不同尺寸错开轮播，修复部分侧载无法载入与小号文字截断问题。\n- 偏好设置新增「桌面小组件」分区与「小组件隐藏文字」开关，优化刷新按钮样式。\n- 修复设置与引导页问号提示气泡对位与文字配色。\n\n## English\n\n- Widgets now support long-press per-widget sources (Recommended / Rankings / Following) with distinct rotation across sizes; fixed sideload loading and small-widget text truncation.\n- Added a Home Screen Widget section and \"Hide Widget Text\" toggle in Preferences, plus a cleaner refresh icon.\n- Fixed help tooltip arrow alignment and text color in Settings and onboarding.",
-          "minOSVersion": "26.0",
-          "buildVersion": "581",
-          "buildNumber": "581"
+          "minOSVersion": "26.0"
         },
         {
           "version": "3.0.3",
@@ -9104,10 +9102,15 @@
           "minOSVersion": "26.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-01-home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-02-detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-03-search.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-04-ranking.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-05-profile.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-06-novel-bilingual.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-07-stats.webp"
+      ]
     },
     {
       "name": "Pixiv-SwiftUI",
@@ -11553,6 +11556,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "1.5.1",
+          "date": "2026-12-30T22:47:47Z",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+          "size": 9595357,
+          "localizedDescription": "## 这次更新\n\n- 修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。\n- 切到后台再回来，保留原来的内容、热点分区和滚动位置。下拉刷新、工具栏刷新和已开启的每日签到仍然可用。\n- 适配 iPhone Duo。横向展开后可同时看列表和帖子，折回外屏、转屏或放大字号时能继续阅读。搜索、作者资料、楼中楼、回复草稿和附件可随窗口切换保留。\n- 修复从楼中楼的头像或昵称开始上滑时，手指松开后偶尔误进用户主页的问题。轻点头像仍能打开主页，滚动和下拉关闭保持原来的操作。\n- 修复偶尔点完楼中楼的「完成」后，灰色遮罩还挡着帖子、无法继续操作的问题。\n- 修复从链接进入指定回复时偶尔停在主楼的问题。开始滑动后，应用会停止自动定位。\n- 回复选图后，给缩略图和移除按钮留出空间，减少键盘弹出时的遮挡。添加、移除和重新打开草稿时会保留正文。\n- 修复点击标题框边缘后文字仍然输入正文的问题。改善小屏横向编辑、进吧页大字号操作和全屏图片居中。修复连续开合后工具栏按钮消失、返回网页后无法再次打开链接，以及恢复阅读位置的提示过早消失等问题。扩大「回到顶部」按钮，把提示放在回复栏上方，避免盖住楼层作者。\n- 把语音播放和视频切换声音时可能耗时的操作移出主线程，减少卡顿。关闭播放器、切到后台或断开耳机后，未完成的加载不",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.5.0",
           "date": "2026-12-28T22:01:14Z",
           "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
@@ -11566,14 +11577,6 @@
           "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
           "size": 9347637,
           "localizedDescription": "## What's included\n\n- Stabilizes Home tab reselection and refresh behavior after scrolling.\n- Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed.\n- A Home tap during an in-flight refresh returns to the top without creating a duplicate request.\n- Bumps the app and Open In extension to version `1.4.15` (build `59`).\n\n## Download\n\n`TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing.\n\n- Minimum iOS: `16.4`\n- Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7`\n- SHA-256: `28fbe31e673b1f27690434563245",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.14",
-          "date": "2026-08-24T01:40:29Z",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.14/TiebaPure-v1.4.14-unsigned.ipa",
-          "size": 3787516,
-          "localizedDescription": "## 修改内容\n\n- 新增帖子本地保存：支持完整楼层和楼中楼离线阅读、媒体下载、搜索、回复更新、存储管理及备份导入导出。\n- 新增内置与自定义阅读字体，并完善首页重复点击刷新。\n- 自动检测账号登录失效，提示后清理当前登录态，同时避免旧请求或网络中断误触发退出。\n- 修复 iOS 16 嵌套搜索布局递归卡死、文字选择与导航手势冲突，并将媒体、字体、语音和存储文件 I/O 移出主线程。\n- 加固本地帖子并发写入、媒体事务崩溃恢复、备份校验与字体目录一致性。\n\n## 验证\n\n- GitHub Actions ci-ok 全部通过，包含单元测试、iOS 16 兼容检查、iPhone/iPad UI 测试和 Release 构建。\n- App 与扩展均为 1.4.14 (58)、arm64、最低 iOS 16.4；IPA 压缩结构正常且未签名。\n- 发帖和回帖夹具 UI 测试通过；本次未改动认证写入路径，因此未重复进行真实账号写入测试。",
           "minOSVersion": "16.4"
         }
       ],
@@ -12691,6 +12694,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.23.4",
+          "date": "2026-12-30T22:43:56Z",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.4-97/app.yorin.ios.friends.ipa",
+          "size": 70395919,
+          "buildVersion": "97",
+          "buildNumber": "97",
+          "localizedDescription": "## Yorin 0.23.4 (97)\n\nMore kinds of repository links, one row per source, and Suggestions on series pages.\n\n### New\n\n- **Adding repositories:** almost every repository link now works, including folder links, project pages and app install links, with one Add repository screen and a pick list.\n- **More formats:** Paperback, Mana, Suwatte, Seanime, IReader, Sora and Hayase repositories. Kotatsu, Shosetsu, Tsundoku and other IReader extensions work through a Yorin Server 0.1.13 or newer.\n- **Seanime marketplaces:** their anime sources are in Get more, Browse and the episode picker, sources you onl",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.23.3",
           "date": "2026-12-29T08:19:53Z",
           "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.3-96/app.yorin.ios.friends.ipa",
@@ -12708,16 +12721,6 @@
           "buildVersion": "95",
           "buildNumber": "95",
           "localizedDescription": "## Yorin 0.23.2 (95)\n\nA redesigned iPad, a page width for the reader and a simpler Play.\n\n### New\n\n- **iPad:** a sidebar with a clear Mode switch (an icon rail when narrow) and shortcuts ⌘1 to ⌘7. The library is denser, with search and Continue cards. Settings is split in two columns, and Browse has a sources column you can collapse.\n- **iPad manga pages:** a full-width header, labelled action buttons that follow Customize, a bar that stays pinned as you scroll, \"Jump to\" the current chapter, a scrubber for long chapter lists and two columns of chapters. Anime and movie pages keep the side pan",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.23.1",
-          "date": "2026-12-27T07:30:53Z",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.1-94/app.yorin.ios.friends.ipa",
-          "size": 68708309,
-          "buildVersion": "94",
-          "buildNumber": "94",
-          "localizedDescription": "## Yorin 0.23.1 (94)\n\nFixes for streams and translation.\n\n### Improved\n\n- **Translation:** with your own AI key, translations read more naturally in the target language, and words the text recognition misread are translated instead of left as they were.\n\n### Fixed\n\n- **Streams:** some streams from debrid links that don't show a file type spun forever at 0:00. They now start playing.",
           "minOSVersion": "17.0"
         }
       ]
@@ -13530,13 +13533,13 @@
       "versions": [
         {
           "version": "2.0.7",
-          "buildVersion": "119364",
-          "date": "2026-12-29",
-          "localizedDescription": "🧪 预发布 app-pre-release（2026-12-29）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- 4975a50 feat(desktop): 支持用老板键恢复窗口时自动继续播放（#390）\n- 0bb319b feat(windows): 将普通窗口最小尺寸调整为 720 × 480（#391）\n- d387f1e feat(playback): 支持全平台视频磁盘缓存和容量设置，减少回看与拖动时的重复下载（#393）\n- 527978d fix(webdav): 兼容部分网盘同步时返回的 HTTP 409，保留条件写入保护（#394）\n- 92f5b0f fix(android): 改用支持主动取消请求的 OkHttp 播放数据源，规避系统 Cronet 闪退（#387）\n- 24b052b fix(playback): 优化 ExoPlayer 连播预加载复用和队列切集起播恢复（#379）\n- 524ada3 feat(desktop): 支持在外观设置中调整视频卡片大小（#383）\n- 4bdff28 feat(catalog): 支持站源二级分类，保留分页和滚动位置并更新开发文档与示例（#385）\n- 6ed6c99 fix(player): 支持 Windows 竖屏比例调窗，优化桌面小窗控件布局与自动隐藏（#388、#389）\n- f",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261230.4975a50-ios-unsigned.ipa",
-          "size": 56176371,
+          "buildVersion": "119365",
+          "date": "2026-12-30",
+          "localizedDescription": "🧪 预发布 app-pre-release（2026-12-30）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- 6f05a83 feat(player): Windows 播放器和迷你窗口支持调节窗口不透明度（#357）\n- f37722b feat(modules): 支持订阅第三方模块仓库、镜像回退和按来源更新恢复（#364）\n- 4579cd6 feat(player): 竖屏播放支持两侧滑动调节亮度和音量，中间滑动切集（#377）\n- f5e8b2c fix(playback): 复用红果切集换线路后的已验证缓存，减少无 ETag 时的重复读取（#393）\n- ea8dbbe fix(webdav): 兼容坚果云裸 ETag，处理同步时的 409 和 412 冲突（#394）\n- 4975a50 feat(desktop): 支持用老板键恢复窗口时自动继续播放（#390）\n- 0bb319b feat(windows): 将普通窗口最小尺寸调整为 720 × 480（#391）\n- d387f1e feat(playback): 支持全平台视频磁盘缓存和容量设置，减少回看与拖动时的重复下载（#393）\n- 527978d fix(webdav): 兼容部分网盘同步时返回的 HTTP 409，保留条件写入保护（#394）\n- 92f5b0f fix(and",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261231.6f05a83-ios-unsigned.ipa",
+          "size": 56307160,
           "minOSVersion": "15.5",
-          "buildNumber": "119364"
+          "buildNumber": "119365"
         },
         {
           "version": "2.0.5",
@@ -13609,10 +13612,10 @@
       "versions": [
         {
           "version": "2.0",
-          "date": "2026-12-29T05:19:10Z",
-          "downloadURL": "https://github.com/yige5d/XTBox-refresh/releases/download/v2.0.30/XiaoteBox-2.0-unsigned.ipa",
-          "size": 1512263,
-          "localizedDescription": "Xiaote Box **2.0 (30)** 正式 Release。附件是**未签名 IPA**，来自一次完整回归全部通过的构建。\n\n## 产物\n\n| 项 | 值 |\n| --- | --- |\n| 文件 | `XiaoteBox-2.0-unsigned.ipa` |\n| 大小 | **1,512,263 B** |\n| SHA-256 | `0d2ab5b324086bb1eca976725fc26b3ac1f600af21866f944e6c241175edefc1` |\n| Bundle ID | `cn.yige5d.xt` |\n| 版本 | `CFBundleShortVersionString` = `2.0`，`CFBundleVersion` = `30` |\n| 显示名 | Xiaote Box 2.0 |\n| 最低系统 | iOS / iPadOS 15.0 |\n| 架构 | arm64（`UIDeviceFamily` = [1, 2]，iPhone + iPad） |\n| 签名 | **未签名**（需自行签名安装） |\n| 内置固件 | **14 个，合计 791,348 B**（5 个主固件 + 9 个归档固件，来自网络公开收集） |\n\n## 相对 v2.0.29 的主要变化\n\n**这是 `v2.0.29` 之后的正式版本 `2.0 (30)`，集中修",
+          "date": "2026-12-31T02:19:53Z",
+          "downloadURL": "https://github.com/yige5d/XTBox-refresh/releases/download/v2.0.31/XiaoteBox-2.0-unsigned.ipa",
+          "size": 9176117,
+          "localizedDescription": "Xiaote Box **2.0 (31)** 正式 Release。附件是**未签名 IPA**，来自一次完整回归全部通过的构建。\n\n## 产物\n\n| 项 | 值 |\n| --- | --- |\n| 文件 | `XiaoteBox-2.0-unsigned.ipa` |\n| 大小 | **9,176,117 B** |\n| SHA-256 | `7ade3a2ec8aedd67c688e67371fb857289741502403c2e44538afee3167d0150` |\n| Bundle ID | `cn.yige5d.xt` |\n| 版本 | `CFBundleShortVersionString` = `2.0`，`CFBundleVersion` = `31` |\n| 显示名 | Xiaote Box 2.0 |\n| 最低系统 | iOS / iPadOS 15.0 |\n| 架构 | arm64（`UIDeviceFamily` = [1, 2]，iPhone + iPad） |\n| 签名 | **未签名**（需自行签名安装） |\n| 内置固件 | **16 个，合计 12,498,628 B**（14 个盒子固件 + 2 个圆形表盘 UI 固件，来自网络公开收集） |\n\n## 相对 v2.0.30 的主要变化\n\n**这是 `v2.0.30` 之后的正式版本 `2.",
           "minOSVersion": "15.0",
           "buildVersion": "26",
           "buildNumber": "26"
@@ -13918,26 +13921,26 @@
       "category": "books",
       "versions": [
         {
-          "version": "0.8.58",
-          "date": "2026-12-30T10:02:47Z",
-          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.58/Fengyue.ipa",
-          "size": 2350408,
+          "version": "0.8.60",
+          "date": "2026-12-31T01:40:42Z",
+          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.60/Fengyue.ipa",
+          "size": 2357321,
           "localizedDescription": "枫阅是一款面向小说阅读场景的第三方客户端，主要围绕番茄小说内容提供移动端阅读入口。应用定位为概念验证，整体设计以轻量、简洁为主，方便读者在手机上集中浏览和阅读小说内容，适合希望体验第三方小说客户端的用户。它不作复杂扩展，重点放在基础阅读体验上，对喜欢网络文学、习惯使用轻量阅读工具的人群较为友好。应用默认直连官方接口，账号与云同步默认关闭，可在官方接口限频时按需开启体验优化。支持 iOS 6.0 - 9.3.6。",
           "minOSVersion": "6.0"
         },
         {
-          "version": "0.8.56",
-          "date": "2026-12-30T07:52:21Z",
-          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.56/Fengyue.ipa",
-          "size": 2342827,
-          "localizedDescription": "枫阅是一款面向小说阅读场景的第三方客户端，主要围绕番茄小说内容提供移动端阅读入口。应用定位为概念验证，整体设计以轻量、简洁为主，方便读者在手机上集中浏览和阅读小说内容，适合希望体验第三方小说客户端的用户。它不作复杂扩展，重点放在基础阅读体验上，对喜欢网络文学、习惯使用轻量阅读工具的人群较为友好。应用默认直连官方接口，账号与云同步默认关闭，可在官方接口限频时按需开启体验优化。支持 iOS 6.0 - 9.3.6。",
+          "version": "1.0.48",
+          "date": "2026-12-31T01:40:31Z",
+          "downloadURL": "https://github.com/youringer/fengyue/releases/download/fengyue-special-v1.0.48/FengyueSpecial-v1.0.48.ipa",
+          "size": 2346396,
+          "localizedDescription": "洋柿子小说原生阅读器，支持 iOS 6.0 - 9.3.6。",
           "minOSVersion": "6.0"
         },
         {
-          "version": "0.8.55",
-          "date": "2026-12-30T07:13:20Z",
-          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.55/Fengyue.ipa",
-          "size": 2341093,
+          "version": "0.8.59",
+          "date": "2026-12-31T01:15:52Z",
+          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.59/Fengyue.ipa",
+          "size": 2357399,
           "localizedDescription": "枫阅是一款面向小说阅读场景的第三方客户端，主要围绕番茄小说内容提供移动端阅读入口。应用定位为概念验证，整体设计以轻量、简洁为主，方便读者在手机上集中浏览和阅读小说内容，适合希望体验第三方小说客户端的用户。它不作复杂扩展，重点放在基础阅读体验上，对喜欢网络文学、习惯使用轻量阅读工具的人群较为友好。应用默认直连官方接口，账号与云同步默认关闭，可在官方接口限频时按需开启体验优化。支持 iOS 6.0 - 9.3.6。",
           "minOSVersion": "6.0"
         }
@@ -14030,6 +14033,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "13.2.79",
+          "date": "2026-12-31T01:45:58Z",
+          "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.79/GuanChao-v13.2.79.ipa",
+          "size": 137728061,
+          "localizedDescription": "观潮 v13.2.79 · 修复纳斯达克 100 历史序列与异常跳水，校验跨市场价格、K 线与缓存。IPA 未签名，覆盖安装前请先导出备份。",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "13.2.78",
           "date": "2026-12-30T13:17:27Z",
           "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.78/GuanChao-v13.2.78.ipa",
@@ -14043,14 +14054,6 @@
           "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.77/GuanChao-v13.2.77.ipa",
           "size": 137653856,
           "localizedDescription": "观潮 v13.2.77 · 持仓账本分红自动填入（A 股与场内 ETF 实时+离线双源核算，按登记日持股与调仓自动更新/撤回），支持红利税口径切换与一键撤销。IPA 未签名，覆盖安装前请先导出备份。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "13.2.76",
-          "date": "2026-12-30T07:28:30Z",
-          "downloadURL": "https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.76/GuanChao-v13.2.76.ipa",
-          "size": 137557361,
-          "localizedDescription": "观潮 v13.2.76 · 账户现金、仓位与预约分红，A 股持仓透视、多级刷新及全局触感调节。充值只记账，旧持仓不倒扣现金。IPA 未签名，安装前请导出备份。",
           "minOSVersion": "16.0"
         }
       ]
@@ -14391,27 +14394,27 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.20.1",
+          "date": "2026-12-31T02:28:04Z",
+          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.20.1/YangchengTransit-1.20.1-unsigned.ipa",
+          "size": 4592223,
+          "localizedDescription": "羊城出行 v1.20.1 · iOS 原生版（未签名 IPA）。本版更新：① 补全 12 号线中段与 13 号线二期西段新站出入口信息：12 号线景泰、柯子岭、麓湖、建设六马路；13 号线鸦岗、庆丰、凰岗、槎龙、松洲、罗冲围、仓边路、执信、梅东路、花城广场北、石牌南、暨大、员村山顶，出入口数据覆盖 336 站 / 1287 个出口（含道路、地标、公交接驳与无障碍设施提示）；② 烈士陵园站补充 12 号线新增 E1 / E2 / E3 / F 口（E2 / E3 直达广东省人民医院门口）；③ 建设六马路站 E（正骨医院新院区）、F（商业体）与执信站 B 口标注「建设中」，已开放的 G / J / M、A / C 口信息同步上线。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.20.0",
+          "date": "2026-12-31T00:51:08Z",
+          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.20.0/YangchengTransit-1.20.0-unsigned.ipa",
+          "size": 4587295,
+          "localizedDescription": "羊城出行 v1.20.0 · iOS 原生版（未签名 IPA）。本版更新：① 12 号线中段、13 号线二期西段已于 12 月 30 日开通：12 号线更新为浔峰岗 ⇄ 大学城南全线（25 站，单一交路，全程约 63 分钟），13 号线更新为鸦岗 ⇄ 新沙全线（34 站，大交路约 87 分钟 / 小交路 松洲 ⇄ 新沙约 73 分钟），4 号线官桥站同步开通；② 实时线路映射：12 号线统一使用线路号 12（原北段 99 停用），新增 12 号线景泰 / 柯子岭 / 麓湖与 13 号线鸦岗—员村山顶 13 站的站号；③ 首页移除新线开通倒计时，首末班、线路说明与地图坐标说明更新为全线贯通状态；④ 新增检查更新：打开 App 自动检查 GitHub 最新 Release，有新版时先弹窗询问「是否更新」，点「立即更新」自动下载新 IPA 到「文件」App > 羊城出行 > Updates（iOS 限制 App 不能自行安装 IPA，下载后需用 AltStore / Sideloadly 等安装）；「数据说明」里可手动检查更新、查看下载进度和分享已下载文件。",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.19.0",
           "date": "2026-12-28T15:36:24Z",
           "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.19.0/YangchengTransit-1.19.0-unsigned.ipa",
           "size": 4544478,
           "localizedDescription": "羊城出行 v1.19.0 · iOS 原生版（未签名 IPA）。本版更新：① 修复列车追踪到站后停在 0:00 不动：追踪刷新会精确卡在到站 / 发车边界后自动切换，到站先显示停靠站并倒计时到发车，再续跟下一站；② 追踪改用列车完整时刻表按当前时刻计算所在区间，不再因离开线路采样站而显示「已结束」；③ 从站点「近五班列车」开启的到站追踪，到站后自动切换为线路追踪，继续显示下一站药丸编号和倒计时，直到终点站才结束；④ 修复小组件库预览一直显示骨架占位：预览改用本地时刻表即时渲染，不再等待联网。注：App 被系统挂起后仍受 iOS 后台限制，回到 App 会自动继续刷新。安装：Sideloadly / AltStore / 爱思助手等自签，或 TrollStore。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.18.0",
-          "date": "2026-12-28T04:11:45Z",
-          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.18.0/YangchengTransit-1.18.0-unsigned.ipa",
-          "size": 4533975,
-          "localizedDescription": "羊城出行 v1.18.0 · iOS 原生版（未签名 IPA）。本版更新：① 主屏小组件全部升级为联网实时数据：直接请求 metro-trace 拉取所选站点/方向的实时到站时刻，显示绿色「实时 HH:mm」角标；网络失败或接口无数据时自动回退时刻表并标注「时刻表」。② 新增「近五班列车」小组件（中号/大号）：显示接下来五班车的到站时刻与等待时间，大号带大倒计时与完整列表。③ 新增「车站总览」小组件（大号）：双方向实时倒计时、近三班时刻、首末班车一屏看完。④ 时间线在每班车到站后自动切到下一条，并约每 2 分钟请求刷新；无实时数据时继续显示时刻表倒计时兜底。安装：Sideloadly / AltStore / 爱思助手等自签，或 TrollStore。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.17.0",
-          "date": "2026-12-28T03:45:42Z",
-          "downloadURL": "https://github.com/Ipo207/yangcheng-transit-ios/releases/download/v1.17.0/YangchengTransit-1.17.0-unsigned.ipa",
-          "size": 4388846,
-          "localizedDescription": "羊城出行 v1.17.0 · iOS 原生版（未签名 IPA）。本版更新：① 「下一班到站」小组件新增中号尺寸，左侧显示线路徽标、站名与方向，右侧显示大号倒计时与后续班次时刻。② 新增「双方向到站」中号小组件：任选一个地铁站，同时查看上行/下行两个方向的下一班到站倒计时与后两班时间。③ 新增「首末班车」小组件（小号/中号）：任选站点与方向，查看首班车、末班车时间、当前运营状态与行车间隔。④ 所有小组件均支持长按编辑选择站点/方向，默认 5 号线淘金，倒计时随时间线自动刷新。安装：Sideloadly / AltStore / 爱思助手等自签，或 TrollStore。",
           "minOSVersion": "17.0"
         }
       ]
