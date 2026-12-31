@@ -1586,5 +1586,41 @@
   "com.green.tunyung": {
     "subtitle": "手机上的全能智能体",
     "description": "iPhone 上的智能体应用早期构建版，主打 Codex 与 Coze 手机版式的能力整合，功能仍在快速迭代。未签名 IPA，需签名后安装。"
+  },
+  "com.sinopec.yidian.app": {
+    "subtitle": "中石化充电界面第三方复刻",
+    "description": "参照易捷加油小程序石化易电充电界面做的 SwiftUI 第三方复刻（非官方）：真实定位、地图站点、摄像头扫码、微信登录入口；充电接口不是公开 API，未配置自有后端时为演示模式、不能真实启停充电，需 iOS 27。未签名 IPA，需签名后安装。"
+  },
+  "com.dan1165.heydecrypt": {
+    "subtitle": "本机解密自己拥有的应用",
+    "description": "在本机把自己拥有的加密 IPA 去掉 FairPlay 与账号数据、存成干净 IPA，不用电脑、不用巨魔不用越狱，测试版；只用于自己拥有的应用，支持 iOS 16 至 27.3 RC。未签名 IPA，需签名后安装。"
+  },
+  "com.example.skyphone.cn": {
+    "subtitle": "中文语音控制 iPhone",
+    "description": "非官方开源中文版：用中文语音加屏幕共享控制已配对的 iPhone 点按滑动输入，需 iOS 27、需有 Skydive 权限的 ChatGPT 账号、需本机回环 VPN；共享时对方能看到整个屏幕，密码支付页面前先停止。未签名 IPA，需签名后安装。"
+  },
+  "com.omnios.platform": {
+    "subtitle": "六十八个离线模块合一",
+    "description": "原生 SwiftUI 离线优先全能平台：68 个模块含生产力、安全保险库、财务、健康、地图、应急、开发工具、文件与计算器等，零接口密钥、无强制云服务，需 iOS 17。未签名 IPA，需签名后安装。"
+  },
+  "com.ningmeng.transcribe": {
+    "subtitle": "本地离线语音转文字",
+    "description": "基于 tinyASR 的本地离线语音转译：实时转译、音频视频转写、时间戳记事，识别全程在本机、音频不上传，首次需联网下载引擎与模型、之后离线。未签名 IPA，需签名后安装。"
+  },
+  "com.pocketcraft.launcher": {
+    "subtitle": "MC 启动器实验版",
+    "description": "从零写的 iOS Minecraft 启动器：实例库、版本解析、依赖下载与启动参数拼装都已完成；但 iOS 版 Java 运行时与图形层还没做完，现在还进不了游戏画面，先当实验版。未签名 IPA，需签名后安装。"
+  },
+  "com.cuktech.ultra.ios": {
+    "subtitle": "酷态科10号充电器蓝牙控制",
+    "description": "酷态科 10 号 Ultra 充电器（国行 AD1204U）的第三方蓝牙控制应用：实时总功率与四口电压电流功率、功率曲线、功率分配模式，首次需扫码登录小米账号取蓝牙令牌、之后离线直连。未签名 IPA，需签名后安装。"
+  },
+  "io.github.veigapunk.bluffharbour": {
+    "subtitle": "码头酒馆吹牛骰子游戏",
+    "description": "吹牛骰子游戏：单机打一到五个电脑玩家可离线玩，也能开房间用链接或六位房间码邀朋友同桌，网页版与安卓版能一起玩，需 iOS 16。未签名 IPA，需签名后安装。"
+  },
+  "com.portcaligo.emberline.native": {
+    "subtitle": "原创开放世界犯罪游戏",
+    "description": "原创开放世界犯罪游戏 Emberline 的 iPhone 版：虚构海港城市、原创剧情车辆地图与素材，不含 GTA 素材；原生重制版仍在开发中。未签名 IPA，需签名后安装。"
   }
 }

@@ -5237,6 +5237,186 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "石化易电",
+      "bundleIdentifier": "com.sinopec.yidian.app",
+      "developerName": "aapacee",
+      "subtitle": "中石化充电界面第三方复刻",
+      "localizedDescription": "参照易捷加油小程序石化易电充电界面做的 SwiftUI 第三方复刻（非官方）：真实定位、地图站点、摄像头扫码、微信登录入口；充电接口不是公开 API，未配置自有后端时为演示模式、不能真实启停充电，需 iOS 27。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/aapacee.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-31T02:16:01Z",
+          "downloadURL": "https://github.com/aapacee/ShihuaYidian-iOS/releases/download/v2.0.0/ShihuaYidian-unsigned.ipa",
+          "size": 1059945,
+          "minOSVersion": "27.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "HeyDecrypt",
+      "bundleIdentifier": "com.dan1165.heydecrypt",
+      "developerName": "dan1165",
+      "subtitle": "本机解密自己拥有的应用",
+      "localizedDescription": "在本机把自己拥有的加密 IPA 去掉 FairPlay 与账号数据、存成干净 IPA，不用电脑、不用巨魔不用越狱，测试版；只用于自己拥有的应用，支持 iOS 16 至 27.3 RC。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/dan1165.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-31T01:28:02Z",
+          "downloadURL": "https://github.com/dan1165/HeyDecrypt/releases/download/v1.0.0/HeyDecrypt-1.0.0-unsigned.ipa",
+          "size": 12284044,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "SkyPhone CN",
+      "bundleIdentifier": "com.example.skyphone.cn",
+      "developerName": "lipanlp",
+      "subtitle": "中文语音控制 iPhone",
+      "localizedDescription": "非官方开源中文版：用中文语音加屏幕共享控制已配对的 iPhone 点按滑动输入，需 iOS 27、需有 Skydive 权限的 ChatGPT 账号、需本机回环 VPN；共享时对方能看到整个屏幕，密码支付页面前先停止。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/lipanlp.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.30.0",
+          "buildVersion": "122",
+          "date": "2026-12-30T18:11:25Z",
+          "downloadURL": "https://github.com/lipanlp/SkyPhone-CN/releases/download/v0.30.0/SkyPhone-CN-0.30.0-122-external-unsigned.ipa",
+          "size": 21243081,
+          "minOSVersion": "27.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "OMNIOS",
+      "bundleIdentifier": "com.omnios.platform",
+      "developerName": "relatablestuff526-beep",
+      "subtitle": "六十八个离线模块合一",
+      "localizedDescription": "原生 SwiftUI 离线优先全能平台：68 个模块含生产力、安全保险库、财务、健康、地图、应急、开发工具、文件与计算器等，零接口密钥、无强制云服务，需 iOS 17。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/relatablestuff526-beep.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-30T17:54:41Z",
+          "downloadURL": "https://github.com/relatablestuff526-beep/OMNIOS/releases/download/v1.0.0/OMNIOS-unsigned.ipa",
+          "size": 3084018,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "柠萌转译",
+      "bundleIdentifier": "com.ningmeng.transcribe",
+      "developerName": "zhoupeng45",
+      "subtitle": "本地离线语音转文字",
+      "localizedDescription": "基于 tinyASR 的本地离线语音转译：实时转译、音频视频转写、时间戳记事，识别全程在本机、音频不上传，首次需联网下载引擎与模型、之后离线。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zhoupeng45.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-30T15:53:15Z",
+          "downloadURL": "https://github.com/zhoupeng45/ningmeng-transcribe/releases/download/v1.0.0/ningmeng-transcribe-1.0.0-unsigned.ipa",
+          "size": 47198157,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "PocketCraft",
+      "bundleIdentifier": "com.pocketcraft.launcher",
+      "developerName": "sss2443",
+      "subtitle": "MC 启动器实验版",
+      "localizedDescription": "从零写的 iOS Minecraft 启动器：实例库、版本解析、依赖下载与启动参数拼装都已完成；但 iOS 版 Java 运行时与图形层还没做完，现在还进不了游戏画面，先当实验版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/sss2443.png?size=256",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-30T10:32:31Z",
+          "downloadURL": "https://github.com/sss2443/PocketCraft/releases/download/v1.0.13/PocketCraft.ipa",
+          "size": 413573,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "CUKTECH 10 Ultra",
+      "bundleIdentifier": "com.cuktech.ultra.ios",
+      "developerName": "minhnh10x",
+      "subtitle": "酷态科10号充电器蓝牙控制",
+      "localizedDescription": "酷态科 10 号 Ultra 充电器（国行 AD1204U）的第三方蓝牙控制应用：实时总功率与四口电压电流功率、功率曲线、功率分配模式，首次需扫码登录小米账号取蓝牙令牌、之后离线直连。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/minhnh10x.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "buildVersion": "9",
+          "date": "2026-12-31T01:32:31Z",
+          "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.2.2/Cuktech10Ultra.ipa",
+          "size": 4154174,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Bluff Harbour",
+      "bundleIdentifier": "io.github.veigapunk.bluffharbour",
+      "developerName": "VeigaPunk",
+      "subtitle": "码头酒馆吹牛骰子游戏",
+      "localizedDescription": "吹牛骰子游戏：单机打一到五个电脑玩家可离线玩，也能开房间用链接或六位房间码邀朋友同桌，网页版与安卓版能一起玩，需 iOS 16。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/VeigaPunk.png?size=256",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "buildVersion": "8",
+          "date": "2026-12-30T21:08:21Z",
+          "downloadURL": "https://github.com/VeigaPunk/bluff-harbour-ios/releases/download/v1.2.1/bluff-harbour.ipa",
+          "size": 1730329,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Emberline",
+      "bundleIdentifier": "com.portcaligo.emberline.native",
+      "developerName": "1446525",
+      "subtitle": "原创开放世界犯罪游戏",
+      "localizedDescription": "原创开放世界犯罪游戏 Emberline 的 iPhone 版：虚构海港城市、原创剧情车辆地图与素材，不含 GTA 素材；原生重制版仍在开发中。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/1446525.png?size=256",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "buildVersion": "1",
+          "date": "2026-12-31T02:09:39Z",
+          "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.4.0/Emberline-native-unsigned.ipa",
+          "size": 21280546,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []
