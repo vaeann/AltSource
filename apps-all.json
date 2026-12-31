@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，422 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，431 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1832,6 +1832,44 @@
       ]
     },
     {
+      "name": "Bluff Harbour",
+      "bundleIdentifier": "io.github.veigapunk.bluffharbour",
+      "developerName": "VeigaPunk",
+      "subtitle": "码头酒馆吹牛骰子游戏",
+      "localizedDescription": "吹牛骰子游戏：单机打一到五个电脑玩家可离线玩，也能开房间用链接或六位房间码邀朋友同桌，网页版与安卓版能一起玩，需 iOS 16。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/VeigaPunk.png?size=256",
+      "tintColor": "#A52DBC",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-30T21:08:21Z",
+          "downloadURL": "https://github.com/VeigaPunk/bluff-harbour-ios/releases/download/v1.2.1/bluff-harbour.ipa",
+          "size": 1730329,
+          "localizedDescription": "Bluff Harbour 1.2.1 makes the iPhone and iPad app steadier. The game itself is the same as in 1.2.0.\n\n- If iOS closes the game's page to free memory while you are a guest at a table, the app opens the table's code again so you can take your seat back.\n- A floating or split keyboard on the iPad no longer pushes the game up.\n- When another app briefly uses the game's local address, your settings, record and unfinished table are kept and used again as soon as it is free.\n\n`bluff-harbour.ipa` is the iPhone and iPad version, for iOS 16.0 or later. Install it with SideStore, AltStore or Sideloadly, ",
+          "minOSVersion": "16.0",
+          "buildVersion": "8",
+          "buildNumber": "8"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-29T01:26:40Z",
+          "downloadURL": "https://github.com/VeigaPunk/bluff-harbour-ios/releases/download/v1.2.0/bluff-harbour.ipa",
+          "size": 1729474,
+          "localizedDescription": "## iPhone\n\n`bluff-harbour.ipa` is the iPhone and iPad version, for iOS 16.0 or later. Install it with SideStore, AltStore or Sideloadly, which sign it with your own Apple ID; with a free Apple ID it has to be refreshed every 7 days. It was tested on the iPhone simulator, not yet on a real iPhone.\n\nSHA-256: `daeeec72de2a25510709fc8984697af27fe61dcb2b55a9b4a8aab1af68dc0976`",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.1.2",
+          "date": "2026-12-06T16:51:49Z",
+          "downloadURL": "https://github.com/VeigaPunk/bluff-harbour-ios/releases/download/v1.1.2/bluff-harbour.ipa",
+          "size": 1725680,
+          "localizedDescription": "Bluff Harbour for iOS, version 1.1.2: liar's dice at a dockside tavern table, as a sideloadable app. Play solo against computer players, or open a lobby and invite friends by link or room code; they can sit at your table from the website (https://veigapunk.github.io/bluff-harbour-online/), the Android app or this app.\n\nThe iOS app skips 1.1.1: that build was never released, because its simulator tests caught the table redrawing its controls ten times a second. 1.1.2 fixes that on every platform, so this release brings the 1.1.1 changes too, and the iOS app is level again with the website and A",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "BookOrbit",
       "bundleIdentifier": "site.angelstudio.bookorbit",
       "developerName": "weststreetboy",
@@ -2587,6 +2625,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.7.14",
+          "date": "2026-12-31T02:37:54Z",
+          "downloadURL": "https://github.com/DDSRem-Dev/crossdesk-mobile/releases/download/v1.7.14/crossdesk-mobile-ios-arm64-unsigned-v1.7.14-20261231.ipa",
+          "size": 13943580,
+          "localizedDescription": "# CrossDesk Mobile v1.7.14\n\n## 📝 更新日志 / Changelog\n\n### Added — Upstream v1.7.14 & v1.7.14-1 Sync (All 5 Platforms + MiniRTC `6b7ea04c`)\n- **Standalone File Transfer, Wake-on-LAN & Remote Power Controls**:\n  - Added standalone file transfer entry on Desktop cards & DeskHub (with transfer rate, ETA, queued-file count, and direct clipboard attachment paste), Wake-on-LAN across Desktop, iOS, and Android, and Desktop remote reboot/shutdown for authorized Windows & Linux hosts.\n  - Updated `deps/submodules/minirtc` (`c2119825` → `6b7ea04c`) for improved file transfer pacing and recovery after networ",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.7.13",
           "date": "2026-12-23T22:10:00Z",
           "downloadURL": "https://github.com/DDSRem-Dev/crossdesk-mobile/releases/download/v1.7.13.9/crossdesk-mobile-ios-arm64-unsigned-v1.7.13-9-20261224.ipa",
@@ -2603,13 +2649,43 @@
           "size": 11766085,
           "localizedDescription": "# CrossDesk Mobile v1.7.12.2\n\n## 📝 更新日志 / Changelog\n\n### Fixed — Android Control Center Scrolling\n- **Eliminated 1 Hz Scroll Snap-Back in Control Center Drawer**: Stopped periodic `statisticsTick` / `service_status` privacy heartbeats from unconditionally rebuilding `UuNavAndControlCenter` and destroying its `ScrollView` / `HorizontalScrollView` every second.\n- **In-Place Updates & Scroll Offset Preservation**: Added state-signature diffing across host/video/resolution/privacy/microphone callbacks, in-place `TextView` updates for main drawer summaries and 1 Hz network telemetry rows, and `OnPr",
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "CUKTECH 10 Ultra",
+      "bundleIdentifier": "com.cuktech.ultra.ios",
+      "developerName": "minhnh10x",
+      "subtitle": "酷态科10号充电器蓝牙控制",
+      "localizedDescription": "酷态科 10 号 Ultra 充电器（国行 AD1204U）的第三方蓝牙控制应用：实时总功率与四口电压电流功率、功率曲线、功率分配模式，首次需扫码登录小米账号取蓝牙令牌、之后离线直连。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/minhnh10x.png?size=256",
+      "tintColor": "#B8A82C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-12-31T01:32:31Z",
+          "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.2.2/Cuktech10Ultra.ipa",
+          "size": 4154174,
+          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.2.1...v2.2.2",
+          "minOSVersion": "16.0",
+          "buildVersion": "9",
+          "buildNumber": "9"
         },
         {
-          "version": "1.7.10",
-          "date": "2026-12-12T06:31:35Z",
-          "downloadURL": "https://github.com/DDSRem-Dev/crossdesk-mobile/releases/download/v1.7.10/crossdesk-mobile-ios-arm64-unsigned-v1.7.10-20261212.ipa",
-          "size": 11344831,
-          "localizedDescription": "# CrossDesk Mobile v1.7.10\n\n## 📝 更新日志 / Changelog\n\n### Added — CrossDesk Mobile\n- **Adaptive Liquid Glass UI (Follow System / Light / Dark)**: Added manual appearance switching (`跟随系统` / `明亮` / `暗黑`) in Settings on both iOS and Android, with full Light + Dark Micro-Aurora Liquid Glass styling across Home, Recent Devices, Settings, Announcements, Privacy, Licenses, File Transfer, and Keymap Plan Library while preserving high-contrast dark glass for in-session video HUD overlays.\n- **Shared C++17 Session Engine (`libs/uu_session`)**: Unified cross-platform viewport math, 5-boolean gesture arbite",
+          "version": "2.2.1",
+          "date": "2026-12-31T01:06:34Z",
+          "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.2.1/Cuktech10Ultra.ipa",
+          "size": 4139649,
+          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.2.0...v2.2.1",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-12-31T00:23:25Z",
+          "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.2.0/Cuktech10Ultra.ipa",
+          "size": 4153329,
+          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.1.0...v2.2.0",
           "minOSVersion": "16.0"
         }
       ]
@@ -2624,6 +2700,14 @@
       "tintColor": "#2AACC9",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.0.40",
+          "date": "2026-12-31T02:35:57Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.40/CupO-X-v1.0.40-ios-unsigned.ipa",
+          "size": 17160326,
+          "localizedDescription": "## 本版更新（v1.0.40+41）\n\n- **网盘合集按季过滤**：展开夸克 / UC / 百度 / 115 分享合集后，自动识别详情页标题与目录/文件中的单季标记（如 `第五季`、`S05`、`Season 5`），过滤混入的其他季度并保留无季标兜底。\n- **多清晰度按画质分组**：同一集存在多版本时自动拆分为独立画质线路（`4K 2160P` / `1080P` / `720P` / `480P` / `MP4` / `MKV` / `原画`），单版本分享保持原样。\n- **边界与续播加固**：\n  - 优先按文件名解析集号，跳过父目录区间名（如 `S05E01-E08`、`EP01-24`、`全24集`）并避免 `WALL-E.2008` 等连字符片名误提集号；\n  - 区分综艺上下期/加更/衍生分部，保留同画质档内多音轨（国/粤语等）与 DV/HDR/SDR 多版本，重复来源去重优先保留带外挂字幕版本；\n  - 多线路续播定位优先锁定原 `routeIndex`，仅在原线路不匹配时跨线路回退。\n\n感谢 @pydsl43 贡献社区 PR #13！\n\n**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.39...v1.0.40",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.39",
           "date": "2026-12-30T15:33:41Z",
@@ -2640,14 +2724,6 @@
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.38/CupO-X-v1.0.38-ios-unsigned.ipa",
           "size": 17062134,
           "localizedDescription": "## 更新亮点\n\n- **iOS 新增原生 Apple AirPlay 投屏**：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。\n- **iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA**：声明标准 `NSBonjourServices` 并通过原生 `NetServiceBrowser` 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\n- **修复酒店 Wi-Fi 局域网发现盲区**：放行国内酒店常用的 `100.64.0.0/10` 物理 Wi-Fi 网卡，组播 `1.2s` 静默无响应自动触发单播兜底并在 `3.5s` 补扫规避首次权限弹窗竞态。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.37...v1.0.38",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.37",
-          "date": "2026-12-28T08:01:49Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
-          "size": 17045685,
-          "localizedDescription": "## 更新亮点\n\n- **修复 iOS 自签版 DLNA 投屏无法自动发现设备**：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。\n- **大幅提升手动输入 IP 投屏成功率**：输入投影仪或电视 IP 时优先直接向 `:1900` 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\n- **优化投屏弹窗提示**：清晰展示连接状态，并明确提示电视/投影仅需开启自带投屏或乐播/当贝等 DLNA 服务即可接收，无需安装 CupO-X。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.36...v1.0.37",
           "minOSVersion": "15.0"
         }
       ],
@@ -3667,6 +3743,44 @@
       ]
     },
     {
+      "name": "Emberline",
+      "bundleIdentifier": "com.portcaligo.emberline.native",
+      "developerName": "1446525",
+      "subtitle": "原创开放世界犯罪游戏",
+      "localizedDescription": "原创开放世界犯罪游戏 Emberline 的 iPhone 版：虚构海港城市、原创剧情车辆地图与素材，不含 GTA 素材；原生重制版仍在开发中。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/1446525.png?size=256",
+      "tintColor": "#B6AF2F",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-31T02:09:39Z",
+          "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.4.0/Emberline-native-unsigned.ipa",
+          "size": 21280546,
+          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `fe3f7ed23d2c1519a9a5bbf2e67deb890edcdf66`, produced by the `iOS Native` workflow (device IPA job).\n\nThis is the native rebuild (milestone 2): fixed 190-building city, 36 vehicles, 16 character models, 6 weapons, HDR renderer, PS5 touch controls.\n\n**This IPA is not code-signed.** It does not install on an iPhone as-is. Re-sign it with your own Apple developer certificate and provisioning profile first — see `docs/SIGNING.md`.\n\n- `Emberline-native-unsigned.ipa` — unsigned device build (arm64, iOS 17+)\n- `Embe",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "0.3.1",
+          "date": "2026-12-31T00:55:00Z",
+          "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.3.1/Emberline-native-unsigned.ipa",
+          "size": 21278153,
+          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `240829da2c3fbe3b5a0561782df0317a5ddd934a`, produced by the `iOS Native` workflow (device IPA job).\n\nThis is the native rebuild (milestone 2): fixed 190-building city, 36 vehicles, 16 character models, 6 weapons, HDR renderer, PS5 touch controls.\n\n**This IPA is not code-signed.** It does not install on an iPhone as-is. Re-sign it with your own Apple developer certificate and provisioning profile first — see `docs/SIGNING.md`.\n\n- `Emberline-native-unsigned.ipa` — unsigned device build (arm64, iOS 17+)\n- `Embe",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.3.0",
+          "date": "2026-12-31T00:26:36Z",
+          "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.3.0/Emberline-native-unsigned.ipa",
+          "size": 21272498,
+          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `99445c7889c7eaf551a818806e307cfccbdd324a`, produced by the `iOS Native` workflow (device IPA job).\n\nThis is the native rebuild (milestone 2): fixed 190-building city, 36 vehicles, 16 character models, 6 weapons, HDR renderer, PS5 touch controls.\n\n**This IPA is not code-signed.** It does not install on an iPhone as-is. Re-sign it with your own Apple developer certificate and provisioning profile first — see `docs/SIGNING.md`.\n\n- `Emberline-native-unsigned.ipa` — unsigned device build (arm64, iOS 17+)\n- `Embe",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "EmuPC",
       "bundleIdentifier": "io.github.emupc.EmuPC",
       "developerName": "EmuPC",
@@ -4537,6 +4651,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.4.1",
+          "date": "2026-12-31T01:49:22Z",
+          "downloadURL": "https://github.com/suakitsu/harvestbill/releases/download/v2.4.1/HarvestBill-unsigned.ipa",
+          "size": 549516,
+          "localizedDescription": "- 优化首页滚动、统计图动画与页面切换流畅度，降低后台耗电\n- 修复规则热更新默认地址、定时任务异常重复唤醒及切换账本闪空等已知问题\n- 加固安卓与 iOS 多人共享账本同步稳定性\n\n安装包说明：\n- Android：`harvestbill.apk` 直接覆盖安装即可，保留原有数据\n- iOS：`HarvestBill-unsigned.ipa`（iOS 17.0+，无签包需通过 SideStore / AltStore / Sideloadly 等工具自签安装）",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.4.0",
           "date": "2026-12-21T03:39:36Z",
           "downloadURL": "https://github.com/suakitsu/harvestbill/releases/download/v2.4.0/HarvestBill-unsigned.ipa",
@@ -4821,6 +4943,28 @@
       },
       "screenshots": [
         "https://raw.githubusercontent.com/pookjw/HermesEnabler/main/image.png"
+      ]
+    },
+    {
+      "name": "HeyDecrypt",
+      "bundleIdentifier": "com.dan1165.heydecrypt",
+      "developerName": "dan1165",
+      "subtitle": "本机解密自己拥有的应用",
+      "localizedDescription": "在本机把自己拥有的加密 IPA 去掉 FairPlay 与账号数据、存成干净 IPA，不用电脑、不用巨魔不用越狱，测试版；只用于自己拥有的应用，支持 iOS 16 至 27.3 RC。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/dan1165.png?size=256",
+      "tintColor": "#2E6DC6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-31T01:28:02Z",
+          "downloadURL": "https://github.com/dan1165/HeyDecrypt/releases/download/v1.0.0/HeyDecrypt-1.0.0-unsigned.ipa",
+          "size": 12284044,
+          "localizedDescription": "> **Beta:** HeyDecrypt is still in beta and will receive frequent updates. Features and behavior may change between releases.\n\n**Supported iOS:** 16.0 – 27.3 RC (the range supported by the hotd0g exploit). Newer iOS versions are not supported.\n\n**Tested on:** iPhone Air running iOS 27.2.1.\n\n## HeyDecrypt 1.0.0\n\nCommit: `c74f71d3eac4196a3259b5f377784541efd117a3`\n\nInitial release.\n\n- On-device FairPlay IPA decryption with an embedded Go/ipatool engine and Unicorn TCI\n- App Store search, purchased apps split into paid and free, and purchase history amounts\n- Native SwiftUI interface for iPhone on",
+          "minOSVersion": "16.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
       ]
     },
     {
@@ -8265,6 +8409,28 @@
       ]
     },
     {
+      "name": "OMNIOS",
+      "bundleIdentifier": "com.omnios.platform",
+      "developerName": "relatablestuff526-beep",
+      "subtitle": "六十八个离线模块合一",
+      "localizedDescription": "原生 SwiftUI 离线优先全能平台：68 个模块含生产力、安全保险库、财务、健康、地图、应急、开发工具、文件与计算器等，零接口密钥、无强制云服务，需 iOS 17。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/relatablestuff526-beep.png?size=256",
+      "tintColor": "#CBA62E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-30T17:54:41Z",
+          "downloadURL": "https://github.com/relatablestuff526-beep/OMNIOS/releases/download/v1.0.0/OMNIOS-unsigned.ipa",
+          "size": 3084018,
+          "localizedDescription": "## OMNIOS v1.0.0 — The Everything Platform\n\nNative **iOS 17+ / SwiftUI / SwiftData** offline-first command center integrating **68 divisions** (60 core + 8 expansion) with **0 API keys**, **0 external dependencies**, and **strict data-provenance labeling**.\n\n### Verified Build & Test Results\nBuilt, tested, and verified on GitHub Actions (`macos-15-intel`, XcodeGen, Release `arm64`, `CODE_SIGNING_ALLOWED=NO`) — [CI Run #52805171460](https://github.com/relatablestuff526-beep/OMNIOS/actions/runs/52805171460):\n- **Commit:** `201373773485b1f0f9bcfab24d5689db3c691e15`\n- **Unit / Calculation / Securi",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "Oni",
       "bundleIdentifier": "local.wave.player",
       "developerName": "D4SuCE",
@@ -9313,6 +9479,34 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "PocketCraft",
+      "bundleIdentifier": "com.pocketcraft.launcher",
+      "developerName": "sss2443",
+      "subtitle": "MC 启动器实验版",
+      "localizedDescription": "从零写的 iOS Minecraft 启动器：实例库、版本解析、依赖下载与启动参数拼装都已完成；但 iOS 版 Java 运行时与图形层还没做完，现在还进不了游戏画面，先当实验版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/sss2443.png?size=256",
+      "tintColor": "#CA8B25",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.13",
+          "date": "2026-12-30T10:32:31Z",
+          "downloadURL": "https://github.com/sss2443/PocketCraft/releases/download/v1.0.13/PocketCraft.ipa",
+          "size": 413573,
+          "localizedDescription": "未签名 IPA，用 SideStore / AltStore / Sideloadly 自签后安装。\n系统要求：iOS 15+，ARM64 设备。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.12",
+          "date": "2026-12-30T10:24:22Z",
+          "downloadURL": "https://github.com/sss2443/PocketCraft/releases/download/v1.0.12/PocketCraft.ipa",
+          "size": 413573,
+          "localizedDescription": "未签名 IPA，用 SideStore / AltStore / Sideloadly 自签后安装。\n系统要求：iOS 15+，ARM64 设备。",
+          "minOSVersion": "15.0"
+        }
+      ]
     },
     {
       "name": "PojavLauncher",
@@ -10682,6 +10876,28 @@
           "size": 16194589,
           "minOSVersion": "27.0",
           "buildNumber": "76"
+        }
+      ]
+    },
+    {
+      "name": "SkyPhone CN",
+      "bundleIdentifier": "com.example.skyphone.cn",
+      "developerName": "lipanlp",
+      "subtitle": "中文语音控制 iPhone",
+      "localizedDescription": "非官方开源中文版：用中文语音加屏幕共享控制已配对的 iPhone 点按滑动输入，需 iOS 27、需有 Skydive 权限的 ChatGPT 账号、需本机回环 VPN；共享时对方能看到整个屏幕，密码支付页面前先停止。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/lipanlp.png?size=256",
+      "tintColor": "#4FC926",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.30.0",
+          "date": "2026-12-30T18:11:25Z",
+          "downloadURL": "https://github.com/lipanlp/SkyPhone-CN/releases/download/v0.30.0/SkyPhone-CN-0.30.0-122-external-unsigned.ipa",
+          "size": 21243081,
+          "localizedDescription": "## 下载与安装\n\n下载下方 **Assets** 中的 `SkyPhone-CN-0.30.0-122-external-unsigned.ipa`。两个 **Source code** 压缩包仅供开发者下载源码。\n\n- 适用于 **iOS 27.0 及以上的 arm64 真机**。IPA 未签名，需要使用自己的 Apple 开发团队签名后安装。\n- 自签时请保留主应用和 `SkydiveActivity.appex` 实时活动扩展。若修改主应用标识，请同步修改扩展标识，使其以新主应用标识开头并保留 `.activity` 后缀。后台任务标识也要与新主应用标识一致，详见[签名说明](https://github.com/lipanlp/SkyPhone-CN/blob/v0.30.0/Docs/setup.md#install)。\n- 此包使用 **external 外部回环**。请先用支持回环的 VPN 将 `10.7.0.1` 指回本机。使用 Clash Mi 时，可参照 [README](https://github.com/lipanlp/SkyPhone-CN/blob/v0.30.0/README.md) 合并设置，保留已有分流规则。只添加 DIRECT 规则无法实现回环。\n- 打开「设置 → 手机控制」，按提示完成本地网络授权、开发者模式和配对。实时会话需要具备 S",
+          "minOSVersion": "27.0",
+          "buildVersion": "122",
+          "buildNumber": "122"
         }
       ]
     },
@@ -13947,6 +14163,28 @@
       ]
     },
     {
+      "name": "柠萌转译",
+      "bundleIdentifier": "com.ningmeng.transcribe",
+      "developerName": "zhoupeng45",
+      "subtitle": "本地离线语音转文字",
+      "localizedDescription": "基于 tinyASR 的本地离线语音转译：实时转译、音频视频转写、时间戳记事，识别全程在本机、音频不上传，首次需联网下载引擎与模型、之后离线。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zhoupeng45.png?size=256",
+      "tintColor": "#36CE25",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-30T15:53:15Z",
+          "downloadURL": "https://github.com/zhoupeng45/ningmeng-transcribe/releases/download/v1.0.0/ningmeng-transcribe-1.0.0-unsigned.ipa",
+          "size": 47198157,
+          "localizedDescription": "内置 tinyASR 引擎与中文模型，首次使用无需联网。飞牛应用中心 → 手动安装，安装时选择存储目录。",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "栖核 CoreNest",
       "bundleIdentifier": "org.corenest.app",
       "developerName": "awe0io",
@@ -14243,6 +14481,34 @@
           "size": 1490631,
           "localizedDescription": "未签名 IPA，SideStore / AltStore 自签安装。最低 iOS 18.4。",
           "minOSVersion": "18.4"
+        }
+      ]
+    },
+    {
+      "name": "石化易电",
+      "bundleIdentifier": "com.sinopec.yidian.app",
+      "developerName": "aapacee",
+      "subtitle": "中石化充电界面第三方复刻",
+      "localizedDescription": "参照易捷加油小程序石化易电充电界面做的 SwiftUI 第三方复刻（非官方）：真实定位、地图站点、摄像头扫码、微信登录入口；充电接口不是公开 API，未配置自有后端时为演示模式、不能真实启停充电，需 iOS 27。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/aapacee.png?size=256",
+      "tintColor": "#BC294B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-31T02:16:01Z",
+          "downloadURL": "https://github.com/aapacee/ShihuaYidian-iOS/releases/download/v2.0.0/ShihuaYidian-unsigned.ipa",
+          "size": 1059945,
+          "localizedDescription": "## 石化易电 iOS v2.0.0（iOS 27.0 SDK 构建）\n\n- **构建环境**：GitHub Actions xcode-27 镜像，Xcode 27.0 + iphoneos27.0 SDK，最低支持 iOS 27.0。\n- **真实定位**：CoreLocation 使用期间定位 + 反查城市；站点按真实经纬度计算距离并排序，MapKit 真实地图显示用户位置与站点标注，导航跳转系统地图。\n- **真实摄像头扫码**：AVCaptureSession 实时识别充电桩二维码，支持手电筒、重新扫描、终端编号手动录入、权限引导。\n- **微信原生登录**：SPM 集成 WechatOpenSDK，SendAuthReq 直接拉起手机微信，回调 code 交由自有后端换取用户信息；登录后自动同步小程序绑定过的车辆；需在 AppConfig 与 project.yml 填入开放平台 AppID 与 Universal Link。\n- **真实接口适配器**：站点 / 充电启停 / 状态 / 微信 code 换取登录态均有可配置后端接口；未配置时界面明确标注「演示模式」，不伪造成功。\n- **安装说明**：本 IPA 为 **未签名** 包；微信登录与 Universal Link 回调需要正式签名 + 开放平台审核通过的移动应用。\n- **直接下载**：点击下方 Shih",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-30T16:21:36Z",
+          "downloadURL": "https://github.com/aapacee/ShihuaYidian-iOS/releases/download/v1.0.0/ShihuaYidian-unsigned.ipa",
+          "size": 675467,
+          "localizedDescription": "## 石化易电 iOS v1.0.0（iOS 27.0 SDK 构建）\n\n- **构建环境**：GitHub Actions xcode-27 镜像，Xcode 27.0 + iphoneos27.0 SDK，最低支持 iOS 27.0。\n- **界面参考**：易捷加油小程序「石化易电」——附近充电站（距离较近 / 空闲较多 / 推荐站点 / 常用站点）、地图模式、站点详情与分时电价、扫码充电与充电中、订单 / 卡券中心弹层 / 我的；底栏仅首页 / 订单 / 我的。\n- **安装说明**：本 IPA 为 **未签名** 包，无法直接通过 App Store 或普通方式安装；请使用 AltStore / Sideloadly / 企业证书重签名后安装。\n- **直接下载**：点击下方 ShihuaYidian-unsigned.ipa。",
+          "minOSVersion": "27.0"
         }
       ]
     },
