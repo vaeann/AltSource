@@ -1622,5 +1622,13 @@
   "com.portcaligo.emberline.native": {
     "subtitle": "原创开放世界犯罪游戏",
     "description": "原创开放世界犯罪游戏 Emberline 的 iPhone 版：虚构海港城市、原创剧情车辆地图与素材，不含 GTA 素材；原生重制版仍在开发中。未签名 IPA，需签名后安装。"
+  },
+  "com.jerkgram.ios": {
+    "subtitle": "Telegram 第三方客户端",
+    "description": "独立的 Telegram 第三方客户端（非官方）：本地聊天文件夹、消息编辑历史、可选备份加密、歌词同步与聊天导出；此构建没有推送通知，可与官方 Telegram 并存收提醒。未签名 IPA，需签名后安装。"
+  },
+  "com.roooot.lara": {
+    "subtitle": "内核读写系统定制工具箱",
+    "description": "基于 ANE F2 内核读写链的系统定制工具箱，面向 iOS 27.0 至 27.2.1 的侧载 iPhone，实验性安全研究项目；使用前请确认机型与系统在支持范围内，主力机谨慎尝试。未签名 IPA，需签名后安装。"
   }
 }
