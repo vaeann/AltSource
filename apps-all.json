@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，432 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，441 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -195,6 +195,44 @@
           "size": 30207728,
           "localizedDescription": "Hey everyone! I present to you AetherPS4 v1.0.0!\r\n\r\n## Requirements\r\nHere's what you'll need to get the app working\r\n- StikDebug\r\n- Preferred Sideloading tool\r\n- iOS/iPadOS (26+)\r\n## Setup\r\nFirst, meet all requirements. Then, sideload the app onto your preferred device. Open ```StikDebug``` and hold click onto the application, you will see a context menu and you must press ```Assign Script```. When the menu shows up press ```universal.js```, this is required or it will NOT work. Then, open the app. Import your .pkg file of the game (must be .pkg, extracted will not work as of right now). When ",
           "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "AgentHub",
+      "bundleIdentifier": "com.agenthub.ios",
+      "developerName": "qdgeorgiev-cpu",
+      "subtitle": "多 AI 助手聚合对比",
+      "localizedDescription": "原生 SwiftUI AI 聚合与多窗对比：一问多答分屏广播、原生三协议流式对话、自己填密钥存本机钥匙串，专为免费 Apple ID 自签优化，需 iOS 16。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/qdgeorgiev-cpu.png?size=256",
+      "tintColor": "#D632C8",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2027-01-01T00:55:52Z",
+          "downloadURL": "https://github.com/qdgeorgiev-cpu/AgentHub/releases/download/v2.2.0-b7/AgentHub-unsigned.ipa",
+          "size": 2759304,
+          "localizedDescription": "fix(cue): use local TextRead enum instead of Result<String?, String>",
+          "minOSVersion": "16.0",
+          "buildVersion": "7",
+          "buildNumber": "7"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2027-01-01T00:34:57Z",
+          "downloadURL": "https://github.com/qdgeorgiev-cpu/AgentHub/releases/download/v2.1.0-b6/AgentHub-unsigned.ipa",
+          "size": 2732525,
+          "localizedDescription": "feat(v2.1.0): add pure-Swift Muse Noise XX native chat protocol and remove Pickle preset",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2027-01-01T00:18:27Z",
+          "downloadURL": "https://github.com/qdgeorgiev-cpu/AgentHub/releases/download/v2.0.0-b5/AgentHub-unsigned.ipa",
+          "size": 2631319,
+          "localizedDescription": "ci: add optional macOS runner selector for workflow_dispatch",
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -4130,6 +4168,44 @@
           "size": 245993,
           "minOSVersion": "16.0",
           "buildNumber": "1"
+        }
+      ]
+    },
+    {
+      "name": "FitFace",
+      "bundleIdentifier": "dev.fitface.ios.rw3a.standalone",
+      "developerName": "mrdeegital",
+      "subtitle": "红米手表表盘管理",
+      "localizedDescription": "Redmi Watch 第三方伴侣：蓝牙管理自定义表盘、本地表盘库导入预览、通知导航提醒，实测基于红米手表 3 Active，适配 3/4/5 家族。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/mrdeegital.png?size=256",
+      "tintColor": "#5E23BC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-12-31T04:16:59Z",
+          "downloadURL": "https://github.com/mrdeegital/fitface-ios-rw3a/releases/download/v2.2.1/FitFace-iOS.ipa",
+          "size": 993388,
+          "localizedDescription": "# FitFace Live v2.2.1 (Build 7) — Rollback Jalur Install RW3A + Notif Navigasi Maps (ANCS)\n\nTarget perangkat: **Redmi Watch 3 Active (`M2235W1`, FW 2.7.92, 240×280)**, iPhone non-jailbreak, instalasi via **SideStore / LiveContainer** (unsigned ARM64 IPA, bundle ID `dev.fitface.ios.rw3a.standalone`, 1 App ID, 0 paid entitlements).\n\n## Perbaikan Utama (Rollback Jalur Install ke Perilaku Terbukti Work)\n\n1. **Perbaikan Regresi Parser CMD 4:4 (`installStatus=255`):**\n   - Mengembalikan parser respons `CMD 4:4` dari v2.0.2 yang sempat tertimpa saat rilis v2.1.0 dan terbawa ke v2.2.0.\n   - Parser kin",
+          "minOSVersion": "16.0",
+          "buildVersion": "7",
+          "buildNumber": "7"
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-12-29T05:41:47Z",
+          "downloadURL": "https://github.com/mrdeegital/fitface-ios-rw3a/releases/download/v2.2.0/FitFace-iOS.ipa",
+          "size": 911623,
+          "localizedDescription": "FitFace + Live Navigation ANCS test + Auto Screen Wake bundled faces\n\n**Full Changelog**: https://github.com/mrdeegital/fitface-ios-rw3a/compare/v2.1.0...v2.2.0\n\n**Full Changelog**: https://github.com/mrdeegital/fitface-ios-rw3a/compare/v2.1.0...v2.2.0",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-12-25T09:01:37Z",
+          "downloadURL": "https://github.com/mrdeegital/fitface-ios-rw3a/releases/download/v2.1.0/FitFace-iOS.ipa",
+          "size": 911623,
+          "localizedDescription": "Standalone direct-BLE watch face manager for Redmi Watch 3 Active, bundled Hello Kitty + TVA Loki v4/v5 faces, sample watch faces pack attached.\r\n\r\n**Full Changelog**: https://github.com/mrdeegital/fitface-ios-rw3a/compare/v2.0.2...v2.1.0",
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -8987,6 +9063,28 @@
       ]
     },
     {
+      "name": "Pi Web",
+      "bundleIdentifier": "io.piweb.ios",
+      "developerName": "ttwyce",
+      "subtitle": "手机打开电脑 Pi Web",
+      "localizedDescription": "Pi Web 的非官方 iOS 移植版：扫码一次就能在外网打开家里电脑上的 Pi Web，无需账号、VPN 与 HTTPS 设置，需电脑端最新版配合、需 iOS 16。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ttwyce.png?size=256",
+      "tintColor": "#772CC8",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-31T06:39:32Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/ttwyce/pi-web-ios/releases/download/ios-latest/pi-web-ios.ipa",
+          "size": 8000745,
+          "minOSVersion": "16.0",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "PicaComic",
       "bundleIdentifier": "com.github.pacalini.picaComic",
       "developerName": "ccbkv",
@@ -9675,6 +9773,28 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Polaris/images/main.webp"
+      ]
+    },
+    {
+      "name": "Possum Pilot",
+      "bundleIdentifier": "io.github.possumpilot.app",
+      "developerName": "monderichi",
+      "subtitle": "iPad 无人机地面站",
+      "localizedDescription": "ArduPilot 开源 iPad 地面站：实时地图飞行、任务规划、校准设置与参数修改，支持 Wi-Fi、ExpressLRS、蓝牙与 VPN 内 4G；能解锁电机，首次测试请拆桨。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/monderichi.png?size=256",
+      "tintColor": "#2C32CC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-31T20:34:39Z",
+          "downloadURL": "https://github.com/monderichi/possum-ipad-ground-control/releases/download/v1.0.0-build202612311842/PossumPilot-iPad-Sideloadly.ipa",
+          "size": 6698805,
+          "localizedDescription": "First public version: free and open source under the GPLv3. Install it with Sideloadly, see INSTALL.md, and renew it every 7 days. Tested on a real drone and with simulated vehicles; take the propellers off for your first tests. You fly at your own risk.",
+          "minOSVersion": "16.0",
+          "buildVersion": "202612311842",
+          "buildNumber": "202612311842"
+        }
       ]
     },
     {
@@ -11449,6 +11569,28 @@
           "size": 6554669,
           "localizedDescription": "StreamLink 20.82.6",
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Sung",
+      "bundleIdentifier": "ir.helboycoder.sung",
+      "developerName": "HELBOYCODER",
+      "subtitle": "本地与服务器音乐播放器",
+      "localizedDescription": "Sung 的非官方 iPhone 移植版：本地文件、Navidrome/Subsonic 服务器与 YouTube Music，同步歌词、星级评分、智能歌单，需 iOS 16。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/HELBOYCODER.png?size=256",
+      "tintColor": "#2FB660",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-30T11:53:45Z",
+          "downloadURL": "https://github.com/HELBOYCODER/Sung-iOS/releases/download/v1.1.0/Sung-iOS-unsigned.ipa",
+          "size": 1362250,
+          "localizedDescription": "# Sung-iOS v1.1.0 — native iOS port of Sung (unsigned IPA)\n\nAligned with upstream **Sung v1.1.0** (`yappologistic/Sung`, 28 December 2026), MIT License.\n\n## Highlights\n\n- **Native SwiftUI + AVFoundation + MediaPlayer** iPhone app (iOS 16+), built unsigned by GitHub Actions on `macos-latest` and attached here as `Sung-iOS-unsigned.ipa`.\n- **Sources**\n  - Local files (mp3, m4a, flac, wav, aac) with metadata and embedded cover art, copied into `Documents/Sung/Audio`.\n  - Navidrome / Subsonic REST client with salted MD5 token auth: ping, getAlbumList2, getAlbum, search3, getRandomSongs, stream, ge",
+          "minOSVersion": "16.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
         }
       ]
     },
@@ -13442,6 +13584,28 @@
       ]
     },
     {
+      "name": "儿童读物播放器",
+      "bundleIdentifier": "com.kidsaudioplayer.app",
+      "developerName": "Mimosass",
+      "subtitle": "儿童读物播放",
+      "localizedDescription": "儿童读物播放器 iOS 未签名版，beta 版，需 iOS 26。需签名后安装。",
+      "iconURL": "https://github.com/Mimosass.png?size=256",
+      "tintColor": "#27D7D4",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.78",
+          "buildVersion": "78",
+          "date": "2026-12-31T07:47:17Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/Mimosass/KidsAudioPlayer-Feed/releases/download/beta78/KidsAudioPlayer-iOS-beta78.ipa",
+          "size": 4536641,
+          "minOSVersion": "26.0",
+          "buildNumber": "78"
+        }
+      ]
+    },
+    {
       "name": "再漫画X",
       "bundleIdentifier": "io.github.funkeyyou.zaix",
       "developerName": "funkeyyou",
@@ -13635,6 +13799,28 @@
           "downloadURL": "https://github.com/yiqun07/hawei-toolbox-ios/releases/download/v2.15.2-beta.29/Hawei-iOS-2.15.2-29-unsigned.ipa",
           "size": 6902273,
           "localizedDescription": "适用于 iOS / iPadOS 17 及以上。请下载 Assets 中的未签名 IPA，核对 SHA-256 后自行签名。\n\n测试版连接正式社区。投票、发送消息、发布公告和注销账号会产生真实影响。课堂提前选答后，老师发题约 10 秒后将尝试提交，倒计时中可取消。签到请按老师要求使用有效二维码。\n\n本次验证使用本地模拟数据，未用真实账号进行注销、公告发布、课堂签到或交卷。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "塔台 Tower",
+      "bundleIdentifier": "com.jzb.tower",
+      "developerName": "ab9733",
+      "subtitle": "订阅与节点一处打理",
+      "localizedDescription": "第三方构建版（上游 pengchujin/tower）：集中管理机场订阅与自有节点、流量与到期提醒、选分流规则，一键导入 Surge、Stash、Shadowrocket 等常用客户端，需 iOS 17。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ab9733.png?size=256",
+      "tintColor": "#C53429",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.34",
+          "date": "2027-01-01T01:52:04Z",
+          "downloadURL": "https://github.com/ab9733/tower/releases/download/build-1.0.34-90/Tower-1.0.34-90-unsigned.ipa",
+          "size": 21020725,
+          "buildVersion": "90",
+          "buildNumber": "90",
+          "localizedDescription": "Unsigned IPA built by GitHub Actions (macos-26 / Xcode 26) from main @ 7ca3711 (upstream pengchujin/tower efedf1e, 44 new commits since 1.0.34 build 84). Build run: https://github.com/ab9733/tower/actions/runs/53071190471\n\nNot code-signed: install via AltStore / SideStore / Sideloadly re-signing, or sign with your own certificate. Bundle: com.jzb.tower, min iOS 17.0. Display name is Tower (renamed from 塔台 for sideload App ID registration).\n\nSHA256: 60c553f5ecf3783ea43aca6b73f2b5091d6e1824935a76d0f102bdd1ef346254",
           "minOSVersion": "17.0"
         }
       ]
@@ -14129,6 +14315,36 @@
       ]
     },
     {
+      "name": "易能签 EnSIgn",
+      "bundleIdentifier": "cn.yhios.app",
+      "developerName": "cc158999",
+      "subtitle": "本机签名与文件管理",
+      "localizedDescription": "运行在 iPhone 和 iPad 上的本地签名与文件管理工具：导入自有证书、管理 IPA、修改应用信息、签名和安装，支持插件注入与软件源；作者已宣布停止维护，在线服务不保证持续可用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/cc158999.png?size=256",
+      "tintColor": "#2BD848",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.1.5",
+          "date": "2026-08-09T15:48:20Z",
+          "downloadURL": "https://github.com/cc158999/EnSign/releases/download/2.1.5/ESign-2.1.5.1.ipa",
+          "size": 15576147,
+          "localizedDescription": "## 更新内容 / What's New\r\n\r\n- 新增「钥匙串隔离」功能，防止多开应用的数据共享。  \r\n  Added Keychain Isolation to prevent cloned apps from sharing data.\r\n\r\n- 优化灵动岛与锁屏实时活动，任务完成后可快速安装或继续签名。  \r\n  Improved Dynamic Island and Lock Screen Live Activities, with quick install or sign actions after task completion.\r\n\r\n- 修复灵动岛完成按钮无响应及页面无法正常打开的问题。  \r\n  Fixed unresponsive Live Activity completion buttons and pages failing to open correctly.\r\n\r\n- 提升后台下载的稳定性。  \r\n  Improved the reliability of background downloads.\r\n\r\n- 优化软件源入口、页面布局和操作流程。  \r\n  Refined source navigation, page layouts, and workflows.\r\n\r\n- 调整部分图标、按钮文案及翻译。  \r\n  Updated select",
+          "minOSVersion": "16.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "2.1.3",
+          "date": "2026-08-04T06:34:32Z",
+          "downloadURL": "https://github.com/cc158999/EnSign/releases/download/v2.1.3/-2.1.3.1.ipa",
+          "size": 15533719,
+          "localizedDescription": "## 下载 / Download\r\n\r\n| 文件 | 说明 |\r\n|---|---|\r\n| `EnSIgn_2.1.3.ipa` | 未签名原包，需自行签名安装 |\r\n\r\n也可以直接从 [www.enqapp.com/install](https://www.enqapp.com/install) 在线签名安装。\r\n\r\n📖 [使用文档](https://github.com/cc158999/EnSign) · [快速上手](https://github.com/cc158999/EnSign/blob/main/docs/getting-started.md) · [常见问题](https://github.com/cc158999/EnSign/blob/main/docs/faq.md)\r\n\r\n---\r\n\r\n## 本次更新\r\n\r\n### 新功能\r\n- **文件管理器支持更多解压格式** —— 新增 `tar` / `gz` / `xz` / `bz2` / `lzma` / `7z`，IPA 与 TIPA 也能直接解开\r\n- **软件源可下载非 IPA 文件** —— dylib / deb / framework 自动落进 Tweaks 目录，并标记已下载\r\n- **插件页支持从应用内文件管理器选择** —— 不用再绕一圈从外部分享导入\r\n- **关于页重做** —— 补齐",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "星坞 StarDock",
       "bundleIdentifier": "com.mystar.htmlshell",
       "developerName": "xiaoyuzhou21",
@@ -14161,6 +14377,28 @@
           "size": 1059171,
           "localizedDescription": "## 星坞 StarDock v3.25.1 常规更新\n\n- 精选已导入状态（三端）：对账只认 catalogId/appId/manifestId 等包标识，不再按配置名猜测；已导入显示真实已装版本，确认前保持待确认，桌面定时对账不再误删待确认状态。\n- 更新检查（三端）：竞速封顶时若仍有线路未落定，只提示「暂未发现更新（部分线路未响应）」，不再假报已是最新版；版本解析改为严格整串校验，未来日期的 stale 缓存与优选线路不再采信。\n- 目录竞速（三端）：serial 与 updatedAt 统一量纲比较，宽限改为封顶等待落定，旧目录不再胜过新目录；目录页消息增加来源校验，焦点环、高对比与强制色样式补齐（完整浅色主题未做）。\n- ZIP 与权限安全：三端压缩比上限与空 ZIP 明确拒绝；桌面校验中央目录/本地头一致性，Android 规范化重复路径，iOS 拒绝预置符号链接父级并检查写入关闭结果；权限记录缺失或损坏时回退零权限，不再静默扩权（显式确认过的未声明内容仍保留基线，损坏记录重新导入可恢复声明）。\n- 深链与导入：确认界面明示 HTTP/HTTPS 与明文风险；重定向跳入本机/局域网或由 HTTPS 降级 HTTP 时拒绝（iOS 为导入前复核最终目标）；桌面首屏主入口可直接选 ZIP/.stardock 并走包导入确认，iOS 权限/导入弹窗改走 modal queu",
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "星境对话",
+      "bundleIdentifier": "com.fovenra.app",
+      "developerName": "huyuanjia201028hjk-eng",
+      "subtitle": "多模型 AI 对话原生版",
+      "localizedDescription": "原生 SwiftUI 多模型对话应用：预置 OpenAI、DeepSeek、Anthropic、Google 等协议，自己填模型密钥、只存手机本地、请求直连厂商。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/huyuanjia201028hjk-eng.png?size=256",
+      "tintColor": "#264CC9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "16",
+          "date": "2026-12-31T08:13:18Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/huyuanjia201028hjk-eng/xingjing-ios/releases/download/latest/FovenraApp.ipa",
+          "size": 2314749,
+          "minOSVersion": "16.4",
+          "buildNumber": "16"
         }
       ]
     },
