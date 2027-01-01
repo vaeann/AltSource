@@ -3749,6 +3749,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "0.7.0",
+          "date": "2026-12-31T20:51:43Z",
+          "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.7.0/Emberline-native-unsigned.ipa",
+          "size": 94745634,
+          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `9a988a3323af6bf3ec34f565236498be71a745db`.\n\nIncludes the latest native graphics work (MetalFX temporal denoised upscaler, MetalFX frame interpolation with in-order pacing, 1080p output cap with 720p internal render, simplified Graphics settings) and the latest web game sources (14 km Port Caligo, enterable buildings, shops, street life, and stairs/elevators/upper floors).\n\n**This IPA is not code-signed.** It does not install on an iPhone as-is. Re-sign it with your own Apple developer certificate and provis",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.6.0",
           "date": "2026-12-31T06:47:20Z",
           "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.6.0/Emberline-native-unsigned.ipa",
@@ -3762,14 +3770,6 @@
           "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.5.2/Emberline-native-unsigned.ipa",
           "size": 94682606,
           "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `27fe6c10720913c3ba95ee40d2907cda13063fdf`, produced by the `iOS Native` workflow (device IPA job).\n\nThis is the native rebuild (milestone 2): fixed 190-building city, 36 vehicles, 16 character models, 6 weapons, HDR renderer, PS5 touch controls.\n\n**This IPA is not code-signed.** It does not install on an iPhone as-is. Re-sign it with your own Apple developer certificate and provisioning profile first — see `docs/SIGNING.md`.\n\n- `Emberline-native-unsigned.ipa` — unsigned device build (arm64, iOS 17+)\n- `Embe",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.5.1",
-          "date": "2026-12-31T04:55:50Z",
-          "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.5.1/Emberline-native-unsigned.ipa",
-          "size": 94681496,
-          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `a6966642bbbdf73732adefc868d6255047f70ea5`, produced by the `iOS Native` workflow (device IPA job).\n\nThis is the native rebuild (milestone 2): fixed 190-building city, 36 vehicles, 16 character models, 6 weapons, HDR renderer, PS5 touch controls.\n\n**This IPA is not code-signed.** It does not install on an iPhone as-is. Re-sign it with your own Apple developer certificate and provisioning profile first — see `docs/SIGNING.md`.\n\n- `Emberline-native-unsigned.ipa` — unsigned device build (arm64, iOS 17+)\n- `Embe",
           "minOSVersion": "17.0"
         }
       ]
@@ -3866,7 +3866,9 @@
           "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.11-build.78/ePhone-2.2.11-adhoc.ipa",
           "size": 89265108,
           "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.11, build 78.\n\n- **File:** `ePhone-2.2.11-adhoc.ipa` (89,265,108 bytes)\n- **SHA-256:** `ae05cddfaeffd49c0da9935738eaf391cd6d59cffdd7fb4c5da64c6b4885c2d6`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.11\n\nVersion 2.2.11 adds memory, large-write and iOS 27 repeat-boot fixes for the problems that stopped",
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "buildVersion": "78",
+          "buildNumber": "78"
         },
         {
           "version": "2.2.10",
@@ -3874,9 +3876,7 @@
           "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.10-build.77/ePhone-2.2.10-adhoc.ipa",
           "size": 63332640,
           "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.10, build 77.\n\n- **File:** `ePhone-2.2.10-adhoc.ipa` (63,332,640 bytes)\n- **SHA-256:** `0d2450bef9696ebcb78298659a27d20602f671a71fdd7e5cd43d816638313b32`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.10\n\nVersion 2.2.10 gives ePhone and the docs a bigger app icon with no white space around it.\n\n- **App",
-          "minOSVersion": "15.0",
-          "buildVersion": "77",
-          "buildNumber": "77"
+          "minOSVersion": "15.0"
         },
         {
           "version": "2.2.9",
@@ -4885,7 +4885,9 @@
           "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.20.0/HentaiPark-0.20.0-109-ios-arm64-unsigned.ipa",
           "size": 23413798,
           "localizedDescription": "## 中文\n\n### 新功能\n\n- 在设置页搜索功能名称，点击结果即可跳到对应设置。\n- Apple、Windows 和 Linux 可在设置中检查软件更新，下载适用的安装包。Windows 便携版更新会保留数据目录，macOS 新增 PKG 安装包。\n- Web 可提醒软件和插件更新。管理员配置宿主机升级任务后，可从网页发起升级，服务会暂停并备份数据。\n- Android 和 Apple 设备可批量检测所选站点，按结果筛选并手动停用。Apple 设备也可以从仓库批量审阅和安装站点。\n- 点击短视频卡片即可从所选视频开始播放。默认循环当前视频，打开“自动连播”后按列表顺序播放。短剧支持上下滑动切集。\n- Linux 阅读器支持章内搜索、分页翻阅和从当前位置朗读，在线阅读和离线阅读都能从目录切章。\n- Web 服务端可在“隐私与安全”中设置实例账号和密码，在“网络”中调整代理、自定义 DoH 和内网模型访问权限。\n\n### 改进\n\n- Web 端从下载列表打开作品时，可在已下载的章节间切换，查看离线字幕并从上次的位置继续播放。\n- Windows 和 Linux 可调整双击快进或快退的秒数和长按播放倍速。Windows 支持在图文详情中连续浏览图片和视频。\n- 双页阅读漫画时，宽页可以独占一屏。Apple、Windows 和 Linux 的本地漫画阅读也支持双页显示。\n- Windo",
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "buildVersion": "109",
+          "buildNumber": "109"
         },
         {
           "version": "0.19.2",
@@ -4955,6 +4957,14 @@
       "tintColor": "#2E6DC6",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2027-01-01T01:38:04Z",
+          "downloadURL": "https://github.com/dan1165/HeyDecrypt/releases/download/v1.2.0/HeyDecrypt-1.2.0-unsigned.ipa",
+          "size": 14174664,
+          "localizedDescription": "- Added live download size, speed, ETA and progress for App Store and TestFlight jobs.\n- Added app sizes in App Store search, Top Free, Top Paid, Top Grossing, Purchased and TestFlight lists.\n- Fixed older version names in the version picker.\n- Fixed TestFlight unavailable apps and cleaned up download errors.\n- Fixed purchase history parsing when Apple returns empty values.\n- Added redacted diagnostics, shareable logs and better failure details.\n- Added readable Markdown release notes.\n- Made release notes show only the current version changes.\n- Removed the unversioned IPA from release downlo",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-31T18:51:06Z",
@@ -5689,6 +5699,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.3.3",
+          "date": "2027-01-01T01:02:58Z",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
+          "size": 9114737,
+          "localizedDescription": "Sorry everyone for the wait, but this build fixes multiple apple auth and anisette issues.",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.3.2",
           "date": "2026-12-16T03:06:50Z",
           "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
@@ -5702,14 +5720,6 @@
           "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
           "size": 4562979,
           "localizedDescription": "Hey everyone,\r\nSorry for not working on or updating this app in a while, but this release fixes the -80045 sign in issue and other bugs!",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-09-13T03:52:20Z",
-          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.0/iRAM-Plus.ipa",
-          "size": 4556375,
-          "localizedDescription": "- **Fixed login**: Fix GSA authentication & login\r\n- **Dual Entitlements System**: Now supports both Increased Memory Limit and Extended Virtual Addressing with individual toggles\r\n- **Settings Restructuring**: New \"Entitlements\" and \"Options\" sections with improved organization\r\n- **Apple ID → Apple Account**: Renamed throughout the app with automatic credential migration\r\n- **Debug Mode**: New debug toggle that controls API responses, server response buttons, and debug logs\r\n- **Navigation Fixes**: Fixed login flow to properly navigate to app selection instead of skipping to add entitlements",
           "minOSVersion": "16.0"
         }
       ],
@@ -7151,6 +7161,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.9.0",
+          "date": "2026-12-31T20:15:14Z",
+          "downloadURL": "https://github.com/Doctordefector/Lyrenne-iPad/releases/download/v0.9.0/Lyrenne-0.9.0.ipa",
+          "size": 1688613,
+          "localizedDescription": "Sideload with Sideloadly or AltStore/SideStore; the IPA is signed ad hoc and your sideloading app signs it as you.\n\n- **Shuffle uses the whole playlist**, songs before the one playing too, and its button turns gold while it is on. It stays on until you switch it off, which puts the playlist back in order.\n- **Your playlist ends where it ends.** Autoplay, which adds similar songs when the queue runs out, is off until you switch it on in Settings or the queue, and now remembers your choice.\n- **Fewer \"Couldn't play this song\".** YouTube can turn away the anonymous visitor Lyrenne asks for songs ",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.8.0",
           "date": "2026-12-28T21:50:16Z",
           "downloadURL": "https://github.com/Doctordefector/Lyrenne-iPad/releases/download/v0.8.0/Lyrenne-0.8.0.ipa",
@@ -7165,16 +7183,6 @@
           "size": 1608789,
           "localizedDescription": "Sideload with Sideloadly or AltStore/SideStore; the IPA is signed ad hoc and your sideloading app signs it as you.\n\n- **Better lyrics win.** Lyrics that follow each word come first, then line by line, then plain text. Plain lyrics still show right away while Lyrenne looks for a timed version.\n- **Lyrics load instantly the next time.** Lyrics that were found are kept on the iPad.\n- **Choose your sources.** Settings turns BetterLyrics, LrcLib, KuGou and YouTube on or off.\n- **Look up again.** The round arrow in full-screen lyrics fetches a song's lyrics afresh.\n- Instrumentals no longer show a l",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.6.0",
-          "date": "2026-12-24T22:07:08Z",
-          "downloadURL": "https://github.com/Doctordefector/Lyrenne-iPad/releases/download/v0.6.0/Lyrenne-0.6.0.ipa",
-          "size": 1575638,
-          "localizedDescription": "Sideload with Sideloadly or AltStore/SideStore; the IPA is signed ad hoc and your sideloading app signs it as you.\n\n- **Give your playlists their own cover.** Open one of your playlists, tap ⋯, then Change cover. Pick a picture, drag and pinch it into the square, and save. It goes to YouTube, so your other devices show it too. Remove cover brings the old one back.\n- **Creating playlists and adding songs to them works again.** YouTube changed what it accepts this month and was refusing both.\n- **Playlists list only your songs.** Short playlists of your own also showed YouTube's suggestions as i",
-          "minOSVersion": "17.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
         }
       ]
     },
@@ -7268,6 +7276,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.9.25",
+          "date": "2026-12-31T22:47:39Z",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.25/MambaKey_v1.9.25_iOS_b27010101_unsigned.ipa",
+          "size": 22808338,
+          "localizedDescription": "# MambaKey v1.9.25 · 原生支持 iOS 16 与修复鸿蒙热更新\n\niOS 最低支持版本从 17.0 降至 **iOS 16.0**。补齐页面尺寸变化、扫码相机方向与桌面小组件在 iOS 16 上的兼容回退，iOS 16 设备可直接签名安装运行，不再需要第三方兼容工具。iOS 17 及以上保持原有小组件快捷交互；iOS 16 上点击小组件快捷项会打开应用操作。\n\n修复鸿蒙端热更新解密收尾空指针与流式解压状态不同步两处问题，并改为 64 KB 分段校验与解密，消除旧版点击在线热更新时必报「热更密文包校验或解压失败」的故障。\n\n## 如何升级到 v1.9.25\n\n- **鸿蒙用户（全部旧版）与 iOS 16 用户**：**必须先安装 v1.9.25 完整版**。本次修复位于原生层，旧版鸿蒙（构建号低于 27010101）无法直接通过热更新修复该故障。请保留原应用标识和签名身份覆盖安装，无需卸载，本地账号与数据都会保留；装完本版完整 `.hap` 后，后续纯页面更新即可在「关于 MambaKey」直接热更新。\n- **安卓与 iOS 17+ 用户**：已安装 v1.9.23 或 v1.9.24 完整版（构建号 26123101 及以上）的用户，可在「关于 MambaKey」检查更新，通过热更新获取本版页面；安装包早于 v1.9.23 的用户请先安装 v1.9.25 完整",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.9.24",
           "date": "2026-12-31T14:43:47Z",
           "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.24/MambaKey_v1.9.24_iOS_b26123103_unsigned.ipa",
@@ -7281,14 +7297,6 @@
           "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.23/MambaKey_v1.9.23_iOS_b26123101_unsigned.ipa",
           "size": 22767760,
           "localizedDescription": "# MambaKey v1.9.23 · 冬夏备车和地库寻车\n\n在空调面板选择冬季或夏季备车，随时可以中止后续步骤。已经发出的指令仍可能生效。调温后有 3 秒可以撤销，也能设置成只用加减键调温。\n\n打开「车辆位置」，可查看蓝牙信号、记下车位和设置免费停车倒计时。蓝牙信号只供参考，驻车照片需要联网。切换账号或车辆后，应用会隐藏无法确认归属的照片。\n\n车况页新增动力电池健康度和低压电瓶读数。充电时可查看电压、电流和预计剩余时间。在「我的」中搜索「车机更新说明」可直接查看车辆提供的更新内容。\n\niOS 和鸿蒙连接本车蓝牙后可使用尾门悬停。安卓暂不提供此操作。请留意车辆和周围环境，以实际动作和车况为准。\n\n## 如何升级到 v1.9.23\n\n三端已安装 v1.9.22 完整版（构建号 26122812）的用户可在「关于 MambaKey」检查更新，直接热更新。只有页面版本达到 v1.9.22、安装包仍旧的用户，请按应用提示先安装 v1.9.23 完整版。\n\n更早版本请先安装 v1.9.23 完整版。升级前请备份重要记录并保留原应用。安卓可直接覆盖安装。iOS 和鸿蒙的完整版需要沿用原应用标识和签名身份自行签名。热更新不会延长签名有效期。\n\n## 文件校验值（SHA-256）\n\n~~~text\nb98890e7556fdd1b998fae2454185bf1b991e43d15f2bf866",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.9.22",
-          "date": "2026-12-28T13:41:06Z",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.22/MambaKey_v1.9.22_iOS_b26122812_unsigned.ipa",
-          "size": 22761831,
-          "localizedDescription": "# MambaKey v1.9.22 · 保存空调预约前，一眼核对时间和时长\n\n设置工作日预约时，保存按钮上方会一直显示「工作日 08:05 · 24℃ · 30分钟」这样的摘要。改成 150 分钟，摘要也会跟着变。只改出发时间，原来的温度、时长和开关状态都会保留。保存后，灰点表示未启用，绿点表示已启用。\n\n安卓小屏的登录按钮和底栏避开系统手势区。调整显示大小时，正在编辑的预约会留在原处。折叠屏展开后，空调面板分两栏显示，座椅和预约可以直接打开。鸿蒙方形外屏的完整页面补上了续航和电量，选时长时也能同时看到六个选项和保存按钮。\n\n首页前四个快捷键按编辑顺序排列。移出哨兵快捷键时，应用会提醒你去「车辆与安全」找开关。后挡除雾图标增加车窗轮廓，方便和极速升温区分。\n\n## 如何升级到 v1.9.22\n\n**安卓旧版请先覆盖安装 v1.9.22 完整版**。这次调整显示大小时保留编辑内容，需要更新安卓原生程序。请先备份重要记录，保留原应用和数据，打开「我的 → 应用与设置 → 关于 MambaKey」，按提示安装。\n\n**iOS 和鸿蒙已安装 v1.9.20 或 v1.9.21 正式完整版的用户可直接热更新**，无需重新签名。更早版本请先安装 v1.9.22 完整版，沿用原应用标识和签名身份自行签名。热更新不会延长签名有效期。\n\n三端完整版均已包含本次页面更新，安装后无需重复更新。\n\n##",
           "minOSVersion": "17.0"
         }
       ]
@@ -7699,8 +7707,8 @@
           "version": "0.13.3",
           "date": "2026-12-31T14:45:19Z",
           "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.13.3/MOM-0.13.3.ipa",
-          "size": 27729814,
-          "localizedDescription": "MOM 0.13.3 更新内容：\n1. 修复播放器进度条不随播放推进、也不随手势拖动的问题。\n2. 默认开启云端服务时，快闪在冷启动阶段提前加载首批内容，进入快闪更快。\n3. 优化 One、LTX 与 LTX 精选封面加载速度，封面出现更快。\n4. 删除 JAV 顶部 FC2 入口及相关功能。\n5. 修复 JAV 女优榜部分头像不显示的问题。\n6. 修复订阅源广场登录密钥失效后无法重新登录的问题，并在密钥失效时自动尝试备用访问方式。\n7. 在保持动态背景正常流动的前提下继续优化整体帧率，减少页面卡顿。",
+          "size": 27726964,
+          "localizedDescription": "MOM 0.13.3 更新内容：\n1. 修复播放器进度条不随播放推进、也不随手势拖动的问题。\n2. 默认开启云端服务时，快闪在冷启动阶段提前加载首批内容，进入快闪更快。\n3. 优化 One、LTX 与 LTX 精选封面加载速度，封面出现更快。\n4. 删除 JAV 顶部 FC2 入口及相关功能。\n5. 修复 JAV 女优榜部分头像不显示的问题。\n6. 修复订阅源广场登录密钥失效后无法重新登录的问题，并在密钥失效时自动尝试备用访问方式。\n7. 在保持动态背景正常流动的前提下继续优化整体帧率，减少页面卡顿。\n8. 修复设置、订阅、发现页面顶部大标题与内容错位的问题，标题和列表恢复正常间距。\n9. 修复“未刮削”页面空状态与列表内容被顶部导航栏遮挡的问题。",
           "minOSVersion": "15.0"
         },
         {
@@ -7732,6 +7740,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "4.10.1",
+          "date": "2027-01-01T02:22:00Z",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+          "size": 2342454,
+          "localizedDescription": "# What's New in Mori 4.10.1\n\nThis update repairs YouTube, Spotify, Facebook and Instagram downloads. If one of them stopped working for you in 4.10.0, please update.\n\n* **Mori is free**: Modified and resold copies are going around. Never pay for Mori, and only download it from https://github.com/coflyn/Mori/releases\n\n### Scraper Repairs\n\n* **YouTube**: Both servers work again. Server 2 moved to ytmp3s.sc, and when Server 1 refuses a copyrighted video, Mori goes straight to Server 2. Music videos can take up to half a minute to convert before the download starts.\n* **Spotify**: When SpotiDown a",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "4.10.0",
           "date": "2026-12-24T01:37:13Z",
           "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
@@ -7745,14 +7761,6 @@
           "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
           "size": 2293453,
           "localizedDescription": "# What's New in Mori 4.9.0\n\n### New Features & Enhancements\n\n* **File Sizes Before Download (#52)**: Quality buttons in the app and Quick Save show the file size when the server reports it.\n* **Facebook 1080p (#52)**: Available when the post offers it. SnapSave renders the file first, so it takes a little longer than 720p.\n* **TikTok Live Photos**: Photo posts save live photos as MP4, still slides as photos, and the sound as MP3.\n* **Reddit Galleries**: Photo galleries now download at original size.\n* **Private DNS Shortcut**: Settings → Network opens Android's network settings, where you can ",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "4.8.0",
-          "date": "2026-12-04T23:22:24Z",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
-          "size": 2289238,
-          "localizedDescription": "# What's New in Mori 4.8.0\r\n\r\n### New Features & Enhancements\r\n\r\n* **Redesigned Home Screen**: Left-aligned header with quick Settings (top left) and History (top right) buttons, loading spinner next to the Mori title, outlined \"Media link\" input, and a bottom-left menu with a dropup for Gallery, Tools, and the Downloads bubble (red dot while downloads are active).\r\n* **Split Paste / Analyze FAB**: A single 52px Paste button when the input is empty; once a link is entered, Paste shrinks into a 40px compact button above the Analyze button.\r\n* **Rename Title (#36)**: Pencil button next to Copy C",
           "minOSVersion": "14.0"
         }
       ],
@@ -7770,20 +7778,30 @@
     {
       "name": "Mornye",
       "bundleIdentifier": "com.zarz.mornye",
-      "developerName": "zarzet",
+      "developerName": "mornyeapp",
       "subtitle": "高解析音乐播放器",
       "localizedDescription": "Flutter 与 Rust 编写的音乐应用，带全屏播放器、高解析与 bit-perfect 输出、逐字同步歌词，以及可安装的元数据与音源扩展。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/mornyeapp/Mornye/main/icon.png",
       "tintColor": "#2742C8",
-      "category": "entertainment",
+      "category": "utilities",
       "versions": [
+        {
+          "version": "5.6.7",
+          "date": "2027-01-01T00:42:06Z",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.7/Mornye-v5.6.7-ios-no-extensions.ipa",
+          "size": 46390978,
+          "localizedDescription": "## What's New\n\n### Added\n\n- **Mix the song yourself**: *Vocals and instruments* in the menu beside the lyrics sets how loud the singer, drums, bass and the rest play, after a download of about 80 MB.\n- **Put your own player together**: Hold the cover in the Material player, start from scratch or from one of twelve designs, then move, resize or replace any part.\n- **Put your own lock screen together**: Eleven looks and an empty page for Android and for the idle screen on computers, and you can share the player or lock screen you made as a file.\n- **Lyrics word by word**: Where lyrics only light",
+          "minOSVersion": "15.0",
+          "buildVersion": "187",
+          "buildNumber": "187"
+        },
         {
           "version": "5.6.1",
           "date": "2026-12-28T02:13:55Z",
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.1/Mornye-v5.6.1-ios-unsigned.ipa",
           "size": 44161778,
           "localizedDescription": "## What's New\n\nMost of the new pages are in the Material style.\n\n### Added\n\n- **Rewind 2026**: Your year in music as a story of moving pages, in the Library until December 31.\n- **New Home, Settings and profile**: Larger pictures, shorter pages and your own covers.\n- **New album, playlist, artist, podcast and audiobook pages**: On phones, tablets and computers.\n- **Lock screen player**: Your music over the Android lock screen in three looks. Turn it on in *Settings > Player > Lock screen*.\n- **AutoEq**: Sound correction for more than 6,000 headphones and earbuds, in a new equalizer.\n- **Audio ",
-          "minOSVersion": "16.0"
+          "minOSVersion": "15.0"
         },
         {
           "version": "5.6.0",
@@ -7791,22 +7809,16 @@
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.0/Mornye-v5.6.0-ios-unsigned.ipa",
           "size": 41835656,
           "localizedDescription": "## What's New\n\n### Added\n\n- **A new look for the Material style**: The Material style has been redrawn for phones, tablets and computers so that pages are less crowded. Songs, settings and actions sit in grouped boxes, the navigation bar and the mini player float over the page, the top bars let the page show through, and the colors still follow your theme. The Mornye style and Android TV keep their look.\n- **Settings you can read at a glance**: In the Material style, long Settings pages are split into shorter parts with named groups, and many options show a small drawing or a live preview of w",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "5.5.5",
-          "date": "2026-12-18T19:04:29Z",
-          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
-          "size": 39977719,
-          "localizedDescription": "## What's New\n\n### Added\n\n- **Automatic backups to a folder you choose**: Turn on *Back up automatically* on the Backup page and pick a folder. Mornye saves a backup there daily or weekly when you open the app, keeps the newest 3 and leaves every other file in the folder alone. A folder outside the app keeps your backups when the app is removed or reinstalled. The page shows when the last backup was saved, or why it failed.\n- **Transcripts for podcasts and audiobooks**: Episodes and books now have a *Transcript* in the player, where songs have lyrics. Mornye uses the subtitles a show publishes",
-          "minOSVersion": "16.0"
+          "minOSVersion": "15.0"
         }
       ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/nowplaying.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/lyrics.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/devices.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/settings.webp"
+        "https://raw.githubusercontent.com/mornyeapp/Mornye/main/assets/readme/showcase-dark.png",
+        "https://raw.githubusercontent.com/mornyeapp/Mornye/main/assets/readme/showcase-light.png"
       ]
     },
     {
@@ -7856,14 +7868,30 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.2.2",
-          "buildVersion": "61",
-          "date": "2026-12-31",
-          "localizedDescription": "兼容包提示：本源仅提供 iOS/iPadOS 17.4+ 标准版。较旧系统可手动下载官方兼容包（iOS/iPadOS 16–17.3），自行签名安装。兼容版小组件需 iOS 17。重签时保持 App Groups 一致。\nhttps://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-legacy-unsigned.ipa\n\nMoviePilot 2.2.2 更新手机、平板与电视的媒体库浏览和连接体验。\n本次更新\n\n- 发现页与媒体库可从右上角切换媒体来源，支持在已配置的存储实例中为本地媒体库分配目录。电视端可从发现详情直接打开当前成员已入库的作品。\n- 手机端简化登录页。电视端记住手动登录凭据，方便下次连接。\n- 修复 Android 媒体库详情、切集手势和电视配对超时问题。Android TV 通用包支持 Android 9。\n- 修复 iPhone 登录后或重新打开应用时，进入发现页可能闪退的问题。\n- 更新 Apple TV 应用图标与顶部货架图片，修复鸿蒙部分分库在来源切换菜单中不显示的问题。\n安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| iOS / iPadOS 标准包",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-unsigned.ipa",
-          "size": 35049568,
+          "version": "2.2.3",
+          "date": "2027-01-01T02:25:01Z",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.3/MoviePilot-2.2.3-ios-legacy-unsigned.ipa",
+          "size": 31799106,
+          "localizedDescription": "MoviePilot **2.2.3** 新增独立的媒体库入口，优化手机、平板和电视的浏览与播放体验。\n\n### 本次更新\n\n- 手机和平板的连接页可自动发现同一局域网内的 MoviePilot 服务。点选地址即可填入表单，支持手动输入。\n- 底部导航优先显示订阅。只有媒体库权限时，可直接从底栏进入媒体库。两项都有时，可从「更多」进入媒体库。「更多」没有可用项目时会变为「设置」。\n- 「我的」根据账号权限展示媒体统计、最近入库、整理趋势和下载器。详情页根据可用操作重新排列播放、订阅、收藏和搜索按钮。\n- 智能助手及其设置、订阅广场和日历分别遵循账号授权。常用工具仅供管理员使用。\n- 修复本地媒体库按字母跳转后无法继续向下加载的问题。\n- Android 增加播放内核选择，优化电视端播放器的遥控器焦点和分栏搜索。\n\n请配合支持独立媒体库权限的 MoviePilot V3 后端使用。升级后，已有账号默认保留媒体库和播放权限，分库授权及播放限制继续生效。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.3` | `MoviePilot-2.2.3-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 A",
           "minOSVersion": "17.4",
-          "buildNumber": "61"
+          "buildVersion": "62",
+          "buildNumber": "62"
+        },
+        {
+          "version": "2.2.2",
+          "date": "2026-12-28T23:56:38Z",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-legacy-unsigned.ipa",
+          "size": 31774742,
+          "localizedDescription": "MoviePilot **2.2.2** 更新手机、平板与电视的媒体库浏览和连接体验。\n\n### 本次更新\n\n- 发现页与媒体库可从右上角切换媒体来源，支持在已配置的存储实例中为本地媒体库分配目录。电视端可从发现详情直接打开当前成员已入库的作品。\n- 手机端简化登录页。电视端记住手动登录凭据，方便下次连接。\n- 修复 Android 媒体库详情、切集手势和电视配对超时问题。Android TV 通用包支持 Android 9。\n- 修复 iPhone 登录后或重新打开应用时，进入发现页可能闪退的问题。\n- 更新 Apple TV 应用图标与顶部货架图片，修复鸿蒙部分分库在来源切换菜单中不显示的问题。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.2` | `MoviePilot-2.2.2-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.2` | `MoviePilot-2.2.2-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–1",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.2.1",
+          "date": "2026-12-27T11:46:45Z",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.1/MoviePilot-2.2.1-ios-legacy-unsigned.ipa",
+          "size": 31449513,
+          "localizedDescription": "MoviePilot **2.2.1** 更新手机、平板和电视内置播放器。已有外部媒体服务器可以继续使用。\n\n### 本次更新\n\n- **Android 2.2.1 重新打包（12 月 28 日）**。修复点击 Emby 等媒体库条目时闪退、切集后双击和滑动手势失效、换曲后进度条无法定位，以及 Android TV 在扫码配对超时后闪退的问题。已安装旧包的用户可重新下载对应 APK 覆盖安装。\n- **播放与追剧**。多版本影片可按设备能力选版或手动切换。音轨和字幕偏好跟随账号，切集时按语言和用途重新匹配。电视端改进遥控器焦点、章节预览、跳过片段和播放诊断。\n- **Android 手机、平板和电视**。修正快速拖动后落点偏移、系统进度滞后和部分片源播放卡顿。硬解失败时可回退软解。增加双字幕、音频延迟、帧率匹配与可选 HDMI 直通，遇到无声时可切回 PCM。32 位电视盒子请选 Android TV 通用包。\n- **未加密蓝光原盘**。Android 和鸿蒙可操作支持的 HDMV 菜单。Apple 可从标题和章节列表进入正片或花絮。修复切回正片时的断点与部分原盘的章节定位问题。\n- **Apple TV、iPhone 和 iPad**。标准版增强杜比视界和多声道处理，实际输出取决于片源、系统及音响设备。Apple TV 补齐 Top Shelf 扩展配置、宽幅图片和高分辨率图标",
+          "minOSVersion": "17.4"
         }
       ],
       "appPermissions": {
@@ -8714,13 +8742,13 @@
       "versions": [
         {
           "version": "2.1.0",
-          "buildVersion": "376",
-          "date": "2026-12-30",
-          "localizedDescription": "🧪 预发布 nightly（2026-12-30）\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+          "buildVersion": "380",
+          "date": "2026-12-31",
+          "localizedDescription": "🧪 预发布 nightly（2026-12-31）\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
           "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
-          "size": 2039200,
+          "size": 2039408,
           "minOSVersion": "15.0",
-          "buildNumber": "376"
+          "buildNumber": "380"
         },
         {
           "version": "2.0.0",
@@ -9621,6 +9649,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.8.0",
+          "date": "2027-01-01T00:12:16Z",
+          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.8.0/polaris-v0.8.0-unsigned.ipa",
+          "size": 2097589,
+          "localizedDescription": "### 中文\n- 聚焦纯 iOS 开源与侧载生态：全面聚焦 iOS 开源应用体验并移除安卓模块；旧版本中若曾保存其他平台偏好或备份，升级后将自动平滑切换至 iOS，不影响已有收藏与软件源。\n- 中英文双语与 6 大场景专题：新增完整英文界面并默认跟随系统语言自动切换；应用页新增中文圈热门、侧载必备、追番漫画、听歌电台、复古主机、极客自建 6 大精选专题。\n- 更新说明端侧翻译与维护状态微标：在支持的 iOS 系统上可一键调用系统本地翻译英文更新日志；卡片新增「已归档」与「超 1 年未更新」客观状态微标，并支持展示最低系统版本要求。\n- 桌面快捷方式与 60px 立体液态玻璃底栏：支持长按主屏幕图标快捷直达常用页面，展开卡片底部支持原生分享；底栏升级为 60px 立体液态玻璃质感。\n- 搜索与稳定性优化：GitHub 直搜支持跨端项目精确命中 .ipa、短词防误命中与无 .ipa 仓库自动折叠；修复收藏页卡死、巨魔商店误判、.tipa 转签、冷启动分享导入与弱网误弹离线提示。\n\n### English\n- Pure iOS open-source & sideload focus: streamlined exclusively for iOS (legacy prefs and backups migrate smoothly to iOS without losing favor",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.7.2",
           "date": "2026-12-30T04:15:53Z",
           "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.7.2/polaris-v0.7.2-unsigned.ipa",
@@ -9634,14 +9670,6 @@
           "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.7.1/polaris-v0.7.1-unsigned.ipa",
           "size": 2032607,
           "localizedDescription": "### 新增与升级\n- **软件源升级为横向立体轮播与全尺寸应用流**：已订阅软件源采用类似 Apple Wallet 的横向景深卡片轮播，左右滑动、点按露边卡片或分页圆点即可流畅切换并即时展开下方全尺寸应用卡片；轮播下方配有液态玻璃控制组（添加源、刷新当前源、更多管理），上滑浏览时顶部自动浮现极薄玻璃图标微条，单手即可快速切源。\n- **深浅双色光学玻璃与黑曜石镜面质感**：深色模式全面沉黑至纯黑基底，常规按钮收敛为深炭镜面胶囊配暖金文字，待更新按钮呈现液态鎏金质感；浅色模式底栏与独立工具按钮统一升级为高透水晶液态玻璃，待更新按钮焕新为黑曜石镜面胶囊，主次层次更清晰；全站图标同步收细，顶栏去除冗余横线与厚重模糊。\n- **新增自定义安装器（URL Scheme 模板）**：可在「设置 → 默认签名工具」底部按需添加自定义安装器名称与协议模板，兼容更多第三方签名与安装工具，并随本地备份与云端同步自动保留。\n- **云端同步令牌自动复用提额**：开启 GitHub Gist 云端同步后，应用更新核对与 GitHub 搜索将自动复用同步令牌，直接享有每小时 5,000 次公开接口配额，无需重复填写；仍支持单独配置只读令牌覆盖。\n\n### 优化与修复\n- **收藏页宽屏布局与清爽提醒**：桌面宽屏下「有新版本」区域升级为与下方一致的双列卡片，展开更新说明互不撑高；移除易造成延迟打扰的本地",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.7.0",
-          "date": "2026-12-29T11:46:06Z",
-          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.7.0/polaris-v0.7.0-unsigned.ipa",
-          "size": 2026353,
-          "localizedDescription": "## 本次变更（Polaris v0.7.0）\n\n- **新增第 6 款内置安装器 LiveContainer**：支持将安装包一键拉起至 LiveContainer 免安装容器运行，轻松突破免费 Apple ID 的 3 应用数量限制；应用卡片、待更新清单与设置页默认签名工具均自动支持切换并记住上次使用偏好。\n- **私有 GitHub Gist 一键跨设备同步**：在设置页新增零后端云端同步入口，点按即可跳转 GitHub 自动勾选最小权限生成同步令牌，无需填写任何备份编号即可自动查找或新建私有 Gist；支持收藏夹、自定义软件源与个人偏好的双向无损合并，并提供云端合并恢复、本机覆盖云端与断开同步等安全操作，同步令牌仅保存在本机、绝不写入云端或导出文件。\n- **双端开源库 100% 中文简介**：全部 iOS 与安卓收录应用均已补齐自然精炼的中文简介，快速浏览和筛选好应用一目了然。\n- **本地搜索支持意图同义词识别**：搜「漫画」「听歌」「播放器」「去广告」「自签」等中文场景词可直接命中对应的英文开源应用，搜英文关键词也能精准关联中文简介，找应用更顺手。\n- **自定义软件源健康度状态点与延迟提示**：软件源列表新增绿、黄、红三态健康度指示点与实时响应耗时，源站临时波动或刷新失败时自动保留上次缓存列表兜底不白屏。\n- **界面精简与体验打磨**：卡片采用更轻盈的无框三微标与",
           "minOSVersion": "16.0"
         }
       ],
@@ -11758,6 +11786,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.19.0",
+          "date": "2027-01-01T01:45:46Z",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.19.0/Tether.ipa",
+          "size": 7313453,
+          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Send traffic over cellular while sharing on Wi-Fi (#507)\n- One data limit for all devices together (#512)\n- Tether doesn't run full screen on the iPhone Duo (#513)\n- Fixed: Tether freezes in the background when the audio output goes away (#522)\n\nSHA-256 of Tether.ipa: ",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.18.0",
           "date": "2026-12-27T16:06:15Z",
           "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.18.0/Tether.ipa",
@@ -11771,14 +11807,6 @@
           "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.17.0/Tether.ipa",
           "size": 5671965,
           "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Usage history and CSV export (#348)\n- Anonymous stats to make Tether more stable, on by default with an off switch (#430)\n- Fixed: Installing Tether again can turn privacy choices back to their defaults (#480)\n- Stop Tether from Shortcuts and Siri (#483)\n- Fixed: Pings",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.16.1",
-          "date": "2026-12-19T18:05:27Z",
-          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.16.1/Tether.ipa",
-          "size": 5536044,
-          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Fixed: Only share through a VPN keeps devices out with a VPN that carries no IPv6, while the iPhone has IPv6 (#473)\n\nSHA-256 of Tether.ipa: `70c67d9e02b8aacb8ca5ddc276604102adc3139e8f80bda0e1bc5012bf6ec79a`\n\nCheck it was built here, from this release's commit: `gh atte",
           "minOSVersion": "26.0"
         }
       ]
@@ -12345,9 +12373,9 @@
       "developerName": "CyrilPeng",
       "subtitle": "Venera 分支，跨平台漫画",
       "localizedDescription": "Venera 的 fork，Flutter 跨平台漫画阅读器，覆盖 iOS、Android、Windows、Linux 与 macOS。长篇作品可用瀑布流跨章节连续阅读，支持收藏、追更、离线下载与 WebDAV 多设备同步。",
-      "iconURL": "https://raw.githubusercontent.com/CyrilPeng/Venera-Next/v1.22.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "tintColor": "#257ABF",
-      "category": "books",
+      "category": "entertainment",
       "versions": [
         {
           "version": "1.22.0",
@@ -12380,10 +12408,11 @@
           "minOSVersion": "14.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/explorer.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/search.webp"
+      ]
     },
     {
       "name": "VeneraX",
@@ -12396,24 +12425,34 @@
       "category": "books",
       "versions": [
         {
-          "version": "3.0.8.1",
-          "buildVersion": "274",
-          "date": "2026-12-29",
-          "localizedDescription": "🧪 预发布 3.0.8-beta.1（2026-12-29）\n\n下载安装 / Downloads\n\n手动安装或更新请从下表选择完整安装包。 不确定 Android 架构时请选择通用 APK。\nFor manual installs or updates, choose a full package below. Use the universal APK if unsure of your Android architecture.\n\n> .patch 和 update-manifest.json 仅供应用自动更新使用，无法直接安装，无需手动下载。\n> .patch files and update-manifest.json are for in-app updates only. They cannot be installed manually.\n\n| 平台 / Platform | 安装包 / Package | 其他版本 / Alternatives |\n| --- | --- | --- |\n| Android | 通用 APK / Universal | ARM64 · ARMv7 · x86_64 |\n| Windows | 安装版 / Installer | 便携版 / Portable ZIP |\n| macOS | DMG | — |\n| iOS | 未签名 ",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.8-beta.1/VeneraX-ios-3.0.8-beta.1%2B274.ipa",
-          "size": 41454574,
-          "minOSVersion": "15.1",
-          "buildNumber": "274"
+          "version": "3.0.8",
+          "date": "2027-01-01T01:48:12Z",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.8/VeneraX-ios-3.0.8%2B275.ipa",
+          "size": 41659033,
+          "buildVersion": "275",
+          "buildNumber": "275",
+          "localizedDescription": "## 下载安装 / Downloads\n\n**手动安装或更新请从下表选择完整安装包。** 不确定 Android 架构时请选择通用 APK。\n**For manual installs or updates, choose a full package below.** Use the universal APK if unsure of your Android architecture.\n\n> `.patch` 和 `update-manifest.json` 仅供应用自动更新使用，无法直接安装，无需手动下载。\n> `.patch` files and `update-manifest.json` are for in-app updates only. They cannot be installed manually.\n\n| 平台 / Platform | 安装包 / Package | 其他版本 / Alternatives |\n| --- | --- | --- |\n| Android | [通用 APK / Universal](https://github.com/Kyosee/VeneraX/releases/download/v3.0.8/VeneraX-3.0.8.apk) | [ARM64](https://github.com/Kyosee/VeneraX",
+          "minOSVersion": "15.1"
         },
         {
-          "version": "2.1.11",
-          "buildVersion": "227",
-          "date": "2026-07-19",
-          "localizedDescription": "> 🌐 Language / 语言: English · 简体中文\nWhat's Changed\nAdded\n- Windows can now switch the app icon at runtime: the choice changes the window and taskbar icon while the app is running (the pinned and Start menu icon stays the built-in one) (#134)\n- Two more app-icon presets to choose from: a lettermark and an illustrated version\nChanged\n- Sync-skip items are now a visual checklist grouped by category, so you no longer need to type field names by hand\n- In the sync config dialog, the sync mode, backup retention count, and sync proxy options moved under a collapsible header so the save button is no lon",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.1.11/venera-ios-2.1.11%2B227.ipa",
-          "size": 26957639,
-          "minOSVersion": "14.0",
-          "buildNumber": "227"
+          "version": "3.0.7",
+          "date": "2026-12-27T01:38:12Z",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-ios-3.0.7%2B273.ipa",
+          "size": 41448398,
+          "buildVersion": "273",
+          "buildNumber": "273",
+          "localizedDescription": "## 下载安装 / Downloads\n\n**手动安装或更新请从下表选择完整安装包。** 不确定 Android 架构时请选择通用 APK。\n**For manual installs or updates, choose a full package below.** Use the universal APK if unsure of your Android architecture.\n\n> `.patch` 和 `update-manifest.json` 仅供应用自动更新使用，无法直接安装，无需手动下载。\n> `.patch` files and `update-manifest.json` are for in-app updates only. They cannot be installed manually.\n\n| 平台 / Platform | 安装包 / Package | 其他版本 / Alternatives |\n| --- | --- | --- |\n| Android | [通用 APK / Universal](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7.apk) | [ARM64](https://github.com/Kyosee/VeneraX",
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.6",
+          "date": "2026-12-18T07:11:32Z",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.6/VeneraX-ios-3.0.6%2B272.ipa",
+          "size": 41394628,
+          "buildVersion": "272",
+          "buildNumber": "272",
+          "localizedDescription": "## 下载安装 / Downloads\n\n**手动安装或更新请从下表选择完整安装包。** 不确定 Android 架构时请选择通用 APK。\n**For manual installs or updates, choose a full package below.** Use the universal APK if unsure of your Android architecture.\n\n> `.patch` 和 `update-manifest.json` 仅供应用自动更新使用，无法直接安装，无需手动下载。\n> `.patch` files and `update-manifest.json` are for in-app updates only. They cannot be installed manually.\n\n| 平台 / Platform | 安装包 / Package | 其他版本 / Alternatives |\n| --- | --- | --- |\n| Android | [通用 APK / Universal](https://github.com/Kyosee/VeneraX/releases/download/v3.0.6/VeneraX-3.0.6.apk) | [ARM64](https://github.com/Kyosee/VeneraX",
+          "minOSVersion": "15.1"
         }
       ],
       "appPermissions": {
@@ -13806,13 +13845,13 @@
       "versions": [
         {
           "version": "2.0.7",
-          "buildVersion": "119365",
-          "date": "2026-12-30",
-          "localizedDescription": "🧪 预发布 app-pre-release（2026-12-30）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- 6f05a83 feat(player): Windows 播放器和迷你窗口支持调节窗口不透明度（#357）\n- f37722b feat(modules): 支持订阅第三方模块仓库、镜像回退和按来源更新恢复（#364）\n- 4579cd6 feat(player): 竖屏播放支持两侧滑动调节亮度和音量，中间滑动切集（#377）\n- f5e8b2c fix(playback): 复用红果切集换线路后的已验证缓存，减少无 ETag 时的重复读取（#393）\n- ea8dbbe fix(webdav): 兼容坚果云裸 ETag，处理同步时的 409 和 412 冲突（#394）\n- 4975a50 feat(desktop): 支持用老板键恢复窗口时自动继续播放（#390）\n- 0bb319b feat(windows): 将普通窗口最小尺寸调整为 720 × 480（#391）\n- d387f1e feat(playback): 支持全平台视频磁盘缓存和容量设置，减少回看与拖动时的重复下载（#393）\n- 527978d fix(webdav): 兼容部分网盘同步时返回的 HTTP 409，保留条件写入保护（#394）\n- 92f5b0f fix(and",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261231.6f05a83-ios-unsigned.ipa",
-          "size": 56307160,
+          "buildVersion": "119001",
+          "date": "2026-12-31",
+          "localizedDescription": "🧪 预发布 app-pre-release（2026-12-31）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- 6a792c4 feat(downloads): 支持下载后并行处理文件并独立设置任务数（#355）\n- 3190df4 fix(modules): 仓库索引无效时提示检查订阅地址（#396）\n- 092ed21 feat(tv): 支持多选下载、任务管理和离线播放，修复悬停遮盖焦点色（#379）\n- a608197 fix(playback): 红果线路缺少 ETag 时按文件版本复用视频缓存（#393）\n- 6f05a83 feat(player): Windows 播放器和迷你窗口支持调节窗口不透明度（#357）\n- f37722b feat(modules): 支持订阅第三方模块仓库、镜像回退和按来源更新恢复（#364）\n- 4579cd6 feat(player): 竖屏播放支持两侧滑动调节亮度和音量，中间滑动切集（#377）\n- f5e8b2c fix(playback): 复用红果切集换线路后的已验证缓存，减少无 ETag 时的重复读取（#393）\n- ea8dbbe fix(webdav): 兼容坚果云裸 ETag，处理同步时的 409 和 412 冲突（#394）\n- 4975a50 feat(desktop): 支持用老板键恢复窗口",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20270101.6a792c4-ios-unsigned.ipa",
+          "size": 56330462,
           "minOSVersion": "15.5",
-          "buildNumber": "119365"
+          "buildNumber": "119001"
         },
         {
           "version": "2.0.5",
@@ -14233,7 +14272,7 @@
           "version": "1.0.0",
           "date": "2026-12-30T15:53:15Z",
           "downloadURL": "https://github.com/zhoupeng45/ningmeng-transcribe/releases/download/v1.0.0/ningmeng-transcribe-1.0.0-unsigned.ipa",
-          "size": 47198157,
+          "size": 45975351,
           "localizedDescription": "内置 tinyASR 引擎与中文模型，首次使用无需联网。飞牛应用中心 → 手动安装，安装时选择存储目录。",
           "minOSVersion": "15.0",
           "buildVersion": "1",
