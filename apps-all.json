@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，441 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，443 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -209,6 +209,22 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.3.0",
+          "date": "2027-01-01T05:05:13Z",
+          "downloadURL": "https://github.com/qdgeorgiev-cpu/AgentHub/releases/download/v2.3.0-b9/AgentHub-unsigned.ipa",
+          "size": 2871019,
+          "localizedDescription": "fix(login): build clean isolated WKWebViewConfiguration directly for IndependentLoginSheet",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.2.1",
+          "date": "2027-01-01T04:50:11Z",
+          "downloadURL": "https://github.com/qdgeorgiev-cpu/AgentHub/releases/download/v2.2.1-b8/AgentHub-unsigned.ipa",
+          "size": 2765408,
+          "localizedDescription": "fix(v2.2.1): add mandatory Sec-Fetch headers for Muse Hatch edge proxy and filter empty/expired duplicate cookies",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.2.0",
           "date": "2027-01-01T00:55:52Z",
           "downloadURL": "https://github.com/qdgeorgiev-cpu/AgentHub/releases/download/v2.2.0-b7/AgentHub-unsigned.ipa",
@@ -217,22 +233,6 @@
           "minOSVersion": "16.0",
           "buildVersion": "7",
           "buildNumber": "7"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2027-01-01T00:34:57Z",
-          "downloadURL": "https://github.com/qdgeorgiev-cpu/AgentHub/releases/download/v2.1.0-b6/AgentHub-unsigned.ipa",
-          "size": 2732525,
-          "localizedDescription": "feat(v2.1.0): add pure-Swift Muse Noise XX native chat protocol and remove Pickle preset",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.0",
-          "date": "2027-01-01T00:18:27Z",
-          "downloadURL": "https://github.com/qdgeorgiev-cpu/AgentHub/releases/download/v2.0.0-b5/AgentHub-unsigned.ipa",
-          "size": 2631319,
-          "localizedDescription": "ci: add optional macOS runner selector for workflow_dispatch",
-          "minOSVersion": "16.0"
         }
       ]
     },
@@ -918,6 +918,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "4.3.1",
+          "date": "2027-01-01T05:39:28Z",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1-NOEXTENSIONS.ipa",
+          "size": 132359967,
+          "localizedDescription": "### Features\n\n- Give each **saved category** a color and a symbol under Settings → Apollo Reborn → Saved Categories, and see them on the saved triangle of posts and comments (#1978, #1982: @DeltAndy123, @icpryde)\n  - A saved item's ••• and hold menus have **Categories** to change where it's filed; before, you could only pick one right after saving. In the comments, hold the save button for the same list\n  - With All Items showing, the Saved page names each item's category\n- Add three **app icons**: Glitch.exe and Blueprint in Helios, and Duo in Concepts (#2000: @IllIIllIllIllII)\n\n### Fixes\n\n- ",
+          "buildVersion": "308",
+          "buildNumber": "308"
+        },
+        {
           "version": "4.3.0",
           "date": "2026-12-24T20:23:04Z",
           "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0-NOEXTENSIONS.ipa",
@@ -934,15 +943,6 @@
           "localizedDescription": "### Features\n\n- Ship **two IPAs**, **Apollo Reborn** and **Apollo Reborn No Extensions**, in place of six: they're the former GLASS builds under new names and install on the same iOS versions as before (#1878: @IllIIllIllIllII)\n  - Every source you already use, including Standard, No Extensions and GLASS Icons, now installs the matching build and updates it in place\n  - Updating from the Standard build on iOS 26 or 27 turns Liquid Glass on; switch back to the classic look under Settings → Apollo Reborn → Interface → Appearance. Below iOS 26 nothing changes, and the iPhone Duo always uses Liqui",
           "buildVersion": "306",
           "buildNumber": "306"
-        },
-        {
-          "version": "4.2.0",
-          "date": "2026-12-04T21:05:49Z",
-          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0-GLASS-NOEXTENSIONS.ipa",
-          "size": 124759278,
-          "localizedDescription": "### Features\n\n- Add Reddit's **For You** feed to Home: pick For You in Home's Sort by… menu to see the posts Reddit picks for you, drawn with Apollo's own post cards (#1641: @jordanearle)\n  - It needs a signed-in account: API-Key-Free accounts load it right away, and API-key accounts sign in to reddit.com once, the same sign-in Polls use. It stays on across launches until you pick another sort\n- Add **GraphQL (Beta)** for **API-Key-Free** accounts: with **Use GraphQL** on, Apollo loads a subreddit's posts, a post's comments and their \"more replies\" through Reddit's GraphQL API, the one Reddit'",
-          "buildVersion": "305",
-          "buildNumber": "305"
         }
       ],
       "appPermissions": {
@@ -1260,6 +1260,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.6.7",
+          "date": "2027-01-01T06:35:08Z",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.7/Audion-1.6.7-ios-unsigned.ipa",
+          "size": 14904032,
+          "localizedDescription": "## Audion v1.6.7\n\n**Highlights:** A **zero-regression GPU & animation overhaul** (baked float Gaussian mesh blur, smooth mobile/lite orbs, compositor scrubbers & EQ bars, 30 fps visualizer & lyrics sweep caps), **Smart Playlists v2** (rich operators, metadata & play-stats signals, acoustic filters & sonic similarity sorting, duration/MB limits, nested rule groups, weighted/seeded shuffle, preset management, local SQLite persistence, and theme-matched UI), **offline acoustic audio analysis, Track Radio & Daily Mixes** (pure-Rust `bliss-audio` streaming scanner, multi-seed Track Radio, and local",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.6.5",
           "date": "2026-12-26T16:31:19Z",
           "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.5-6/Audion-1.6.5-6-ios-unsigned.ipa",
@@ -1277,16 +1285,6 @@
           "buildVersion": "10",
           "buildNumber": "10",
           "localizedDescription": "## Audion v1.6.4\n\n**Highlights:** Manage all your music tags like foobar2000 with **1–5 star ratings**, custom tags, technical audio specs, and a **free 4-provider metadata enricher** (MusicBrainz, Deezer, iTunes & Discogs); send and sync local music & playlists over **Wi-Fi**; unlock **Bit-Perfect Android USB DAC** & iOS rate-matched audio; inspect lossless quality with an on-demand **Audio Spectrogram** in Stats for Nerds; enjoy **instant streaming playback**, a redesigned **Homepage**, **Share Cards** studio, and **60 fps+ mobile animations**.\n\n---\n\n### Full Metadata, Star Ratings & Free Mu",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.6.3",
-          "date": "2026-12-14T14:17:03Z",
-          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.3-9/Audion-1.6.3-9-ios-unsigned.ipa",
-          "size": 13501925,
-          "buildVersion": "9",
-          "buildNumber": "9",
-          "localizedDescription": "## Audion v1.6.3\n\nYour listening history now follows you across all your devices. This release also adds email sign-in, a built-in Subsonic library, a redesigned Discover page, a new Wrapped, Smart Shuffle, and the Braun Hi-Fi skin.\n\n> **Upgrade note for self-hosters:** Update your Audion Server before or at the same time as the app. Listening history sync needs the new server version.\n\n### New Features\n\n**Accounts and sync**\n- Sign in with email and password, in addition to Google and other accounts.\n- Changes now sync to your other devices in real time.\n- Listening history (top tracks, album",
           "minOSVersion": "14.0"
         }
       ]
@@ -1691,12 +1689,12 @@
       "versions": [
         {
           "version": "1.3.5",
-          "date": "2026-12-30T14:49:20Z",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B0/BiliSail-1.3.5%2B0-ios-arm64-unsigned.ipa",
-          "size": 49553154,
-          "buildVersion": "0",
-          "buildNumber": "0",
-          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **重要版本更新！！！各平台支持原生分层输出，高清晰度、HDR、杜比视界性能大幅优化，设置 → 画质与声音 → 视频输出开启，同时加入插帧、超分辨率，建议更新**\r\n\r\n**BiliSail 1.3.5+0 · 原生视频分层、画面增强与首页自定义 ⛵**\r\n\r\n本次汇总自 1.3.4+7 以来的更新。支持的设备可将点播画面与弹幕、字幕和控件分层显示。看番时可以开启 Anime4K 超分辨率，横放平板看竖屏视频也能保持横屏。首页标签支持隐藏和排序，评论与动态可分别过滤关键词和带货内容。\r\n\r\n**🎬 视频输出与画面增强**\r\n\r\n- **原生独立分层** Windows、macOS、iOS、Android 11 及以上和 Linux Wayland 支持在兼容设备上分层播放。新安装或旧版没有保存输出偏好时默认启用，升级会保留已保存的选择，包括「兼容渲染」。软件解码时暂用兼容渲染，Linux X11 沿用原有输出。\r\n- **画面异常时切换输出** 在「设置 → 画质与声音 → 视频输出」中选择「兼容渲染」，重新打开视频即可生效。Android 对应选项为「Android 视频输出」。在线点播失败时，播放器也会提示尝试更换「优先视频编码」或视频输出方式。离线文件只提示切换输出。\r\n- **Android HDR 直出** Android 14 及",
+          "date": "2027-01-01T06:30:17Z",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B2/BiliSail-1.3.5%2B2-ios-arm64-unsigned.ipa",
+          "size": 49595076,
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **重要版本更新！！！各平台支持原生分层输出，高清晰度、HDR、杜比视界性能大幅优化，设置 → 画质与声音 → 视频输出开启，同时加入插帧、超分辨率，建议更新**\r\n\r\n**BiliSail 1.3.5+2 · 跨端续播、弹幕互动与收藏夹 ⛵**\r\n\r\n本次汇总自 1.3.5+0 以来的更新。登录后重新打开视频会优先从云端进度续播。视频、精选和上下滑观看支持弹幕互动，收藏视频时可以直接新建收藏夹，快速设置也加入了更多播放和画质选项。\r\n\r\n**🎬 播放与跨端续播**\r\n\r\n- **优先使用云端进度** 开启「记住播放进度」后，登录用户新打开视频、影视或课程时优先使用云端进度。直接进入番剧详情时，也会优先续播云端记录中仍可播放的剧集。读取进度时可先起播。云端读取失败时沿用本地进度，等实际播放推进后再恢复上报，暂停、退出或切换视频时提交最新位置。[反馈 #305](https://github.com/CKopoer/BiliSail/issues/305)\r\n- **Android 小窗与分屏全屏** 修复系统小窗和分屏内点击全屏时可能漏发方向请求的问题。播放器会铺满当前窗口，能否在多窗口内旋转仍由系统决定。\r\n\r\n**💬 弹幕与直播**\r\n\r\n- **弹幕互动** 在「设置 → 弹幕」或播放器的弹幕设置中开启「弹幕互动」，即可点按、右键或悬停",
           "minOSVersion": "15.0"
         },
         {
@@ -2513,8 +2511,8 @@
           "version": "0.1.8",
           "date": "2026-12-27T15:44:51Z",
           "downloadURL": "https://github.com/xexel-dev/code2video/releases/download/v0.1.8-beta/Code2Video-0.1.8-beta.ipa",
-          "size": 1415033,
-          "localizedDescription": "## Perubahan\r\n\r\n- Aset disimpan di disk untuk mencegah OOM (anti-OOM).\r\n- Preview dilepas saat render.\r\n- Aset web publik `player.html`.\r\n\r\n## SHA-256\r\n\r\n- `Code2Video-0.1.8-beta.ipa`: `44cf33720fa4e0ead02e5e0534e102019d8cbdced930ef66f949028c6ee70f24`\r\n- `Code2Video-0.1.8-beta.apk`: `4d21e4164321cc96a3ed9c93c841f95484a1669f514ccd6bff87c19cc4440c77`",
+          "size": 1445444,
+          "localizedDescription": "## Perubahan\r\n\r\n- Aset disimpan di disk untuk mencegah OOM (anti-OOM).\r\n- Preview dilepas saat render.\r\n- Aset web publik `player.html`.\r\n- Perbaikan error bundle asli.\r\n- Fungsi generik, `GLTFLoader`, dan bloom.\r\n\r\n## SHA-256\r\n\r\n- `Code2Video-0.1.8-beta.ipa`: `59f8928318468b291278e38f4feff2431a66800639856b2e3c0f85224acb3d5f`\r\n- `Code2Video-0.1.8-beta.apk`: `e4ade1c4f6fc31b71e3c14d8d994d92f225b1ffff55cd4fcb61258df74af78d6`",
           "minOSVersion": "17.0"
         },
         {
@@ -2662,10 +2660,10 @@
       "versions": [
         {
           "version": "1.7.14",
-          "date": "2026-12-31T02:37:54Z",
-          "downloadURL": "https://github.com/DDSRem-Dev/crossdesk-mobile/releases/download/v1.7.14/crossdesk-mobile-ios-arm64-unsigned-v1.7.14-20261231.ipa",
-          "size": 13943580,
-          "localizedDescription": "# CrossDesk Mobile v1.7.14\n\n## 📝 更新日志 / Changelog\n\n### Added — Upstream v1.7.14 & v1.7.14-1 Sync (All 5 Platforms + MiniRTC `6b7ea04c`)\n- **Standalone File Transfer, Wake-on-LAN & Remote Power Controls**:\n  - Added standalone file transfer entry on Desktop cards & DeskHub (with transfer rate, ETA, queued-file count, and direct clipboard attachment paste), Wake-on-LAN across Desktop, iOS, and Android, and Desktop remote reboot/shutdown for authorized Windows & Linux hosts.\n  - Updated `deps/submodules/minirtc` (`c2119825` → `6b7ea04c`) for improved file transfer pacing and recovery after networ",
+          "date": "2027-01-01T02:43:59Z",
+          "downloadURL": "https://github.com/DDSRem-Dev/crossdesk-mobile/releases/download/v1.7.14.1/crossdesk-mobile-ios-arm64-unsigned-v1.7.14-1-20270101.ipa",
+          "size": 14098674,
+          "localizedDescription": "# CrossDesk Mobile v1.7.14.1\n\n## 📝 更新日志 / Changelog\n\n### Added — Desktop Obsidian HUD Island, Complete-Hide Hotkey & Cross-Platform One-Click Remote Share\n- **Desktop Obsidian Precision HUD Island (`stream_window.slint`)**:\n  - Redesigned the floating remote-session control bar into a top-center dynamic HUD island with 17 unified `1.5px`-stroke vector icons: collapses into a live telemetry micro-pill (`ms · fps`) with `180ms` hover-expand debounce, `2.5s` idle dim, `2s` unpinned auto-collapse, Pin toggle, and magnetic center-snap dragging.\n  - Added a 2×3 Bento Control Center + Quick Shortcuts",
           "minOSVersion": "16.0"
         },
         {
@@ -2699,6 +2697,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.5.0",
+          "date": "2027-01-01T06:15:31Z",
+          "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.5.0/Cuktech10Ultra.ipa",
+          "size": 4251590,
+          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.4.0...v2.5.0",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.4.0",
           "date": "2026-12-31T18:48:04Z",
           "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.4.0/Cuktech10Ultra.ipa",
@@ -2712,14 +2718,6 @@
           "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.3.3/Cuktech10Ultra.ipa",
           "size": 4154460,
           "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.3.2...v2.3.3",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.3.2",
-          "date": "2026-12-31T14:22:27Z",
-          "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.3.2/Cuktech10Ultra.ipa",
-          "size": 4161258,
-          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.3.1...v2.3.2",
           "minOSVersion": "16.0"
         }
       ]
@@ -2786,6 +2784,54 @@
           "minOSVersion": "15.0",
           "buildNumber": "1"
         }
+      ]
+    },
+    {
+      "name": "Cyanide",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "kolbicz",
+      "subtitle": "iOS 27 tweaks and system tools",
+      "localizedDescription": "Cyanide Terminus provides tweaks and system tools for supported devices and builds on iOS and iPadOS 27.0 through 27.2.1. For older systems, use the separate Cyanide 1.x release.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cyanide/icon.webp",
+      "tintColor": "#3154C7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.13",
+          "date": "2026-12-31T21:05:56Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
+          "size": 8439070,
+          "buildVersion": "11",
+          "buildNumber": "11",
+          "localizedDescription": "# Cyanide Terminus — Beta 11\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 11 can bring your icons back when a respring or restart has moved them. The new Disable Today View tweak removes the widgets page on the left, the iPad Dock and Hide Page Dots have new options, and Cylinder works on both screens of the iPhone Duo.\n\nThe app shows this",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.0.12",
+          "date": "2026-12-31T14:34:57Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10/Cyanide-2.0.12-beta10.ipa",
+          "size": 8393544,
+          "buildVersion": "10",
+          "buildNumber": "10",
+          "localizedDescription": "# Cyanide Terminus — Beta 10\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 10 adds Circle Icons and lets almost every iPad with iOS 27 try Cyanide in Experimental mode. SnowBoard Lite now sets its icons once instead of running all the time. Six live tweaks are gone; for those, we recommend jinsb.\n\nThe app shows this beta as version 2.0.12. ",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.0.11",
+          "date": "2026-12-30T19:51:06Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
+          "size": 8383492,
+          "buildVersion": "9",
+          "buildNumber": "9",
+          "localizedDescription": "# Cyanide Terminus — Beta 9\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 9 lets many more iPads try Cyanide in Experimental mode and should bring tweaks to the iPhone 12 models on iOS 27.0. It can also hide the home bar and replace the system font until you restart.\n\nThe app shows this beta as version 2.0.11. Beta 8 was 2.0.10.\n\n**Before y",
+          "minOSVersion": "27.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cyanide/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cyanide/images/package.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cyanide/images/settings.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cyanide/images/sources.webp"
       ]
     },
     {
@@ -3787,27 +3833,27 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.7.0",
-          "date": "2026-12-31T20:51:43Z",
-          "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.7.0/Emberline-native-unsigned.ipa",
-          "size": 94745634,
-          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `9a988a3323af6bf3ec34f565236498be71a745db`.\n\nIncludes the latest native graphics work (MetalFX temporal denoised upscaler, MetalFX frame interpolation with in-order pacing, 1080p output cap with 720p internal render, simplified Graphics settings) and the latest web game sources (14 km Port Caligo, enterable buildings, shops, street life, and stairs/elevators/upper floors).\n\n**This IPA is not code-signed.** It does not install on an iPhone as-is. Re-sign it with your own Apple developer certificate and provis",
+          "version": "0.7.3",
+          "date": "2027-01-01T05:41:11Z",
+          "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.7.3/Emberline-native-unsigned.ipa",
+          "size": 94752881,
+          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `aba8b7b0ec316202825d37848f74e6991b92165f`.\n\nFixes since v0.7.2:\n- Presented frames are now copied to the drawable on the presentation queue and only once their GPU render has completed, so a real frame is never stuck behind an off-screen render (the v0.7.2 queue ordering that made frame generation feel slower).\n- Interpolated frames get at most one display tick of grace after their real frame is ready; if RIFE is not finished by then the real frame is shown immediately, so frame generation cannot lower the ",
           "minOSVersion": "17.0"
         },
         {
-          "version": "0.6.0",
-          "date": "2026-12-31T06:47:20Z",
-          "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.6.0/Emberline-native-unsigned.ipa",
-          "size": 95553164,
-          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `3470df12544c625aef1fa3904df8dcd75a123186`, produced by the `iOS Native` workflow (device IPA job).\n\nThis is the native rebuild (milestone 2): fixed 190-building city, 36 vehicles, 16 character models, 6 weapons, HDR renderer, PS5 touch controls.\n\n**This IPA is not code-signed.** It does not install on an iPhone as-is. Re-sign it with your own Apple developer certificate and provisioning profile first — see `docs/SIGNING.md`.\n\n- `Emberline-native-unsigned.ipa` — unsigned device build (arm64, iOS 17+)\n- `Embe",
+          "version": "0.7.2",
+          "date": "2027-01-01T05:28:47Z",
+          "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.7.2/Emberline-native-unsigned.ipa",
+          "size": 94751716,
+          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `30573e200fe4a77f2a86f6e2732fdc4590393948`.\n\nFixes since v0.7.1:\n- Frame generation now renders ahead: the renderer keeps two off-screen output frames and the GPU renders the next frame while earlier frames are being presented, so turning frame generation on no longer lowers the frame rate.\n- Frames present strictly in order with per-frame interpolation tokens: an interpolated frame is shown only just before its own real frame; stale or late interpolated frames are dropped instead of shown out of order, remo",
           "minOSVersion": "17.0"
         },
         {
-          "version": "0.5.2",
-          "date": "2026-12-31T05:32:04Z",
-          "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.5.2/Emberline-native-unsigned.ipa",
-          "size": 94682606,
-          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `27fe6c10720913c3ba95ee40d2907cda13063fdf`, produced by the `iOS Native` workflow (device IPA job).\n\nThis is the native rebuild (milestone 2): fixed 190-building city, 36 vehicles, 16 character models, 6 weapons, HDR renderer, PS5 touch controls.\n\n**This IPA is not code-signed.** It does not install on an iPhone as-is. Re-sign it with your own Apple developer certificate and provisioning profile first — see `docs/SIGNING.md`.\n\n- `Emberline-native-unsigned.ipa` — unsigned device build (arm64, iOS 17+)\n- `Embe",
+          "version": "0.7.1",
+          "date": "2027-01-01T05:00:50Z",
+          "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.7.1/Emberline-native-unsigned.ipa",
+          "size": 94746794,
+          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `42be6c65f027518acc4eeac5862ecec4d3631fe4`.\n\nFixes since v0.7.0:\n- The 3D view fills the whole screen again: the renderer now loads its neural compute kernels (detail, motion, AO), so the 720p internal frame is properly upscaled into the 1080p drawable instead of being copied unscaled into the top-left corner, and every copy falls back to a scaled full-screen pass.\n- Frame generation no longer flashes: a rendered frame is held off-screen until the interpolated frame between the previous and current rendered ",
           "minOSVersion": "17.0"
         }
       ]
@@ -4182,6 +4228,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.0.0",
+          "date": "2027-01-01T03:51:30Z",
+          "downloadURL": "https://github.com/mrdeegital/fitface-ios-rw3a/releases/download/v3.0.0/FitFace-iOS.ipa",
+          "size": 993388,
+          "localizedDescription": "## FitFace v3.0.0 — Android APK + iOS IPA\r\n\r\nBuild hijau dari GitHub Actions (Android APK + iOS IPA `FitFace-v3.0.0-ios.ipa`). Aset APK, IPA, dan `CHECKSUMS.sha256` dilampirkan otomatis oleh workflow rilis dari tag `v3.0.0` — verifikasi SHA-256 sebelum instalasi.\r\n\r\n## Kompatibilitas jujur (Redmi Watch 3/4/5)\r\n\r\nSumber: `COMPATIBILITY.md`. Hanya perangkat yang benar-benar diuji pada unit fisik diberi status **Teruji fisik**.\r\n\r\n- **Redmi Watch 3 Active (M2235W1, 240×280, FW 2.7.92)** — **Teruji fisik**. Jalur upload watchface terverifikasi di unit fisik.\r\n- **Redmi Watch 3 Lite** — **Teruji pr",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.2.1",
           "date": "2026-12-31T04:16:59Z",
           "downloadURL": "https://github.com/mrdeegital/fitface-ios-rw3a/releases/download/v2.2.1/FitFace-iOS.ipa",
@@ -4197,14 +4251,6 @@
           "downloadURL": "https://github.com/mrdeegital/fitface-ios-rw3a/releases/download/v2.2.0/FitFace-iOS.ipa",
           "size": 911623,
           "localizedDescription": "FitFace + Live Navigation ANCS test + Auto Screen Wake bundled faces\n\n**Full Changelog**: https://github.com/mrdeegital/fitface-ios-rw3a/compare/v2.1.0...v2.2.0\n\n**Full Changelog**: https://github.com/mrdeegital/fitface-ios-rw3a/compare/v2.1.0...v2.2.0",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-12-25T09:01:37Z",
-          "downloadURL": "https://github.com/mrdeegital/fitface-ios-rw3a/releases/download/v2.1.0/FitFace-iOS.ipa",
-          "size": 911623,
-          "localizedDescription": "Standalone direct-BLE watch face manager for Redmi Watch 3 Active, bundled Hello Kitty + TVA Loki v4/v5 faces, sample watch faces pack attached.\r\n\r\n**Full Changelog**: https://github.com/mrdeegital/fitface-ios-rw3a/compare/v2.0.2...v2.1.0",
           "minOSVersion": "16.0"
         }
       ]
@@ -5389,21 +5435,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "date": "2026-12-31T06:01:52Z",
-          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa",
-          "size": 61517171,
-          "localizedDescription": "**[Download the Build 810 IPA](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa)** · [Checksums](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/SHA256SUMS) · [Source guide](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/SOURCE-ACCESS.md) · [Credits](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/CREDITS.md)\n\nBeta 1 brings the native Steam backend to iDeck. The familiar Setup screen guides you through installing Steam, connecting LocalDevVPN, pairing the phone and enabling JIT.\n\n- The in-game ",
+          "buildVersion": "811",
+          "date": "2027-01-01T05:02:38Z",
+          "localizedDescription": "**[Download the Build 811 IPA](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build811.ipa)** · [Checksums](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/SHA256SUMS) · [Source guide](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/SOURCE-ACCESS.md) · [Credits](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/CREDITS.md)\n\n**Build 811 replaces 810 in Beta 1.** New pairing requests in iOS Settings now say **Pair with iDeck**. The game exit alert uses **Close iDeck**. The Windows runtime is unchanged.\n\n**Upda",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build811.ipa",
+          "size": 61517337,
           "minOSVersion": "26.0",
-          "buildVersion": "810",
-          "buildNumber": "810"
-        },
-        {
-          "version": "0.1.3",
-          "date": "2026-12-26T17:25:18Z",
-          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.8/iDeck-0.1.3-alpha.8-build793.ipa",
-          "size": 173289418,
-          "localizedDescription": "**Experimental prerelease · Build 793** · [Device results](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.8/docs/release/ALPHA8_VALIDATION.md) · [Upgrade steps](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.8/docs/JIT.md#updating-ideck-with-iloader)\n\n**Security notice.** [Antivirus alerts reported for earlier builds](https://github.com/kuscholar/iDeck/issues/8#issuecomment-8097098350) remain unresolved. This package retains the same i386 runtime files as Alpha 7. No independent security clearance or new scan is claimed. The Steam setup uses an older client and CEF with limited iso",
-          "minOSVersion": "26.0"
+          "buildNumber": "811"
         }
       ],
       "screenshots": [
@@ -5695,6 +5733,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.6.6",
+          "date": "2027-01-01T03:22:16Z",
+          "downloadURL": "https://github.com/Therenery/IPAFetch/releases/download/v0.6.6/IPAFetch-unsigned-v0.6.6.ipa",
+          "size": 219103,
+          "localizedDescription": "## 本版本更新内容（自 `v0.6.5` 以来）\n\n### ✨ 新特性\n- feat(ios,android): add iOS streaming IPA inspection, cache cleanup, and iDroid v0.15.1 handoff fixes (0d50060)\n\n### 🐛 问题修复\n- fix(android): use block body in readClipboardTextInternal for Kotlin compiler (5b48689)\n- fix(landing): load screenshot images eagerly so hidden lazy imgs are never stuck on placeholder (b4018db)\n\n### 🔧 工程与优化\n- chore(release): bump version to v0.6.6 (build 17) (3827308)\n- chore(ci): upgrade ci-verify actions to Node 24 compatible versions (bb53f68)\n- refactor(android): extract download, handoff, settings, and JS bridge collaborators",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.6.5",
           "date": "2026-12-31T05:51:36Z",
           "downloadURL": "https://github.com/Therenery/IPAFetch/releases/download/v0.6.5/IPAFetch-unsigned-v0.6.5.ipa",
@@ -5708,14 +5754,6 @@
           "downloadURL": "https://github.com/Therenery/IPAFetch/releases/download/v0.6.4/IPAFetch-unsigned-v0.6.4.ipa",
           "size": 171602,
           "localizedDescription": "## 本版本更新内容（自 `v0.6.3` 以来）\n\n### ✨ 新特性\n- feat(mirror): add optional client-side GitHub download mirror and network settings (77ee46b)\n- feat(drm): add 3-state DRM badges and Android streaming Mach-O inspector (6c7d1d4)\n- feat(discover,tracker,search): add no-repeat shuffle & blocklist, AltStore/Gist source export, release cache, atom fallback, and IPA precheck (467f4df)\n- feat(ui,server): add GPL-3.0 license, mobile-first tracker/discover refactor, and default 6h index sync (2c2693d)\n\n### 🔧 工程与优化\n- chore(release): bump version to v0.6.4 (build 15) (8dc554f)\n- ci(release,community): auto-generate",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.6.3",
-          "date": "2026-12-23T03:45:09Z",
-          "downloadURL": "https://github.com/Therenery/IPAFetch/releases/download/v0.6.3/IPAFetch-unsigned-v0.6.3.ipa",
-          "size": 171602,
-          "localizedDescription": "## IPAFetch 多端安装包\n\n本版本自动构建了三个平台的安装包，请按设备选择下载：\n\n- **安卓伴侣壳**：下载 `IPAFetch-android-*.apk`，安装后内置浏览器支持下载 IPA 并通过系统打开方式直接移交给 iDroid 导入，顶部「外壳设置」按钮可随时切换自定义服务器地址或填入 `dev.idroid.panel`。\n- **iOS 无签名壳**：下载 `IPAFetch-unsigned-*.ipa`，适合 iDroid、TrollStore 或自签名侧载工具安装，内置完整图标资源、`LaunchScreen.storyboard` 全面屏启动页、下载进度接管与分享面板。\n- **Web 纯静态包**：下载 `IPAFetch-web-*.zip`，解压即可托管到任意静态服务器。\n\n在线网页版：https://therenery.github.io/IPAFetch/",
           "minOSVersion": "15.0"
         }
       ]
@@ -7388,6 +7426,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.1.1",
+          "date": "2027-01-01T04:44:58Z",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "size": 354438899,
+          "localizedDescription": "New MeloCafe core: Wii U on iPhone, iPad, Apple TV\r\n- WUA, WUD, WUX, WUHB, RPX\r\n- Faster interpreter: instruction fusion, caching, multithreading\r\n- Auto mode uses 3 threads for Disney Infinity 3.0, LEGO Dimensions, and Skylanders Giants\r\n- New Wii U skins: dual screen in portrait, single in landscape; swap screens and resize the GamePad\r\n- GamePad touch, motion, external controllers, local multiplayer for up to 8\r\n- JIT, multicore emulation, async shaders, dynamic memory\r\n- Community patches match each game to cut crashes, glitches, instability\r\n- Per-game settings: resolution, filters, langu",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.1.0",
           "date": "2026-12-16T01:25:41Z",
           "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
@@ -7401,14 +7447,6 @@
           "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
           "size": 293317769,
           "localizedDescription": "- Improved 3DS performance\r\n- Nimbus in Artic Base now supports the latest Pretendo\r\n- Improved Home Menu performance on the Azahar core\r\n- Fixed Wii pointer behavior for affected users\r\n- Added MeloCafe Link support\r\n- iPad now supports windowed apps\r\n- Redesigned the SNES skin\r\n- Added skin fallback: iPad can use iPhone skins\r\n- Support for iPhone Duo\r\n- Fixed AirPlay not working on iOS 27 or later\r\n- Added BitBop, a new sister app to Manic EMU for retro game music\r\n- Other bug fixes and improvements",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-09-18T09:29:42Z",
-          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.1/ManicEMU.v2.0.1.SideloadJIT.ipa",
-          "size": 288525117,
-          "localizedDescription": "- Added WonderSwan support\r\n- Added NAOMI, Atomiswave, and System SP arcade support\r\n- Added Flash support\r\n  · Skin button binding\r\n  · Hardware keyboard input\r\n  · Software keyboard input\r\n  · Touch input\r\n- Built-in, self-contained JIT — no external debugger required\r\n- Added Slow Motion\r\n- Improved GameCube and Wii performance\r\n- GameCube now supports multi-disc games\r\n- Improved Wii motion controls\r\n- Simulate the Wii IR pointer by touch\r\n- Add games from other emulators via a link\r\n- Fixed some arcade systems that wouldn’t run\r\n- Fixed Dreamcast games running too fast\r\n- Fixed PSP crashe",
           "minOSVersion": "15.0"
         }
       ],
@@ -7609,6 +7647,45 @@
       ]
     },
     {
+      "name": "MicDrop",
+      "bundleIdentifier": "com.maskarauder.micdrop",
+      "developerName": "maskarauder",
+      "subtitle": "Stream PC audio to your iPhone and use it as a wireless microphone",
+      "localizedDescription": "MicDrop streams computer audio to your iPhone over Wi-Fi and can send your iPhone or headset microphone back to desktop apps. It supports Windows 11, macOS, and Linux hosts and works over your local network without an account or cloud service.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MicDrop/icon.webp",
+      "tintColor": "#3226D3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.10",
+          "date": "2026-12-31T22:45:50Z",
+          "downloadURL": "https://github.com/maskarauder/MicDrop/releases/download/v0.1.10/MicDrop-0.1.10-ios-arm64-unsigned.ipa",
+          "size": 13942050,
+          "localizedDescription": "# MicDrop 0.1.10 — Flat Windows labels, 39-language offline guides, desktop Get phone app & status polish, mobile audio/accessibility fixes, security hardening & ASan CI\n\nThis release updates the shared MicDrop identity to `0.1.10` (build / Android\nversion code `18`) across Windows, macOS, Linux, Android, and iPhone. It\nsupersedes the unpublished `0.1.9` draft, fixes Windows Win32 disabled-label\ntext embossing so desktop labels stay crisp and flat while the host is running,\nexpands the built-in offline setup guides to 39 languages across both mobile\napps, adds the **Get phone app** tab and cle",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.8",
+          "date": "2026-12-27T21:14:53Z",
+          "downloadURL": "https://github.com/maskarauder/MicDrop/releases/download/v0.1.8/MicDrop-0.1.8-ios-arm64-unsigned.ipa",
+          "size": 13621077,
+          "localizedDescription": "# MicDrop 0.1.8 — Siri & Android voice commands, headset/recovery fixes, desktop reliability & security hardening\n\nThis release updates the shared MicDrop identity to `0.1.8` (build / Android\nversion code `16`) across Windows, macOS, Linux, Android, and iPhone. It adds\nhands-free voice commands and shortcuts on both iPhone (Siri & Apple Shortcuts)\nand Android (launcher shortcuts, Google Assistant Routines, and Android 16+\nAppFunctions), adds offline in-app setup guides across 7 locales (including\nRioplatense Spanish for Argentina) plus multi-phone audio sharing guides and\nregional store metada",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.7",
+          "date": "2026-12-26T01:09:48Z",
+          "downloadURL": "https://github.com/maskarauder/MicDrop/releases/download/v0.1.7/MicDrop-0.1.7-ios-arm64-unsigned.ipa",
+          "size": 13545577,
+          "localizedDescription": "# MicDrop 0.1.7 — Phone-settings reliability, macOS quit & iOS pause fixes, ForceRelay & dependency hardening\n\nThis release updates the shared MicDrop identity to `0.1.7` (build / Android\nversion code `15`) across Windows, macOS, Linux, Android, and iPhone. It\ntightens desktop-to-phone settings ordering and timeout recovery, fixes macOS\nmodal quit and termination signals, closes iOS suspended pause-deadline and\nForceRelay/rendezvous edge cases, and refreshes Go, Android Gradle, and iPhone\nSwift dependencies with automated notice/provenance checks.\n\n## Fixed & improved in 0.1.7\n\n### Desktop app",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MicDrop/images/01-connection-setup.webp"
+      ]
+    },
+    {
       "name": "Mindustry",
       "bundleIdentifier": "io.anuke.mindustry",
       "developerName": "altRoot304",
@@ -7783,8 +7860,8 @@
           "version": "0.13.3",
           "date": "2026-12-31T14:45:19Z",
           "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.13.3/MOM-0.13.3.ipa",
-          "size": 27726964,
-          "localizedDescription": "MOM 0.13.3 更新内容：\n1. 修复播放器进度条不随播放推进、也不随手势拖动的问题。\n2. 默认开启云端服务时，快闪在冷启动阶段提前加载首批内容，进入快闪更快。\n3. 优化 One、LTX 与 LTX 精选封面加载速度，封面出现更快。\n4. 删除 JAV 顶部 FC2 入口及相关功能。\n5. 修复 JAV 女优榜部分头像不显示的问题。\n6. 修复订阅源广场登录密钥失效后无法重新登录的问题，并在密钥失效时自动尝试备用访问方式。\n7. 在保持动态背景正常流动的前提下继续优化整体帧率，减少页面卡顿。\n8. 修复设置、订阅、发现页面顶部大标题与内容错位的问题，标题和列表恢复正常间距。\n9. 修复“未刮削”页面空状态与列表内容被顶部导航栏遮挡的问题。",
+          "size": 31465225,
+          "localizedDescription": "MOM 0.13.3 更新内容：\n1. 修复播放器进度条不随播放推进、也不随手势拖动的问题。\n2. 默认开启云端服务时，快闪在冷启动阶段提前加载首批内容，进入快闪更快。\n3. 优化 One、LTX 与 LTX 精选封面加载速度，封面出现更快。\n4. 删除 JAV 顶部 FC2 入口及相关功能。\n5. 修复 JAV 女优榜部分头像不显示的问题。\n6. 修复订阅源广场登录密钥失效后无法重新登录的问题；登录密钥改为由你在源广场个人中心自行填写，不再随安装包内置。\n7. 在保持动态背景正常流动的前提下继续优化整体帧率，减少页面卡顿。\n8. 修复设置、订阅、发现页面顶部大标题与内容错位的问题，标题和列表恢复正常间距。\n9. 修复“未刮削”页面空状态与列表内容被顶部导航栏遮挡的问题。\n10. 修复订阅广场导入部分源时提示“下载票据接口 HTTP 402”导致无法导入的问题，支持确认消耗积分后解锁并继续导入。\n11. 新增网络抓包检测：发现系统代理抓包配置时弹窗提醒，点击“确定”后应用立即退出。\n12. 加强本地数据保护：订阅包、脚本、Cookie 与观看进度均加密封存。\n13. 移除安装包内置密钥并加强安装包与运行环境的完整性校验。",
           "minOSVersion": "15.0"
         },
         {
@@ -7854,12 +7931,12 @@
     {
       "name": "Mornye",
       "bundleIdentifier": "com.zarz.mornye",
-      "developerName": "mornyeapp",
+      "developerName": "zarzet",
       "subtitle": "高解析音乐播放器",
       "localizedDescription": "Flutter 与 Rust 编写的音乐应用，带全屏播放器、高解析与 bit-perfect 输出、逐字同步歌词，以及可安装的元数据与音源扩展。",
-      "iconURL": "https://raw.githubusercontent.com/mornyeapp/Mornye/main/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
       "tintColor": "#2742C8",
-      "category": "utilities",
+      "category": "entertainment",
       "versions": [
         {
           "version": "5.6.7",
@@ -7867,9 +7944,7 @@
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.7/Mornye-v5.6.7-ios-no-extensions.ipa",
           "size": 46390978,
           "localizedDescription": "## What's New\n\n### Added\n\n- **Mix the song yourself**: *Vocals and instruments* in the menu beside the lyrics sets how loud the singer, drums, bass and the rest play, after a download of about 80 MB.\n- **Put your own player together**: Hold the cover in the Material player, start from scratch or from one of twelve designs, then move, resize or replace any part.\n- **Put your own lock screen together**: Eleven looks and an empty page for Android and for the idle screen on computers, and you can share the player or lock screen you made as a file.\n- **Lyrics word by word**: Where lyrics only light",
-          "minOSVersion": "15.0",
-          "buildVersion": "187",
-          "buildNumber": "187"
+          "minOSVersion": "16.0"
         },
         {
           "version": "5.6.1",
@@ -7877,7 +7952,7 @@
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.1/Mornye-v5.6.1-ios-unsigned.ipa",
           "size": 44161778,
           "localizedDescription": "## What's New\n\nMost of the new pages are in the Material style.\n\n### Added\n\n- **Rewind 2026**: Your year in music as a story of moving pages, in the Library until December 31.\n- **New Home, Settings and profile**: Larger pictures, shorter pages and your own covers.\n- **New album, playlist, artist, podcast and audiobook pages**: On phones, tablets and computers.\n- **Lock screen player**: Your music over the Android lock screen in three looks. Turn it on in *Settings > Player > Lock screen*.\n- **AutoEq**: Sound correction for more than 6,000 headphones and earbuds, in a new equalizer.\n- **Audio ",
-          "minOSVersion": "15.0"
+          "minOSVersion": "16.0"
         },
         {
           "version": "5.6.0",
@@ -7885,16 +7960,14 @@
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.0/Mornye-v5.6.0-ios-unsigned.ipa",
           "size": 41835656,
           "localizedDescription": "## What's New\n\n### Added\n\n- **A new look for the Material style**: The Material style has been redrawn for phones, tablets and computers so that pages are less crowded. Songs, settings and actions sit in grouped boxes, the navigation bar and the mini player float over the page, the top bars let the page show through, and the colors still follow your theme. The Mornye style and Android TV keep their look.\n- **Settings you can read at a glance**: In the Material style, long Settings pages are split into shorter parts with named groups, and many options show a small drawing or a live preview of w",
-          "minOSVersion": "15.0"
+          "minOSVersion": "16.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
       "screenshots": [
-        "https://raw.githubusercontent.com/mornyeapp/Mornye/main/assets/readme/showcase-dark.png",
-        "https://raw.githubusercontent.com/mornyeapp/Mornye/main/assets/readme/showcase-light.png"
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/nowplaying.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/lyrics.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/devices.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/settings.webp"
       ]
     },
     {
@@ -8818,13 +8891,13 @@
       "versions": [
         {
           "version": "2.1.0",
-          "buildVersion": "380",
-          "date": "2026-12-31",
-          "localizedDescription": "🧪 预发布 nightly（2026-12-31）\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+          "buildVersion": "389",
+          "date": "2027-01-01",
+          "localizedDescription": "🧪 预发布 nightly（2027-01-01）\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
           "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
-          "size": 2039408,
+          "size": 2040812,
           "minOSVersion": "15.0",
-          "buildNumber": "380"
+          "buildNumber": "389"
         },
         {
           "version": "2.0.0",
@@ -11644,10 +11717,18 @@
       "developerName": "un1dea",
       "subtitle": "哔哩哔哩第三方客户端",
       "localizedDescription": "非官方开源哔哩哔哩原生客户端，液态玻璃风格，支持 iPhone / iPad。第三方项目，与哔哩哔哩官方无关。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/un1dea/Swiftlili/master/docs/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/icon.webp",
       "tintColor": "#A3C529",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "2.2.5",
+          "date": "2027-01-01T04:56:59Z",
+          "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.5/Swiftlili-2.2.5-iOS.ipa",
+          "size": 10991395,
+          "localizedDescription": "非官方第三方哔哩哔哩原生客户端，支持 macOS、iPhone、iPad、Apple TV。\r\n\r\n## BUG 修复\r\n\r\n- 尝试修复部分 Mac 接外接 HDR 显示器时，HDR 视频无法播放\r\n- 首选线路中断或数据不完整时视频无法播放，现在会自动换到其他线路（macOS、iOS、tvOS）\r\n\r\n## 下载\r\n\r\n| 文件 | 平台 | 说明 |\r\n| --- | --- | --- |\r\n| Swiftlili-2.2.5-macOS.dmg | macOS 12+（Apple Silicon / Intel） | ad-hoc 签名，未经公证，首次启动见下方提示 |\r\n| Swiftlili-2.2.5-iOS.ipa | iOS / iPadOS 16+ | 未签名，需要用 AltStore、SideStore、Sideloadly 等工具以你自己的 Apple ID 重签后安装 |\r\n| Swiftlili-2.2.5-tvOS.ipa | tvOS 17+ | 未签名，用 Sideloadly 等工具重签后安装，或用 Xcode 从源码运行 |\r\n\r\n所有安装包均不含任何开发者证书。`SHA256SUMS.txt` 为校验值：\r\n\r\n```\r\na3a0b697613508a04026776591b3d80492c490977a2a0fab79324261aae5",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.2.4",
           "date": "2026-12-31T14:09:05Z",
@@ -11663,15 +11744,13 @@
           "size": 10975961,
           "localizedDescription": "非官方第三方哔哩哔哩原生客户端，支持 macOS、iPhone、iPad、Apple TV。\r\n\r\n## 新功能\r\n\r\n- Mac 新增在线更新检测：每次启动时检测一次，有新版本时在侧栏提示，可查看更新内容并下载安装包；连不上 GitHub 时不提示。2.2.2 及更早版本请手动下载本版\r\n- 三端新增「关于」页：版本号、GitHub 地址和 Telegram 群组（iOS 入口在「我的」右上角菜单，未登录时在设置里）\r\n\r\n## BUG 修复\r\n\r\n- Mac 上 HDR 真彩视频无法播放\r\n- 不支持 HDR 的设备上仍显示 HDR / 杜比视界清晰度选项\r\n\r\n## 下载\r\n\r\n| 文件 | 平台 | 说明 |\r\n| --- | --- | --- |\r\n| Swiftlili-2.2.3-macOS.dmg | macOS 12+（Apple Silicon / Intel） | ad-hoc 签名，未经公证，首次启动见下方提示 |\r\n| Swiftlili-2.2.3-iOS.ipa | iOS / iPadOS 16+ | 未签名，需要用 AltStore、SideStore、Sideloadly 等工具以你自己的 Apple ID 重签后安装 |\r\n| Swiftlili-2.2.3-tvOS.ipa | tvOS 17+ | 未签名，用 Sideloadly 等工具",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.2.2",
-          "date": "2026-12-31T05:23:59Z",
-          "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.2/Swiftlili-2.2.2-iOS.ipa",
-          "size": 10834790,
-          "localizedDescription": "非官方第三方哔哩哔哩原生客户端，支持 macOS、iPhone、iPad、Apple TV。\r\n\r\n## 新功能\r\n\r\n**内容与社交（Mac / iOS）**\r\n- 消息中心：回复我的、@ 我的、收到的赞，可直接回复评论\r\n- 专栏与图文可在 App 内阅读和评论\r\n- 可以发动态；评论、回复、转发支持表情、图片和 @\r\n- 收藏夹管理：新建、改名、删除、移动，收藏时可多选收藏夹或直接新建\r\n- 追番 / 追剧按钮与列表\r\n- UP 主主页新增合集和系列\r\n- 首页支持“不感兴趣”\r\n- 弹幕屏蔽列表可与 B 站账号同步\r\n- 评论区标记视频笔记，iOS 新增笔记查看\r\n\r\n**直播（Mac / iOS）**\r\n- 可以发弹幕和表情\r\n- 弹幕里的小表情显示成图片，大表情在聊天列表里显示图片\r\n- 聊天区显示礼物图片、大航海图标和荣耀等级\r\n\r\n**播放**\r\n- 新增传统风格控制栏，可在设置里切换（Mac / iOS）\r\n- Mac 鼠标悬停封面自动预览\r\n- Mac 全屏与退出全屏时画面不再停顿\r\n- iOS 新增定时关闭、播放快结束时的切集提示；Mac 的提示改为提前 30 秒\r\n\r\n**界面优化**\r\n- 全新应用图标和 iOS 开屏动画\r\n- iOS 视频详情页、iPhone Duo 半折叠控制台重新设计\r\n- Mac 动态列表、直播间简介重新设计\r\n- 评论回复层级样",
-          "minOSVersion": "16.0"
         }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/images/iphone-1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/images/iphone-2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/images/iphone-3.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/images/iphone-4.webp"
       ]
     },
     {
@@ -11920,10 +11999,10 @@
     {
       "name": "Tether",
       "bundleIdentifier": "com.vsvirskyi.phoneshare",
-      "developerName": "viktor-svirsky",
+      "developerName": "Viktor Svirsky",
       "subtitle": "手机流量共享",
       "localizedDescription": "把 iPhone 的移动数据经 WireGuard 分享给电脑、平板等设备，走手机流量而非热点流量。需 iOS 26，未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/icon.webp",
       "tintColor": "#2EB22E",
       "category": "utilities",
       "versions": [
@@ -11951,6 +12030,11 @@
           "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Usage history and CSV export (#348)\n- Anonymous stats to make Tether more stable, on by default with an off switch (#430)\n- Fixed: Installing Tether again can turn privacy choices back to their defaults (#480)\n- Stop Tether from Shortcuts and Siri (#483)\n- Fixed: Pings",
           "minOSVersion": "26.0"
         }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/images/add-device.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/images/settings.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/images/sharing.webp"
       ]
     },
     {
@@ -12562,7 +12646,7 @@
       "developerName": "Kyosee",
       "subtitle": "Venera 个人增强分支",
       "localizedDescription": "原版 Venera 的个人维护增强分支，通过插件接入多种漫画图源，提供本地收藏与阅读进度同步。",
-      "iconURL": "https://raw.githubusercontent.com/Kyosee/VeneraX/v3.0.8-beta.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://raw.githubusercontent.com/Kyosee/VeneraX/v3.0.8/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#D55A2E",
       "category": "books",
       "versions": [
@@ -13668,6 +13752,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.10.2",
+          "date": "2027-01-01T07:10:23Z",
+          "downloadURL": "https://github.com/Xiaobumoxie/oreui-patcher-ios/releases/download/v1.10.2/OreUI-Patcher-1.10.2.ipa",
+          "size": 607148,
+          "localizedDescription": "## 去OreUI打包 v1.10.2\n\nv1.10.2（build 90）加强了更新校验，并扩展了「仅光影」模式对 Minecraft 1.27 预览版和多平台光影合集包的支持。\n\n### 更新检查\n\n- 更新地址只接受 GitHub 的 HTTPS 发布地址，拒绝明文 HTTP、其他域名和非本仓库的发布路径；下载重定向同样会校验。\n- 更新包必须带有并匹配 SHA-256 摘要；缺少摘要、摘要格式错误或文件哈希不一致都会拒绝。没有可安全自动下载的更新包时，更新面板会提示前往发布页手动下载。\n\n### 仅光影\n\n- 支持读取、写入和转换 material v28：v22/v23/v25/v26 的旧光影包可自动转换到 Minecraft 1.27 预览版的 v28.0。v28 暂不支持降级转换到旧版本。\n- 兼容带 `//`、块注释或 BOM 的 `manifest.json`。\n- 支持多平台合集包：会自动列出里面包含的 `.mcpack`，优先显示 iOS/Hynis 版本；存在标准版、Lite 等多个版本时会让你选择。\n- 光影包管理更清楚：更换或移除时会删除 App 数据目录里对应的文件；可以一次清理全部已保存光影包；当前选择会被记住。\n\n### 其他\n\n- 贡献者链接更新为「xiaoli 的 B 站空间」。\n- 版本显示为 1.10.2 (90)。\n\n### 安装\n\n1",
+          "minOSVersion": "12.0"
+        },
+        {
           "version": "1.10.1",
           "date": "2026-12-31T18:57:42Z",
           "downloadURL": "https://github.com/Xiaobumoxie/oreui-patcher-ios/releases/download/v1.10.1/OreUI-Patcher-1.10.1.ipa",
@@ -13681,14 +13773,6 @@
           "downloadURL": "https://github.com/Xiaobumoxie/oreui-patcher-ios/releases/download/v1.10.0/OreUI-Patcher-1.10.0.ipa",
           "size": 567382,
           "localizedDescription": "## 去OreUI打包 v1.10.0\n\nv1.10.0（build 83）带来 iOS 15+ 全新界面、更准确的剩余时间，以及完整的光影加载功能：旧版光影包会自动适配当前游戏版本。\n\n### 新增\n\n- **光影加载**：选择 `.mcpack` / `.zip` 光影包，检查它是否适合当前 Minecraft 版本和目标设备，自动转换旧版材质格式，把 HynisLoader 注入进去，并导出未签名的 IPA 和光影包。在「仅光影」模式下可以保留 OreUI；在「去 OreUI + 注入」模式下也可以同时加载光影。\n- **旧版光影包自动转换**：支持把旧版材质格式自动转换到当前游戏版本；无法解析、已加密或目标版本不支持的材质会明确提示。转换只调整格式，不会改写着色器逻辑。\n- **按模式检测**：点「检测能否处理」时，只检查当前模式真正需要的内容。光影检测会显示目标版本、材质格式、HynisLoader 和光影包检查结果，不再显示无关的 OreUI 信息；检查不通过时不会显示「开始处理」。\n- **iOS 15+ 新界面**：浅色圆角分区图标、文件行图标、悬浮多选条、胶囊按钮、圆润卡片、宽松间距和弹簧动画；iPhone 上的关于、帮助、包名、压缩、检测等面板使用系统 sheet。\n- **新 UI 风格开关**：iOS 15 及以上可在「设置」中开启或关闭，立即生效并记住选择",
-          "minOSVersion": "12.0"
-        },
-        {
-          "version": "1.9.9",
-          "date": "2026-12-26T14:34:30Z",
-          "downloadURL": "https://github.com/Xiaobumoxie/oreui-patcher-ios/releases/download/v1.9.9/OreUI-Patcher-1.9.9.ipa",
-          "size": 2505343,
-          "localizedDescription": "## 去OreUI打包 v1.9.9\n\n这一版保留原有主界面，增加压缩预设和更新包 SHA-256 校验，并优化处理速度、内存使用和取消响应；同时把「包名」和「压缩」的选择面板改成了自定义样式。build 73。\n\n### 新增与优化\n\n- **压缩预设**：处理页可选择「快速 / 标准 / 更小」（zlib level 1 / 6 / 9）。实测 731 MB 大包：快速 13 秒 / 731,591,468 字节；标准 18 秒 / 719,480,166 字节；更小 21 秒 / 719,233,034 字节（不同内容会有差异）\n- **更新包 SHA-256 校验**：下载更新时读取 GitHub release asset 的 `sha256` 摘要，下载完成后校验更新包摘要；GitHub 未提供摘要时仍沿用原有的 ZIP / Info.plist / 版本校验\n- **文件列表元数据缓存**：排序前只读取一次 IPA 的大小和修改时间\n- **Mach-O 定位加速**：去掉处理流程中的重复完整定位，命中后直接写入补丁\n- **ZIP I/O 优化**：复制条目时复用缓冲、提前预留中央目录、输出文件使用 1 MB 缓冲\n- **取消响应**：解包和主程序重压的进度回调支持取消，取消后立即停止并清理临时文件\n- **包名 / 压缩选择面板**：不再使用系统 Action ",
           "minOSVersion": "12.0"
         }
       ]
@@ -14471,26 +14555,26 @@
       "category": "books",
       "versions": [
         {
-          "version": "0.8.70",
-          "date": "2026-12-31T17:37:30Z",
-          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.70/Fengyue.ipa",
-          "size": 2394712,
+          "version": "1.0.60",
+          "date": "2027-01-01T06:51:32Z",
+          "downloadURL": "https://github.com/youringer/fengyue/releases/download/fengyue-special-v1.0.60/FengyueSpecial-v1.0.60.ipa",
+          "size": 2411074,
+          "localizedDescription": "洋柿子小说原生阅读器，支持 iOS 6.0 - 9.3.6。",
+          "minOSVersion": "6.0"
+        },
+        {
+          "version": "0.8.72",
+          "date": "2027-01-01T06:50:48Z",
+          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.72/Fengyue.ipa",
+          "size": 2422157,
           "localizedDescription": "枫阅是一款面向小说阅读场景的第三方客户端，主要围绕番茄小说内容提供移动端阅读入口。应用定位为概念验证，整体设计以轻量、简洁为主，方便读者在手机上集中浏览和阅读小说内容，适合希望体验第三方小说客户端的用户。它不作复杂扩展，重点放在基础阅读体验上，对喜欢网络文学、习惯使用轻量阅读工具的人群较为友好。应用默认直连官方接口，账号与云同步默认关闭，可在官方接口限频时按需开启体验优化。支持 iOS 6.0 - 9.3.6。",
           "minOSVersion": "6.0"
         },
         {
-          "version": "0.8.69",
-          "date": "2026-12-31T16:49:55Z",
-          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.69/Fengyue.ipa",
-          "size": 2383672,
-          "localizedDescription": "枫阅是一款面向小说阅读场景的第三方客户端，主要围绕番茄小说内容提供移动端阅读入口。应用定位为概念验证，整体设计以轻量、简洁为主，方便读者在手机上集中浏览和阅读小说内容，适合希望体验第三方小说客户端的用户。它不作复杂扩展，重点放在基础阅读体验上，对喜欢网络文学、习惯使用轻量阅读工具的人群较为友好。应用默认直连官方接口，账号与云同步默认关闭，可在官方接口限频时按需开启体验优化。支持 iOS 6.0 - 9.3.6。",
-          "minOSVersion": "6.0"
-        },
-        {
-          "version": "0.8.68",
-          "date": "2026-12-31T15:59:26Z",
-          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.68/Fengyue.ipa",
-          "size": 2371323,
+          "version": "0.8.71",
+          "date": "2027-01-01T04:37:14Z",
+          "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.71/Fengyue.ipa",
+          "size": 2415559,
           "localizedDescription": "枫阅是一款面向小说阅读场景的第三方客户端，主要围绕番茄小说内容提供移动端阅读入口。应用定位为概念验证，整体设计以轻量、简洁为主，方便读者在手机上集中浏览和阅读小说内容，适合希望体验第三方小说客户端的用户。它不作复杂扩展，重点放在基础阅读体验上，对喜欢网络文学、习惯使用轻量阅读工具的人群较为友好。应用默认直连官方接口，账号与云同步默认关闭，可在官方接口限频时按需开启体验优化。支持 iOS 6.0 - 9.3.6。",
           "minOSVersion": "6.0"
         }
