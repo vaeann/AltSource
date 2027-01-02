@@ -710,6 +710,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "6.5.2",
+          "date": "2027-01-02T01:19:24Z",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
+          "size": 49912613,
+          "localizedDescription": "- 修复宽屏下从搜索结果打开番剧时可能闪退的问题 (#3792 by @Claniel)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放\n\n----\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.5.1...v6.5.2\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/rel",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "6.5.1",
           "date": "2026-12-30T00:22:07Z",
           "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
@@ -723,14 +731,6 @@
           "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
           "size": 49912940,
           "localizedDescription": "- 支持 DLNA 投屏到局域网电视，覆盖 Android 手机和平板、iOS 与桌面端，可遥控播放、自动切集，并在兼容设备上开启电视弹幕\n- 搜索支持关键词、番剧编号及番剧或剧集链接，并优化搜索建议 (#3503 by @rinnein)\n- Jellyfin 支持串流与转码播放，全平台支持外挂字幕并记住字幕选择 (#3726 by @chisaato)\n- 新增评论详情页和回复通知，可查看完整回复、从通知定位回复，并删除自己发布的评论\n- 新增弹幕质量筛选，可按评分切换弹幕档位，电视端支持使用遥控器调整 (#3774 by @GeneralK1ng)\n- 改进资源自动搜索与匹配，支持识别数据源使用的不同译名，以及收录在正篇页面中的 OVA\n\n----\n\n- 评论编辑器支持选中文字设置格式、批量上传图片和粘贴识别链接，图片以独立图片块显示，上传失败时可重试\n- 弹幕优先加载经过过滤的内容，各来源的弹幕加载完成后即可显示，减少等待 (#3754 by @GeneralK1ng)\n- 直接下载的视频文件在完成前增加可播放性检查，并明确提示无法播放的文件\n- 人物和角色详情支持复制姓名与基本信息，简介可选中文字，通过「显示更多」展开\n- 人物详情的参与作品支持显示配音作品与配音身份\n- 完善繁体中文台湾地区翻译 (#3670 by @monarchsofchaos004-gif)\n- ",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "6.4.1",
-          "date": "2026-11-18T14:44:06Z",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
-          "size": 48615556,
-          "localizedDescription": "- 安全性修复，请桌面端用户立刻更新\r\n\r\n----\r\n\r\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.4.0...v6.4.1\r\n\r\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\r\n\r\n[//]: # (注意: api server 依赖这个特殊分隔符)\r\n\r\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\r\n\r\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-x86_64.zip\r\n\r\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-aarch64.zip\r\n\r\n[github-mac-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-x86_64.dmg\r\n\r\n[github-mac-aarch64]",
           "minOSVersion": "14.0"
         }
       ],
@@ -2509,8 +2509,8 @@
           "version": "0.1.8",
           "date": "2026-12-27T15:44:51Z",
           "downloadURL": "https://github.com/xexel-dev/code2video/releases/download/v0.1.8-beta/Code2Video-0.1.8-beta.ipa",
-          "size": 1445444,
-          "localizedDescription": "## Perubahan\r\n\r\n- Aset disimpan di disk untuk mencegah OOM (anti-OOM).\r\n- Preview dilepas saat render.\r\n- Aset web publik `player.html`.\r\n- Perbaikan error bundle asli.\r\n- Fungsi generik, `GLTFLoader`, dan bloom.\r\n\r\n## SHA-256\r\n\r\n- `Code2Video-0.1.8-beta.ipa`: `59f8928318468b291278e38f4feff2431a66800639856b2e3c0f85224acb3d5f`\r\n- `Code2Video-0.1.8-beta.apk`: `e4ade1c4f6fc31b71e3c14d8d994d92f225b1ffff55cd4fcb61258df74af78d6`",
+          "size": 1450072,
+          "localizedDescription": "## Perubahan\r\n\r\n- Aset disimpan di disk untuk mencegah OOM (anti-OOM).\r\n- Preview dilepas saat render.\r\n- Aset web publik `player.html`.\r\n- Perbaikan error bundle asli.\r\n- Fungsi generik, `GLTFLoader`, dan bloom.\r\n- Eval JS selalu string.\r\n- Build 19: eval terbungkus.\r\n- Build 20: error berlabel.\r\n\r\n## SHA-256\r\n\r\n- `Code2Video-0.1.8-beta.ipa`: `1eb4eb2488731b082eabef8507bdd01dd56dd79a6ff230ec125660c3c7174885`\r\n- `Code2Video-0.1.8-beta.apk`: `d72236817935093a67c061b4b97dedf6aa853ebc1326ebe4f7d046d8cf9a4f9d`",
           "minOSVersion": "17.0"
         },
         {
@@ -2695,27 +2695,27 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.6.1",
+          "date": "2027-01-01T22:30:04Z",
+          "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.6.1/Cuktech10Ultra.ipa",
+          "size": 4267914,
+          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.6.0...v2.6.1",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2027-01-01T22:05:08Z",
+          "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.6.0/Cuktech10Ultra.ipa",
+          "size": 4263137,
+          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.5.0...v2.6.0",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.0",
           "date": "2027-01-01T06:15:31Z",
           "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.5.0/Cuktech10Ultra.ipa",
           "size": 4251590,
           "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.4.0...v2.5.0",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-12-31T18:48:04Z",
-          "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.4.0/Cuktech10Ultra.ipa",
-          "size": 4230085,
-          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.3.3...v2.4.0",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.3.3",
-          "date": "2026-12-31T18:18:03Z",
-          "downloadURL": "https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.3.3/Cuktech10Ultra.ipa",
-          "size": 4154460,
-          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.3.2...v2.3.3",
           "minOSVersion": "16.0"
         }
       ]
@@ -3943,27 +3943,29 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.2.15",
-          "date": "2027-01-01T19:16:46Z",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.15-build.82/ePhone-2.2.15-adhoc.ipa",
-          "size": 89284335,
-          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.15, build 82.\n\n- **File:** `ePhone-2.2.15-adhoc.ipa` (89,284,335 bytes)\n- **SHA-256:** `cafc55bd0e38ace50e398b505e69ed13ae4b63a46886d820ca6961d4542220bb`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.15\n\nVersion 2.2.15 makes downloads continue through short network drops and busy server moments, and r",
+          "version": "2.2.18",
+          "date": "2027-01-02T01:01:26Z",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.18-build.85/ePhone-2.2.18-adhoc.ipa",
+          "size": 92584632,
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.18, build 85.\n\n- **File:** `ePhone-2.2.18-adhoc.ipa` (92,584,632 bytes)\n- **SHA-256:** `591611a03494061f4ba34d9a42c2b3a2ab30852d2cc3704e4953998bfdf8731e`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.18\n\nePhone 2.2.18 brings Discord Rich Presence. You can show your virtual phone on your Discord profil",
           "minOSVersion": "15.0"
         },
         {
-          "version": "2.2.14",
-          "date": "2027-01-01T17:44:17Z",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.14-build.81/ePhone-2.2.14-adhoc.ipa",
-          "size": 89280758,
-          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.14, build 81.\n\n- **File:** `ePhone-2.2.14-adhoc.ipa` (89,280,758 bytes)\n- **SHA-256:** `96c9fc3983c216d729faf1457e819b5f0e879b4456af9e0f6a2bf1724eb5adba`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.14\n\nVersion 2.2.14 starts every GSI phone (ColorOS 16, HyperOS, One UI, OxygenOS, HiOS, XOS and Xperia",
-          "minOSVersion": "15.0"
+          "version": "2.2.17",
+          "date": "2027-01-01T21:50:23Z",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.17-build.84/ePhone-2.2.17-adhoc.ipa",
+          "size": 89309049,
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.17, build 84.\n\n- **File:** `ePhone-2.2.17-adhoc.ipa` (89,309,049 bytes)\n- **SHA-256:** `094cf9bbfb5540765ca26014fb4e3d2769c0d84b8e9574a8e737f9972bb3f05c`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.17\n\nVersion 2.2.17 adds an error log to Settings so errors are easy to find and share.\n\n- **Error log.",
+          "minOSVersion": "15.0",
+          "buildVersion": "84",
+          "buildNumber": "84"
         },
         {
-          "version": "2.2.13",
-          "date": "2027-01-01T16:40:42Z",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.13-build.80/ePhone-2.2.13-adhoc.ipa",
-          "size": 89265157,
-          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.13, build 80.\n\n- **File:** `ePhone-2.2.13-adhoc.ipa` (89,265,157 bytes)\n- **SHA-256:** `99e79d11b9397336aba7983a61ab9ac0dbc341b0a6fe992f68ff59a70b5493a9`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.13\n\nVersion 2.2.13 caps QEMU's translation cache to free memory for large GSI boots such as ColorOS 16",
+          "version": "2.2.16",
+          "date": "2027-01-01T21:06:25Z",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.16-build.83/ePhone-2.2.16-adhoc.ipa",
+          "size": 89289092,
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.16, build 83.\n\n- **File:** `ePhone-2.2.16-adhoc.ipa` (89,289,092 bytes)\n- **SHA-256:** `d023414bdeddea6280a3e8bd2d424f5776234eb9f72cb9dc4611919bd273b168`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.16\n\nVersion 2.2.16 fixes the remaining setup, download, memory and crash risks found in a full check o",
           "minOSVersion": "15.0"
         }
       ],
@@ -5991,11 +5993,18 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.8.3",
+          "date": "2027-01-01T22:12:32Z",
+          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.8.3/jasmine-v1.8.3-nosign.ipa",
+          "size": 34209061,
+          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n分流都不行可以试试 手动输入分流 www.cdnhth.net  本不支持中日韩地区使用\r\n\r\n禁止商用大模型参考仓库\r\nManga Light Colorizer，sharky172/manga-light-colorizer，CC BY-NC-SA 4.0\r\nNLLB-200 distilled 600M，Xenova/nllb-200-distilled-600M，CC-BY-NC-4.0\r\nl\r\n\r\nMany new features have been added; please find them in Settings. / 追加了诸多新特性，需要从设置中找到。 / 多くの新機能を追加しました。設定から見つけてください。 / 많은 신규 기능이 추가되었습니다. 설정에서 찾아주세요. / Se han añadido muchas funciones nuevas; búscalas en Ajustes. / De nombreuses nouvelles f",
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "1.8.2",
           "date": "2026-12-14T20:34:17Z",
           "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.8.2/jasmine-v1.8.2-nosign.ipa",
           "size": 18103532,
-          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n分流都不行可以试试 手动输入分流 www.cdnhth.net  本不支持中日韩地区使用\r\n\r\nMany new features have been added; please find them in Settings. / 追加了诸多新特性，需要从设置中找到。 / 多くの新機能を追加しました。設定から見つけてください。 / 많은 신규 기능이 추가되었습니다. 설정에서 찾아주세요. / Se han añadido muchas funciones nuevas; búscalas en Ajustes. / De nombreuses nouvelles fonctionnalités ont été ajoutées ; veuillez les trouver dans les paramètres.\r\n\r\n-----\r\n\r\nThe author will not publish this software’s source code or build artif",
           "minOSVersion": "13.0"
         },
         {
@@ -6004,15 +6013,6 @@
           "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.8.1/jasmine-v1.8.1-nosign.ipa",
           "size": 18102704,
           "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.7.27",
-          "date": "2026-11-30T10:51:33Z",
-          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.7.27/jasmine-v1.7.27-nosign.ipa",
-          "size": 15453046,
-          "minOSVersion": "13.0",
-          "buildVersion": "54",
-          "buildNumber": "54"
         }
       ]
     },
@@ -7692,14 +7692,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "8.160.9",
-          "buildVersion": "66",
-          "date": "2026-12-29T04:28:12Z",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
-          "downloadURL": "https://github.com/altRoot304/mindustry-ios/releases/download/latest-ipa/Mindustry-iOS-160.9.ipa",
-          "size": 104763287,
-          "minOSVersion": "15.0",
-          "buildNumber": "66"
+          "version": "160.9",
+          "date": "2027-01-02T02:10:22Z",
+          "downloadURL": "https://github.com/altRoot304/mindustry-ios/releases/download/latest-ipa-mods/Mindustry-iOS-160.9-mods.ipa",
+          "size": 104788693,
+          "localizedDescription": "Unsigned modded IPA + LiveContainer/AltStore source JSON (apps.json).",
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -7856,8 +7854,8 @@
           "version": "0.13.3",
           "date": "2026-12-31T14:45:19Z",
           "downloadURL": "https://github.com/daiyurong666/Momo/releases/download/v0.13.3/MOM-0.13.3.ipa",
-          "size": 16410123,
-          "localizedDescription": "MOM 0.13.3 更新内容：\n1. 优化“快闪”播放：修复视频只显示第一帧的问题，缓冲、切回前台或播放中断后自动继续播放。\n2. 115 上传升级为多通道并发：封面、剧照、字幕可同时上传，多任务共享通道，等待时间更短。\n3. 真后台面板改为系统原生样式并适配深浅配色，支持定位权限与定位保活，后台运行更稳定。",
+          "size": 16416912,
+          "localizedDescription": "MOM 0.13.3 更新内容：\n1. 优化 JavDay 详情处理，减少标题、封面、演员与简介等内容的重复处理。\n2. 优化 JavRanking 详情处理，让封面、简介、剧照、评论和资源信息共用解析结果。\n3. 减少大体积详情页中的额外计算，降低内容准备时的处理负担。",
           "minOSVersion": "15.0"
         },
         {
@@ -8181,9 +8179,9 @@
       "name": "MyDouyin",
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "developerName": "margbug01",
-      "subtitle": "抖音内容浏览",
-      "localizedDescription": "margbug01 维护的抖音内容浏览客户端；服务变化可能影响功能。\n\n上游项目：https://github.com/margbug01/MyDouyin",
-      "iconURL": "https://github.com/margbug01.png",
+      "subtitle": "开源原生十合一视频、直播、小说与有声书客户端",
+      "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
       "tintColor": "#C027D7",
       "category": "entertainment",
       "versions": [
@@ -8193,9 +8191,7 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.27/mydouyin-ios-0.4.27-unsigned.ipa",
           "size": 23492164,
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.27-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.0 / 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.27-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **双端「我的」个人中心体系、红果个人中心与 iOS 离线下载归组管理（Android & iOS）** 手机底栏「我的」现自动跟随当前浏览平台切换，**iOS（含 iPad 侧栏）** 同步从零补齐全新「我的」底栏入口（#2009）；抖音「我的」支持点击获赞弹层、关注与粉丝列表（关注中正在直播的主播自动置顶标红直达直播间）并新增「观看历史」（#1986）；新增 **红果短剧「我的」个人中心**，补齐历史 / 收藏 / 追",
-          "minOSVersion": "15.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
+          "minOSVersion": "17.0"
         },
         {
           "version": "0.4.26",
@@ -8203,7 +8199,7 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.26/mydouyin-ios-0.4.26-unsigned.ipa",
           "size": 23202543,
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.26-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.26-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android TV 远距离大字模式、遥控器网页登录、红果预约提醒与抖音合集（Android TV）** TV「设置 → 通用与播放 → 外观」新增「观看距离（标准 / 远距离）」与独立「界面字号（100% / 125% / 150%）」，1080p 海报网格自动 6 列转 4 列并支持两行/聚焦展三行片名，完全不影响视频画幅与字幕/弹幕字号（#1941）；网页登录、平台验证与漫源登录窗口统一支持遥控器按返回切到底部「关闭 / 完",
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         },
         {
           "version": "0.4.25",
@@ -8211,13 +8207,14 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.25/mydouyin-ios-0.4.25-unsigned.ipa",
           "size": 23171093,
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.25-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.25-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音「我的」主页、「同城」、同音乐作品、保存命名模板与听抖音省电（Android & iOS）** Android 新增抖音 / TikTok「我的」个人主页，支持编辑个人资料与作品隐私权限（#1702）；新增抖音「同城」频道，支持 IP 定位与手动切换城市（#1860）；短视频补齐精确到秒的发布时间与 IP 属地（#1865），修复搜索页视频弹幕与顶栏重叠（#1864）；右下角音乐新增「查看同音乐作品」并支持连续上下滑刷看（#1",
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/3.webp"
+      ]
     },
     {
       "name": "MyVPN",
@@ -9207,11 +9204,18 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.8.33",
+          "date": "2027-01-01T22:01:41Z",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.33/pikapika-v1.8.33-ios_nosign-flutter_3.38.4.ipa",
+          "size": 32928676,
+          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n禁止商用大模型参考仓库\r\nManga Light Colorizer，sharky172/manga-light-colorizer，CC BY-NC-SA 4.0\r\nNLLB-200 distilled 600M，Xenova/nllb-200-distilled-600M，CC-BY-NC-4.0\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author a",
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "1.8.32",
           "date": "2026-12-19T12:08:32Z",
           "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
           "size": 22241531,
-          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this pro",
           "minOSVersion": "13.0"
         },
         {
@@ -9219,13 +9223,6 @@
           "date": "2026-12-14T20:47:41Z",
           "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.31/pikapika-v1.8.31-ios_nosign-flutter_3.38.4.ipa",
           "size": 22234580,
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.8.30",
-          "date": "2026-12-07T13:27:12Z",
-          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.30/pikapika-v1.8.30-ios_nosign-flutter_3.38.4.ipa",
-          "size": 19320721,
           "minOSVersion": "13.0"
         }
       ],
@@ -11288,27 +11285,27 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.2.2",
-          "date": "2027-01-01T19:42:25Z",
-          "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v3.2.2/Sonora.ipa",
-          "size": 1265358,
-          "localizedDescription": "Sonora v3.2.2 (Build 25) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
+          "version": "3.2.8",
+          "date": "2027-01-01T22:47:45Z",
+          "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v3.2.8/Sonora.ipa",
+          "size": 1519006,
+          "localizedDescription": "Sonora v3.2.8 (Build 31) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
           "minOSVersion": "17.0"
         },
         {
-          "version": "3.2.1",
-          "date": "2027-01-01T16:52:17Z",
-          "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v3.2.1/Sonora.ipa",
-          "size": 1248765,
-          "localizedDescription": "Sonora v3.2.1 (Build 24) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
+          "version": "3.2.7",
+          "date": "2027-01-01T22:02:42Z",
+          "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v3.2.7/Sonora.ipa",
+          "size": 1387324,
+          "localizedDescription": "Sonora v3.2.7 (Build 30) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
           "minOSVersion": "17.0"
         },
         {
-          "version": "3.2.0",
-          "date": "2026-12-29T08:54:14Z",
-          "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v3.2.0/Sonora.ipa",
-          "size": 1177848,
-          "localizedDescription": "Sonora v3.2.0 (Build 23) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
+          "version": "3.2.6",
+          "date": "2027-01-01T21:33:29Z",
+          "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v3.2.6/Sonora.ipa",
+          "size": 1319712,
+          "localizedDescription": "Sonora v3.2.6 (Build 29) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
           "minOSVersion": "17.0"
         }
       ]
@@ -12076,9 +12073,9 @@
       "developerName": "infinityf4p",
       "subtitle": "原生贴吧客户端",
       "localizedDescription": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持未登录浏览、登录后互动、屏蔽关键词与 iPad 双栏布局。",
-      "iconURL": "https://github.com/infinityf4p.png?size=460",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp",
       "tintColor": "#2D3BB7",
-      "category": "entertainment",
+      "category": "social",
       "versions": [
         {
           "version": "1.5.2",
@@ -12086,9 +12083,7 @@
           "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
           "size": 9727719,
           "localizedDescription": "## 我的回帖和草稿\n\n- 在「我的 → 我的回帖」点一条回复，可以回到原帖并定位到那一楼。回复在楼中楼里时，应用会打开父楼层，继续查找目标回复。翻页失败可以原地重试。\n- 删除回帖前会显示内容供你确认。如果贴吧没有明确返回结果，先刷新列表核对，避免重复删除。切换账号后，原来的删除操作会失效。\n- 「我的草稿」列出当前账号在这台设备上保存的草稿。点一条草稿就能回到对应的吧或帖子。重新保存后，旧的删除确认不会删掉新内容。\n\n## 阅读和编辑\n\n- 在 iPhone 12 mini 上使用标准字号时，回复筛选和排序现在能排在同一行。字号较大时会按可用空间分行。滑动楼中楼时，头像和昵称保持正常显示。\n- 改善他人主页的加载。资料缺失时，应用会用头像标识重试并核对作者身份。仍然读不到完整资料时，可以查看对方公开的帖子并重试。隐藏的帖子仍然不可见。\n- 修复快速编辑标题或正文时偶尔漏字的问题。刷新推荐列表后不再混入旧列表的尾部，翻页遇到重复内容会继续查找新帖。\n- 改善关注吧头像的显示，统一登录和获取操作凭据的请求。\n\n感谢 [IamNewHands](https://github.com/IamNewHands) 提交的 [#102](https://github.com/infinityf4p/TiebaPure-iOS/pull/102) 和 [#103](https://github",
-          "minOSVersion": "16.4",
-          "buildVersion": "66",
-          "buildNumber": "66"
+          "minOSVersion": "16.4"
         },
         {
           "version": "1.5.1",
@@ -12107,14 +12102,10 @@
           "minOSVersion": "16.4"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
       "screenshots": [
-        "https://raw.githubusercontent.com/infinityf4p/TiebaPure-iOS/main/docs/images/home-light.png",
-        "https://raw.githubusercontent.com/infinityf4p/TiebaPure-iOS/main/docs/images/search-light.png",
-        "https://raw.githubusercontent.com/infinityf4p/TiebaPure-iOS/main/docs/images/thread-guest-light.png"
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/thread.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/search.webp"
       ]
     },
     {
@@ -14114,13 +14105,13 @@
       "versions": [
         {
           "version": "2.0.7",
-          "buildVersion": "119001",
-          "date": "2026-12-31",
-          "localizedDescription": "🧪 预发布 app-pre-release（2026-12-31）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- 6a792c4 feat(downloads): 支持下载后并行处理文件并独立设置任务数（#355）\n- 3190df4 fix(modules): 仓库索引无效时提示检查订阅地址（#396）\n- 092ed21 feat(tv): 支持多选下载、任务管理和离线播放，修复悬停遮盖焦点色（#379）\n- a608197 fix(playback): 红果线路缺少 ETag 时按文件版本复用视频缓存（#393）\n- 6f05a83 feat(player): Windows 播放器和迷你窗口支持调节窗口不透明度（#357）\n- f37722b feat(modules): 支持订阅第三方模块仓库、镜像回退和按来源更新恢复（#364）\n- 4579cd6 feat(player): 竖屏播放支持两侧滑动调节亮度和音量，中间滑动切集（#377）\n- f5e8b2c fix(playback): 复用红果切集换线路后的已验证缓存，减少无 ETag 时的重复读取（#393）\n- ea8dbbe fix(webdav): 兼容坚果云裸 ETag，处理同步时的 409 和 412 冲突（#394）\n- 4975a50 feat(desktop): 支持用老板键恢复窗口",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20270101.6a792c4-ios-unsigned.ipa",
-          "size": 56330462,
+          "buildVersion": "119002",
+          "date": "2027-01-01",
+          "localizedDescription": "🧪 预发布 app-pre-release（2027-01-01）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- 94fd357 fix(android): 新增视频输出方式，解决 ExoPlayer 和 mpv 硬解绿边（#395）\n- fe3db47 feat(playback): 支持红果同次播放期间断网回看缓存，缺片时提示联网重试（#393）\n- 614378b feat(playback): 支持自定义视频缓存上限、动态预载下一集并精简竖屏切集提示（#393）\n- 6a792c4 feat(downloads): 支持下载后并行处理文件并独立设置任务数（#355）\n- 3190df4 fix(modules): 仓库索引无效时提示检查订阅地址（#396）\n- 092ed21 feat(tv): 支持多选下载、任务管理和离线播放，修复悬停遮盖焦点色（#379）\n- a608197 fix(playback): 红果线路缺少 ETag 时按文件版本复用视频缓存（#393）\n- 6f05a83 feat(player): Windows 播放器和迷你窗口支持调节窗口不透明度（#357）\n- f37722b feat(modules): 支持订阅第三方模块仓库、镜像回退和按来源更新恢复（#364）\n- 4579cd6 feat(player): 竖屏播放支持两侧",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20270102.94fd357-ios-unsigned.ipa",
+          "size": 56375613,
           "minOSVersion": "15.5",
-          "buildNumber": "119001"
+          "buildNumber": "119002"
         },
         {
           "version": "2.0.5",
