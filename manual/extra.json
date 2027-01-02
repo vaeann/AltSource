@@ -5597,6 +5597,86 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "LumaStand",
+      "bundleIdentifier": "com.verozguf.lumastand",
+      "developerName": "Verozguf",
+      "subtitle": "动画待机时钟屏",
+      "localizedDescription": "全屏动画待机屏：极光、翻页时钟、星空、复古终端四套主题左右滑切换，夜间红色模式、亮度调暗、番茄钟、防烧屏微移，打开时屏幕不熄。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Verozguf.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2027-01-02T01:42:04Z",
+          "downloadURL": "https://github.com/Verozguf/LumaStand/releases/download/latest/LumaStand.ipa",
+          "size": 1575601,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Freeside",
+      "bundleIdentifier": "com.freeside.app",
+      "developerName": "enzoreael",
+      "subtitle": "本机签名装 IPA 工具",
+      "localizedDescription": "iOS 27 本机签名安装工具，基于 lara-f2 内核读写：用自己的 Apple ID 建证书签名装 IPA，装前可改名、改包名、换图标、注入插件；实验性工具，系统范围 27.0.1–27.2.1。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/enzoreael.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "16",
+          "date": "2027-01-01T18:36:29Z",
+          "downloadURL": "https://github.com/enzoreael/freeside/releases/download/v1.0.2/Freeside.ipa",
+          "size": 8600553,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "ISwipeClean",
+      "bundleIdentifier": "com.phohoccode.iswipeclean",
+      "developerName": "phohoccode",
+      "subtitle": "滑动清理相册",
+      "localizedDescription": "本地离线相册清理：左右滑卡片快速删照片视频，相似照片自动聚类、糊片检测，批量删除前一次确认，不联网、不传云端，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/phohoccode.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "8",
+          "date": "2027-01-01T03:48:28Z",
+          "downloadURL": "https://github.com/phohoccode/ISwipeClean/releases/download/v2.1.0/ISwipeClean-v2.1.0-unsigned.ipa",
+          "size": 1599435,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Pudd1e",
+      "bundleIdentifier": "com.poth0le.app",
+      "developerName": "uirusu1234sub-dev",
+      "subtitle": "系统隐藏设置开关",
+      "localizedDescription": "MobileGestalt 定制工具：不越狱开关隐藏功能（灵动岛常显、主屏幕条、液态玻璃、机型伪装等），改前自动备份可逐项撤销，界面含简体中文，需 iOS 26。仅发布包。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/uirusu1234sub-dev.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "27",
+          "buildVersion": "15",
+          "date": "2027-01-01T03:09:13Z",
+          "downloadURL": "https://github.com/uirusu1234sub-dev/Pudd1e-releases/releases/download/v27/Pudd1e-27.ipa",
+          "size": 19225169,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []
