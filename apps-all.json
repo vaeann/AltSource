@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，443 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，447 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -2788,8 +2788,8 @@
       "name": "Cyanide",
       "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
       "developerName": "kolbicz",
-      "subtitle": "iOS 27 tweaks and system tools",
-      "localizedDescription": "Cyanide Terminus provides tweaks and system tools for supported devices and builds on iOS and iPadOS 27.0 through 27.2.1. For older systems, use the separate Cyanide 1.x release.",
+      "subtitle": "iOS 27 系统定制工具",
+      "localizedDescription": "Cyanide Terminus：iOS/iPadOS 27.0–27.2.1 的系统定制与工具集，早期 beta 版，开启定制可能导致崩溃或重启，改文件和设置的项撤销前一直生效，重要资料先备份。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cyanide/icon.webp",
       "tintColor": "#3154C7",
       "category": "utilities",
@@ -4352,6 +4352,44 @@
       ]
     },
     {
+      "name": "Freeside",
+      "bundleIdentifier": "com.freeside.app",
+      "developerName": "enzoreael",
+      "subtitle": "本机签名装 IPA 工具",
+      "localizedDescription": "iOS 27 本机签名安装工具，基于 lara-f2 内核读写：用自己的 Apple ID 建证书签名装 IPA，装前可改名、改包名、换图标、注入插件；实验性工具，系统范围 27.0.1–27.2.1。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/enzoreael.png?size=256",
+      "tintColor": "#BF254C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2027-01-01T18:36:29Z",
+          "downloadURL": "https://github.com/enzoreael/freeside/releases/download/v1.0.2/Freeside.ipa",
+          "size": 8600553,
+          "localizedDescription": "Freeside 1.0.2 is out 🎉\n\n- One Freeside profile signs every app by default, with automatic profile refresh after a new certificate\n- Clear certificate warning if another sideloader uses a different certificate\n- Library icons stay after updates and restarts\n- Clearer profile and certificate error messages\n- Invalid or non-IPA downloads now show a clear file error instead of blaming the certificate",
+          "minOSVersion": "26.0",
+          "buildVersion": "16",
+          "buildNumber": "16"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2027-01-01T13:18:12Z",
+          "downloadURL": "https://github.com/enzoreael/freeside/releases/download/v1.0.1/Freeside.ipa",
+          "size": 8581316,
+          "localizedDescription": "Happy New Year! 🎉\n\nFreeside 1.0.1 fixes and improvements:\n- Create, import and export signing certificates with optional Apple ID profiles\n- Reliable installs with the free-profile limit, long-running sessions and restarted daemons\n- Install apps without creating a profile for every app, even after iOS restarts its signature daemon\n- Update current one / Install a second one when changing a Bundle ID\n- Accurate profile App ID guidance with a one-tap Update and Bundle ID match\n- Install progress, library persistence and update reminder fixes",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2027-01-01T02:45:11Z",
+          "downloadURL": "https://github.com/enzoreael/freeside/releases/download/v1.0.0/Freeside.ipa",
+          "size": 8436344,
+          "localizedDescription": "# Freeside v1.0.0\n\nOn-device IPA signer and installer for iOS 27, powered by lara-f2.\n\n## Download\n\n**Freeside.ipa** — unsigned release. Sign it with your own Apple Development identity before installing.\n\n## What's new\n\n- Redesigned interface with plain-language errors and one-tap Device Access flow\n- App files browser, Clear cache, and Clear all data\n- Optional Apple ID sign-in to create provisioning profiles\n- Pairing on the iPhone, tweak library, starter sources, Update all, remembered install options and undo\n- Data-preserving updates across signing identities\n- Per-boot Device Access, Re",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "FullGram",
       "bundleIdentifier": "com.shermanko.FullGram",
       "developerName": "shermanko / FullGram",
@@ -5890,6 +5928,44 @@
       }
     },
     {
+      "name": "ISwipeClean",
+      "bundleIdentifier": "com.phohoccode.iswipeclean",
+      "developerName": "phohoccode",
+      "subtitle": "滑动清理相册",
+      "localizedDescription": "本地离线相册清理：左右滑卡片快速删照片视频，相似照片自动聚类、糊片检测，批量删除前一次确认，不联网、不传云端，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/phohoccode.png?size=256",
+      "tintColor": "#C5256D",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2027-01-01T03:48:28Z",
+          "downloadURL": "https://github.com/phohoccode/ISwipeClean/releases/download/v2.1.0/ISwipeClean-v2.1.0-unsigned.ipa",
+          "size": 1599435,
+          "localizedDescription": "## ISwipeClean v2.1.0 (Build 8) — Scale & Performance Engine",
+          "minOSVersion": "26.0",
+          "buildVersion": "8",
+          "buildNumber": "8"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-12-31T18:54:54Z",
+          "downloadURL": "https://github.com/phohoccode/ISwipeClean/releases/download/v2.0.2/ISwipeClean-v2.0.2-unsigned.ipa",
+          "size": 1403322,
+          "localizedDescription": "## ISwipeClean v2.0.2 (Build 7)",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-12-31T18:37:31Z",
+          "downloadURL": "https://github.com/phohoccode/ISwipeClean/releases/download/v2.0.1/ISwipeClean-v2.0.1-unsigned.ipa",
+          "size": 1362122,
+          "localizedDescription": "## ISwipeClean v2.0.1 (Build 6)",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "iTorrent",
       "bundleIdentifier": "com.xitrix.iTorrent2",
       "developerName": "XITRIX",
@@ -7203,6 +7279,28 @@
       ]
     },
     {
+      "name": "LumaStand",
+      "bundleIdentifier": "com.verozguf.lumastand",
+      "developerName": "Verozguf",
+      "subtitle": "动画待机时钟屏",
+      "localizedDescription": "全屏动画待机屏：极光、翻页时钟、星空、复古终端四套主题左右滑切换，夜间红色模式、亮度调暗、番茄钟、防烧屏微移，打开时屏幕不熄。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Verozguf.png?size=256",
+      "tintColor": "#BD28B3",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2027-01-02T01:42:04Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/Verozguf/LumaStand/releases/download/latest/LumaStand.ipa",
+          "size": 1575601,
+          "minOSVersion": "17.0",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "LumenTV",
       "bundleIdentifier": "cc.itsa13c.LumenTV",
       "developerName": "ItsA13c",
@@ -7646,8 +7744,8 @@
       "name": "MicDrop",
       "bundleIdentifier": "com.maskarauder.micdrop",
       "developerName": "maskarauder",
-      "subtitle": "Stream PC audio to your iPhone and use it as a wireless microphone",
-      "localizedDescription": "MicDrop streams computer audio to your iPhone over Wi-Fi and can send your iPhone or headset microphone back to desktop apps. It supports Windows 11, macOS, and Linux hosts and works over your local network without an account or cloud service.",
+      "subtitle": "电脑声音传到手机",
+      "localizedDescription": "把电脑声音经 Wi-Fi 传到 iPhone，也能把手机或耳机麦克风送回电脑软件；支持 Windows 11、macOS、Linux 电脑端，本地网络直连、不用账号和云服务。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MicDrop/icon.webp",
       "tintColor": "#3226D3",
       "category": "utilities",
@@ -10047,6 +10145,26 @@
           "minOSVersion": "18.0",
           "buildVersion": "43",
           "buildNumber": "43"
+        }
+      ]
+    },
+    {
+      "name": "Pudd1e",
+      "bundleIdentifier": "com.poth0le.app",
+      "developerName": "uirusu1234sub-dev",
+      "subtitle": "系统隐藏设置开关",
+      "localizedDescription": "MobileGestalt 定制工具：不越狱开关隐藏功能（灵动岛常显、主屏幕条、液态玻璃、机型伪装等），改前自动备份可逐项撤销，界面含简体中文，需 iOS 26。仅发布包。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/uirusu1234sub-dev.png?size=256",
+      "tintColor": "#31D628",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "27.1",
+          "date": "2027-01-01T13:50:12Z",
+          "downloadURL": "https://github.com/uirusu1234sub-dev/Pudd1e-releases/releases/download/v27.1-beta1/Pudd1e-27.1-Beta1.ipa",
+          "size": 28018966,
+          "localizedDescription": "Pudd1e 27.1 Beta 1（プレリリース／ベータ版）\n\nこれは試作品です。正式版は 27 です。新しく追加した項目には、実機でまだ確認できていないものがあります。変更前にバックアップを取り、自己責任で使ってください。\n\n## 変更点\n1. スクリーンタイムの無効化（ツール＞管理）\n2. 解像度変更（全iPhone・全iPadのプリセットと手動設定）\n3. アニメーション速度（ツール＞カスタマイズ）\n4. iPad向け表示調整（その他のツール）\n5. 警告と共有の挙動（ツール＞管理）\n6. Apple Watchペアリング互換（ツール＞管理）\n7. フォントプロファイル作成（ツール＞作成）\n8. 改造レシピ取り込み（ツール＞管理）\n9. NFCタグ読み書き（その他のツール）\n10. 暗号化ファイル金庫（その他のツール）\n11. ツール＞管理の「個別設定」を削除\n12. ソフトウェアアップデート確認がプレリリースも探すようになりました（ベータ版のみ。正式版ではベータを更新として表示しません）\n\niOS / iPadOS 26.0以降、Bundle ID は com.poth0le.app（正式版と同じ）です。\n\n---\n\nPudd1e 27.1 Beta 1 (pre-release / beta)\n\nThis is a test build. The current rel",
+          "minOSVersion": "26.0"
         }
       ]
     },
